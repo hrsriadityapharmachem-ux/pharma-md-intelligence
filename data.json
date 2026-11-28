@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T09:24:56.980809+00:00",
+  "updated": "2026-11-28T17:45:25.770440+00:00",
   "engine_version": "3.11.2",
   "article_count": 2,
   "opportunity_count": 0,
@@ -11,11 +11,11 @@
   "must_know": [
     {
       "category": "Hyderabad",
-      "title": "Natco Pharma stock: USFDA cites seven observations at Hyderabad plant",
-      "description": "Natco Pharma stock: USFDA cites seven observations at Hyderabad plant",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPa2otcTlVaFlnckw5Y2lQa2pQbzFtQXFaSEIzRVFpcHRJekRJREl1M0dPTFlSZ2c3Vlp0cUx0WThvTjRUZkxNRTdaVlhNNkFOOTJtZ1U4T0NlRGV5ZVFrR2hFWUxEQ1ZlTEMtTVFJalpSZXNqb2ZDVzZUUDJHMzdzQVVvc3NwcDItWDZKd1hwVE5xVW1nVmZGbXFDbG9kaVN6dEdXUlppdHNPcUxKUFJMQTdWM2gzWXZOTngxTFlMVDlYYmNJX2c?oc=5",
-      "published": "2026-11-27T01:33:32+00:00",
-      "source": "ad-hoc-news.de",
+      "title": "NATCO Pharma Receives Seven Observations Following USFDA Inspection at Hyderabad Facility",
+      "description": "NATCO Pharma Receives Seven Observations Following USFDA Inspection at Hyderabad Facility",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTXBUOGlNUGlGX1RhdDlQUUxzQmtlM1BwWnVmUlJWMWZlRWhXb3ozUkplVWRic3RYNGVSMkVOdzVEeHJSNTRjVlRrcXRfTnZVUmE4UkhZWkg4WnBXNWlaTzhXb3UwOGt2WG5TUjdFcUNJS2pWbEx0ZVJkTW1TTUNVTTVGNEFnODN0a1ZsVkdvNnJIcTQ2TmpCcFpZeGVmVk9ZckdUUzRwMlVaNTltbjlIQThzbWVCaFd2YnkwekxfNXo?oc=5",
+      "published": "2026-11-28T11:56:23+00:00",
+      "source": "Machine Maker",
       "signal": "Watch",
       "business_area": "Manufacturing / Plants",
       "priority": "Medium",
@@ -23,24 +23,29 @@
       "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
       "md_action": "Monitor the development for further commercial or operational implications.",
       "companies": [
-        "Natco Pharma"
+        "NATCO Pharma",
+        "Hyderabad Facility NATCO Pharma"
       ],
       "project_signals": [],
       "numbers": [],
-      "source_name": "ad-hoc-news.de",
+      "source_name": "Machine Maker",
       "source_credibility": "Standard",
       "location": "India",
       "event_type": "Regulatory Inspection / Observations",
-      "what_happened": "Natco Pharma stock: USFDA cites seven observations at Hyderabad plant.",
+      "what_happened": "NATCO Pharma Receives Seven Observations Following USFDA Inspection at Hyderabad Facility.",
       "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
       "risk": "No specific material risk identified from the available evidence.",
       "investigation_question": "What observations were recorded, what is the company's response, and has the regulator issued any subsequent enforcement action?",
       "evidence_level": "Medium",
       "confidence": 45,
       "importance_score": 13,
-      "fact_status": "Reported by ad-hoc-news.de; primary source or underlying documents not independently verified",
+      "fact_status": "Reported by Machine Maker; primary source or underlying documents not independently verified",
       "opportunity_status": "Not applicable",
       "related_sources": [
+        {
+          "source": "Machine Maker",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTXBUOGlNUGlGX1RhdDlQUUxzQmtlM1BwWnVmUlJWMWZlRWhXb3ozUkplVWRic3RYNGVSMkVOdzVEeHJSNTRjVlRrcXRfTnZVUmE4UkhZWkg4WnBXNWlaTzhXb3UwOGt2WG5TUjdFcUNJS2pWbEx0ZVJkTW1TTUNVTTVGNEFnODN0a1ZsVkdvNnJIcTQ2TmpCcFpZeGVmVk9ZckdUUzRwMlVaNTltbjlIQThzbWVCaFd2YnkwekxfNXo?oc=5"
+        },
         {
           "source": "ad-hoc-news.de",
           "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPa2otcTlVaFlnckw5Y2lQa2pQbzFtQXFaSEIzRVFpcHRJekRJREl1M0dPTFlSZ2c3Vlp0cUx0WThvTjRUZkxNRTdaVlhNNkFOOTJtZ1U4T0NlRGV5ZVFrR2hFWUxEQ1ZlTEMtTVFJalpSZXNqb2ZDVzZUUDJHMzdzQVVvc3NwcDItWDZKd1hwVE5xVW1nVmZGbXFDbG9kaVN6dEdXUlppdHNPcUxKUFJMQTdWM2gzWXZOTngxTFlMVDlYYmNJX2c?oc=5"
@@ -154,7 +159,7 @@
   "daily_brief": {
     "attention": [
       {
-        "title": "Natco Pharma stock: USFDA cites seven observations at Hyderabad plant",
+        "title": "NATCO Pharma Receives Seven Observations Following USFDA Inspection at Hyderabad Facility",
         "signal": "Watch",
         "why": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity."
       },
@@ -166,7 +171,7 @@
     ],
     "investigate": [
       {
-        "title": "Natco Pharma stock: USFDA cites seven observations at Hyderabad plant",
+        "title": "NATCO Pharma Receives Seven Observations Following USFDA Inspection at Hyderabad Facility",
         "question": "What observations were recorded, what is the company's response, and has the regulator issued any subsequent enforcement action?"
       },
       {
@@ -177,6 +182,49 @@
     "management_question": "Which development has the clearest link to our products, customers, suppliers or planned capacity - and what evidence do we need before acting?"
   },
   "articles": [
+    {
+      "category": "Hyderabad",
+      "title": "NATCO Pharma Receives Seven Observations Following USFDA Inspection at Hyderabad Facility",
+      "description": "NATCO Pharma Receives Seven Observations Following USFDA Inspection at Hyderabad Facility",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTXBUOGlNUGlGX1RhdDlQUUxzQmtlM1BwWnVmUlJWMWZlRWhXb3ozUkplVWRic3RYNGVSMkVOdzVEeHJSNTRjVlRrcXRfTnZVUmE4UkhZWkg4WnBXNWlaTzhXb3UwOGt2WG5TUjdFcUNJS2pWbEx0ZVJkTW1TTUNVTTVGNEFnODN0a1ZsVkdvNnJIcTQ2TmpCcFpZeGVmVk9ZckdUUzRwMlVaNTltbjlIQThzbWVCaFd2YnkwekxfNXo?oc=5",
+      "published": "2026-11-28T11:56:23+00:00",
+      "source": "Machine Maker",
+      "signal": "Watch",
+      "business_area": "Manufacturing / Plants",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
+      "md_action": "Monitor the development for further commercial or operational implications.",
+      "companies": [
+        "NATCO Pharma",
+        "Hyderabad Facility NATCO Pharma"
+      ],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "Machine Maker",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Regulatory Inspection / Observations",
+      "what_happened": "NATCO Pharma Receives Seven Observations Following USFDA Inspection at Hyderabad Facility.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What observations were recorded, what is the company's response, and has the regulator issued any subsequent enforcement action?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 13,
+      "fact_status": "Reported by Machine Maker; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "Machine Maker",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTXBUOGlNUGlGX1RhdDlQUUxzQmtlM1BwWnVmUlJWMWZlRWhXb3ozUkplVWRic3RYNGVSMkVOdzVEeHJSNTRjVlRrcXRfTnZVUmE4UkhZWkg4WnBXNWlaTzhXb3UwOGt2WG5TUjdFcUNJS2pWbEx0ZVJkTW1TTUNVTTVGNEFnODN0a1ZsVkdvNnJIcTQ2TmpCcFpZeGVmVk9ZckdUUzRwMlVaNTltbjlIQThzbWVCaFd2YnkwekxfNXo?oc=5"
+        },
+        {
+          "source": "ad-hoc-news.de",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPa2otcTlVaFlnckw5Y2lQa2pQbzFtQXFaSEIzRVFpcHRJekRJREl1M0dPTFlSZ2c3Vlp0cUx0WThvTjRUZkxNRTdaVlhNNkFOOTJtZ1U4T0NlRGV5ZVFrR2hFWUxEQ1ZlTEMtTVFJalpSZXNqb2ZDVzZUUDJHMzdzQVVvc3NwcDItWDZKd1hwVE5xVW1nVmZGbXFDbG9kaVN6dEdXUlppdHNPcUxKUFJMQTdWM2gzWXZOTngxTFlMVDlYYmNJX2c?oc=5"
+        }
+      ]
+    },
     {
       "category": "Global",
       "title": "Ireland Pharmaceutical Exports: How US Tariff Policies Could Reshape the Pharma Industry",
@@ -210,44 +258,6 @@
         {
           "source": "Business News This Week",
           "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYWNvcmF3SG1ScWV0ZFc4WmMwM0t5a0ZOTWtiUFlKU0VjY2ZDTERRNE80LV94aGp4aW4wRHA5UUhSbUpwUG1WSjB1OXVtOU9MREFUUnE1OEFhYjA1cjNCRldSSDROMGptWVp3a2Rfdnd6R1A2QWJrcDJPSHJDaDFYOEhpOER4MkVPZlVzNVVrT3p6MDJLbXFYUDVxNnBWVEFQLWd0RlZLUTFFdVI1WHJwajlTSGVXVnc2cmhadFdQbXF3T3FJV2hQOGZR?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "Hyderabad",
-      "title": "Natco Pharma stock: USFDA cites seven observations at Hyderabad plant",
-      "description": "Natco Pharma stock: USFDA cites seven observations at Hyderabad plant",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPa2otcTlVaFlnckw5Y2lQa2pQbzFtQXFaSEIzRVFpcHRJekRJREl1M0dPTFlSZ2c3Vlp0cUx0WThvTjRUZkxNRTdaVlhNNkFOOTJtZ1U4T0NlRGV5ZVFrR2hFWUxEQ1ZlTEMtTVFJalpSZXNqb2ZDVzZUUDJHMzdzQVVvc3NwcDItWDZKd1hwVE5xVW1nVmZGbXFDbG9kaVN6dEdXUlppdHNPcUxKUFJMQTdWM2gzWXZOTngxTFlMVDlYYmNJX2c?oc=5",
-      "published": "2026-11-27T01:33:32+00:00",
-      "source": "ad-hoc-news.de",
-      "signal": "Watch",
-      "business_area": "Manufacturing / Plants",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
-      "md_action": "Monitor the development for further commercial or operational implications.",
-      "companies": [
-        "Natco Pharma"
-      ],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "ad-hoc-news.de",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Regulatory Inspection / Observations",
-      "what_happened": "Natco Pharma stock: USFDA cites seven observations at Hyderabad plant.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What observations were recorded, what is the company's response, and has the regulator issued any subsequent enforcement action?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 13,
-      "fact_status": "Reported by ad-hoc-news.de; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "ad-hoc-news.de",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPa2otcTlVaFlnckw5Y2lQa2pQbzFtQXFaSEIzRVFpcHRJekRJREl1M0dPTFlSZ2c3Vlp0cUx0WThvTjRUZkxNRTdaVlhNNkFOOTJtZ1U4T0NlRGV5ZVFrR2hFWUxEQ1ZlTEMtTVFJalpSZXNqb2ZDVzZUUDJHMzdzQVVvc3NwcDItWDZKd1hwVE5xVW1nVmZGbXFDbG9kaVN6dEdXUlppdHNPcUxKUFJMQTdWM2gzWXZOTngxTFlMVDlYYmNJX2c?oc=5"
         }
       ]
     }
