@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-28T17:45:25.770440+00:00",
+  "updated": "2026-11-28T22:59:42.084453+00:00",
   "engine_version": "3.11.2",
-  "article_count": 2,
+  "article_count": 3,
   "opportunity_count": 0,
   "risk_count": 0,
-  "watch_count": 2,
+  "watch_count": 3,
   "high_priority_count": 0,
   "successful_feeds": 20,
   "failed_feeds": 0,
@@ -49,6 +49,49 @@
         {
           "source": "ad-hoc-news.de",
           "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPa2otcTlVaFlnckw5Y2lQa2pQbzFtQXFaSEIzRVFpcHRJekRJREl1M0dPTFlSZ2c3Vlp0cUx0WThvTjRUZkxNRTdaVlhNNkFOOTJtZ1U4T0NlRGV5ZVFrR2hFWUxEQ1ZlTEMtTVFJalpSZXNqb2ZDVzZUUDJHMzdzQVVvc3NwcDItWDZKd1hwVE5xVW1nVmZGbXFDbG9kaVN6dEdXUlppdHNPcUxKUFJMQTdWM2gzWXZOTngxTFlMVDlYYmNJX2c?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "India",
+      "title": "Anuh Pharma invests Rs 72.9 crore in third Tarapur facility, targets Rs 1,500 crore revenue",
+      "description": "Anuh Pharma invests Rs 72.9 crore in third Tarapur facility, targets Rs 1,500 crore revenue",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOazVxTFplR2t1cS0wNzJHOUZkNzNsN3RzU0M4ZmIxYmZjYjhFRUZIVW53ckJEV1dWb2MwVmRqSnNBTzNUODdhNDdZMEctOHpqQ244MlRiQml6OHN2VjVHX25jblU5bzkxSFdaV0pnWUlYTUlid0tTclJQRzRFcF9vbVdXVzlkRlFlSUdvOERVenp2RU5PbXFIeE9hWUFwYk1EbHlYN0dybG05cUVGM0VqRHdCT1lCODFWNUR0VUdFblFKZDJHQ2s3TWNuWEpuWjdUdWxJ0gHTAUFVX3lxTE5rNXFMWmVHa3VxLTA3Mkc5RmQ3M2w3dHNTQzhmYjFiZmNiOEVFRkhVbndyQkRXV1ZvYzBWZGpKc0FPM1Q4N2E0N1kwRy04empDbjgyVGJCaXo4c3ZWNUdfbmNuVTlvOTFIV1pXSmdZSVhNSWJ3S1NyUlBHNEVwX29tV1dXOWRGUWVJR284RFV6enZFTk9tcUh4T2FZQXBiTURseVg3R3JsbTlxRUYzRWpEd0JPWUI4MVY1RHRVR0VuUUpkMkdDazdNY25YSm5aN1R1bEk?oc=5",
+      "published": "2026-11-27T13:00:00+00:00",
+      "source": "Indian Pharma Post",
+      "signal": "Watch",
+      "business_area": "Manufacturing / Plants",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
+      "md_action": "Monitor the development for further commercial or operational implications.",
+      "companies": [
+        "Anuh Pharma"
+      ],
+      "project_signals": [],
+      "numbers": [
+        "rs 72.9 crore",
+        "rs 1,500 crore",
+        "72.9 crore",
+        "1,500 crore"
+      ],
+      "source_name": "Indian Pharma Post",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Industry Development",
+      "what_happened": "Anuh Pharma invests Rs 72.9 crore in third Tarapur facility, targets Rs 1,500 crore revenue.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What evidence would link this Manufacturing / Plants development to Sri Aditya's products, customers or suppliers?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 11,
+      "fact_status": "Reported by Indian Pharma Post; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "Indian Pharma Post",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOazVxTFplR2t1cS0wNzJHOUZkNzNsN3RzU0M4ZmIxYmZjYjhFRUZIVW53ckJEV1dWb2MwVmRqSnNBTzNUODdhNDdZMEctOHpqQ244MlRiQml6OHN2VjVHX25jblU5bzkxSFdaV0pnWUlYTUlid0tTclJQRzRFcF9vbVdXVzlkRlFlSUdvOERVenp2RU5PbXFIeE9hWUFwYk1EbHlYN0dybG05cUVGM0VqRHdCT1lCODFWNUR0VUdFblFKZDJHQ2s3TWNuWEpuWjdUdWxJ0gHTAUFVX3lxTE5rNXFMWmVHa3VxLTA3Mkc5RmQ3M2w3dHNTQzhmYjFiZmNiOEVFRkhVbndyQkRXV1ZvYzBWZGpKc0FPM1Q4N2E0N1kwRy04empDbjgyVGJCaXo4c3ZWNUdfbmNuVTlvOTFIV1pXSmdZSVhNSWJ3S1NyUlBHNEVwX29tV1dXOWRGUWVJR284RFV6enZFTk9tcUh4T2FZQXBiTURseVg3R3JsbTlxRUYzRWpEd0JPWUI4MVY1RHRVR0VuUUpkMkdDazdNY25YSm5aN1R1bEk?oc=5"
         }
       ]
     },
@@ -126,10 +169,10 @@
       "total": 0
     },
     "Manufacturing / Plants": {
-      "watch": 1,
+      "watch": 2,
       "opportunities": 0,
       "risks": 0,
-      "total": 1
+      "total": 2
     },
     "Pharma Industry": {
       "watch": 0,
@@ -164,6 +207,11 @@
         "why": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity."
       },
       {
+        "title": "Anuh Pharma invests Rs 72.9 crore in third Tarapur facility, targets Rs 1,500 crore revenue",
+        "signal": "Watch",
+        "why": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity."
+      },
+      {
         "title": "Ireland Pharmaceutical Exports: How US Tariff Policies Could Reshape the Pharma Industry",
         "signal": "Watch",
         "why": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity."
@@ -175,8 +223,8 @@
         "question": "What observations were recorded, what is the company's response, and has the regulator issued any subsequent enforcement action?"
       },
       {
-        "title": "Ireland Pharmaceutical Exports: How US Tariff Policies Could Reshape the Pharma Industry",
-        "question": "Which target market and product categories are involved, and what access requirements apply?"
+        "title": "Anuh Pharma invests Rs 72.9 crore in third Tarapur facility, targets Rs 1,500 crore revenue",
+        "question": "What evidence would link this Manufacturing / Plants development to Sri Aditya's products, customers or suppliers?"
       }
     ],
     "management_question": "Which development has the clearest link to our products, customers, suppliers or planned capacity - and what evidence do we need before acting?"
@@ -222,6 +270,49 @@
         {
           "source": "ad-hoc-news.de",
           "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPa2otcTlVaFlnckw5Y2lQa2pQbzFtQXFaSEIzRVFpcHRJekRJREl1M0dPTFlSZ2c3Vlp0cUx0WThvTjRUZkxNRTdaVlhNNkFOOTJtZ1U4T0NlRGV5ZVFrR2hFWUxEQ1ZlTEMtTVFJalpSZXNqb2ZDVzZUUDJHMzdzQVVvc3NwcDItWDZKd1hwVE5xVW1nVmZGbXFDbG9kaVN6dEdXUlppdHNPcUxKUFJMQTdWM2gzWXZOTngxTFlMVDlYYmNJX2c?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "India",
+      "title": "Anuh Pharma invests Rs 72.9 crore in third Tarapur facility, targets Rs 1,500 crore revenue",
+      "description": "Anuh Pharma invests Rs 72.9 crore in third Tarapur facility, targets Rs 1,500 crore revenue",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOazVxTFplR2t1cS0wNzJHOUZkNzNsN3RzU0M4ZmIxYmZjYjhFRUZIVW53ckJEV1dWb2MwVmRqSnNBTzNUODdhNDdZMEctOHpqQ244MlRiQml6OHN2VjVHX25jblU5bzkxSFdaV0pnWUlYTUlid0tTclJQRzRFcF9vbVdXVzlkRlFlSUdvOERVenp2RU5PbXFIeE9hWUFwYk1EbHlYN0dybG05cUVGM0VqRHdCT1lCODFWNUR0VUdFblFKZDJHQ2s3TWNuWEpuWjdUdWxJ0gHTAUFVX3lxTE5rNXFMWmVHa3VxLTA3Mkc5RmQ3M2w3dHNTQzhmYjFiZmNiOEVFRkhVbndyQkRXV1ZvYzBWZGpKc0FPM1Q4N2E0N1kwRy04empDbjgyVGJCaXo4c3ZWNUdfbmNuVTlvOTFIV1pXSmdZSVhNSWJ3S1NyUlBHNEVwX29tV1dXOWRGUWVJR284RFV6enZFTk9tcUh4T2FZQXBiTURseVg3R3JsbTlxRUYzRWpEd0JPWUI4MVY1RHRVR0VuUUpkMkdDazdNY25YSm5aN1R1bEk?oc=5",
+      "published": "2026-11-27T13:00:00+00:00",
+      "source": "Indian Pharma Post",
+      "signal": "Watch",
+      "business_area": "Manufacturing / Plants",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
+      "md_action": "Monitor the development for further commercial or operational implications.",
+      "companies": [
+        "Anuh Pharma"
+      ],
+      "project_signals": [],
+      "numbers": [
+        "rs 72.9 crore",
+        "rs 1,500 crore",
+        "72.9 crore",
+        "1,500 crore"
+      ],
+      "source_name": "Indian Pharma Post",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Industry Development",
+      "what_happened": "Anuh Pharma invests Rs 72.9 crore in third Tarapur facility, targets Rs 1,500 crore revenue.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What evidence would link this Manufacturing / Plants development to Sri Aditya's products, customers or suppliers?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 11,
+      "fact_status": "Reported by Indian Pharma Post; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "Indian Pharma Post",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOazVxTFplR2t1cS0wNzJHOUZkNzNsN3RzU0M4ZmIxYmZjYjhFRUZIVW53ckJEV1dWb2MwVmRqSnNBTzNUODdhNDdZMEctOHpqQ244MlRiQml6OHN2VjVHX25jblU5bzkxSFdaV0pnWUlYTUlid0tTclJQRzRFcF9vbVdXVzlkRlFlSUdvOERVenp2RU5PbXFIeE9hWUFwYk1EbHlYN0dybG05cUVGM0VqRHdCT1lCODFWNUR0VUdFblFKZDJHQ2s3TWNuWEpuWjdUdWxJ0gHTAUFVX3lxTE5rNXFMWmVHa3VxLTA3Mkc5RmQ3M2w3dHNTQzhmYjFiZmNiOEVFRkhVbndyQkRXV1ZvYzBWZGpKc0FPM1Q4N2E0N1kwRy04empDbjgyVGJCaXo4c3ZWNUdfbmNuVTlvOTFIV1pXSmdZSVhNSWJ3S1NyUlBHNEVwX29tV1dXOWRGUWVJR284RFV6enZFTk9tcUh4T2FZQXBiTURseVg3R3JsbTlxRUYzRWpEd0JPWUI4MVY1RHRVR0VuUUpkMkdDazdNY25YSm5aN1R1bEk?oc=5"
         }
       ]
     },
