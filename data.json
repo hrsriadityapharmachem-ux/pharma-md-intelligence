@@ -1,14 +1,50 @@
 {
-  "updated": "2026-11-29T03:40:30.911420+00:00",
+  "updated": "2026-11-29T12:39:44.758336+00:00",
   "engine_version": "3.11.2",
-  "article_count": 1,
+  "article_count": 4,
   "opportunity_count": 0,
-  "risk_count": 0,
-  "watch_count": 1,
-  "high_priority_count": 0,
+  "risk_count": 1,
+  "watch_count": 3,
+  "high_priority_count": 1,
   "successful_feeds": 20,
   "failed_feeds": 0,
   "must_know": [
+    {
+      "category": "India",
+      "title": "Pakistan's pharma sector struggles as economic crisis triggers drug shortages",
+      "description": "Pakistan's pharma sector struggles as economic crisis triggers drug shortages",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPV1R1YXZkdzJVcG5oUXh3b0E5alpGbjJYSWFDSUhTQVhHMEN3aHZXNG9DdzRwR2FobDNVRWxPZzZnR1Nyci1SUGM5eWVROVBobnJiYXkyTmwzeEFZZUszV1k4VUJTSmpQTy1BSjh6QW1XTU9hYlRTSjIzWHo3SUt0NVkxN1V4azhtRXdUY3ZLOW8xUUp1eVM1WlJEazdYbFBlZUxvUVBQeHNnWktzTWxxN0Q4NHozUGptUTdHOEJR?oc=5",
+      "published": "2026-11-29T08:13:51+00:00",
+      "source": "The Hawk",
+      "signal": "Risk",
+      "business_area": "Supply Chain",
+      "priority": "High",
+      "relevance": "Potential supply exposure; affected materials, suppliers and alternative sources need verification.",
+      "why_it_matters": "the reported disruption may affect material availability, sourcing or delivery reliability. The affected products and alternative sources should be checked.",
+      "md_action": "Check affected raw materials, suppliers, logistics routes and alternative sources.",
+      "companies": [],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "The Hawk",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Supply Disruption",
+      "what_happened": "Pakistan's pharma sector struggles as economic crisis triggers drug shortages.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "Potential supply-chain exposure exists. Affected materials, suppliers and markets should be verified.",
+      "investigation_question": "Which materials, suppliers, routes or customers could be affected, and what alternatives exist?",
+      "evidence_level": "Medium",
+      "confidence": 55,
+      "importance_score": 18,
+      "fact_status": "Reported by The Hawk; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "The Hawk",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPV1R1YXZkdzJVcG5oUXh3b0E5alpGbjJYSWFDSUhTQVhHMEN3aHZXNG9DdzRwR2FobDNVRWxPZzZnR1Nyci1SUGM5eWVROVBobnJiYXkyTmwzeEFZZUszV1k4VUJTSmpQTy1BSjh6QW1XTU9hYlRTSjIzWHo3SUt0NVkxN1V4azhtRXdUY3ZLOW8xUUp1eVM1WlJEazdYbFBlZUxvUVBQeHNnWktzTWxxN0Q4NHozUGptUTdHOEJR?oc=5"
+        }
+      ]
+    },
     {
       "category": "Hyderabad",
       "title": "NATCO Pharma Receives Seven Observations Following USFDA Inspection at Hyderabad Facility",
@@ -47,6 +83,49 @@
           "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTXBUOGlNUGlGX1RhdDlQUUxzQmtlM1BwWnVmUlJWMWZlRWhXb3ozUkplVWRic3RYNGVSMkVOdzVEeHJSNTRjVlRrcXRfTnZVUmE4UkhZWkg4WnBXNWlaTzhXb3UwOGt2WG5TUjdFcUNJS2pWbEx0ZVJkTW1TTUNVTTVGNEFnODN0a1ZsVkdvNnJIcTQ2TmpCcFpZeGVmVk9ZckdUUzRwMlVaNTltbjlIQThzbWVCaFd2YnkwekxfNXo?oc=5"
         }
       ]
+    },
+    {
+      "category": "India",
+      "title": "Anuh Pharma invests Rs 72.9 crore in third Tarapur facility, targets Rs 1,500 crore revenue",
+      "description": "Anuh Pharma invests Rs 72.9 crore in third Tarapur facility, targets Rs 1,500 crore revenue",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOazVxTFplR2t1cS0wNzJHOUZkNzNsN3RzU0M4ZmIxYmZjYjhFRUZIVW53ckJEV1dWb2MwVmRqSnNBTzNUODdhNDdZMEctOHpqQ244MlRiQml6OHN2VjVHX25jblU5bzkxSFdaV0pnWUlYTUlid0tTclJQRzRFcF9vbVdXVzlkRlFlSUdvOERVenp2RU5PbXFIeE9hWUFwYk1EbHlYN0dybG05cUVGM0VqRHdCT1lCODFWNUR0VUdFblFKZDJHQ2s3TWNuWEpuWjdUdWxJ0gHTAUFVX3lxTE5rNXFMWmVHa3VxLTA3Mkc5RmQ3M2w3dHNTQzhmYjFiZmNiOEVFRkhVbndyQkRXV1ZvYzBWZGpKc0FPM1Q4N2E0N1kwRy04empDbjgyVGJCaXo4c3ZWNUdfbmNuVTlvOTFIV1pXSmdZSVhNSWJ3S1NyUlBHNEVwX29tV1dXOWRGUWVJR284RFV6enZFTk9tcUh4T2FZQXBiTURseVg3R3JsbTlxRUYzRWpEd0JPWUI4MVY1RHRVR0VuUUpkMkdDazdNY25YSm5aN1R1bEk?oc=5",
+      "published": "2026-11-27T13:00:00+00:00",
+      "source": "Indian Pharma Post",
+      "signal": "Watch",
+      "business_area": "Manufacturing / Plants",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
+      "md_action": "Monitor the development for further commercial or operational implications.",
+      "companies": [
+        "Anuh Pharma"
+      ],
+      "project_signals": [],
+      "numbers": [
+        "rs 72.9 crore",
+        "rs 1,500 crore",
+        "72.9 crore",
+        "1,500 crore"
+      ],
+      "source_name": "Indian Pharma Post",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Industry Development",
+      "what_happened": "Anuh Pharma invests Rs 72.9 crore in third Tarapur facility, targets Rs 1,500 crore revenue.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What evidence would link this Manufacturing / Plants development to Sri Aditya's products, customers or suppliers?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 11,
+      "fact_status": "Reported by Indian Pharma Post; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "Indian Pharma Post",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOazVxTFplR2t1cS0wNzJHOUZkNzNsN3RzU0M4ZmIxYmZjYjhFRUZIVW53ckJEV1dWb2MwVmRqSnNBTzNUODdhNDdZMEctOHpqQ244MlRiQml6OHN2VjVHX25jblU5bzkxSFdaV0pnWUlYTUlid0tTclJQRzRFcF9vbVdXVzlkRlFlSUdvOERVenp2RU5PbXFIeE9hWUFwYk1EbHlYN0dybG05cUVGM0VqRHdCT1lCODFWNUR0VUdFblFKZDJHQ2s3TWNuWEpuWjdUdWxJ0gHTAUFVX3lxTE5rNXFMWmVHa3VxLTA3Mkc5RmQ3M2w3dHNTQzhmYjFiZmNiOEVFRkhVbndyQkRXV1ZvYzBWZGpKc0FPM1Q4N2E0N1kwRy04empDbjgyVGJCaXo4c3ZWNUdfbmNuVTlvOTFIV1pXSmdZSVhNSWJ3S1NyUlBHNEVwX29tV1dXOWRGUWVJR284RFV6enZFTk9tcUh4T2FZQXBiTURseVg3R3JsbTlxRUYzRWpEd0JPWUI4MVY1RHRVR0VuUUpkMkdDazdNY25YSm5aN1R1bEk?oc=5"
+        }
+      ]
     }
   ],
   "business_signals": {
@@ -54,7 +133,7 @@
     "CDMO / Contract Manufacturing": 0,
     "Investment / Expansion": 0,
     "Manufacturing / Plants": 0,
-    "Supply Chain": 0,
+    "Supply Chain": 1,
     "Regulatory": 0,
     "Exports / Markets": 0,
     "Specialty Chemicals": 0,
@@ -86,16 +165,16 @@
       "total": 0
     },
     "Manufacturing / Plants": {
+      "watch": 2,
+      "opportunities": 0,
+      "risks": 0,
+      "total": 2
+    },
+    "Pharma Industry": {
       "watch": 1,
       "opportunities": 0,
       "risks": 0,
       "total": 1
-    },
-    "Pharma Industry": {
-      "watch": 0,
-      "opportunities": 0,
-      "risks": 0,
-      "total": 0
     },
     "Regulatory": {
       "watch": 0,
@@ -112,19 +191,33 @@
     "Supply Chain": {
       "watch": 0,
       "opportunities": 0,
-      "risks": 0,
-      "total": 0
+      "risks": 1,
+      "total": 1
     }
   },
   "daily_brief": {
     "attention": [
       {
+        "title": "Pakistan's pharma sector struggles as economic crisis triggers drug shortages",
+        "signal": "Risk",
+        "why": "the reported disruption may affect material availability, sourcing or delivery reliability. The affected products and alternative sources should be checked."
+      },
+      {
         "title": "NATCO Pharma Receives Seven Observations Following USFDA Inspection at Hyderabad Facility",
+        "signal": "Watch",
+        "why": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity."
+      },
+      {
+        "title": "Anuh Pharma invests Rs 72.9 crore in third Tarapur facility, targets Rs 1,500 crore revenue",
         "signal": "Watch",
         "why": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity."
       }
     ],
     "investigate": [
+      {
+        "title": "Pakistan's pharma sector struggles as economic crisis triggers drug shortages",
+        "question": "Which materials, suppliers, routes or customers could be affected, and what alternatives exist?"
+      },
       {
         "title": "NATCO Pharma Receives Seven Observations Following USFDA Inspection at Hyderabad Facility",
         "question": "What observations were recorded, what is the company's response, and has the regulator issued any subsequent enforcement action?"
@@ -133,6 +226,78 @@
     "management_question": "Which development has the clearest link to our products, customers, suppliers or planned capacity - and what evidence do we need before acting?"
   },
   "articles": [
+    {
+      "category": "India",
+      "title": "Pakistan's pharma sector struggles as economic crisis triggers drug shortages",
+      "description": "Pakistan's pharma sector struggles as economic crisis triggers drug shortages",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPV1R1YXZkdzJVcG5oUXh3b0E5alpGbjJYSWFDSUhTQVhHMEN3aHZXNG9DdzRwR2FobDNVRWxPZzZnR1Nyci1SUGM5eWVROVBobnJiYXkyTmwzeEFZZUszV1k4VUJTSmpQTy1BSjh6QW1XTU9hYlRTSjIzWHo3SUt0NVkxN1V4azhtRXdUY3ZLOW8xUUp1eVM1WlJEazdYbFBlZUxvUVBQeHNnWktzTWxxN0Q4NHozUGptUTdHOEJR?oc=5",
+      "published": "2026-11-29T08:13:51+00:00",
+      "source": "The Hawk",
+      "signal": "Risk",
+      "business_area": "Supply Chain",
+      "priority": "High",
+      "relevance": "Potential supply exposure; affected materials, suppliers and alternative sources need verification.",
+      "why_it_matters": "the reported disruption may affect material availability, sourcing or delivery reliability. The affected products and alternative sources should be checked.",
+      "md_action": "Check affected raw materials, suppliers, logistics routes and alternative sources.",
+      "companies": [],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "The Hawk",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Supply Disruption",
+      "what_happened": "Pakistan's pharma sector struggles as economic crisis triggers drug shortages.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "Potential supply-chain exposure exists. Affected materials, suppliers and markets should be verified.",
+      "investigation_question": "Which materials, suppliers, routes or customers could be affected, and what alternatives exist?",
+      "evidence_level": "Medium",
+      "confidence": 55,
+      "importance_score": 18,
+      "fact_status": "Reported by The Hawk; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "The Hawk",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPV1R1YXZkdzJVcG5oUXh3b0E5alpGbjJYSWFDSUhTQVhHMEN3aHZXNG9DdzRwR2FobDNVRWxPZzZnR1Nyci1SUGM5eWVROVBobnJiYXkyTmwzeEFZZUszV1k4VUJTSmpQTy1BSjh6QW1XTU9hYlRTSjIzWHo3SUt0NVkxN1V4azhtRXdUY3ZLOW8xUUp1eVM1WlJEazdYbFBlZUxvUVBQeHNnWktzTWxxN0Q4NHozUGptUTdHOEJR?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "Global",
+      "title": "How partnerships can move Indian pharma from volume to value",
+      "description": "How partnerships can move Indian pharma from volume to value",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSUVoQTFiY05laXBqS1FqS3BLTENZSXNpX0NGbkpFYVNDZnFpNld0MXkwVjBMcUVpT3BLLWYzSzBBMDZZem9Ud1Iza2JBRFpiMWZjbzRKNGY1LXQtQnhvRkhTVlc5ekVMMS14QmFMVnNsRnpJUUVLTHdaQUJseVZKT0xiQVZicFoybmVkRTlGUDVKX1ViSkVkRE5xOUV0N1pSLVV3?oc=5",
+      "published": "2026-11-29T07:59:28+00:00",
+      "source": "EY",
+      "signal": "Watch",
+      "business_area": "Pharma Industry",
+      "priority": "Low",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established.",
+      "md_action": "Identify the organisations, technology or product scope, geography and whether the arrangement covers APIs, intermediates or contract manufacturing. Keep it as market context unless a direct customer, supplier or product link is evidenced.",
+      "companies": [],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "EY",
+      "source_credibility": "Standard",
+      "location": "Global",
+      "event_type": "Partnership / Collaboration",
+      "what_happened": "How partnerships can move Indian pharma from volume to value.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 3,
+      "fact_status": "Reported by EY; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "EY",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSUVoQTFiY05laXBqS1FqS3BLTENZSXNpX0NGbkpFYVNDZnFpNld0MXkwVjBMcUVpT3BLLWYzSzBBMDZZem9Ud1Iza2JBRFpiMWZjbzRKNGY1LXQtQnhvRkhTVlc5ekVMMS14QmFMVnNsRnpJUUVLTHdaQUJseVZKT0xiQVZicFoybmVkRTlGUDVKX1ViSkVkRE5xOUV0N1pSLVV3?oc=5"
+        }
+      ]
+    },
     {
       "category": "Hyderabad",
       "title": "NATCO Pharma Receives Seven Observations Following USFDA Inspection at Hyderabad Facility",
@@ -169,6 +334,49 @@
         {
           "source": "Machine Maker",
           "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTXBUOGlNUGlGX1RhdDlQUUxzQmtlM1BwWnVmUlJWMWZlRWhXb3ozUkplVWRic3RYNGVSMkVOdzVEeHJSNTRjVlRrcXRfTnZVUmE4UkhZWkg4WnBXNWlaTzhXb3UwOGt2WG5TUjdFcUNJS2pWbEx0ZVJkTW1TTUNVTTVGNEFnODN0a1ZsVkdvNnJIcTQ2TmpCcFpZeGVmVk9ZckdUUzRwMlVaNTltbjlIQThzbWVCaFd2YnkwekxfNXo?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "India",
+      "title": "Anuh Pharma invests Rs 72.9 crore in third Tarapur facility, targets Rs 1,500 crore revenue",
+      "description": "Anuh Pharma invests Rs 72.9 crore in third Tarapur facility, targets Rs 1,500 crore revenue",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOazVxTFplR2t1cS0wNzJHOUZkNzNsN3RzU0M4ZmIxYmZjYjhFRUZIVW53ckJEV1dWb2MwVmRqSnNBTzNUODdhNDdZMEctOHpqQ244MlRiQml6OHN2VjVHX25jblU5bzkxSFdaV0pnWUlYTUlid0tTclJQRzRFcF9vbVdXVzlkRlFlSUdvOERVenp2RU5PbXFIeE9hWUFwYk1EbHlYN0dybG05cUVGM0VqRHdCT1lCODFWNUR0VUdFblFKZDJHQ2s3TWNuWEpuWjdUdWxJ0gHTAUFVX3lxTE5rNXFMWmVHa3VxLTA3Mkc5RmQ3M2w3dHNTQzhmYjFiZmNiOEVFRkhVbndyQkRXV1ZvYzBWZGpKc0FPM1Q4N2E0N1kwRy04empDbjgyVGJCaXo4c3ZWNUdfbmNuVTlvOTFIV1pXSmdZSVhNSWJ3S1NyUlBHNEVwX29tV1dXOWRGUWVJR284RFV6enZFTk9tcUh4T2FZQXBiTURseVg3R3JsbTlxRUYzRWpEd0JPWUI4MVY1RHRVR0VuUUpkMkdDazdNY25YSm5aN1R1bEk?oc=5",
+      "published": "2026-11-27T13:00:00+00:00",
+      "source": "Indian Pharma Post",
+      "signal": "Watch",
+      "business_area": "Manufacturing / Plants",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
+      "md_action": "Monitor the development for further commercial or operational implications.",
+      "companies": [
+        "Anuh Pharma"
+      ],
+      "project_signals": [],
+      "numbers": [
+        "rs 72.9 crore",
+        "rs 1,500 crore",
+        "72.9 crore",
+        "1,500 crore"
+      ],
+      "source_name": "Indian Pharma Post",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Industry Development",
+      "what_happened": "Anuh Pharma invests Rs 72.9 crore in third Tarapur facility, targets Rs 1,500 crore revenue.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What evidence would link this Manufacturing / Plants development to Sri Aditya's products, customers or suppliers?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 11,
+      "fact_status": "Reported by Indian Pharma Post; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "Indian Pharma Post",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOazVxTFplR2t1cS0wNzJHOUZkNzNsN3RzU0M4ZmIxYmZjYjhFRUZIVW53ckJEV1dWb2MwVmRqSnNBTzNUODdhNDdZMEctOHpqQ244MlRiQml6OHN2VjVHX25jblU5bzkxSFdaV0pnWUlYTUlid0tTclJQRzRFcF9vbVdXVzlkRlFlSUdvOERVenp2RU5PbXFIeE9hWUFwYk1EbHlYN0dybG05cUVGM0VqRHdCT1lCODFWNUR0VUdFblFKZDJHQ2s3TWNuWEpuWjdUdWxJ0gHTAUFVX3lxTE5rNXFMWmVHa3VxLTA3Mkc5RmQ3M2w3dHNTQzhmYjFiZmNiOEVFRkhVbndyQkRXV1ZvYzBWZGpKc0FPM1Q4N2E0N1kwRy04empDbjgyVGJCaXo4c3ZWNUdfbmNuVTlvOTFIV1pXSmdZSVhNSWJ3S1NyUlBHNEVwX29tV1dXOWRGUWVJR284RFV6enZFTk9tcUh4T2FZQXBiTURseVg3R3JsbTlxRUYzRWpEd0JPWUI4MVY1RHRVR0VuUUpkMkdDazdNY25YSm5aN1R1bEk?oc=5"
         }
       ]
     }
