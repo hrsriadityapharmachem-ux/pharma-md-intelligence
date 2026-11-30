@@ -1,86 +1,133 @@
 {
-  "updated": "2026-11-30T02:36:39.165546+00:00",
+  "updated": "2026-11-30T12:20:32.517654+00:00",
   "engine_version": "3.11.2",
-  "article_count": 2,
+  "article_count": 4,
   "opportunity_count": 0,
   "risk_count": 0,
-  "watch_count": 2,
+  "watch_count": 3,
   "high_priority_count": 0,
   "successful_feeds": 20,
   "failed_feeds": 0,
   "must_know": [
     {
-      "category": "Hyderabad",
-      "title": "NATCO Pharma Receives Seven Observations Following USFDA Inspection at Hyderabad Facility",
-      "description": "NATCO Pharma Receives Seven Observations Following USFDA Inspection at Hyderabad Facility",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTXBUOGlNUGlGX1RhdDlQUUxzQmtlM1BwWnVmUlJWMWZlRWhXb3ozUkplVWRic3RYNGVSMkVOdzVEeHJSNTRjVlRrcXRfTnZVUmE4UkhZWkg4WnBXNWlaTzhXb3UwOGt2WG5TUjdFcUNJS2pWbEx0ZVJkTW1TTUNVTTVGNEFnODN0a1ZsVkdvNnJIcTQ2TmpCcFpZeGVmVk9ZckdUUzRwMlVaNTltbjlIQThzbWVCaFd2YnkwekxfNXo?oc=5",
-      "published": "2026-11-28T11:56:23+00:00",
-      "source": "Machine Maker",
+      "category": "India",
+      "title": "SCHOTT Pharma India shortlists five investment bankers for up to $350-mn IPO",
+      "description": "SCHOTT Pharma India shortlists five investment bankers for up to $350-mn IPO",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQXFpM3R5OTM4NkhDdUl0V0FlQ0FmbmYyTGxJRXZCRFBJX09Qb0xkNEJqa2pfd1JUZ2NmczF0ZWxkTzZ5ZWJiOF9QV3lOWS13X2VWMXFwNUo5S1dVbnpjcmhCcHlkZFRTUFgtS0xzNE1BQWxmMDdIdkstelhfMlZyS3Y4OWVtbzE2WjY5UTFfR080RE5LUjM0dVZENS1XQnhtWTJLZkxpT0RXOGVqRVYzd3BYSS1oYlBSODBZUVluc0tRNmRmYjN0SmpLaw?oc=5",
+      "published": "2026-11-30T08:47:31+00:00",
+      "source": "Moneycontrol.com",
       "signal": "Watch",
-      "business_area": "Manufacturing / Plants",
+      "business_area": "Investment / Expansion",
       "priority": "Medium",
       "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
       "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
       "md_action": "Monitor the development for further commercial or operational implications.",
       "companies": [
-        "NATCO Pharma",
-        "Hyderabad Facility NATCO Pharma"
+        "SCHOTT Pharma",
+        "IPO SCHOTT Pharma"
       ],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "Machine Maker",
+      "project_signals": [
+        "investment"
+      ],
+      "numbers": [
+        "$350"
+      ],
+      "source_name": "Moneycontrol.com",
       "source_credibility": "Standard",
       "location": "India",
-      "event_type": "Regulatory Inspection / Observations",
-      "what_happened": "NATCO Pharma Receives Seven Observations Following USFDA Inspection at Hyderabad Facility.",
+      "event_type": "Industry Development",
+      "what_happened": "SCHOTT Pharma India shortlists five investment bankers for up to $350-mn IPO.",
       "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
       "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What observations were recorded, what is the company's response, and has the regulator issued any subsequent enforcement action?",
+      "investigation_question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?",
       "evidence_level": "Medium",
       "confidence": 45,
-      "importance_score": 13,
-      "fact_status": "Reported by Machine Maker; primary source or underlying documents not independently verified",
+      "importance_score": 9,
+      "fact_status": "Reported by Moneycontrol.com; primary source or underlying documents not independently verified",
       "opportunity_status": "Not applicable",
       "related_sources": [
         {
-          "source": "Machine Maker",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTXBUOGlNUGlGX1RhdDlQUUxzQmtlM1BwWnVmUlJWMWZlRWhXb3ozUkplVWRic3RYNGVSMkVOdzVEeHJSNTRjVlRrcXRfTnZVUmE4UkhZWkg4WnBXNWlaTzhXb3UwOGt2WG5TUjdFcUNJS2pWbEx0ZVJkTW1TTUNVTTVGNEFnODN0a1ZsVkdvNnJIcTQ2TmpCcFpZeGVmVk9ZckdUUzRwMlVaNTltbjlIQThzbWVCaFd2YnkwekxfNXo?oc=5"
+          "source": "Moneycontrol.com",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQXFpM3R5OTM4NkhDdUl0V0FlQ0FmbmYyTGxJRXZCRFBJX09Qb0xkNEJqa2pfd1JUZ2NmczF0ZWxkTzZ5ZWJiOF9QV3lOWS13X2VWMXFwNUo5S1dVbnpjcmhCcHlkZFRTUFgtS0xzNE1BQWxmMDdIdkstelhfMlZyS3Y4OWVtbzE2WjY5UTFfR080RE5LUjM0dVZENS1XQnhtWTJLZkxpT0RXOGVqRVYzd3BYSS1oYlBSODBZUVluc0tRNmRmYjN0SmpLaw?oc=5"
         }
       ]
     },
     {
       "category": "India",
-      "title": "How partnerships can move Indian pharma from volume to value",
-      "description": "How partnerships can move Indian pharma from volume to value",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSUVoQTFiY05laXBqS1FqS3BLTENZSXNpX0NGbkpFYVNDZnFpNld0MXkwVjBMcUVpT3BLLWYzSzBBMDZZem9Ud1Iza2JBRFpiMWZjbzRKNGY1LXQtQnhvRkhTVlc5ekVMMS14QmFMVnNsRnpJUUVLTHdaQUJseVZKT0xiQVZicFoybmVkRTlGUDVKX1ViSkVkRE5xOUV0N1pSLVV3?oc=5",
-      "published": "2026-11-29T07:59:28+00:00",
-      "source": "EY",
+      "title": "5 Pharma Stocks to Watch as India's Pharma Exports Grow 5.68% to $18.89 Billion in FY27",
+      "description": "5 Pharma Stocks to Watch as India's Pharma Exports Grow 5.68% to $18.89 Billion in FY27",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNR09UYmsyNHZSWmpOa295cFJmTkozbVVXNjdpOG5aX3RRS2FmaGJvUXp5T0pja09HTGJwdGpGYzg1cFY3UTNKemI5WlJ1aGY1eC14cElzamNYY3NJdm5GUDItRWVhUk5PMVB2UVdLcklQR2NRR3lrZnl6S2QtUm5veVF6U1BwbHluWjJ5WktoNndoejNxdTl1akt4Sm9URWRXSnJqWFpRSmx6am8wb3Q4eFNvYktYdk9iZHAyaWJXWlJyakRUVF9KMQ?oc=5",
+      "published": "2026-11-30T11:45:37+00:00",
+      "source": "Trade Brains",
       "signal": "Watch",
-      "business_area": "Pharma Industry",
+      "business_area": "Exports / Markets",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
+      "md_action": "Monitor the development for further commercial or operational implications.",
+      "companies": [
+        "India's Pharma"
+      ],
+      "project_signals": [],
+      "numbers": [
+        "18.89 billion",
+        "$18.89 billion"
+      ],
+      "source_name": "Trade Brains",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Market / Export Move",
+      "what_happened": "5 Pharma Stocks to Watch as India's Pharma Exports Grow 5.68% to $18.89 Billion in FY27.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "Which target market and product categories are involved, and what access requirements apply?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 9,
+      "fact_status": "Reported by Trade Brains; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "Trade Brains",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNR09UYmsyNHZSWmpOa295cFJmTkozbVVXNjdpOG5aX3RRS2FmaGJvUXp5T0pja09HTGJwdGpGYzg1cFY3UTNKemI5WlJ1aGY1eC14cElzamNYY3NJdm5GUDItRWVhUk5PMVB2UVdLcklQR2NRR3lrZnl6S2QtUm5veVF6U1BwbHluWjJ5WktoNndoejNxdTl1akt4Sm9URWRXSnJqWFpRSmx6am8wb3Q4eFNvYktYdk9iZHAyaWJXWlJyakRUVF9KMQ?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "India",
+      "title": "Coca-Cola enters men's wellness market, partners with Mankind Pharma for Nyte Don drinks",
+      "description": "Coca-Cola enters men's wellness market, partners with Mankind Pharma for Nyte Don drinks",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNYV8zZE5CaHJpR01rWTBqY0ZSeURkeldxeXYxNVY0OWRYcXBCcG5iRzhoTXlnMUJnLWo5V1A4NzdCc3FqeEcyOWlWYVFtbXhacmxseTEwbFdja1BfdmxydWhLX2R3UjBUaWtQZ0lWYUJLcXlPd1habmFpdGJJRU8xcWV0LXBJemhtQk1rVWU2aTVUN3VVdVBmZnA1ZWVIUTYyQldnUW9ZN1Y5eDZjNzZXTEdfUVAweDRYX3B2ZWdQeFFYWDJMUTNlb1BINzBLTjh3d1NlVXc2bV9xWFN0TnJ0UUhxUmh0M2pDRTJzeXV5SzZBZjlCSnJfVjZiY1nSAYICQVVfeXFMUDE0dVFHMVJXVFUtcUhXeU5LUjA4SWI4VUJRMTJpVHR2aW0zTFNlcTFQalROVnc0anh3TlZMNTVhcEQxZWxzenZ0NzZ5R2lUN0p3N3d4WGhBdGVJRTYtWXN0RGhFM1hnWkM1VTd3Y3Y1V2txQlN6ZHdQaUREMnFpUVpfQWpqbTJyZ2V4LVRWT0lOVU9CT2FTaFhHWDY3UGZyQ1dWTXBJT2t5QmtpcFktR0o0cXFNSVpISVhvVVdQVW4ybmtXR09JLWt4N0IyeC1TYXF4Y1JXTmNZVE1jZmxVWFd0OC01ZENkNVo3OWJtTlV4aE9fODJ0NF81VnJwa1lkM3hn?oc=5",
+      "published": "2026-11-29T19:42:09+00:00",
+      "source": "The Economic Times",
+      "signal": "Watch",
+      "business_area": "Exports / Markets",
       "priority": "Low",
       "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
       "why_it_matters": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established.",
       "md_action": "Identify the organisations, technology or product scope, geography and whether the arrangement covers APIs, intermediates or contract manufacturing. Keep it as market context unless a direct customer, supplier or product link is evidenced.",
-      "companies": [],
+      "companies": [
+        "Mankind Pharma"
+      ],
       "project_signals": [],
       "numbers": [],
-      "source_name": "EY",
-      "source_credibility": "Standard",
+      "source_name": "The Economic Times",
+      "source_credibility": "Established",
       "location": "India",
       "event_type": "Partnership / Collaboration",
-      "what_happened": "How partnerships can move Indian pharma from volume to value.",
+      "what_happened": "Coca-Cola enters men's wellness market, partners with Mankind Pharma for Nyte Don drinks.",
       "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
       "risk": "No specific material risk identified from the available evidence.",
       "investigation_question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?",
       "evidence_level": "Medium",
       "confidence": 45,
       "importance_score": 3,
-      "fact_status": "Reported by EY; primary source or underlying documents not independently verified",
+      "fact_status": "Reported by The Economic Times; primary source or underlying documents not independently verified",
       "opportunity_status": "Not applicable",
       "related_sources": [
         {
-          "source": "EY",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSUVoQTFiY05laXBqS1FqS3BLTENZSXNpX0NGbkpFYVNDZnFpNld0MXkwVjBMcUVpT3BLLWYzSzBBMDZZem9Ud1Iza2JBRFpiMWZjbzRKNGY1LXQtQnhvRkhTVlc5ekVMMS14QmFMVnNsRnpJUUVLTHdaQUJseVZKT0xiQVZicFoybmVkRTlGUDVKX1ViSkVkRE5xOUV0N1pSLVV3?oc=5"
+          "source": "The Economic Times",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNYV8zZE5CaHJpR01rWTBqY0ZSeURkeldxeXYxNVY0OWRYcXBCcG5iRzhoTXlnMUJnLWo5V1A4NzdCc3FqeEcyOWlWYVFtbXhacmxseTEwbFdja1BfdmxydWhLX2R3UjBUaWtQZ0lWYUJLcXlPd1habmFpdGJJRU8xcWV0LXBJemhtQk1rVWU2aTVUN3VVdVBmZnA1ZWVIUTYyQldnUW9ZN1Y5eDZjNzZXTEdfUVAweDRYX3B2ZWdQeFFYWDJMUTNlb1BINzBLTjh3d1NlVXc2bV9xWFN0TnJ0UUhxUmh0M2pDRTJzeXV5SzZBZjlCSnJfVjZiY1nSAYICQVVfeXFMUDE0dVFHMVJXVFUtcUhXeU5LUjA4SWI4VUJRMTJpVHR2aW0zTFNlcTFQalROVnc0anh3TlZMNTVhcEQxZWxzenZ0NzZ5R2lUN0p3N3d4WGhBdGVJRTYtWXN0RGhFM1hnWkM1VTd3Y3Y1V2txQlN6ZHdQaUREMnFpUVpfQWpqbTJyZ2V4LVRWT0lOVU9CT2FTaFhHWDY3UGZyQ1dWTXBJT2t5QmtpcFktR0o0cXFNSVpISVhvVVdQVW4ybmtXR09JLWt4N0IyeC1TYXF4Y1JXTmNZVE1jZmxVWFd0OC01ZENkNVo3OWJtTlV4aE9fODJ0NF81VnJwa1lkM3hn?oc=5"
         }
       ]
     }
@@ -110,28 +157,28 @@
       "total": 0
     },
     "Exports / Markets": {
-      "watch": 0,
+      "watch": 2,
       "opportunities": 0,
       "risks": 0,
-      "total": 0
+      "total": 2
     },
     "Investment / Expansion": {
+      "watch": 1,
+      "opportunities": 0,
+      "risks": 0,
+      "total": 1
+    },
+    "Manufacturing / Plants": {
       "watch": 0,
       "opportunities": 0,
       "risks": 0,
       "total": 0
     },
-    "Manufacturing / Plants": {
-      "watch": 1,
-      "opportunities": 0,
-      "risks": 0,
-      "total": 1
-    },
     "Pharma Industry": {
-      "watch": 1,
+      "watch": 0,
       "opportunities": 0,
       "risks": 0,
-      "total": 1
+      "total": 0
     },
     "Regulatory": {
       "watch": 0,
@@ -155,24 +202,29 @@
   "daily_brief": {
     "attention": [
       {
-        "title": "NATCO Pharma Receives Seven Observations Following USFDA Inspection at Hyderabad Facility",
+        "title": "SCHOTT Pharma India shortlists five investment bankers for up to $350-mn IPO",
         "signal": "Watch",
         "why": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity."
       },
       {
-        "title": "How partnerships can move Indian pharma from volume to value",
+        "title": "5 Pharma Stocks to Watch as India's Pharma Exports Grow 5.68% to $18.89 Billion in FY27",
+        "signal": "Watch",
+        "why": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity."
+      },
+      {
+        "title": "Coca-Cola enters men's wellness market, partners with Mankind Pharma for Nyte Don drinks",
         "signal": "Watch",
         "why": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established."
       }
     ],
     "investigate": [
       {
-        "title": "NATCO Pharma Receives Seven Observations Following USFDA Inspection at Hyderabad Facility",
-        "question": "What observations were recorded, what is the company's response, and has the regulator issued any subsequent enforcement action?"
+        "title": "SCHOTT Pharma India shortlists five investment bankers for up to $350-mn IPO",
+        "question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?"
       },
       {
-        "title": "How partnerships can move Indian pharma from volume to value",
-        "question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?"
+        "title": "5 Pharma Stocks to Watch as India's Pharma Exports Grow 5.68% to $18.89 Billion in FY27",
+        "question": "Which target market and product categories are involved, and what access requirements apply?"
       }
     ],
     "management_question": "Which development has the clearest link to our products, customers, suppliers or planned capacity - and what evidence do we need before acting?"
@@ -180,76 +232,159 @@
   "articles": [
     {
       "category": "India",
-      "title": "How partnerships can move Indian pharma from volume to value",
-      "description": "How partnerships can move Indian pharma from volume to value",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSUVoQTFiY05laXBqS1FqS3BLTENZSXNpX0NGbkpFYVNDZnFpNld0MXkwVjBMcUVpT3BLLWYzSzBBMDZZem9Ud1Iza2JBRFpiMWZjbzRKNGY1LXQtQnhvRkhTVlc5ekVMMS14QmFMVnNsRnpJUUVLTHdaQUJseVZKT0xiQVZicFoybmVkRTlGUDVKX1ViSkVkRE5xOUV0N1pSLVV3?oc=5",
-      "published": "2026-11-29T07:59:28+00:00",
-      "source": "EY",
+      "title": "5 Pharma Stocks to Watch as India's Pharma Exports Grow 5.68% to $18.89 Billion in FY27",
+      "description": "5 Pharma Stocks to Watch as India's Pharma Exports Grow 5.68% to $18.89 Billion in FY27",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNR09UYmsyNHZSWmpOa295cFJmTkozbVVXNjdpOG5aX3RRS2FmaGJvUXp5T0pja09HTGJwdGpGYzg1cFY3UTNKemI5WlJ1aGY1eC14cElzamNYY3NJdm5GUDItRWVhUk5PMVB2UVdLcklQR2NRR3lrZnl6S2QtUm5veVF6U1BwbHluWjJ5WktoNndoejNxdTl1akt4Sm9URWRXSnJqWFpRSmx6am8wb3Q4eFNvYktYdk9iZHAyaWJXWlJyakRUVF9KMQ?oc=5",
+      "published": "2026-11-30T11:45:37+00:00",
+      "source": "Trade Brains",
       "signal": "Watch",
-      "business_area": "Pharma Industry",
+      "business_area": "Exports / Markets",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
+      "md_action": "Monitor the development for further commercial or operational implications.",
+      "companies": [
+        "India's Pharma"
+      ],
+      "project_signals": [],
+      "numbers": [
+        "18.89 billion",
+        "$18.89 billion"
+      ],
+      "source_name": "Trade Brains",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Market / Export Move",
+      "what_happened": "5 Pharma Stocks to Watch as India's Pharma Exports Grow 5.68% to $18.89 Billion in FY27.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "Which target market and product categories are involved, and what access requirements apply?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 9,
+      "fact_status": "Reported by Trade Brains; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "Trade Brains",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNR09UYmsyNHZSWmpOa295cFJmTkozbVVXNjdpOG5aX3RRS2FmaGJvUXp5T0pja09HTGJwdGpGYzg1cFY3UTNKemI5WlJ1aGY1eC14cElzamNYY3NJdm5GUDItRWVhUk5PMVB2UVdLcklQR2NRR3lrZnl6S2QtUm5veVF6U1BwbHluWjJ5WktoNndoejNxdTl1akt4Sm9URWRXSnJqWFpRSmx6am8wb3Q4eFNvYktYdk9iZHAyaWJXWlJyakRUVF9KMQ?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "India",
+      "title": "SCHOTT Pharma India shortlists five investment bankers for up to $350-mn IPO",
+      "description": "SCHOTT Pharma India shortlists five investment bankers for up to $350-mn IPO",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQXFpM3R5OTM4NkhDdUl0V0FlQ0FmbmYyTGxJRXZCRFBJX09Qb0xkNEJqa2pfd1JUZ2NmczF0ZWxkTzZ5ZWJiOF9QV3lOWS13X2VWMXFwNUo5S1dVbnpjcmhCcHlkZFRTUFgtS0xzNE1BQWxmMDdIdkstelhfMlZyS3Y4OWVtbzE2WjY5UTFfR080RE5LUjM0dVZENS1XQnhtWTJLZkxpT0RXOGVqRVYzd3BYSS1oYlBSODBZUVluc0tRNmRmYjN0SmpLaw?oc=5",
+      "published": "2026-11-30T08:47:31+00:00",
+      "source": "Moneycontrol.com",
+      "signal": "Watch",
+      "business_area": "Investment / Expansion",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
+      "md_action": "Monitor the development for further commercial or operational implications.",
+      "companies": [
+        "SCHOTT Pharma",
+        "IPO SCHOTT Pharma"
+      ],
+      "project_signals": [
+        "investment"
+      ],
+      "numbers": [
+        "$350"
+      ],
+      "source_name": "Moneycontrol.com",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Industry Development",
+      "what_happened": "SCHOTT Pharma India shortlists five investment bankers for up to $350-mn IPO.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 9,
+      "fact_status": "Reported by Moneycontrol.com; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "Moneycontrol.com",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQXFpM3R5OTM4NkhDdUl0V0FlQ0FmbmYyTGxJRXZCRFBJX09Qb0xkNEJqa2pfd1JUZ2NmczF0ZWxkTzZ5ZWJiOF9QV3lOWS13X2VWMXFwNUo5S1dVbnpjcmhCcHlkZFRTUFgtS0xzNE1BQWxmMDdIdkstelhfMlZyS3Y4OWVtbzE2WjY5UTFfR080RE5LUjM0dVZENS1XQnhtWTJLZkxpT0RXOGVqRVYzd3BYSS1oYlBSODBZUVluc0tRNmRmYjN0SmpLaw?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "Global",
+      "title": "FDA under scanner after pharma exporter’s arrest",
+      "description": "FDA under scanner after pharma exporter’s arrest",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWlJPaFFLQ3RKNHBpXzFYSkF1TTdkdTFoMnBHZlMyb05tdTJvU00tQkU1aExmZVNOR0owbXpzNUlsVW0tTUtfa1FzZDAteW5zTWUtQ0x2QXd1bjJIV1haQUZnQnZnZUNFS1RVSXVzVWQ0SndTTXB3OUVVM2U5NEZwaW1fSU5MQUQ5TzNWOTV2SldtWkIyZDlvakpHZjF2WU0?oc=5",
+      "published": "2026-11-30T06:43:57+00:00",
+      "source": "The Hitavada",
+      "signal": "General",
+      "business_area": "Exports / Markets",
+      "priority": "Low",
+      "relevance": "No specific management signal established from the available report.",
+      "why_it_matters": "The development is relevant to the monitored pharma/chemical landscape, but its direct business impact is not yet established.",
+      "md_action": "Monitor for further developments and assess possible business relevance.",
+      "companies": [],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "The Hitavada",
+      "source_credibility": "Standard",
+      "location": "Global",
+      "event_type": "Market / Export Move",
+      "what_happened": "FDA under scanner after pharma exporter’s arrest.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "Which target market and product categories are involved, and what access requirements apply?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 3,
+      "fact_status": "Reported by The Hitavada; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "The Hitavada",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWlJPaFFLQ3RKNHBpXzFYSkF1TTdkdTFoMnBHZlMyb05tdTJvU00tQkU1aExmZVNOR0owbXpzNUlsVW0tTUtfa1FzZDAteW5zTWUtQ0x2QXd1bjJIV1haQUZnQnZnZUNFS1RVSXVzVWQ0SndTTXB3OUVVM2U5NEZwaW1fSU5MQUQ5TzNWOTV2SldtWkIyZDlvakpHZjF2WU0?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "India",
+      "title": "Coca-Cola enters men's wellness market, partners with Mankind Pharma for Nyte Don drinks",
+      "description": "Coca-Cola enters men's wellness market, partners with Mankind Pharma for Nyte Don drinks",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNYV8zZE5CaHJpR01rWTBqY0ZSeURkeldxeXYxNVY0OWRYcXBCcG5iRzhoTXlnMUJnLWo5V1A4NzdCc3FqeEcyOWlWYVFtbXhacmxseTEwbFdja1BfdmxydWhLX2R3UjBUaWtQZ0lWYUJLcXlPd1habmFpdGJJRU8xcWV0LXBJemhtQk1rVWU2aTVUN3VVdVBmZnA1ZWVIUTYyQldnUW9ZN1Y5eDZjNzZXTEdfUVAweDRYX3B2ZWdQeFFYWDJMUTNlb1BINzBLTjh3d1NlVXc2bV9xWFN0TnJ0UUhxUmh0M2pDRTJzeXV5SzZBZjlCSnJfVjZiY1nSAYICQVVfeXFMUDE0dVFHMVJXVFUtcUhXeU5LUjA4SWI4VUJRMTJpVHR2aW0zTFNlcTFQalROVnc0anh3TlZMNTVhcEQxZWxzenZ0NzZ5R2lUN0p3N3d4WGhBdGVJRTYtWXN0RGhFM1hnWkM1VTd3Y3Y1V2txQlN6ZHdQaUREMnFpUVpfQWpqbTJyZ2V4LVRWT0lOVU9CT2FTaFhHWDY3UGZyQ1dWTXBJT2t5QmtpcFktR0o0cXFNSVpISVhvVVdQVW4ybmtXR09JLWt4N0IyeC1TYXF4Y1JXTmNZVE1jZmxVWFd0OC01ZENkNVo3OWJtTlV4aE9fODJ0NF81VnJwa1lkM3hn?oc=5",
+      "published": "2026-11-29T19:42:09+00:00",
+      "source": "The Economic Times",
+      "signal": "Watch",
+      "business_area": "Exports / Markets",
       "priority": "Low",
       "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
       "why_it_matters": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established.",
       "md_action": "Identify the organisations, technology or product scope, geography and whether the arrangement covers APIs, intermediates or contract manufacturing. Keep it as market context unless a direct customer, supplier or product link is evidenced.",
-      "companies": [],
+      "companies": [
+        "Mankind Pharma"
+      ],
       "project_signals": [],
       "numbers": [],
-      "source_name": "EY",
-      "source_credibility": "Standard",
+      "source_name": "The Economic Times",
+      "source_credibility": "Established",
       "location": "India",
       "event_type": "Partnership / Collaboration",
-      "what_happened": "How partnerships can move Indian pharma from volume to value.",
+      "what_happened": "Coca-Cola enters men's wellness market, partners with Mankind Pharma for Nyte Don drinks.",
       "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
       "risk": "No specific material risk identified from the available evidence.",
       "investigation_question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?",
       "evidence_level": "Medium",
       "confidence": 45,
       "importance_score": 3,
-      "fact_status": "Reported by EY; primary source or underlying documents not independently verified",
+      "fact_status": "Reported by The Economic Times; primary source or underlying documents not independently verified",
       "opportunity_status": "Not applicable",
       "related_sources": [
         {
-          "source": "EY",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSUVoQTFiY05laXBqS1FqS3BLTENZSXNpX0NGbkpFYVNDZnFpNld0MXkwVjBMcUVpT3BLLWYzSzBBMDZZem9Ud1Iza2JBRFpiMWZjbzRKNGY1LXQtQnhvRkhTVlc5ekVMMS14QmFMVnNsRnpJUUVLTHdaQUJseVZKT0xiQVZicFoybmVkRTlGUDVKX1ViSkVkRE5xOUV0N1pSLVV3?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "Hyderabad",
-      "title": "NATCO Pharma Receives Seven Observations Following USFDA Inspection at Hyderabad Facility",
-      "description": "NATCO Pharma Receives Seven Observations Following USFDA Inspection at Hyderabad Facility",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTXBUOGlNUGlGX1RhdDlQUUxzQmtlM1BwWnVmUlJWMWZlRWhXb3ozUkplVWRic3RYNGVSMkVOdzVEeHJSNTRjVlRrcXRfTnZVUmE4UkhZWkg4WnBXNWlaTzhXb3UwOGt2WG5TUjdFcUNJS2pWbEx0ZVJkTW1TTUNVTTVGNEFnODN0a1ZsVkdvNnJIcTQ2TmpCcFpZeGVmVk9ZckdUUzRwMlVaNTltbjlIQThzbWVCaFd2YnkwekxfNXo?oc=5",
-      "published": "2026-11-28T11:56:23+00:00",
-      "source": "Machine Maker",
-      "signal": "Watch",
-      "business_area": "Manufacturing / Plants",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
-      "md_action": "Monitor the development for further commercial or operational implications.",
-      "companies": [
-        "NATCO Pharma",
-        "Hyderabad Facility NATCO Pharma"
-      ],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "Machine Maker",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Regulatory Inspection / Observations",
-      "what_happened": "NATCO Pharma Receives Seven Observations Following USFDA Inspection at Hyderabad Facility.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What observations were recorded, what is the company's response, and has the regulator issued any subsequent enforcement action?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 13,
-      "fact_status": "Reported by Machine Maker; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "Machine Maker",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTXBUOGlNUGlGX1RhdDlQUUxzQmtlM1BwWnVmUlJWMWZlRWhXb3ozUkplVWRic3RYNGVSMkVOdzVEeHJSNTRjVlRrcXRfTnZVUmE4UkhZWkg4WnBXNWlaTzhXb3UwOGt2WG5TUjdFcUNJS2pWbEx0ZVJkTW1TTUNVTTVGNEFnODN0a1ZsVkdvNnJIcTQ2TmpCcFpZeGVmVk9ZckdUUzRwMlVaNTltbjlIQThzbWVCaFd2YnkwekxfNXo?oc=5"
+          "source": "The Economic Times",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNYV8zZE5CaHJpR01rWTBqY0ZSeURkeldxeXYxNVY0OWRYcXBCcG5iRzhoTXlnMUJnLWo5V1A4NzdCc3FqeEcyOWlWYVFtbXhacmxseTEwbFdja1BfdmxydWhLX2R3UjBUaWtQZ0lWYUJLcXlPd1habmFpdGJJRU8xcWV0LXBJemhtQk1rVWU2aTVUN3VVdVBmZnA1ZWVIUTYyQldnUW9ZN1Y5eDZjNzZXTEdfUVAweDRYX3B2ZWdQeFFYWDJMUTNlb1BINzBLTjh3d1NlVXc2bV9xWFN0TnJ0UUhxUmh0M2pDRTJzeXV5SzZBZjlCSnJfVjZiY1nSAYICQVVfeXFMUDE0dVFHMVJXVFUtcUhXeU5LUjA4SWI4VUJRMTJpVHR2aW0zTFNlcTFQalROVnc0anh3TlZMNTVhcEQxZWxzenZ0NzZ5R2lUN0p3N3d4WGhBdGVJRTYtWXN0RGhFM1hnWkM1VTd3Y3Y1V2txQlN6ZHdQaUREMnFpUVpfQWpqbTJyZ2V4LVRWT0lOVU9CT2FTaFhHWDY3UGZyQ1dWTXBJT2t5QmtpcFktR0o0cXFNSVpISVhvVVdQVW4ybmtXR09JLWt4N0IyeC1TYXF4Y1JXTmNZVE1jZmxVWFd0OC01ZENkNVo3OWJtTlV4aE9fODJ0NF81VnJwa1lkM3hn?oc=5"
         }
       ]
     }
