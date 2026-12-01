@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-01T02:47:43.265180+00:00",
+  "updated": "2026-12-01T19:59:46.927424+00:00",
   "engine_version": "3.11.2",
-  "article_count": 9,
+  "article_count": 6,
   "opportunity_count": 0,
   "risk_count": 0,
-  "watch_count": 9,
+  "watch_count": 6,
   "high_priority_count": 0,
   "successful_feeds": 20,
   "failed_feeds": 0,
@@ -49,75 +49,85 @@
     },
     {
       "category": "India",
-      "title": "Ethiopia, India Explore Expanded Pharmaceutical Investment and Industrial Cooperation",
-      "description": "Ethiopia, India Explore Expanded Pharmaceutical Investment and Industrial Cooperation",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vUEs1TXFjUmVIemMzTFhRcG1QTy1pd0pWbS1KdkRSRjlwWTJkaWxNZXNkUXBfMVAwUExlM1ktYmVIV1F0ZUZaeFFwUW5MUWRZZnhB?oc=5",
-      "published": "2026-11-30T16:47:24+00:00",
-      "source": "ENA English",
+      "title": "SCHOTT Pharma India shortlists five investment bankers for up to $350-mn IPO",
+      "description": "SCHOTT Pharma India shortlists five investment bankers for up to $350-mn IPO",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQXFpM3R5OTM4NkhDdUl0V0FlQ0FmbmYyTGxJRXZCRFBJX09Qb0xkNEJqa2pfd1JUZ2NmczF0ZWxkTzZ5ZWJiOF9QV3lOWS13X2VWMXFwNUo5S1dVbnpjcmhCcHlkZFRTUFgtS0xzNE1BQWxmMDdIdkstelhfMlZyS3Y4OWVtbzE2WjY5UTFfR080RE5LUjM0dVZENS1XQnhtWTJLZkxpT0RXOGVqRVYzd3BYSS1oYlBSODBZUVluc0tRNmRmYjN0SmpLa9IB0AFBVV95cUxPZk5zVDE4Y3dTenNrUUVsVGl6UjhFOGFUVjJ5Y2dua1JMbzlZVVhNa2NmeFBMb2FQSU51ME1JX1dvRFNkNVJTWE41X25nSWREOVpFWS0yQzBLMVF5VkptUmtJaHE4anprRUppS1phaUcwQUozUHREay1BUUYtTXJfd1pEM21zSXVEUkdRS1Myb1A5WHBKeTVJLTVYenhSV00tbnNGUU1nRTVKUGtpdHVObnRRZG5HbXVDQTBDaVJ5MkhfajJmVzMwOVRuSFM2Ynoz?oc=5",
+      "published": "2026-11-30T08:47:31+00:00",
+      "source": "Moneycontrol.com",
       "signal": "Watch",
       "business_area": "Investment / Expansion",
       "priority": "Medium",
       "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
       "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
       "md_action": "Monitor the development for further commercial or operational implications.",
-      "companies": [],
+      "companies": [
+        "SCHOTT Pharma",
+        "IPO SCHOTT Pharma"
+      ],
       "project_signals": [
         "investment"
       ],
-      "numbers": [],
-      "source_name": "ENA English",
+      "numbers": [
+        "$350"
+      ],
+      "source_name": "Moneycontrol.com",
       "source_credibility": "Standard",
       "location": "India",
       "event_type": "Industry Development",
-      "what_happened": "Ethiopia, India Explore Expanded Pharmaceutical Investment and Industrial Cooperation.",
+      "what_happened": "SCHOTT Pharma India shortlists five investment bankers for up to $350-mn IPO.",
       "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
       "risk": "No specific material risk identified from the available evidence.",
       "investigation_question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?",
       "evidence_level": "Medium",
       "confidence": 45,
       "importance_score": 9,
-      "fact_status": "Reported by ENA English; primary source or underlying documents not independently verified",
+      "fact_status": "Reported by Moneycontrol.com; primary source or underlying documents not independently verified",
       "opportunity_status": "Not applicable",
       "related_sources": [
         {
-          "source": "ENA English",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vUEs1TXFjUmVIemMzTFhRcG1QTy1pd0pWbS1KdkRSRjlwWTJkaWxNZXNkUXBfMVAwUExlM1ktYmVIV1F0ZUZaeFFwUW5MUWRZZnhB?oc=5"
+          "source": "Moneycontrol.com",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQXFpM3R5OTM4NkhDdUl0V0FlQ0FmbmYyTGxJRXZCRFBJX09Qb0xkNEJqa2pfd1JUZ2NmczF0ZWxkTzZ5ZWJiOF9QV3lOWS13X2VWMXFwNUo5S1dVbnpjcmhCcHlkZFRTUFgtS0xzNE1BQWxmMDdIdkstelhfMlZyS3Y4OWVtbzE2WjY5UTFfR080RE5LUjM0dVZENS1XQnhtWTJLZkxpT0RXOGVqRVYzd3BYSS1oYlBSODBZUVluc0tRNmRmYjN0SmpLa9IB0AFBVV95cUxPZk5zVDE4Y3dTenNrUUVsVGl6UjhFOGFUVjJ5Y2dua1JMbzlZVVhNa2NmeFBMb2FQSU51ME1JX1dvRFNkNVJTWE41X25nSWREOVpFWS0yQzBLMVF5VkptUmtJaHE4anprRUppS1phaUcwQUozUHREay1BUUYtTXJfd1pEM21zSXVEUkdRS1Myb1A5WHBKeTVJLTVYenhSV00tbnNGUU1nRTVKUGtpdHVObnRRZG5HbXVDQTBDaVJ5MkhfajJmVzMwOVRuSFM2Ynoz?oc=5"
         }
       ]
     },
     {
       "category": "India",
-      "title": "Lupin Announces U.S. FDA Approval and Launch of Sitagliptin Tablets, USP in the United States",
-      "description": "Lupin Announces U.S. FDA Approval and Launch of Sitagliptin Tablets, USP in the United States",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbThFR21ReUJxM1RjYVEwOW9RNmg3eHNla3gwcGpfa1ZXUUVyeG1ETmVFbjNHYkhRS0haNmhxWWViWTZpVkRyMWotLWctQVl5Ukp1b3VKaDd2LWlfdUc0ajNwcmY3aEdmNk9HUHF4MDNpZG1JNnUySjAtVUU2eDVCUG5vdW5tTDlySEFrZWFUdGlzaHZ3b21waDQ2aEF4X3VxaU80TXQ3TGEyTm5ZU3RGeloyVmY5OUFMb0E?oc=5",
-      "published": "2026-11-30T10:10:56+00:00",
-      "source": "IndiaMedToday",
+      "title": "5 Pharma Stocks to Watch as India's Pharma Exports Grow 5.68% to $18.89 Billion in FY27",
+      "description": "5 Pharma Stocks to Watch as India's Pharma Exports Grow 5.68% to $18.89 Billion in FY27",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNR09UYmsyNHZSWmpOa295cFJmTkozbVVXNjdpOG5aX3RRS2FmaGJvUXp5T0pja09HTGJwdGpGYzg1cFY3UTNKemI5WlJ1aGY1eC14cElzamNYY3NJdm5GUDItRWVhUk5PMVB2UVdLcklQR2NRR3lrZnl6S2QtUm5veVF6U1BwbHluWjJ5WktoNndoejNxdTl1akt4Sm9URWRXSnJqWFpRSmx6am8wb3Q4eFNvYktYdk9iZHAyaWJXWlJyakRUVF9KMQ?oc=5",
+      "published": "2026-11-30T11:45:37+00:00",
+      "source": "Trade Brains",
       "signal": "Watch",
-      "business_area": "Regulatory",
+      "business_area": "Exports / Markets",
       "priority": "Medium",
       "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "A regulatory approval can change competitive supply or market access; the approved product, manufacturer and market should be verified.",
-      "md_action": "Monitor the regulatory development and check for implications to products, approvals or export markets.",
-      "companies": [],
+      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
+      "md_action": "Monitor the development for further commercial or operational implications.",
+      "companies": [
+        "India's Pharma"
+      ],
       "project_signals": [],
-      "numbers": [],
-      "source_name": "IndiaMedToday",
+      "numbers": [
+        "18.89 billion",
+        "$18.89 billion"
+      ],
+      "source_name": "Trade Brains",
       "source_credibility": "Standard",
       "location": "India",
-      "event_type": "Regulatory Approval",
-      "what_happened": "Lupin Announces U.S. FDA Approval and Launch of Sitagliptin Tablets, USP in the United States.",
+      "event_type": "Market / Export Move",
+      "what_happened": "5 Pharma Stocks to Watch as India's Pharma Exports Grow 5.68% to $18.89 Billion in FY27.",
       "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
       "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which products, facilities, jurisdictions and compliance obligations are explicitly affected?",
+      "investigation_question": "Which target market and product categories are involved, and what access requirements apply?",
       "evidence_level": "Medium",
       "confidence": 45,
       "importance_score": 9,
-      "fact_status": "Reported by IndiaMedToday; primary source or underlying documents not independently verified",
+      "fact_status": "Reported by Trade Brains; primary source or underlying documents not independently verified",
       "opportunity_status": "Not applicable",
       "related_sources": [
         {
-          "source": "IndiaMedToday",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbThFR21ReUJxM1RjYVEwOW9RNmg3eHNla3gwcGpfa1ZXUUVyeG1ETmVFbjNHYkhRS0haNmhxWWViWTZpVkRyMWotLWctQVl5Ukp1b3VKaDd2LWlfdUc0ajNwcmY3aEdmNk9HUHF4MDNpZG1JNnUySjAtVUU2eDVCUG5vdW5tTDlySEFrZWFUdGlzaHZ3b21waDQ2aEF4X3VxaU80TXQ3TGEyTm5ZU3RGeloyVmY5OUFMb0E?oc=5"
+          "source": "Trade Brains",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNR09UYmsyNHZSWmpOa295cFJmTkozbVVXNjdpOG5aX3RRS2FmaGJvUXp5T0pja09HTGJwdGpGYzg1cFY3UTNKemI5WlJ1aGY1eC14cElzamNYY3NJdm5GUDItRWVhUk5PMVB2UVdLcklQR2NRR3lrZnl6S2QtUm5veVF6U1BwbHluWjJ5WktoNndoejNxdTl1akt4Sm9URWRXSnJqWFpRSmx6am8wb3Q4eFNvYktYdk9iZHAyaWJXWlJyakRUVF9KMQ?oc=5"
         }
       ]
     }
@@ -147,16 +157,16 @@
       "total": 0
     },
     "Exports / Markets": {
-      "watch": 5,
-      "opportunities": 0,
-      "risks": 0,
-      "total": 5
-    },
-    "Investment / Expansion": {
       "watch": 3,
       "opportunities": 0,
       "risks": 0,
       "total": 3
+    },
+    "Investment / Expansion": {
+      "watch": 2,
+      "opportunities": 0,
+      "risks": 0,
+      "total": 2
     },
     "Manufacturing / Plants": {
       "watch": 0,
@@ -165,16 +175,16 @@
       "total": 0
     },
     "Pharma Industry": {
-      "watch": 0,
-      "opportunities": 0,
-      "risks": 0,
-      "total": 0
-    },
-    "Regulatory": {
       "watch": 1,
       "opportunities": 0,
       "risks": 0,
       "total": 1
+    },
+    "Regulatory": {
+      "watch": 0,
+      "opportunities": 0,
+      "risks": 0,
+      "total": 0
     },
     "Specialty Chemicals": {
       "watch": 0,
@@ -197,14 +207,14 @@
         "why": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity."
       },
       {
-        "title": "Ethiopia, India Explore Expanded Pharmaceutical Investment and Industrial Cooperation",
+        "title": "SCHOTT Pharma India shortlists five investment bankers for up to $350-mn IPO",
         "signal": "Watch",
         "why": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity."
       },
       {
-        "title": "Lupin Announces U.S. FDA Approval and Launch of Sitagliptin Tablets, USP in the United States",
+        "title": "5 Pharma Stocks to Watch as India's Pharma Exports Grow 5.68% to $18.89 Billion in FY27",
         "signal": "Watch",
-        "why": "A regulatory approval can change competitive supply or market access; the approved product, manufacturer and market should be verified."
+        "why": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity."
       }
     ],
     "investigate": [
@@ -213,89 +223,13 @@
         "question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?"
       },
       {
-        "title": "Ethiopia, India Explore Expanded Pharmaceutical Investment and Industrial Cooperation",
+        "title": "SCHOTT Pharma India shortlists five investment bankers for up to $350-mn IPO",
         "question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?"
       }
     ],
     "management_question": "Which development has the clearest link to our products, customers, suppliers or planned capacity - and what evidence do we need before acting?"
   },
   "articles": [
-    {
-      "category": "India",
-      "title": "Ethiopia, India Explore Expanded Pharmaceutical Investment and Industrial Cooperation",
-      "description": "Ethiopia, India Explore Expanded Pharmaceutical Investment and Industrial Cooperation",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vUEs1TXFjUmVIemMzTFhRcG1QTy1pd0pWbS1KdkRSRjlwWTJkaWxNZXNkUXBfMVAwUExlM1ktYmVIV1F0ZUZaeFFwUW5MUWRZZnhB?oc=5",
-      "published": "2026-11-30T16:47:24+00:00",
-      "source": "ENA English",
-      "signal": "Watch",
-      "business_area": "Investment / Expansion",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
-      "md_action": "Monitor the development for further commercial or operational implications.",
-      "companies": [],
-      "project_signals": [
-        "investment"
-      ],
-      "numbers": [],
-      "source_name": "ENA English",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Industry Development",
-      "what_happened": "Ethiopia, India Explore Expanded Pharmaceutical Investment and Industrial Cooperation.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by ENA English; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "ENA English",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vUEs1TXFjUmVIemMzTFhRcG1QTy1pd0pWbS1KdkRSRjlwWTJkaWxNZXNkUXBfMVAwUExlM1ktYmVIV1F0ZUZaeFFwUW5MUWRZZnhB?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "India",
-      "title": "India’s pharma exports likely to surge past $32B milestone in 2027",
-      "description": "India’s pharma exports likely to surge past $32B milestone in 2027",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZFJTQ0JDcy1SLUN2NmJMbWtXaTJITVQ0QURCcll1NGZ2Um56YVZUbS10X1lkSmIxYWgxeGwzZ3psb0tBMGZPeThwM2VheWU2MTE3SXpScXU0M0hJbVFVSXVkT2hNajRFTGdDOEdCUmVwdXlVRXFsVnlQWmY2N0p3blFBVXBLaU8wOW9pZVI1YW9POUNtcmtkLXNBeHNVQWvSAZ8BQVVfeXFMTUN5cUEyZ2JDeXRZdlVrN3cwaHN3anRWYWMyZHJucUczNm15RTREMzFMdkVlbEpFVFAyQ09SUjUzRlNVYXV3TERYWUFuNzA3T0tfUzJuNzVWckRRNVFXR3NXdTVqdDZHM09jN1lFSWF2ZVEwZktrU081d21oZGx5U0gzeW5nME1EMUZYY0xTQjBoV3NLNEZ3ZGtKSUxkOER3?oc=5",
-      "published": "2026-11-30T16:40:50+00:00",
-      "source": "Qazinform",
-      "signal": "Watch",
-      "business_area": "Exports / Markets",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
-      "md_action": "Monitor the development for further commercial or operational implications.",
-      "companies": [],
-      "project_signals": [],
-      "numbers": [
-        "$32"
-      ],
-      "source_name": "Qazinform",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Market / Export Move",
-      "what_happened": "India’s pharma exports likely to surge past $32B milestone in 2027.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which target market and product categories are involved, and what access requirements apply?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by Qazinform; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "Qazinform",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZFJTQ0JDcy1SLUN2NmJMbWtXaTJITVQ0QURCcll1NGZ2Um56YVZUbS10X1lkSmIxYWgxeGwzZ3psb0tBMGZPeThwM2VheWU2MTE3SXpScXU0M0hJbVFVSXVkT2hNajRFTGdDOEdCUmVwdXlVRXFsVnlQWmY2N0p3blFBVXBLaU8wOW9pZVI1YW9POUNtcmtkLXNBeHNVQWvSAZ8BQVVfeXFMTUN5cUEyZ2JDeXRZdlVrN3cwaHN3anRWYWMyZHJucUczNm15RTREMzFMdkVlbEpFVFAyQ09SUjUzRlNVYXV3TERYWUFuNzA3T0tfUzJuNzVWckRRNVFXR3NXdTVqdDZHM09jN1lFSWF2ZVEwZktrU081d21oZGx5U0gzeW5nME1EMUZYY0xTQjBoV3NLNEZ3ZGtKSUxkOER3?oc=5"
-        }
-      ]
-    },
     {
       "category": "India",
       "title": "Coca-Cola Enters India’s Men’s Wellness Market With Mankind Pharma Partnership",
@@ -372,42 +306,6 @@
         {
           "source": "Trade Brains",
           "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNR09UYmsyNHZSWmpOa295cFJmTkozbVVXNjdpOG5aX3RRS2FmaGJvUXp5T0pja09HTGJwdGpGYzg1cFY3UTNKemI5WlJ1aGY1eC14cElzamNYY3NJdm5GUDItRWVhUk5PMVB2UVdLcklQR2NRR3lrZnl6S2QtUm5veVF6U1BwbHluWjJ5WktoNndoejNxdTl1akt4Sm9URWRXSnJqWFpRSmx6am8wb3Q4eFNvYktYdk9iZHAyaWJXWlJyakRUVF9KMQ?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "India",
-      "title": "Lupin Announces U.S. FDA Approval and Launch of Sitagliptin Tablets, USP in the United States",
-      "description": "Lupin Announces U.S. FDA Approval and Launch of Sitagliptin Tablets, USP in the United States",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbThFR21ReUJxM1RjYVEwOW9RNmg3eHNla3gwcGpfa1ZXUUVyeG1ETmVFbjNHYkhRS0haNmhxWWViWTZpVkRyMWotLWctQVl5Ukp1b3VKaDd2LWlfdUc0ajNwcmY3aEdmNk9HUHF4MDNpZG1JNnUySjAtVUU2eDVCUG5vdW5tTDlySEFrZWFUdGlzaHZ3b21waDQ2aEF4X3VxaU80TXQ3TGEyTm5ZU3RGeloyVmY5OUFMb0E?oc=5",
-      "published": "2026-11-30T10:10:56+00:00",
-      "source": "IndiaMedToday",
-      "signal": "Watch",
-      "business_area": "Regulatory",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "A regulatory approval can change competitive supply or market access; the approved product, manufacturer and market should be verified.",
-      "md_action": "Monitor the regulatory development and check for implications to products, approvals or export markets.",
-      "companies": [],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "IndiaMedToday",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Regulatory Approval",
-      "what_happened": "Lupin Announces U.S. FDA Approval and Launch of Sitagliptin Tablets, USP in the United States.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which products, facilities, jurisdictions and compliance obligations are explicitly affected?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by IndiaMedToday; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "IndiaMedToday",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbThFR21ReUJxM1RjYVEwOW9RNmg3eHNla3gwcGpfa1ZXUUVyeG1ETmVFbjNHYkhRS0haNmhxWWViWTZpVkRyMWotLWctQVl5Ukp1b3VKaDd2LWlfdUc0ajNwcmY3aEdmNk9HUHF4MDNpZG1JNnUySjAtVUU2eDVCUG5vdW5tTDlySEFrZWFUdGlzaHZ3b21waDQ2aEF4X3VxaU80TXQ3TGEyTm5ZU3RGeloyVmY5OUFMb0E?oc=5"
         }
       ]
     },
@@ -533,39 +431,37 @@
     },
     {
       "category": "India",
-      "title": "Coca-Cola enters men's wellness market, partners with Mankind Pharma for Nyte Don drinks",
-      "description": "Coca-Cola enters men's wellness market, partners with Mankind Pharma for Nyte Don drinks",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNYV8zZE5CaHJpR01rWTBqY0ZSeURkeldxeXYxNVY0OWRYcXBCcG5iRzhoTXlnMUJnLWo5V1A4NzdCc3FqeEcyOWlWYVFtbXhacmxseTEwbFdja1BfdmxydWhLX2R3UjBUaWtQZ0lWYUJLcXlPd1habmFpdGJJRU8xcWV0LXBJemhtQk1rVWU2aTVUN3VVdVBmZnA1ZWVIUTYyQldnUW9ZN1Y5eDZjNzZXTEdfUVAweDRYX3B2ZWdQeFFYWDJMUTNlb1BINzBLTjh3d1NlVXc2bV9xWFN0TnJ0UUhxUmh0M2pDRTJzeXV5SzZBZjlCSnJfVjZiY1nSAYICQVVfeXFMUDE0dVFHMVJXVFUtcUhXeU5LUjA4SWI4VUJRMTJpVHR2aW0zTFNlcTFQalROVnc0anh3TlZMNTVhcEQxZWxzenZ0NzZ5R2lUN0p3N3d4WGhBdGVJRTYtWXN0RGhFM1hnWkM1VTd3Y3Y1V2txQlN6ZHdQaUREMnFpUVpfQWpqbTJyZ2V4LVRWT0lOVU9CT2FTaFhHWDY3UGZyQ1dWTXBJT2t5QmtpcFktR0o0cXFNSVpISVhvVVdQVW4ybmtXR09JLWt4N0IyeC1TYXF4Y1JXTmNZVE1jZmxVWFd0OC01ZENkNVo3OWJtTlV4aE9fODJ0NF81VnJwa1lkM3hn?oc=5",
-      "published": "2026-11-29T19:42:09+00:00",
-      "source": "The Economic Times",
+      "title": "PCI calls for industry-ready pharmacists and stronger academia-industry collaboration",
+      "description": "PCI calls for industry-ready pharmacists and stronger academia-industry collaboration",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWGhUWjl1dDVEcjFoNUh1MDdWRGRWVFJkVHlDQmRqc2xHYUdWbVZ0VG5xakViRDA2OHo5MkNKVGdDWV9weW9DcEd2TmlhOFdtS0JfQWUyTDBSX3pIN2o3clRPMUNlTTkwTTdPY1NRRVk0Zk5yU1FDcElJVVVDTUpOeG8tM09UbmdSQ25UNE9NVmlCeG1xZF8xLXNDYlA1ZmpvUzI2ZG9mRkNQalVvOWhCTTR1OV9XUQ?oc=5",
+      "published": "2026-11-30T06:09:20+00:00",
+      "source": "Express Pharma",
       "signal": "Watch",
-      "business_area": "Exports / Markets",
+      "business_area": "Pharma Industry",
       "priority": "Low",
       "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
       "why_it_matters": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established.",
       "md_action": "Identify the organisations, technology or product scope, geography and whether the arrangement covers APIs, intermediates or contract manufacturing. Keep it as market context unless a direct customer, supplier or product link is evidenced.",
-      "companies": [
-        "Mankind Pharma"
-      ],
+      "companies": [],
       "project_signals": [],
       "numbers": [],
-      "source_name": "The Economic Times",
-      "source_credibility": "Established",
+      "source_name": "Express Pharma",
+      "source_credibility": "Standard",
       "location": "India",
       "event_type": "Partnership / Collaboration",
-      "what_happened": "Coca-Cola enters men's wellness market, partners with Mankind Pharma for Nyte Don drinks.",
+      "what_happened": "PCI calls for industry-ready pharmacists and stronger academia-industry collaboration.",
       "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
       "risk": "No specific material risk identified from the available evidence.",
       "investigation_question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?",
       "evidence_level": "Medium",
       "confidence": 45,
       "importance_score": 3,
-      "fact_status": "Reported by The Economic Times; primary source or underlying documents not independently verified",
+      "fact_status": "Reported by Express Pharma; primary source or underlying documents not independently verified",
       "opportunity_status": "Not applicable",
       "related_sources": [
         {
-          "source": "The Economic Times",
-          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNYV8zZE5CaHJpR01rWTBqY0ZSeURkeldxeXYxNVY0OWRYcXBCcG5iRzhoTXlnMUJnLWo5V1A4NzdCc3FqeEcyOWlWYVFtbXhacmxseTEwbFdja1BfdmxydWhLX2R3UjBUaWtQZ0lWYUJLcXlPd1habmFpdGJJRU8xcWV0LXBJemhtQk1rVWU2aTVUN3VVdVBmZnA1ZWVIUTYyQldnUW9ZN1Y5eDZjNzZXTEdfUVAweDRYX3B2ZWdQeFFYWDJMUTNlb1BINzBLTjh3d1NlVXc2bV9xWFN0TnJ0UUhxUmh0M2pDRTJzeXV5SzZBZjlCSnJfVjZiY1nSAYICQVVfeXFMUDE0dVFHMVJXVFUtcUhXeU5LUjA4SWI4VUJRMTJpVHR2aW0zTFNlcTFQalROVnc0anh3TlZMNTVhcEQxZWxzenZ0NzZ5R2lUN0p3N3d4WGhBdGVJRTYtWXN0RGhFM1hnWkM1VTd3Y3Y1V2txQlN6ZHdQaUREMnFpUVpfQWpqbTJyZ2V4LVRWT0lOVU9CT2FTaFhHWDY3UGZyQ1dWTXBJT2t5QmtpcFktR0o0cXFNSVpISVhvVVdQVW4ybmtXR09JLWt4N0IyeC1TYXF4Y1JXTmNZVE1jZmxVWFd0OC01ZENkNVo3OWJtTlV4aE9fODJ0NF81VnJwa1lkM3hn?oc=5"
+          "source": "Express Pharma",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWGhUWjl1dDVEcjFoNUh1MDdWRGRWVFJkVHlDQmRqc2xHYUdWbVZ0VG5xakViRDA2OHo5MkNKVGdDWV9weW9DcEd2TmlhOFdtS0JfQWUyTDBSX3pIN2o3clRPMUNlTTkwTTdPY1NRRVk0Zk5yU1FDcElJVVVDTUpOeG8tM09UbmdSQ25UNE9NVmlCeG1xZF8xLXNDYlA1ZmpvUzI2ZG9mRkNQalVvOWhCTTR1OV9XUQ?oc=5"
         }
       ]
     }
