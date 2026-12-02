@@ -1,21 +1,103 @@
 {
-  "updated": "2026-12-01T19:59:46.927424+00:00",
+  "updated": "2026-12-02T16:03:06.018465+00:00",
   "engine_version": "3.11.2",
-  "article_count": 6,
+  "article_count": 7,
   "opportunity_count": 0,
   "risk_count": 0,
-  "watch_count": 6,
-  "high_priority_count": 0,
+  "watch_count": 5,
+  "high_priority_count": 1,
   "successful_feeds": 20,
   "failed_feeds": 0,
   "must_know": [
     {
+      "category": "Hyderabad",
+      "title": "Piramal Pharma to invest USD 50 mn in Telangana facility expansion",
+      "description": "Piramal Pharma to invest USD 50 mn in Telangana facility expansion",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSDNlVTRzOHVZN1QzLThDaFA5TEZ6bTh0aklRTGh5ZExhVS1jOF9DbzV1azRHQVd1UTc1U1FiQ1BfX1VSb1V0N0ZrMkdndy0zS1lCQV9rbjhMNE91NUd6N0JMSEs4b0I0NG1PX2VLdlB1NXdqWG5xSG5hSlU0eHRNczduamJzMk5YcVktblhfd2p0TWxjdVVHMmt6bVJHYmM?oc=5",
+      "published": "2026-12-02T10:49:45+00:00",
+      "source": "The Siasat Daily",
+      "signal": "Watch",
+      "business_area": "Manufacturing / Plants",
+      "priority": "High",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
+      "md_action": "Monitor the development for further commercial or operational implications.",
+      "companies": [
+        "Piramal Pharma"
+      ],
+      "project_signals": [
+        "facility expansion"
+      ],
+      "numbers": [
+        "50 mn"
+      ],
+      "source_name": "The Siasat Daily",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Capacity Expansion",
+      "what_happened": "Piramal Pharma to invest USD 50 mn in Telangana facility expansion.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "Which products, capacity, location and commissioning timeline are confirmed?",
+      "evidence_level": "Medium",
+      "confidence": 50,
+      "importance_score": 18,
+      "fact_status": "Reported by The Siasat Daily; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPa2pwM3VlN3h5ckxZdlFkS2VwX3kxbFFUZGdTQnFMT1F4V1NHWW9fQ051Rzg5Q0pxekpzbmpacE10WVViamhfa3FDeUd6R0Z1UmVMellhM1FoMkppRW5UNUxkV255R0pqWlZjVEc3b1FPV1JxX1U1RENRQUdoeWRJbjRLUFVNeTJBWUR5S3VKSVhUSWJId01hd2piekczWmxLNlJCb2JVVERxdXZmd1dOaEZHRlA1V2ZTcUdwNVUyXzR0MWUwQzJIZE5ZLXV0dFprUG4ybnVFZXNPdnpRYmx6TDQ2S2E1b2hJYnRlR19QSm1waGV2ZG94Y0VTTFBGTVg4UTdveEtJRHVSZ9IBjwJBVV95cUxNb3dMUjdqaFBfRzJYdmpoVEJWcDQxaTY1d0RDV09LM21MTFRyM0tiZE1XbEVFNUE3WW5uNDdGQTVtQWZVUnFCYi12MDJ0c21xQmlxQ0gxN3NybjRxY1JkZFNfYWlSSVFwQUk0czlXbFVYMk9ua3hEbDlXbF94cnRPejVoTk9hcHJkM2lYTllLUS1hQUNseUlFRno3S2ZEcklycWVpcmZiUXpIOFcyTzdEaTlNMkhDRDViSlpPQmxlNEozeTdMZVhHbDREaGhzbFJpVEh0d0lwdWNhM3ZSa1lqSFlCZkh2RTd5M1FKTlBZdzgzOHNfeWFDenBKME90QjFLV0s4ekU1aVNYSFBHZkdV?oc=5"
+        },
+        {
+          "source": "The Siasat Daily",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSDNlVTRzOHVZN1QzLThDaFA5TEZ6bTh0aklRTGh5ZExhVS1jOF9DbzV1azRHQVd1UTc1U1FiQ1BfX1VSb1V0N0ZrMkdndy0zS1lCQV9rbjhMNE91NUd6N0JMSEs4b0I0NG1PX2VLdlB1NXdqWG5xSG5hSlU0eHRNczduamJzMk5YcVktblhfd2p0TWxjdVVHMmt6bVJHYmM?oc=5"
+        }
+      ]
+    },
+    {
       "category": "Global",
-      "title": "Uzbekistan’s Pharma Transformation: Growth, Affordability, and Investment",
-      "description": "Uzbekistan’s Pharma Transformation: Growth, Affordability, and Investment",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMTRDSEJab1hTTnBLa2xNZWtneXpaaFZpUFpXeXNJYm1wdkFxMVNfbEwyS1hxSlp1V3JMYVFsQ1JnSElaWldZOWp3c1JHay16WGtZS1RiaG1PV2Z0cnVDQ0k3S3poZkh6VEtNY2tpNDZFZ3dMWWg5bWk0bVpOOW5qZVZ1cV9lMDlteElCMTM4Tlo2cldmZ3ZUU2pqb01QSlhadEV5YkFHYjZWaklhY3c?oc=5",
-      "published": "2026-11-30T09:25:01+00:00",
-      "source": "CHEManager",
+      "title": "WuXi Biologics Expands Global Manufacturing Network with Hangzhou Site Acquisition to Meet Strong Market Demand, Increasing DS Capacity by 20% and DP Facilities to 21",
+      "description": "WuXi Biologics Expands Global Manufacturing Network with Hangzhou Site Acquisition to Meet Strong Market Demand, Increasing DS Capacity by 20% and DP Facilities to 21",
+      "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOSmo2b1JhQ2k4ZnJiZGstNW94TFRrZTd3QWY5dGxyaEVXdnZwQ0pxWjVRWlBEOVdUM3hJVjdCcm96dnVoem1pOXJYb0dVQnR3bE1iMkVUWXI0VFY4VnRIZ1VGWUlDTHlXdHNOY0RDbkNCb2t5Yy1ZelZKa3c3aUN2Vk9HUXZ0d2xyTFNENENway1KRjZwOTFkbGVkMzVkZG56YW5SWnlDeTlDcy1rOHRMd3R5eHZOeXRIbW9QX2hNYlNWbExpdjNQNGpYdkY0Z1gtOGg5eHozRW1ad08zVXhWR3ppYzB0TTlUXzB2T0s4T0FKLXA2Q1A4RzZKcEdMd2hNek1leEJkRUloTGxPQkR1YkhUVkhfM1Q1SnZ3R1lhXy0tY0Mya1VPRmRSZnRCZWhtNXBLd0d2cFR0VUVhRTJqWmQ2QVlfb194?oc=5",
+      "published": "2026-12-02T03:28:00+00:00",
+      "source": "TradingView",
+      "signal": "Watch",
+      "business_area": "Manufacturing / Plants",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The report concerns an ownership change involving the reported buyer and the target company. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting.",
+      "md_action": "Confirm the reported transaction between the reported buyer and the target company, including regulatory/closing status. Review their product portfolios, sites and sourcing model; record a Sri Aditya implication only if a specific customer, supplier, competitor or capacity link is evidenced.",
+      "companies": [],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "TradingView",
+      "source_credibility": "Standard",
+      "location": "Global",
+      "event_type": "Investment / Acquisition",
+      "what_happened": "WuXi Biologics Expands Global Manufacturing Network with Hangzhou Site Acquisition to Meet Strong Market Demand, Increasing DS Capacity by 20% and DP Facilities to 21.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What are the buyer, target, transaction status, product portfolio and facility implications?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 11,
+      "fact_status": "Reported by TradingView; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOSmo2b1JhQ2k4ZnJiZGstNW94TFRrZTd3QWY5dGxyaEVXdnZwQ0pxWjVRWlBEOVdUM3hJVjdCcm96dnVoem1pOXJYb0dVQnR3bE1iMkVUWXI0VFY4VnRIZ1VGWUlDTHlXdHNOY0RDbkNCb2t5Yy1ZelZKa3c3aUN2Vk9HUXZ0d2xyTFNENENway1KRjZwOTFkbGVkMzVkZG56YW5SWnlDeTlDcy1rOHRMd3R5eHZOeXRIbW9QX2hNYlNWbExpdjNQNGpYdkY0Z1gtOGg5eHozRW1ad08zVXhWR3ppYzB0TTlUXzB2T0s4T0FKLXA2Q1A4RzZKcEdMd2hNek1leEJkRUloTGxPQkR1YkhUVkhfM1Q1SnZ3R1lhXy0tY0Mya1VPRmRSZnRCZWhtNXBLd0d2cFR0VUVhRTJqWmQ2QVlfb194?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "Vizag / AP",
+      "title": "Govt clears Rs 13,506 cr investments in cement, green steel and bulk drugs",
+      "description": "Govt clears Rs 13,506 cr investments in cement, green steel and bulk drugs",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUkpzLWlGNTgxYVM3ai13eFJEMjN5SEN4bGNzVjJBWE9sVkxwcTJPUTZoY0Y3MjJCdUpNMzlvNFl0S2J3OUx0cnBpYk0wbTRWTVlLU3QtQTlKMUhrVmF1S0I2bHVsR2dzbXA0cEswR2Z2N3BTdDVBei1KMXBsZzFma1dsaUFtM3pFXzVOUGc2U0tad2J4RGJmakl1VlpGOWdpLURtZDd5SzBtYkEtd0J3cThQSlcxQUVTN0gxa21tekxTcElGUUxWN3VYTdIB0AFBVV95cUxNYy1Rc1dVNlhiRXBrQmtIOEo3N1JhQUxBMkFoTy1Xd1Q4OHhRbi1lcE1GS3lra0dhMEhfS2FMTzRqSGJ3QTlXODVOdERzOHJsVlEwdDBmM3M1TWtWZERUVW9NWXF4RWhQbHNqbU9NODVUdS1HaU5Lcm9jZ0ZyMmtoVTJZYmNOTmpsVE5sR1EyTGlsTzdsNlVjMVN4R1B1TXVaalgyZzVvU1V5RGZKNUh3eHl3VzFmdHMyRFRrLS1oLWJwMmFhU0lFVGpOUlNwSjRw?oc=5",
+      "published": "2026-12-01T20:48:05+00:00",
+      "source": "The Hans India",
       "signal": "Watch",
       "business_area": "Investment / Expansion",
       "priority": "Medium",
@@ -24,110 +106,30 @@
       "md_action": "Monitor the development for further commercial or operational implications.",
       "companies": [],
       "project_signals": [
-        "investment"
-      ],
-      "numbers": [],
-      "source_name": "CHEManager",
-      "source_credibility": "Standard",
-      "location": "Global",
-      "event_type": "Industry Development",
-      "what_happened": "Uzbekistan’s Pharma Transformation: Growth, Affordability, and Investment.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?",
-      "evidence_level": "High",
-      "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by CHEManager; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "CHEManager",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMTRDSEJab1hTTnBLa2xNZWtneXpaaFZpUFpXeXNJYm1wdkFxMVNfbEwyS1hxSlp1V3JMYVFsQ1JnSElaWldZOWp3c1JHay16WGtZS1RiaG1PV2Z0cnVDQ0k3S3poZkh6VEtNY2tpNDZFZ3dMWWg5bWk0bVpOOW5qZVZ1cV9lMDlteElCMTM4Tlo2cldmZ3ZUU2pqb01QSlhadEV5YkFHYjZWaklhY3c?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "India",
-      "title": "SCHOTT Pharma India shortlists five investment bankers for up to $350-mn IPO",
-      "description": "SCHOTT Pharma India shortlists five investment bankers for up to $350-mn IPO",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQXFpM3R5OTM4NkhDdUl0V0FlQ0FmbmYyTGxJRXZCRFBJX09Qb0xkNEJqa2pfd1JUZ2NmczF0ZWxkTzZ5ZWJiOF9QV3lOWS13X2VWMXFwNUo5S1dVbnpjcmhCcHlkZFRTUFgtS0xzNE1BQWxmMDdIdkstelhfMlZyS3Y4OWVtbzE2WjY5UTFfR080RE5LUjM0dVZENS1XQnhtWTJLZkxpT0RXOGVqRVYzd3BYSS1oYlBSODBZUVluc0tRNmRmYjN0SmpLa9IB0AFBVV95cUxPZk5zVDE4Y3dTenNrUUVsVGl6UjhFOGFUVjJ5Y2dua1JMbzlZVVhNa2NmeFBMb2FQSU51ME1JX1dvRFNkNVJTWE41X25nSWREOVpFWS0yQzBLMVF5VkptUmtJaHE4anprRUppS1phaUcwQUozUHREay1BUUYtTXJfd1pEM21zSXVEUkdRS1Myb1A5WHBKeTVJLTVYenhSV00tbnNGUU1nRTVKUGtpdHVObnRRZG5HbXVDQTBDaVJ5MkhfajJmVzMwOVRuSFM2Ynoz?oc=5",
-      "published": "2026-11-30T08:47:31+00:00",
-      "source": "Moneycontrol.com",
-      "signal": "Watch",
-      "business_area": "Investment / Expansion",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
-      "md_action": "Monitor the development for further commercial or operational implications.",
-      "companies": [
-        "SCHOTT Pharma",
-        "IPO SCHOTT Pharma"
-      ],
-      "project_signals": [
-        "investment"
+        "investment",
+        "investments"
       ],
       "numbers": [
-        "$350"
+        "rs 13,506 cr",
+        "13,506 cr"
       ],
-      "source_name": "Moneycontrol.com",
+      "source_name": "The Hans India",
       "source_credibility": "Standard",
       "location": "India",
       "event_type": "Industry Development",
-      "what_happened": "SCHOTT Pharma India shortlists five investment bankers for up to $350-mn IPO.",
+      "what_happened": "Govt clears Rs 13,506 cr investments in cement, green steel and bulk drugs.",
       "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
       "risk": "No specific material risk identified from the available evidence.",
       "investigation_question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?",
       "evidence_level": "Medium",
       "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by Moneycontrol.com; primary source or underlying documents not independently verified",
+      "importance_score": 11,
+      "fact_status": "Reported by The Hans India; primary source or underlying documents not independently verified",
       "opportunity_status": "Not applicable",
       "related_sources": [
         {
-          "source": "Moneycontrol.com",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQXFpM3R5OTM4NkhDdUl0V0FlQ0FmbmYyTGxJRXZCRFBJX09Qb0xkNEJqa2pfd1JUZ2NmczF0ZWxkTzZ5ZWJiOF9QV3lOWS13X2VWMXFwNUo5S1dVbnpjcmhCcHlkZFRTUFgtS0xzNE1BQWxmMDdIdkstelhfMlZyS3Y4OWVtbzE2WjY5UTFfR080RE5LUjM0dVZENS1XQnhtWTJLZkxpT0RXOGVqRVYzd3BYSS1oYlBSODBZUVluc0tRNmRmYjN0SmpLa9IB0AFBVV95cUxPZk5zVDE4Y3dTenNrUUVsVGl6UjhFOGFUVjJ5Y2dua1JMbzlZVVhNa2NmeFBMb2FQSU51ME1JX1dvRFNkNVJTWE41X25nSWREOVpFWS0yQzBLMVF5VkptUmtJaHE4anprRUppS1phaUcwQUozUHREay1BUUYtTXJfd1pEM21zSXVEUkdRS1Myb1A5WHBKeTVJLTVYenhSV00tbnNGUU1nRTVKUGtpdHVObnRRZG5HbXVDQTBDaVJ5MkhfajJmVzMwOVRuSFM2Ynoz?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "India",
-      "title": "5 Pharma Stocks to Watch as India's Pharma Exports Grow 5.68% to $18.89 Billion in FY27",
-      "description": "5 Pharma Stocks to Watch as India's Pharma Exports Grow 5.68% to $18.89 Billion in FY27",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNR09UYmsyNHZSWmpOa295cFJmTkozbVVXNjdpOG5aX3RRS2FmaGJvUXp5T0pja09HTGJwdGpGYzg1cFY3UTNKemI5WlJ1aGY1eC14cElzamNYY3NJdm5GUDItRWVhUk5PMVB2UVdLcklQR2NRR3lrZnl6S2QtUm5veVF6U1BwbHluWjJ5WktoNndoejNxdTl1akt4Sm9URWRXSnJqWFpRSmx6am8wb3Q4eFNvYktYdk9iZHAyaWJXWlJyakRUVF9KMQ?oc=5",
-      "published": "2026-11-30T11:45:37+00:00",
-      "source": "Trade Brains",
-      "signal": "Watch",
-      "business_area": "Exports / Markets",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
-      "md_action": "Monitor the development for further commercial or operational implications.",
-      "companies": [
-        "India's Pharma"
-      ],
-      "project_signals": [],
-      "numbers": [
-        "18.89 billion",
-        "$18.89 billion"
-      ],
-      "source_name": "Trade Brains",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Market / Export Move",
-      "what_happened": "5 Pharma Stocks to Watch as India's Pharma Exports Grow 5.68% to $18.89 Billion in FY27.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which target market and product categories are involved, and what access requirements apply?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by Trade Brains; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "Trade Brains",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNR09UYmsyNHZSWmpOa295cFJmTkozbVVXNjdpOG5aX3RRS2FmaGJvUXp5T0pja09HTGJwdGpGYzg1cFY3UTNKemI5WlJ1aGY1eC14cElzamNYY3NJdm5GUDItRWVhUk5PMVB2UVdLcklQR2NRR3lrZnl6S2QtUm5veVF6U1BwbHluWjJ5WktoNndoejNxdTl1akt4Sm9URWRXSnJqWFpRSmx6am8wb3Q4eFNvYktYdk9iZHAyaWJXWlJyakRUVF9KMQ?oc=5"
+          "source": "The Hans India",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUkpzLWlGNTgxYVM3ai13eFJEMjN5SEN4bGNzVjJBWE9sVkxwcTJPUTZoY0Y3MjJCdUpNMzlvNFl0S2J3OUx0cnBpYk0wbTRWTVlLU3QtQTlKMUhrVmF1S0I2bHVsR2dzbXA0cEswR2Z2N3BTdDVBei1KMXBsZzFma1dsaUFtM3pFXzVOUGc2U0tad2J4RGJmakl1VlpGOWdpLURtZDd5SzBtYkEtd0J3cThQSlcxQUVTN0gxa21tekxTcElGUUxWN3VYTdIB0AFBVV95cUxNYy1Rc1dVNlhiRXBrQmtIOEo3N1JhQUxBMkFoTy1Xd1Q4OHhRbi1lcE1GS3lra0dhMEhfS2FMTzRqSGJ3QTlXODVOdERzOHJsVlEwdDBmM3M1TWtWZERUVW9NWXF4RWhQbHNqbU9NODVUdS1HaU5Lcm9jZ0ZyMmtoVTJZYmNOTmpsVE5sR1EyTGlsTzdsNlVjMVN4R1B1TXVaalgyZzVvU1V5RGZKNUh3eHl3VzFmdHMyRFRrLS1oLWJwMmFhU0lFVGpOUlNwSjRw?oc=5"
         }
       ]
     }
@@ -157,10 +159,10 @@
       "total": 0
     },
     "Exports / Markets": {
-      "watch": 3,
+      "watch": 1,
       "opportunities": 0,
       "risks": 0,
-      "total": 3
+      "total": 1
     },
     "Investment / Expansion": {
       "watch": 2,
@@ -169,16 +171,16 @@
       "total": 2
     },
     "Manufacturing / Plants": {
+      "watch": 2,
+      "opportunities": 0,
+      "risks": 0,
+      "total": 2
+    },
+    "Pharma Industry": {
       "watch": 0,
       "opportunities": 0,
       "risks": 0,
       "total": 0
-    },
-    "Pharma Industry": {
-      "watch": 1,
-      "opportunities": 0,
-      "risks": 0,
-      "total": 1
     },
     "Regulatory": {
       "watch": 0,
@@ -202,29 +204,29 @@
   "daily_brief": {
     "attention": [
       {
-        "title": "Uzbekistan’s Pharma Transformation: Growth, Affordability, and Investment",
+        "title": "Piramal Pharma to invest USD 50 mn in Telangana facility expansion",
         "signal": "Watch",
         "why": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity."
       },
       {
-        "title": "SCHOTT Pharma India shortlists five investment bankers for up to $350-mn IPO",
+        "title": "WuXi Biologics Expands Global Manufacturing Network with Hangzhou Site Acquisition to Meet Strong Market Demand, Increasing DS Capacity by 20% and DP Facilities to 21",
         "signal": "Watch",
-        "why": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity."
+        "why": "The report concerns an ownership change involving the reported buyer and the target company. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting."
       },
       {
-        "title": "5 Pharma Stocks to Watch as India's Pharma Exports Grow 5.68% to $18.89 Billion in FY27",
+        "title": "Govt clears Rs 13,506 cr investments in cement, green steel and bulk drugs",
         "signal": "Watch",
         "why": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity."
       }
     ],
     "investigate": [
       {
-        "title": "Uzbekistan’s Pharma Transformation: Growth, Affordability, and Investment",
-        "question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?"
+        "title": "Piramal Pharma to invest USD 50 mn in Telangana facility expansion",
+        "question": "Which products, capacity, location and commissioning timeline are confirmed?"
       },
       {
-        "title": "SCHOTT Pharma India shortlists five investment bankers for up to $350-mn IPO",
-        "question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?"
+        "title": "WuXi Biologics Expands Global Manufacturing Network with Hangzhou Site Acquisition to Meet Strong Market Demand, Increasing DS Capacity by 20% and DP Facilities to 21",
+        "question": "What are the buyer, target, transaction status, product portfolio and facility implications?"
       }
     ],
     "management_question": "Which development has the clearest link to our products, customers, suppliers or planned capacity - and what evidence do we need before acting?"
@@ -232,11 +234,11 @@
   "articles": [
     {
       "category": "India",
-      "title": "Coca-Cola Enters India’s Men’s Wellness Market With Mankind Pharma Partnership",
-      "description": "Coca-Cola Enters India’s Men’s Wellness Market With Mankind Pharma Partnership",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWkdDMk5wQWVvNldBREhabGpwanJQcGpidWhWR1JIc1lzMG9qVUV4eldYbHpqZXJtVGItNTM5WG44Nk1YVkdyNVBoUi1CaGxrb0Jhd2NHTlVDektRUWlhZWQxeXQxOGdXeXNweEpDS3c3S2l2SnRrdU9GTk1xVC13OW9UajFZNWVCc3hCZ0ZxVGQxU1AxNHpycA?oc=5",
-      "published": "2026-11-30T13:02:19+00:00",
-      "source": "https://ascendants.in/",
+      "title": "Coca-Cola partners with Mankind Pharma to enter India's men's wellness drinks market with Nyte Don",
+      "description": "Coca-Cola partners with Mankind Pharma to enter India's men's wellness drinks market with Nyte Don",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNa05YdUtGYmM5N01ONi1uZWlvSTlJQ0dYVWJYRzQyeFFXVWowRkpaWEFCNVNRSmJrbUtFZUhPcnhwOVJ2UGhSTG5xQVZyTkRoWk9tMkZRaHZFRU1fUXNiajhiWW53SWFzOHVsMmo0WHd6azNGYXZHVFZQMlBQemoyUHJMbENOaERTMGp3VVJJZVBTZkJ1Y3dPMjRwWkxiMVcxdjBySHE1VlpQck5oWTlQb0NoaG5uVHdtbVhuRkEzQmd2Z0VvVTdBVWF0TGw1UGRQQ3IxZzBtWU9TS0ozMkR3cW9uWk1xWS0xdTdj0gHwAUFVX3lxTFA3dVdMUFhaVms1WDRNSmN1T01rRnp0VUk3Um9OZ2lIaEp6MUhrMDJzSDgzOEZPMUkzTi1zYnBubUJlWG5XM1IzVnBhXzBuMXpWbGY3VjJxYUk1QURScXFCTm1HYXU5bmdZa2lsLTRuTGpjRUNZVUV3R3laNHZVcXA0MnZDVWpOa04xRTRScTRkbElqZmlndEJuWWNwaTJUdlhaZUcwdkJPaHdqeFV4dGx0aGV5SC1CbFJkQmZvSldhTURETC05VWwwWW4xT1ZrMWVmYlhkczI0SEFYTDJiMmVqU0x1cFNMaENFNVcyQk9nYQ?oc=5",
+      "published": "2026-12-02T14:00:32+00:00",
+      "source": "Livemint",
       "signal": "Watch",
       "business_area": "Exports / Markets",
       "priority": "Low",
@@ -244,78 +246,134 @@
       "why_it_matters": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established.",
       "md_action": "Identify the organisations, technology or product scope, geography and whether the arrangement covers APIs, intermediates or contract manufacturing. Keep it as market context unless a direct customer, supplier or product link is evidenced.",
       "companies": [
-        "Market With Mankind Pharma"
+        "Mankind Pharma"
       ],
       "project_signals": [],
       "numbers": [],
-      "source_name": "https://ascendants.in/",
+      "source_name": "Livemint",
       "source_credibility": "Standard",
       "location": "India",
       "event_type": "Partnership / Collaboration",
-      "what_happened": "Coca-Cola Enters India’s Men’s Wellness Market With Mankind Pharma Partnership.",
+      "what_happened": "Coca-Cola partners with Mankind Pharma to enter India's men's wellness drinks market with Nyte Don.",
       "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
       "risk": "No specific material risk identified from the available evidence.",
       "investigation_question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?",
       "evidence_level": "Medium",
       "confidence": 45,
       "importance_score": 3,
-      "fact_status": "Reported by https://ascendants.in/; primary source or underlying documents not independently verified",
+      "fact_status": "Reported by Livemint; primary source or underlying documents not independently verified",
       "opportunity_status": "Not applicable",
       "related_sources": [
         {
-          "source": "https://ascendants.in/",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWkdDMk5wQWVvNldBREhabGpwanJQcGpidWhWR1JIc1lzMG9qVUV4eldYbHpqZXJtVGItNTM5WG44Nk1YVkdyNVBoUi1CaGxrb0Jhd2NHTlVDektRUWlhZWQxeXQxOGdXeXNweEpDS3c3S2l2SnRrdU9GTk1xVC13OW9UajFZNWVCc3hCZ0ZxVGQxU1AxNHpycA?oc=5"
+          "source": "Livemint",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNa05YdUtGYmM5N01ONi1uZWlvSTlJQ0dYVWJYRzQyeFFXVWowRkpaWEFCNVNRSmJrbUtFZUhPcnhwOVJ2UGhSTG5xQVZyTkRoWk9tMkZRaHZFRU1fUXNiajhiWW53SWFzOHVsMmo0WHd6azNGYXZHVFZQMlBQemoyUHJMbENOaERTMGp3VVJJZVBTZkJ1Y3dPMjRwWkxiMVcxdjBySHE1VlpQck5oWTlQb0NoaG5uVHdtbVhuRkEzQmd2Z0VvVTdBVWF0TGw1UGRQQ3IxZzBtWU9TS0ozMkR3cW9uWk1xWS0xdTdj0gHwAUFVX3lxTFA3dVdMUFhaVms1WDRNSmN1T01rRnp0VUk3Um9OZ2lIaEp6MUhrMDJzSDgzOEZPMUkzTi1zYnBubUJlWG5XM1IzVnBhXzBuMXpWbGY3VjJxYUk1QURScXFCTm1HYXU5bmdZa2lsLTRuTGpjRUNZVUV3R3laNHZVcXA0MnZDVWpOa04xRTRScTRkbElqZmlndEJuWWNwaTJUdlhaZUcwdkJPaHdqeFV4dGx0aGV5SC1CbFJkQmZvSldhTURETC05VWwwWW4xT1ZrMWVmYlhkczI0SEFYTDJiMmVqU0x1cFNMaENFNVcyQk9nYQ?oc=5"
         }
       ]
     },
     {
       "category": "India",
-      "title": "5 Pharma Stocks to Watch as India's Pharma Exports Grow 5.68% to $18.89 Billion in FY27",
-      "description": "5 Pharma Stocks to Watch as India's Pharma Exports Grow 5.68% to $18.89 Billion in FY27",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNR09UYmsyNHZSWmpOa295cFJmTkozbVVXNjdpOG5aX3RRS2FmaGJvUXp5T0pja09HTGJwdGpGYzg1cFY3UTNKemI5WlJ1aGY1eC14cElzamNYY3NJdm5GUDItRWVhUk5PMVB2UVdLcklQR2NRR3lrZnl6S2QtUm5veVF6U1BwbHluWjJ5WktoNndoejNxdTl1akt4Sm9URWRXSnJqWFpRSmx6am8wb3Q4eFNvYktYdk9iZHAyaWJXWlJyakRUVF9KMQ?oc=5",
-      "published": "2026-11-30T11:45:37+00:00",
-      "source": "Trade Brains",
+      "title": "Piramal Pharma Solutions to Expand API Manufacturing Capacity at its Digwal, India Facility",
+      "description": "Piramal Pharma Solutions to Expand API Manufacturing Capacity at its Digwal, India Facility",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOLXZHZFRpY0h4NTNiUEZtNHQ5Wlp3Qng2S0pxLUE4VE81cmhFdmFxWmVCMnUtWjEzcFVFWklLMl9rZW5MQTJEdmtqM2FHM0x1TjBlcVJTa09Da012b3k4N2J4bTROZHFWV0xQUE9wQmhNUWlBYk0zd1AyUTgxbFZSdTNVYjF0YmpLTDBBUmJsaElVUy1VaVh6bWxOaGtjNE5zdTQ2LWxJcnZqOHJQamFKTjQwS2VSTDBLMzBIS0RmcW91aTRSZEFaQTZkMEJKdG8?oc=5",
+      "published": "2026-12-02T12:36:38+00:00",
+      "source": "The Malaysian Reserve",
+      "signal": "General",
+      "business_area": "Manufacturing / Plants",
+      "priority": "Low",
+      "relevance": "No specific management signal established from the available report.",
+      "why_it_matters": "The article does not yet contain a sufficiently specific commercial signal for management action.",
+      "md_action": "Monitor for further developments and assess possible business relevance.",
+      "companies": [
+        "Piramal Pharma",
+        "India Facility Piramal Pharma"
+      ],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "The Malaysian Reserve",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Industry Development",
+      "what_happened": "Piramal Pharma Solutions to Expand API Manufacturing Capacity at its Digwal, India Facility.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What evidence would link this Manufacturing / Plants development to Sri Aditya's products, customers or suppliers?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 5,
+      "fact_status": "Reported by The Malaysian Reserve; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "The Malaysian Reserve",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOLXZHZFRpY0h4NTNiUEZtNHQ5Wlp3Qng2S0pxLUE4VE81cmhFdmFxWmVCMnUtWjEzcFVFWklLMl9rZW5MQTJEdmtqM2FHM0x1TjBlcVJTa09Da012b3k4N2J4bTROZHFWV0xQUE9wQmhNUWlBYk0zd1AyUTgxbFZSdTNVYjF0YmpLTDBBUmJsaElVUy1VaVh6bWxOaGtjNE5zdTQ2LWxJcnZqOHJQamFKTjQwS2VSTDBLMzBIS0RmcW91aTRSZEFaQTZkMEJKdG8?oc=5"
+        },
+        {
+          "source": "India's News.Net",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeXpRbHQyeUpGQy11bFU5UUU0WUhqZU1FUElZdkFjbVJrX2s2NC16alhLbGJrQ2FJS3pDemlqQThKTjQ1eXcwUWZCRnA5c0YxLUdLakM1R1M2MGMtbFJUczI4MFNiYk5hMUtidFlxU1c1aGE4dUVDWmJNMFZjWFNia1BwSEx2dmtYU2NoMDVid3ZwbFFSSmNQYWQ3Q2VLbGJ1WGljdWpWRDJ1S2hGT285dkxTRXZpTklyS2JsVGxxZ0hKdUtzWWlmNURZX0E?oc=5"
+        },
+        {
+          "source": "PR Newswire",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMGJ2b1JWeHB5NXJLZUV2d2NPa0dmV0V5T0k3U3Fsb2Y5eDdpN2xPQzduU1hiR0I4bnFBc2FDVjJBX2lTSlF3b01xU3Y5cVh6U2dvYW9HOEdIZHVoWFEwUnprc0FwTDE5SEdOQ0V5bWprSzRGUDNVYk9QRWl6S0FSOUlfQ2dtZ2VqbEpQeWZxME0tWjBKZHNWU0Q4VERyb1FyMHRNLU1taE11UTh6d1F2ZDBKaWxXNmVsaGFaWVRIby0wal9HWWpORTVBTzFXdHZKaGVrXzBoNnB2cUljekxF?oc=5"
+        },
+        {
+          "source": "Business Upturn",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdnRyUlFpSXEzX0I0TXBUdUgwMkwwTURzd1JoajhaQ1FvVS1FY205MlFSRmVfYjZFeGZqY1UxNTkyWXZlOGJMSl92bXFkcTVoS2lYb1dWTXlaWnJhNWxwa21za29sQUtfa09IeHBJdXVqRkxLUV9ncUFjQTBVTnRLWEJNbmotNm9WbDQwbjgyY0FDbXd6ZVl1Nm44bjNUVzVTOTRtUHFZZllJcjFxaU5zSDBsQ05fRGFJbU9ZSUtHblA0eVFCQnNYZw?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "Hyderabad",
+      "title": "Piramal Pharma to invest USD 50 mn in Telangana facility expansion",
+      "description": "Piramal Pharma to invest USD 50 mn in Telangana facility expansion",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSDNlVTRzOHVZN1QzLThDaFA5TEZ6bTh0aklRTGh5ZExhVS1jOF9DbzV1azRHQVd1UTc1U1FiQ1BfX1VSb1V0N0ZrMkdndy0zS1lCQV9rbjhMNE91NUd6N0JMSEs4b0I0NG1PX2VLdlB1NXdqWG5xSG5hSlU0eHRNczduamJzMk5YcVktblhfd2p0TWxjdVVHMmt6bVJHYmM?oc=5",
+      "published": "2026-12-02T10:49:45+00:00",
+      "source": "The Siasat Daily",
       "signal": "Watch",
-      "business_area": "Exports / Markets",
-      "priority": "Medium",
+      "business_area": "Manufacturing / Plants",
+      "priority": "High",
       "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
       "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
       "md_action": "Monitor the development for further commercial or operational implications.",
       "companies": [
-        "India's Pharma"
+        "Piramal Pharma"
       ],
-      "project_signals": [],
+      "project_signals": [
+        "facility expansion"
+      ],
       "numbers": [
-        "18.89 billion",
-        "$18.89 billion"
+        "50 mn"
       ],
-      "source_name": "Trade Brains",
+      "source_name": "The Siasat Daily",
       "source_credibility": "Standard",
       "location": "India",
-      "event_type": "Market / Export Move",
-      "what_happened": "5 Pharma Stocks to Watch as India's Pharma Exports Grow 5.68% to $18.89 Billion in FY27.",
+      "event_type": "Capacity Expansion",
+      "what_happened": "Piramal Pharma to invest USD 50 mn in Telangana facility expansion.",
       "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
       "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which target market and product categories are involved, and what access requirements apply?",
+      "investigation_question": "Which products, capacity, location and commissioning timeline are confirmed?",
       "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by Trade Brains; primary source or underlying documents not independently verified",
+      "confidence": 50,
+      "importance_score": 18,
+      "fact_status": "Reported by The Siasat Daily; primary source or underlying documents not independently verified",
       "opportunity_status": "Not applicable",
       "related_sources": [
         {
-          "source": "Trade Brains",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNR09UYmsyNHZSWmpOa295cFJmTkozbVVXNjdpOG5aX3RRS2FmaGJvUXp5T0pja09HTGJwdGpGYzg1cFY3UTNKemI5WlJ1aGY1eC14cElzamNYY3NJdm5GUDItRWVhUk5PMVB2UVdLcklQR2NRR3lrZnl6S2QtUm5veVF6U1BwbHluWjJ5WktoNndoejNxdTl1akt4Sm9URWRXSnJqWFpRSmx6am8wb3Q4eFNvYktYdk9iZHAyaWJXWlJyakRUVF9KMQ?oc=5"
+          "source": "The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPa2pwM3VlN3h5ckxZdlFkS2VwX3kxbFFUZGdTQnFMT1F4V1NHWW9fQ051Rzg5Q0pxekpzbmpacE10WVViamhfa3FDeUd6R0Z1UmVMellhM1FoMkppRW5UNUxkV255R0pqWlZjVEc3b1FPV1JxX1U1RENRQUdoeWRJbjRLUFVNeTJBWUR5S3VKSVhUSWJId01hd2piekczWmxLNlJCb2JVVERxdXZmd1dOaEZHRlA1V2ZTcUdwNVUyXzR0MWUwQzJIZE5ZLXV0dFprUG4ybnVFZXNPdnpRYmx6TDQ2S2E1b2hJYnRlR19QSm1waGV2ZG94Y0VTTFBGTVg4UTdveEtJRHVSZ9IBjwJBVV95cUxNb3dMUjdqaFBfRzJYdmpoVEJWcDQxaTY1d0RDV09LM21MTFRyM0tiZE1XbEVFNUE3WW5uNDdGQTVtQWZVUnFCYi12MDJ0c21xQmlxQ0gxN3NybjRxY1JkZFNfYWlSSVFwQUk0czlXbFVYMk9ua3hEbDlXbF94cnRPejVoTk9hcHJkM2lYTllLUS1hQUNseUlFRno3S2ZEcklycWVpcmZiUXpIOFcyTzdEaTlNMkhDRDViSlpPQmxlNEozeTdMZVhHbDREaGhzbFJpVEh0d0lwdWNhM3ZSa1lqSFlCZkh2RTd5M1FKTlBZdzgzOHNfeWFDenBKME90QjFLV0s4ekU1aVNYSFBHZkdV?oc=5"
+        },
+        {
+          "source": "The Siasat Daily",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSDNlVTRzOHVZN1QzLThDaFA5TEZ6bTh0aklRTGh5ZExhVS1jOF9DbzV1azRHQVd1UTc1U1FiQ1BfX1VSb1V0N0ZrMkdndy0zS1lCQV9rbjhMNE91NUd6N0JMSEs4b0I0NG1PX2VLdlB1NXdqWG5xSG5hSlU0eHRNczduamJzMk5YcVktblhfd2p0TWxjdVVHMmt6bVJHYmM?oc=5"
         }
       ]
     },
     {
       "category": "Global",
-      "title": "Uzbekistan’s Pharma Transformation: Growth, Affordability, and Investment",
-      "description": "Uzbekistan’s Pharma Transformation: Growth, Affordability, and Investment",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMTRDSEJab1hTTnBLa2xNZWtneXpaaFZpUFpXeXNJYm1wdkFxMVNfbEwyS1hxSlp1V3JMYVFsQ1JnSElaWldZOWp3c1JHay16WGtZS1RiaG1PV2Z0cnVDQ0k3S3poZkh6VEtNY2tpNDZFZ3dMWWg5bWk0bVpOOW5qZVZ1cV9lMDlteElCMTM4Tlo2cldmZ3ZUU2pqb01QSlhadEV5YkFHYjZWaklhY3c?oc=5",
-      "published": "2026-11-30T09:25:01+00:00",
-      "source": "CHEManager",
+      "title": "Damani, Amansa & Enam Lead ₹170 Crore Investment In Encube Ethicals, Pharma Firm In Spotlight Ahead Of",
+      "description": "Damani, Amansa & Enam Lead ₹170 Crore Investment In Encube Ethicals, Pharma Firm In Spotlight Ahead Of",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNcDNoSnlKU1FzS3JMY3RaZnNoMVM2UDRtSXpPLWVKXzFRLVNObl9HMG1BQmVDeWNILXJIY1RzbHc5bzhOa2RDbU5rSVhBLUdmTnQ5LThQdE55eFJ1akxGV05ldV9SLUhuYUZieXlUOW5xNjZ5QVdBQUtCRmhxb1ZYQmpIWGtEOUxpcFVJOTNrenpFUmYtVEhaMjB4aWpDZmF3OFdwT1ktd1ludVMzMzVldTJwWTZPZjBnS0xUOWE4a0xqWU50VWt5end3YkEyZjlMRnRURnFRWVlXQzVRWG1EWmFscUtHXzdq0gHuAUFVX3lxTE9qa0VZLWNnVWdjMkNUQmVzNWEwd180bnEyMkJTLTdTaTRDQUEyZVhWallSMndTbHcxUGFiU29IQjNiR1RwemVkZ3J3QTE0MXJ2QXY3OUVjemp4NHVhN2EtREZMSVpyekRIaDVka2U0WjdaU2RQdThRR3dpV3BCNXJoVDZmdUh5REpsd28tbFlzdU5UT1I5WG5UdXhwNXJvUV9ub0RfRkFESktpZjR5U3BaVnY2ZFlCdi1xcF9vOC10OFI1b2xxUGZFQ0xZLTFNZEZpa3M0Q0dyblpSeXhHUFNoNkVLYkFpYlctTGM1SVE?oc=5",
+      "published": "2026-12-02T05:45:32+00:00",
+      "source": "Free Press Journal",
       "signal": "Watch",
       "business_area": "Investment / Expansion",
       "priority": "Medium",
@@ -323,145 +381,144 @@
       "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
       "md_action": "Monitor the development for further commercial or operational implications.",
       "companies": [],
-      "project_signals": [
-        "investment"
-      ],
-      "numbers": [],
-      "source_name": "CHEManager",
-      "source_credibility": "Standard",
-      "location": "Global",
-      "event_type": "Industry Development",
-      "what_happened": "Uzbekistan’s Pharma Transformation: Growth, Affordability, and Investment.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?",
-      "evidence_level": "High",
-      "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by CHEManager; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "CHEManager",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMTRDSEJab1hTTnBLa2xNZWtneXpaaFZpUFpXeXNJYm1wdkFxMVNfbEwyS1hxSlp1V3JMYVFsQ1JnSElaWldZOWp3c1JHay16WGtZS1RiaG1PV2Z0cnVDQ0k3S3poZkh6VEtNY2tpNDZFZ3dMWWg5bWk0bVpOOW5qZVZ1cV9lMDlteElCMTM4Tlo2cldmZ3ZUU2pqb01QSlhadEV5YkFHYjZWaklhY3c?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "India",
-      "title": "Madhya Pradesh Pharma Exports Eye 10% Growth in FY27",
-      "description": "Madhya Pradesh Pharma Exports Eye 10% Growth in FY27",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSnNtekhWNU9GOGFfaTlxbWZvdkpNc28yTWFocWJIRFlwckVmWVRMZ3Nfck9yWWlTS1o2dUlQZkNNM0FMYTNSZG1KT0JmdGw5UjJDMVpuRzA0eTY3SUVBYlFJR1lWaGc4aUdqNUhodm02T3hfY0lXNWc2ZGFVSGp2d1R0T0xrck9QQXFn?oc=5",
-      "published": "2026-11-30T09:10:00+00:00",
-      "source": "Voice of Healthcare",
-      "signal": "Watch",
-      "business_area": "Exports / Markets",
-      "priority": "Low",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
-      "md_action": "Monitor the development for further commercial or operational implications.",
-      "companies": [
-        "Madhya Pradesh Pharma",
-        "FY27 Madhya Pradesh Pharma"
-      ],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "Voice of Healthcare",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Market / Export Move",
-      "what_happened": "Madhya Pradesh Pharma Exports Eye 10% Growth in FY27.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which target market and product categories are involved, and what access requirements apply?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 3,
-      "fact_status": "Reported by Voice of Healthcare; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "Voice of Healthcare",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSnNtekhWNU9GOGFfaTlxbWZvdkpNc28yTWFocWJIRFlwckVmWVRMZ3Nfck9yWWlTS1o2dUlQZkNNM0FMYTNSZG1KT0JmdGw5UjJDMVpuRzA0eTY3SUVBYlFJR1lWaGc4aUdqNUhodm02T3hfY0lXNWc2ZGFVSGp2d1R0T0xrck9QQXFn?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "India",
-      "title": "SCHOTT Pharma India shortlists five investment bankers for up to $350-mn IPO",
-      "description": "SCHOTT Pharma India shortlists five investment bankers for up to $350-mn IPO",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQXFpM3R5OTM4NkhDdUl0V0FlQ0FmbmYyTGxJRXZCRFBJX09Qb0xkNEJqa2pfd1JUZ2NmczF0ZWxkTzZ5ZWJiOF9QV3lOWS13X2VWMXFwNUo5S1dVbnpjcmhCcHlkZFRTUFgtS0xzNE1BQWxmMDdIdkstelhfMlZyS3Y4OWVtbzE2WjY5UTFfR080RE5LUjM0dVZENS1XQnhtWTJLZkxpT0RXOGVqRVYzd3BYSS1oYlBSODBZUVluc0tRNmRmYjN0SmpLa9IB0AFBVV95cUxPZk5zVDE4Y3dTenNrUUVsVGl6UjhFOGFUVjJ5Y2dua1JMbzlZVVhNa2NmeFBMb2FQSU51ME1JX1dvRFNkNVJTWE41X25nSWREOVpFWS0yQzBLMVF5VkptUmtJaHE4anprRUppS1phaUcwQUozUHREay1BUUYtTXJfd1pEM21zSXVEUkdRS1Myb1A5WHBKeTVJLTVYenhSV00tbnNGUU1nRTVKUGtpdHVObnRRZG5HbXVDQTBDaVJ5MkhfajJmVzMwOVRuSFM2Ynoz?oc=5",
-      "published": "2026-11-30T08:47:31+00:00",
-      "source": "Moneycontrol.com",
-      "signal": "Watch",
-      "business_area": "Investment / Expansion",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
-      "md_action": "Monitor the development for further commercial or operational implications.",
-      "companies": [
-        "SCHOTT Pharma",
-        "IPO SCHOTT Pharma"
-      ],
       "project_signals": [
         "investment"
       ],
       "numbers": [
-        "$350"
+        "₹170 crore",
+        "170 crore"
       ],
-      "source_name": "Moneycontrol.com",
+      "source_name": "Free Press Journal",
       "source_credibility": "Standard",
-      "location": "India",
+      "location": "Global",
       "event_type": "Industry Development",
-      "what_happened": "SCHOTT Pharma India shortlists five investment bankers for up to $350-mn IPO.",
+      "what_happened": "Damani, Amansa & Enam Lead ₹170 Crore Investment In Encube Ethicals, Pharma Firm In Spotlight Ahead Of.",
       "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
       "risk": "No specific material risk identified from the available evidence.",
       "investigation_question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?",
       "evidence_level": "Medium",
       "confidence": 45,
       "importance_score": 9,
-      "fact_status": "Reported by Moneycontrol.com; primary source or underlying documents not independently verified",
+      "fact_status": "Reported by Free Press Journal; primary source or underlying documents not independently verified",
       "opportunity_status": "Not applicable",
       "related_sources": [
         {
-          "source": "Moneycontrol.com",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQXFpM3R5OTM4NkhDdUl0V0FlQ0FmbmYyTGxJRXZCRFBJX09Qb0xkNEJqa2pfd1JUZ2NmczF0ZWxkTzZ5ZWJiOF9QV3lOWS13X2VWMXFwNUo5S1dVbnpjcmhCcHlkZFRTUFgtS0xzNE1BQWxmMDdIdkstelhfMlZyS3Y4OWVtbzE2WjY5UTFfR080RE5LUjM0dVZENS1XQnhtWTJLZkxpT0RXOGVqRVYzd3BYSS1oYlBSODBZUVluc0tRNmRmYjN0SmpLa9IB0AFBVV95cUxPZk5zVDE4Y3dTenNrUUVsVGl6UjhFOGFUVjJ5Y2dua1JMbzlZVVhNa2NmeFBMb2FQSU51ME1JX1dvRFNkNVJTWE41X25nSWREOVpFWS0yQzBLMVF5VkptUmtJaHE4anprRUppS1phaUcwQUozUHREay1BUUYtTXJfd1pEM21zSXVEUkdRS1Myb1A5WHBKeTVJLTVYenhSV00tbnNGUU1nRTVKUGtpdHVObnRRZG5HbXVDQTBDaVJ5MkhfajJmVzMwOVRuSFM2Ynoz?oc=5"
+          "source": "Free Press Journal",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNcDNoSnlKU1FzS3JMY3RaZnNoMVM2UDRtSXpPLWVKXzFRLVNObl9HMG1BQmVDeWNILXJIY1RzbHc5bzhOa2RDbU5rSVhBLUdmTnQ5LThQdE55eFJ1akxGV05ldV9SLUhuYUZieXlUOW5xNjZ5QVdBQUtCRmhxb1ZYQmpIWGtEOUxpcFVJOTNrenpFUmYtVEhaMjB4aWpDZmF3OFdwT1ktd1ludVMzMzVldTJwWTZPZjBnS0xUOWE4a0xqWU50VWt5end3YkEyZjlMRnRURnFRWVlXQzVRWG1EWmFscUtHXzdq0gHuAUFVX3lxTE9qa0VZLWNnVWdjMkNUQmVzNWEwd180bnEyMkJTLTdTaTRDQUEyZVhWallSMndTbHcxUGFiU29IQjNiR1RwemVkZ3J3QTE0MXJ2QXY3OUVjemp4NHVhN2EtREZMSVpyekRIaDVka2U0WjdaU2RQdThRR3dpV3BCNXJoVDZmdUh5REpsd28tbFlzdU5UT1I5WG5UdXhwNXJvUV9ub0RfRkFESktpZjR5U3BaVnY2ZFlCdi1xcF9vOC10OFI1b2xxUGZFQ0xZLTFNZEZpa3M0Q0dyblpSeXhHUFNoNkVLYkFpYlctTGM1SVE?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "Global",
+      "title": "WuXi Biologics Expands Global Manufacturing Network with Hangzhou Site Acquisition to Meet Strong Market Demand, Increasing DS Capacity by 20% and DP Facilities to 21",
+      "description": "WuXi Biologics Expands Global Manufacturing Network with Hangzhou Site Acquisition to Meet Strong Market Demand, Increasing DS Capacity by 20% and DP Facilities to 21",
+      "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOSmo2b1JhQ2k4ZnJiZGstNW94TFRrZTd3QWY5dGxyaEVXdnZwQ0pxWjVRWlBEOVdUM3hJVjdCcm96dnVoem1pOXJYb0dVQnR3bE1iMkVUWXI0VFY4VnRIZ1VGWUlDTHlXdHNOY0RDbkNCb2t5Yy1ZelZKa3c3aUN2Vk9HUXZ0d2xyTFNENENway1KRjZwOTFkbGVkMzVkZG56YW5SWnlDeTlDcy1rOHRMd3R5eHZOeXRIbW9QX2hNYlNWbExpdjNQNGpYdkY0Z1gtOGg5eHozRW1ad08zVXhWR3ppYzB0TTlUXzB2T0s4T0FKLXA2Q1A4RzZKcEdMd2hNek1leEJkRUloTGxPQkR1YkhUVkhfM1Q1SnZ3R1lhXy0tY0Mya1VPRmRSZnRCZWhtNXBLd0d2cFR0VUVhRTJqWmQ2QVlfb194?oc=5",
+      "published": "2026-12-02T03:28:00+00:00",
+      "source": "TradingView",
+      "signal": "Watch",
+      "business_area": "Manufacturing / Plants",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The report concerns an ownership change involving the reported buyer and the target company. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting.",
+      "md_action": "Confirm the reported transaction between the reported buyer and the target company, including regulatory/closing status. Review their product portfolios, sites and sourcing model; record a Sri Aditya implication only if a specific customer, supplier, competitor or capacity link is evidenced.",
+      "companies": [],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "TradingView",
+      "source_credibility": "Standard",
+      "location": "Global",
+      "event_type": "Investment / Acquisition",
+      "what_happened": "WuXi Biologics Expands Global Manufacturing Network with Hangzhou Site Acquisition to Meet Strong Market Demand, Increasing DS Capacity by 20% and DP Facilities to 21.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What are the buyer, target, transaction status, product portfolio and facility implications?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 11,
+      "fact_status": "Reported by TradingView; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOSmo2b1JhQ2k4ZnJiZGstNW94TFRrZTd3QWY5dGxyaEVXdnZwQ0pxWjVRWlBEOVdUM3hJVjdCcm96dnVoem1pOXJYb0dVQnR3bE1iMkVUWXI0VFY4VnRIZ1VGWUlDTHlXdHNOY0RDbkNCb2t5Yy1ZelZKa3c3aUN2Vk9HUXZ0d2xyTFNENENway1KRjZwOTFkbGVkMzVkZG56YW5SWnlDeTlDcy1rOHRMd3R5eHZOeXRIbW9QX2hNYlNWbExpdjNQNGpYdkY0Z1gtOGg5eHozRW1ad08zVXhWR3ppYzB0TTlUXzB2T0s4T0FKLXA2Q1A4RzZKcEdMd2hNek1leEJkRUloTGxPQkR1YkhUVkhfM1Q1SnZ3R1lhXy0tY0Mya1VPRmRSZnRCZWhtNXBLd0d2cFR0VUVhRTJqWmQ2QVlfb194?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "Vizag / AP",
+      "title": "Govt clears Rs 13,506 cr investments in cement, green steel and bulk drugs",
+      "description": "Govt clears Rs 13,506 cr investments in cement, green steel and bulk drugs",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUkpzLWlGNTgxYVM3ai13eFJEMjN5SEN4bGNzVjJBWE9sVkxwcTJPUTZoY0Y3MjJCdUpNMzlvNFl0S2J3OUx0cnBpYk0wbTRWTVlLU3QtQTlKMUhrVmF1S0I2bHVsR2dzbXA0cEswR2Z2N3BTdDVBei1KMXBsZzFma1dsaUFtM3pFXzVOUGc2U0tad2J4RGJmakl1VlpGOWdpLURtZDd5SzBtYkEtd0J3cThQSlcxQUVTN0gxa21tekxTcElGUUxWN3VYTdIB0AFBVV95cUxNYy1Rc1dVNlhiRXBrQmtIOEo3N1JhQUxBMkFoTy1Xd1Q4OHhRbi1lcE1GS3lra0dhMEhfS2FMTzRqSGJ3QTlXODVOdERzOHJsVlEwdDBmM3M1TWtWZERUVW9NWXF4RWhQbHNqbU9NODVUdS1HaU5Lcm9jZ0ZyMmtoVTJZYmNOTmpsVE5sR1EyTGlsTzdsNlVjMVN4R1B1TXVaalgyZzVvU1V5RGZKNUh3eHl3VzFmdHMyRFRrLS1oLWJwMmFhU0lFVGpOUlNwSjRw?oc=5",
+      "published": "2026-12-01T20:48:05+00:00",
+      "source": "The Hans India",
+      "signal": "Watch",
+      "business_area": "Investment / Expansion",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
+      "md_action": "Monitor the development for further commercial or operational implications.",
+      "companies": [],
+      "project_signals": [
+        "investment",
+        "investments"
+      ],
+      "numbers": [
+        "rs 13,506 cr",
+        "13,506 cr"
+      ],
+      "source_name": "The Hans India",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Industry Development",
+      "what_happened": "Govt clears Rs 13,506 cr investments in cement, green steel and bulk drugs.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 11,
+      "fact_status": "Reported by The Hans India; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "The Hans India",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUkpzLWlGNTgxYVM3ai13eFJEMjN5SEN4bGNzVjJBWE9sVkxwcTJPUTZoY0Y3MjJCdUpNMzlvNFl0S2J3OUx0cnBpYk0wbTRWTVlLU3QtQTlKMUhrVmF1S0I2bHVsR2dzbXA0cEswR2Z2N3BTdDVBei1KMXBsZzFma1dsaUFtM3pFXzVOUGc2U0tad2J4RGJmakl1VlpGOWdpLURtZDd5SzBtYkEtd0J3cThQSlcxQUVTN0gxa21tekxTcElGUUxWN3VYTdIB0AFBVV95cUxNYy1Rc1dVNlhiRXBrQmtIOEo3N1JhQUxBMkFoTy1Xd1Q4OHhRbi1lcE1GS3lra0dhMEhfS2FMTzRqSGJ3QTlXODVOdERzOHJsVlEwdDBmM3M1TWtWZERUVW9NWXF4RWhQbHNqbU9NODVUdS1HaU5Lcm9jZ0ZyMmtoVTJZYmNOTmpsVE5sR1EyTGlsTzdsNlVjMVN4R1B1TXVaalgyZzVvU1V5RGZKNUh3eHl3VzFmdHMyRFRrLS1oLWJwMmFhU0lFVGpOUlNwSjRw?oc=5"
         }
       ]
     },
     {
       "category": "India",
-      "title": "PCI calls for industry-ready pharmacists and stronger academia-industry collaboration",
-      "description": "PCI calls for industry-ready pharmacists and stronger academia-industry collaboration",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWGhUWjl1dDVEcjFoNUh1MDdWRGRWVFJkVHlDQmRqc2xHYUdWbVZ0VG5xakViRDA2OHo5MkNKVGdDWV9weW9DcEd2TmlhOFdtS0JfQWUyTDBSX3pIN2o3clRPMUNlTTkwTTdPY1NRRVk0Zk5yU1FDcElJVVVDTUpOeG8tM09UbmdSQ25UNE9NVmlCeG1xZF8xLXNDYlA1ZmpvUzI2ZG9mRkNQalVvOWhCTTR1OV9XUQ?oc=5",
-      "published": "2026-11-30T06:09:20+00:00",
-      "source": "Express Pharma",
-      "signal": "Watch",
-      "business_area": "Pharma Industry",
-      "priority": "Low",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established.",
-      "md_action": "Identify the organisations, technology or product scope, geography and whether the arrangement covers APIs, intermediates or contract manufacturing. Keep it as market context unless a direct customer, supplier or product link is evidenced.",
+      "title": "PLI schemes strengthen India’s pharmaceutical, bulk drugs and medical devices manufacturing ecosystem",
+      "description": "PLI schemes strengthen India’s pharmaceutical, bulk drugs and medical devices manufacturing ecosystem",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbk80cVZnekdZSG84U1R2X0d5ZkkzT3RJdjZBM1kzajdaQmZVaXdOZGR1cGY1SDVvS09weHRPR2hOVmwzV3hmbEJydnFOS0hzS0hLUGx5aUR3c3VRZXVfYnFIQlZ2NTh4d1Q3MzJLcnRuSlFFYUVwQWU3TnQ2aVROci1SdTNGdHdaYXBzcGFDaWpvdGFfWmExdURCNkRVYlhTWDhPN2ZtbHBfOUo0WGt1OWV1V25yRTdxZnc1Uk50XzRnaXM?oc=5",
+      "published": "2026-11-30T18:47:26+00:00",
+      "source": "DD News",
+      "signal": "General",
+      "business_area": "API / Intermediates",
+      "priority": "Medium",
+      "relevance": "No specific management signal established from the available report.",
+      "why_it_matters": "The article does not yet contain a sufficiently specific commercial signal for management action.",
+      "md_action": "Monitor for further developments and assess possible business relevance.",
       "companies": [],
       "project_signals": [],
       "numbers": [],
-      "source_name": "Express Pharma",
-      "source_credibility": "Standard",
+      "source_name": "DD News",
+      "source_credibility": "Established",
       "location": "India",
-      "event_type": "Partnership / Collaboration",
-      "what_happened": "PCI calls for industry-ready pharmacists and stronger academia-industry collaboration.",
+      "event_type": "Industry Development",
+      "what_happened": "PLI schemes strengthen India’s pharmaceutical, bulk drugs and medical devices manufacturing ecosystem.",
       "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
       "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?",
+      "investigation_question": "What evidence would link this API / Intermediates development to Sri Aditya's products, customers or suppliers?",
       "evidence_level": "Medium",
       "confidence": 45,
-      "importance_score": 3,
-      "fact_status": "Reported by Express Pharma; primary source or underlying documents not independently verified",
+      "importance_score": 11,
+      "fact_status": "Reported by DD News; primary source or underlying documents not independently verified",
       "opportunity_status": "Not applicable",
       "related_sources": [
         {
-          "source": "Express Pharma",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWGhUWjl1dDVEcjFoNUh1MDdWRGRWVFJkVHlDQmRqc2xHYUdWbVZ0VG5xakViRDA2OHo5MkNKVGdDWV9weW9DcEd2TmlhOFdtS0JfQWUyTDBSX3pIN2o3clRPMUNlTTkwTTdPY1NRRVk0Zk5yU1FDcElJVVVDTUpOeG8tM09UbmdSQ25UNE9NVmlCeG1xZF8xLXNDYlA1ZmpvUzI2ZG9mRkNQalVvOWhCTTR1OV9XUQ?oc=5"
+          "source": "DD News",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbk80cVZnekdZSG84U1R2X0d5ZkkzT3RJdjZBM1kzajdaQmZVaXdOZGR1cGY1SDVvS09weHRPR2hOVmwzV3hmbEJydnFOS0hzS0hLUGx5aUR3c3VRZXVfYnFIQlZ2NTh4d1Q3MzJLcnRuSlFFYUVwQWU3TnQ2aVROci1SdTNGdHdaYXBzcGFDaWpvdGFfWmExdURCNkRVYlhTWDhPN2ZtbHBfOUo0WGt1OWV1V25yRTdxZnc1Uk50XzRnaXM?oc=5"
         }
       ]
     }
