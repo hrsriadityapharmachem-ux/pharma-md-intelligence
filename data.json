@@ -1,93 +1,14 @@
 {
-  "updated": "2026-12-03T18:03:30.312852+00:00",
+  "updated": "2026-12-04T09:37:56.600074+00:00",
   "engine_version": "3.11.2",
-  "article_count": 10,
+  "article_count": 9,
   "opportunity_count": 0,
   "risk_count": 0,
-  "watch_count": 6,
-  "high_priority_count": 3,
+  "watch_count": 4,
+  "high_priority_count": 2,
   "successful_feeds": 20,
   "failed_feeds": 0,
   "must_know": [
-    {
-      "category": "India",
-      "title": "Piramal Pharma Invests $50M for API Capacity Expansion in Telangana",
-      "description": "Piramal Pharma Invests $50M for API Capacity Expansion in Telangana",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMVJTQnFWNm0xZEpoMkdLcnVsQVI1Nlg5aVd5ZFRvdnZxeVVPa3A1Qm43MHlyYk01SUtWb2RvYThIdTF1djZGRG9ETHFqeV9lUkNrLTZoWndRMVBoX2NXUjc0WllibWNZQjBSTkpqREJidHBsdzFMMDNiazMxSHBVY3JSZHBGekIwOWRVODVKeC1rbGR3U1VsN1UyMGt3dmxwb0tMNU5qTzRacFdKYlV6QnNRZFFaQ2dpY1HSAb8BQVVfeXFMTXozSm9waXliYjlJaWQwU056UGszTFBoMFVyYWdGUmVVM280MmRTQy13SlMwUllaTWwzZ1VGNkhUc1BrQzZjY0JWanVXQjFXS1dUUVdsTGFMUFpuY3Z4QXBQOWNFenE4Sm0tUE85TUxRZFhIRFloZEpTdFB3SkpRbUZHYzk0ckhSUldZSjk4X3pSbW9RUmM0Y29RLTFTbW9UcjJFRjF4TDB1QlhicXcyNXBSeUtidjdvQmNnSXMtYVE?oc=5",
-      "published": "2026-12-02T10:27:20+00:00",
-      "source": "Rediff MoneyWiz",
-      "signal": "Watch",
-      "business_area": "Investment / Expansion",
-      "priority": "High",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
-      "md_action": "Monitor the development for further commercial or operational implications.",
-      "companies": [
-        "Piramal Pharma",
-        "Telangana Piramal Pharma"
-      ],
-      "project_signals": [
-        "capacity expansion"
-      ],
-      "numbers": [
-        "$50"
-      ],
-      "source_name": "Rediff MoneyWiz",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Capacity Expansion",
-      "what_happened": "Piramal Pharma Invests $50M for API Capacity Expansion in Telangana.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which products, capacity, location and commissioning timeline are confirmed?",
-      "evidence_level": "Medium",
-      "confidence": 50,
-      "importance_score": 14,
-      "fact_status": "Reported by Rediff MoneyWiz; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "The Times of India",
-          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPa2pwM3VlN3h5ckxZdlFkS2VwX3kxbFFUZGdTQnFMT1F4V1NHWW9fQ051Rzg5Q0pxekpzbmpacE10WVViamhfa3FDeUd6R0Z1UmVMellhM1FoMkppRW5UNUxkV255R0pqWlZjVEc3b1FPV1JxX1U1RENRQUdoeWRJbjRLUFVNeTJBWUR5S3VKSVhUSWJId01hd2piekczWmxLNlJCb2JVVERxdXZmd1dOaEZHRlA1V2ZTcUdwNVUyXzR0MWUwQzJIZE5ZLXV0dFprUG4ybnVFZXNPdnpRYmx6TDQ2S2E1b2hJYnRlR19QSm1waGV2ZG94Y0VTTFBGTVg4UTdveEtJRHVSZ9IBjwJBVV95cUxNb3dMUjdqaFBfRzJYdmpoVEJWcDQxaTY1d0RDV09LM21MTFRyM0tiZE1XbEVFNUE3WW5uNDdGQTVtQWZVUnFCYi12MDJ0c21xQmlxQ0gxN3NybjRxY1JkZFNfYWlSSVFwQUk0czlXbFVYMk9ua3hEbDlXbF94cnRPejVoTk9hcHJkM2lYTllLUS1hQUNseUlFRno3S2ZEcklycWVpcmZiUXpIOFcyTzdEaTlNMkhDRDViSlpPQmxlNEozeTdMZVhHbDREaGhzbFJpVEh0d0lwdWNhM3ZSa1lqSFlCZkh2RTd5M1FKTlBZdzgzOHNfeWFDenBKME90QjFLV0s4ekU1aVNYSFBHZkdV?oc=5"
-        },
-        {
-          "source": "The Siasat Daily",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSDNlVTRzOHVZN1QzLThDaFA5TEZ6bTh0aklRTGh5ZExhVS1jOF9DbzV1azRHQVd1UTc1U1FiQ1BfX1VSb1V0N0ZrMkdndy0zS1lCQV9rbjhMNE91NUd6N0JMSEs4b0I0NG1PX2VLdlB1NXdqWG5xSG5hSlU0eHRNczduamJzMk5YcVktblhfd2p0TWxjdVVHMmt6bVJHYmPSAaQBQVVfeXFMT1ZOSDBfSy1JSXI0MzNBdGloR1phSy1EbEpKMkQ5eUU2UEZScFhZQUVzY3ZLTkUzSEtEQWhMZEpBTDJUTk1PZUtxZy1NbzNaSW5NN3UtTjJDZ1BaSDZoX2ZUNDlGLTlrQ0hSRWhyUDBHUFl2Sy05UHEzaFFueGg5TldabjVpcUNIaVRXSmxsOXUtVGVxbjBLejVhOHhXeTVpanl6UFo?oc=5"
-        },
-        {
-          "source": "The Times of India",
-          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNb3dMUjdqaFBfRzJYdmpoVEJWcDQxaTY1d0RDV09LM21MTFRyM0tiZE1XbEVFNUE3WW5uNDdGQTVtQWZVUnFCYi12MDJ0c21xQmlxQ0gxN3NybjRxY1JkZFNfYWlSSVFwQUk0czlXbFVYMk9ua3hEbDlXbF94cnRPejVoTk9hcHJkM2lYTllLUS1hQUNseUlFRno3S2ZEcklycWVpcmZiUXpIOFcyTzdEaTlNMkhDRDViSlpPQmxlNEozeTdMZVhHbDREaGhzbFJpVEh0d0lwdWNhM3ZSa1lqSFlCZkh2RTd5M1FKTlBZdzgzOHNfeWFDenBKME90QjFLV0s4ekU1aVNYSFBHZkdV0gGPAkFVX3lxTE1vd0xSN2poUF9HMlh2amhUQlZwNDFpNjV3RENXT0szbUxMVHIzS2JkTVdsRUU1QTdZbm40N0ZBNW1BZlVScUJiLXYwMnRzbXFCaXFDSDE3c3JuNHFjUmRkU19haVJJUXBBSTRzOVdsVVgyT25reERsOVdsX3hydE96NWhOT2FwcmQzaVhOWUtRLWFBQ2x5SUVGejdLZkRySXJxZWlyZmJRekg4VzJPN0RpOU0ySENENWJKWk9CbGU0SjN5N0xlWEdsNERoaHNsUmlUSHR3SXB1Y2EzdlJrWWpIWUJmSHZFN3kzUUpOUFl3ODM4c195YUN6cEowT3RCMUtXSzh6RTVpU1hIUEdmR1U?oc=5"
-        },
-        {
-          "source": "NYOOOZ",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaXNXb3hOUTJCSXRZazFlY3U1R1ZGUFNFbW1TaEhFRlJJX3RNQUx1ejJpWk9UR2xqLWlHTkMzS0thSHI4UFUtZW9HZXpiSV9XSk5scWNSNlY4NWdCN3JPNWw2RVM2dlBjMUlESnM2cWpsbjRraGp5N3NscnpiYkRyQlowd3B6VXhDVjBsRTFIb0FqaGVPUXc0anpuNmRvOG9O?oc=5"
-        },
-        {
-          "source": "Indian Pharma Post",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZEhRZFVhanNvT1dGaVVJcXdlUTlGZ21TUXF3NkstVENYeEpHaGJJd1g5Z2xwdlktc3NTZDJXRHVac1M3NHowRFQ2LXdYUjJzODJHMWhmY1FRc3piQUZuQ2tDaURZcFptZzJDZ2M5QUZTRklva2xHZEtERlphRjJSc003V094aUdjNU45ZEV6MGdHbWpqZTRWQVlsd3hRMDRMNFJNWkJ0SWlQVTBGT3hjaFlSUmhpcmVrajZWStIBwwFBVV95cUxOUFB5Y3VsN21YbEFhRHVRWExzYmJJdmFNQXZfMkxEbS16MnFJSEVDM3QwVzV0WXVnYlZQbVM0aWJMdmJRM0ZIbWEwWjFpcVU0RURvMkRqWnZnZkRaSkQzb0NRVjRZbElNT1Y5Mzg1cWYxeFRvaFZfRFc0T21kYVpYR2hpcGNGVVNoQ0hPMnBNS1Rabm9lOW9ydU5ETVYxOENLM1NYeUNGX1pXRDdLdldtZkM5NHIyZVdnaXJCM2xmVGxueG8?oc=5"
-        },
-        {
-          "source": "HDFC Sky",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zMnpHSk9DU0dxT1p5TU9GRldnbWJtQ0RkazNpeTM0MmlIS0QxQ2YtbU5jSTkzWVdvNGlWc1ptRFJYTVoySm5kN3ZROXNUTldndVB1aFRnSFpXS1d4Y2JuaGZTcGw4RjdfTjVESURveXhEMUpGRmVwQjZ6V2k3MFE?oc=5"
-        },
-        {
-          "source": "Rediff MoneyWiz",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMVJTQnFWNm0xZEpoMkdLcnVsQVI1Nlg5aVd5ZFRvdnZxeVVPa3A1Qm43MHlyYk01SUtWb2RvYThIdTF1djZGRG9ETHFqeV9lUkNrLTZoWndRMVBoX2NXUjc0WllibWNZQjBSTkpqREJidHBsdzFMMDNiazMxSHBVY3JSZHBGekIwOWRVODVKeC1rbGR3U1VsN1UyMGt3dmxwb0tMNU5qTzRacFdKYlV6QnNRZFFaQ2dpY1HSAb8BQVVfeXFMTXozSm9waXliYjlJaWQwU056UGszTFBoMFVyYWdGUmVVM280MmRTQy13SlMwUllaTWwzZ1VGNkhUc1BrQzZjY0JWanVXQjFXS1dUUVdsTGFMUFpuY3Z4QXBQOWNFenE4Sm0tUE85TUxRZFhIRFloZEpTdFB3SkpRbUZHYzk0ckhSUldZSjk4X3pSbW9RUmM0Y29RLTFTbW9UcjJFRjF4TDB1QlhicXcyNXBSeUtidjdvQmNnSXMtYVE?oc=5"
-        },
-        {
-          "source": "Thailand Business News",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQk1YTU9kU0llY0JVa2tpT1dQSnVLc2d3a3QwX0lZeVFwamNJeXRfMjZvaVJ1dlZ4YndDQXdOMlF1bTdmYXdsaTJZRFJQOVA3TW5hS3plU3V6M0hIdmlJbkVFZ3BsV1VJNlZJV0lNeW1SVmVGRmNHVjRaSnQ0Mi1DMnhwWkVzM3Z3dERGZERaLVZBSUc3OE91a2xyVnE0NFcyZ0s1aUt4bEZhYjVDTlJob0dMM1dmZ0JLOXBVTTF1M0g0ZGNyc0NnNXNVeE1IVUlDU05F?oc=5"
-        },
-        {
-          "source": "PR Newswire",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMGJ2b1JWeHB5NXJLZUV2d2NPa0dmV0V5T0k3U3Fsb2Y5eDdpN2xPQzduU1hiR0I4bnFBc2FDVjJBX2lTSlF3b01xU3Y5cVh6U2dvYW9HOEdIZHVoWFEwUnprc0FwTDE5SEdOQ0V5bWprSzRGUDNVYk9QRWl6S0FSOUlfQ2dtZ2VqbEpQeWZxME0tWjBKZHNWU0Q4VERyb1FyMHRNLU1taE11UTh6d1F2ZDBKaWxXNmVsaGFaWVRIby0wal9HWWpORTVBTzFXdHZKaGVrXzBoNnB2cUljekxF?oc=5"
-        },
-        {
-          "source": "The Malaysian Reserve",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOLXZHZFRpY0h4NTNiUEZtNHQ5Wlp3Qng2S0pxLUE4VE81cmhFdmFxWmVCMnUtWjEzcFVFWklLMl9rZW5MQTJEdmtqM2FHM0x1TjBlcVJTa09Da012b3k4N2J4bTROZHFWV0xQUE9wQmhNUWlBYk0zd1AyUTgxbFZSdTNVYjF0YmpLTDBBUmJsaElVUy1VaVh6bWxOaGtjNE5zdTQ2LWxJcnZqOHJQamFKTjQwS2VSTDBLMzBIS0RmcW91aTRSZEFaQTZkMEJKdG8?oc=5"
-        }
-      ]
-    },
     {
       "category": "Global",
       "title": "WuXi Biologics Plans Hangzhou Site Acquisition to Double Clinical Drug Substance Capacity",
@@ -126,37 +47,80 @@
     },
     {
       "category": "Global",
-      "title": "WuXi Biologics Expands Global Manufacturing Network with Hangzhou Site Acquisition to Meet Strong Market Demand, Increasing DS Capacity by 20% and DP Facilities to 21",
-      "description": "WuXi Biologics Expands Global Manufacturing Network with Hangzhou Site Acquisition to Meet Strong Market Demand, Increasing DS Capacity by 20% and DP Facilities to 21",
-      "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOSmo2b1JhQ2k4ZnJiZGstNW94TFRrZTd3QWY5dGxyaEVXdnZwQ0pxWjVRWlBEOVdUM3hJVjdCcm96dnVoem1pOXJYb0dVQnR3bE1iMkVUWXI0VFY4VnRIZ1VGWUlDTHlXdHNOY0RDbkNCb2t5Yy1ZelZKa3c3aUN2Vk9HUXZ0d2xyTFNENENway1KRjZwOTFkbGVkMzVkZG56YW5SWnlDeTlDcy1rOHRMd3R5eHZOeXRIbW9QX2hNYlNWbExpdjNQNGpYdkY0Z1gtOGg5eHozRW1ad08zVXhWR3ppYzB0TTlUXzB2T0s4T0FKLXA2Q1A4RzZKcEdMd2hNek1leEJkRUloTGxPQkR1YkhUVkhfM1Q1SnZ3R1lhXy0tY0Mya1VPRmRSZnRCZWhtNXBLd0d2cFR0VUVhRTJqWmQ2QVlfb194?oc=5",
-      "published": "2026-12-02T03:28:00+00:00",
-      "source": "TradingView",
+      "title": "WuXi AppTec begins operations at its largest US pharmaceutical manufacturing facility in Delaware following $500m investment",
+      "description": "WuXi AppTec begins operations at its largest US pharmaceutical manufacturing facility in Delaware following $500m investment",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNY25aT3ZpX2VweW9wbml5cGhPQTFkU0NQRW5WR2gxUEJGT000eGtOTHZyczl0eWRmUjBQVXpmNjJqczNEekhSVTFoUGhhSVJWMm11TUkzeVExajhUOUpZbF9iZURQenhPLUlwVWdHTENYX2lKemlPTW00TVN0aXhleWZzcGFEdw?oc=5",
+      "published": "2026-12-02T16:10:02+00:00",
+      "source": "Cleanroom Technology",
       "signal": "Watch",
       "business_area": "Manufacturing / Plants",
       "priority": "Medium",
       "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The report concerns an ownership change involving the reported buyer and the target company. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting.",
-      "md_action": "Confirm the reported transaction between the reported buyer and the target company, including regulatory/closing status. Review their product portfolios, sites and sourcing model; record a Sri Aditya implication only if a specific customer, supplier, competitor or capacity link is evidenced.",
+      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
+      "md_action": "Monitor the development for further commercial or operational implications.",
       "companies": [],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "TradingView",
+      "project_signals": [
+        "manufacturing facility",
+        "investment"
+      ],
+      "numbers": [
+        "$500"
+      ],
+      "source_name": "Cleanroom Technology",
       "source_credibility": "Standard",
       "location": "Global",
-      "event_type": "Investment / Acquisition",
-      "what_happened": "WuXi Biologics Expands Global Manufacturing Network with Hangzhou Site Acquisition to Meet Strong Market Demand, Increasing DS Capacity by 20% and DP Facilities to 21.",
+      "event_type": "Capacity Expansion",
+      "what_happened": "WuXi AppTec begins operations at its largest US pharmaceutical manufacturing facility in Delaware following $500m investment.",
       "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
       "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What are the buyer, target, transaction status, product portfolio and facility implications?",
+      "investigation_question": "Which products, capacity, location and commissioning timeline are confirmed?",
       "evidence_level": "Medium",
-      "confidence": 45,
+      "confidence": 50,
       "importance_score": 11,
-      "fact_status": "Reported by TradingView; primary source or underlying documents not independently verified",
+      "fact_status": "Reported by Cleanroom Technology; primary source or underlying documents not independently verified",
       "opportunity_status": "Not applicable",
       "related_sources": [
         {
-          "source": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOSmo2b1JhQ2k4ZnJiZGstNW94TFRrZTd3QWY5dGxyaEVXdnZwQ0pxWjVRWlBEOVdUM3hJVjdCcm96dnVoem1pOXJYb0dVQnR3bE1iMkVUWXI0VFY4VnRIZ1VGWUlDTHlXdHNOY0RDbkNCb2t5Yy1ZelZKa3c3aUN2Vk9HUXZ0d2xyTFNENENway1KRjZwOTFkbGVkMzVkZG56YW5SWnlDeTlDcy1rOHRMd3R5eHZOeXRIbW9QX2hNYlNWbExpdjNQNGpYdkY0Z1gtOGg5eHozRW1ad08zVXhWR3ppYzB0TTlUXzB2T0s4T0FKLXA2Q1A4RzZKcEdMd2hNek1leEJkRUloTGxPQkR1YkhUVkhfM1Q1SnZ3R1lhXy0tY0Mya1VPRmRSZnRCZWhtNXBLd0d2cFR0VUVhRTJqWmQ2QVlfb194?oc=5"
+          "source": "Cleanroom Technology",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNY25aT3ZpX2VweW9wbml5cGhPQTFkU0NQRW5WR2gxUEJGT000eGtOTHZyczl0eWRmUjBQVXpmNjJqczNEekhSVTFoUGhhSVJWMm11TUkzeVExajhUOUpZbF9iZURQenhPLUlwVWdHTENYX2lKemlPTW00TVN0aXhleWZzcGFEdw?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "India",
+      "title": "Piramal Pharma’s UK facility clears USFDA inspection",
+      "description": "Piramal Pharma’s UK facility clears USFDA inspection",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSG9aUFJ2aEJmX1pDQ29CUlAyRUZ4clFDUU9QMl9oSFNKX091c0lmT0lvVkQxQU9PUTRyME9QOEN0QmhkdU1NWEQxTXdVVm9ub1dqYWJpVjhtZ2VyT3hReGpFN1JZaUdfUl83bFZRc0RqdkNzMnZIdzdrQzhhVnRTOTdWekV5WmE5TkFwWEFR?oc=5",
+      "published": "2026-12-03T13:12:15+00:00",
+      "source": "India Business Trade",
+      "signal": "Watch",
+      "business_area": "Manufacturing / Plants",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
+      "md_action": "Monitor the development for further commercial or operational implications.",
+      "companies": [
+        "Piramal Pharma"
+      ],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "India Business Trade",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Regulatory Inspection / Observations",
+      "what_happened": "Piramal Pharma’s UK facility clears USFDA inspection.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What observations were recorded, what is the company's response, and has the regulator issued any subsequent enforcement action?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 11,
+      "fact_status": "Reported by India Business Trade; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "India Business Trade",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSG9aUFJ2aEJmX1pDQ29CUlAyRUZ4clFDUU9QMl9oSFNKX091c0lmT0lvVkQxQU9PUTRyME9QOEN0QmhkdU1NWEQxTXdVVm9ub1dqYWJpVjhtZ2VyT3hReGpFN1JZaUdfUl83bFZRc0RqdkNzMnZIdzdrQzhhVnRTOTdWekV5WmE5TkFwWEFR?oc=5"
         }
       ]
     }
@@ -186,22 +150,22 @@
       "total": 0
     },
     "Exports / Markets": {
+      "watch": 0,
+      "opportunities": 0,
+      "risks": 0,
+      "total": 0
+    },
+    "Investment / Expansion": {
       "watch": 1,
       "opportunities": 0,
       "risks": 0,
       "total": 1
     },
-    "Investment / Expansion": {
-      "watch": 2,
-      "opportunities": 0,
-      "risks": 0,
-      "total": 2
-    },
     "Manufacturing / Plants": {
-      "watch": 2,
+      "watch": 3,
       "opportunities": 0,
       "risks": 0,
-      "total": 2
+      "total": 3
     },
     "Pharma Industry": {
       "watch": 0,
@@ -210,10 +174,10 @@
       "total": 0
     },
     "Regulatory": {
-      "watch": 1,
+      "watch": 0,
       "opportunities": 0,
       "risks": 0,
-      "total": 1
+      "total": 0
     },
     "Specialty Chemicals": {
       "watch": 0,
@@ -231,29 +195,29 @@
   "daily_brief": {
     "attention": [
       {
-        "title": "Piramal Pharma Invests $50M for API Capacity Expansion in Telangana",
+        "title": "WuXi Biologics Plans Hangzhou Site Acquisition to Double Clinical Drug Substance Capacity",
+        "signal": "Watch",
+        "why": "The report concerns an ownership change involving the reported buyer and the target company. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting."
+      },
+      {
+        "title": "WuXi AppTec begins operations at its largest US pharmaceutical manufacturing facility in Delaware following $500m investment",
         "signal": "Watch",
         "why": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity."
       },
       {
-        "title": "WuXi Biologics Plans Hangzhou Site Acquisition to Double Clinical Drug Substance Capacity",
+        "title": "Piramal Pharma’s UK facility clears USFDA inspection",
         "signal": "Watch",
-        "why": "The report concerns an ownership change involving the reported buyer and the target company. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting."
-      },
-      {
-        "title": "WuXi Biologics Expands Global Manufacturing Network with Hangzhou Site Acquisition to Meet Strong Market Demand, Increasing DS Capacity by 20% and DP Facilities to 21",
-        "signal": "Watch",
-        "why": "The report concerns an ownership change involving the reported buyer and the target company. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting."
+        "why": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity."
       }
     ],
     "investigate": [
       {
-        "title": "Piramal Pharma Invests $50M for API Capacity Expansion in Telangana",
-        "question": "Which products, capacity, location and commissioning timeline are confirmed?"
-      },
-      {
         "title": "WuXi Biologics Plans Hangzhou Site Acquisition to Double Clinical Drug Substance Capacity",
         "question": "What are the buyer, target, transaction status, product portfolio and facility implications?"
+      },
+      {
+        "title": "WuXi AppTec begins operations at its largest US pharmaceutical manufacturing facility in Delaware following $500m investment",
+        "question": "Which products, capacity, location and commissioning timeline are confirmed?"
       }
     ],
     "management_question": "Which development has the clearest link to our products, customers, suppliers or planned capacity - and what evidence do we need before acting?"
@@ -261,39 +225,115 @@
   "articles": [
     {
       "category": "India",
-      "title": "Piramal Pharma successfully concludes US FDA inspection at Morpeth facility",
-      "description": "Piramal Pharma successfully concludes US FDA inspection at Morpeth facility",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOXhqWkQyWWZiOTlMVy0wMmx0cXc1T1BSUHF4WVlGcFdtTERQd1RZQ3NFNlZtWk1hRVdhQlRyUXRiN1BHQ2V6eVlDOHAzMk16QWgzTFZ0MDRTM25lbVYtSDJiLVYtdmlHeGk0SWtWWXVfNUFnX21vWVhnTkxEbm5MdHB6Sk9oOUFsSE1CanlvZnJiR2ZWcGFJa1pWNFVnTXQ4VDZxOGUzM0ZlR0o4azgxMkFn?oc=5",
-      "published": "2026-12-03T08:50:57+00:00",
-      "source": "Business Upturn",
+      "title": "Piramal plans $50M expansion at India API manufacturing site",
+      "description": "Piramal plans $50M expansion at India API manufacturing site",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTHptdWplWmV2UlJZUXU4U09nanpwc0lpUXFfUFl0dVFDX2xTbFY3cW01U1F4ZkF0dmNNOTYzNDB0dWNWa3hQdFJpU3hsZ085X1JVRWdBTmZoWG5PU09BLWd2aU5jdmw2RE9DcUVqamV6T3FzbXBSbHVLY3RUeU4wX1JwZmtWXzYzc1dkd1JVLWhZTUdYSjVKNWpDSm0?oc=5",
+      "published": "2026-12-03T21:29:55+00:00",
+      "source": "https://megaproject.com/",
+      "signal": "General",
+      "business_area": "Manufacturing / Plants",
+      "priority": "Medium",
+      "relevance": "No specific management signal established from the available report.",
+      "why_it_matters": "The article does not yet contain a sufficiently specific commercial signal for management action.",
+      "md_action": "Monitor for further developments and assess possible business relevance.",
+      "companies": [],
+      "project_signals": [],
+      "numbers": [
+        "$50"
+      ],
+      "source_name": "https://megaproject.com/",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Industry Development",
+      "what_happened": "Piramal plans $50M expansion at India API manufacturing site.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What evidence would link this Manufacturing / Plants development to Sri Aditya's products, customers or suppliers?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 11,
+      "fact_status": "Reported by https://megaproject.com/; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "https://megaproject.com/",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTHptdWplWmV2UlJZUXU4U09nanpwc0lpUXFfUFl0dVFDX2xTbFY3cW01U1F4ZkF0dmNNOTYzNDB0dWNWa3hQdFJpU3hsZ085X1JVRWdBTmZoWG5PU09BLWd2aU5jdmw2RE9DcUVqamV6T3FzbXBSbHVLY3RUeU4wX1JwZmtWXzYzc1dkd1JVLWhZTUdYSjVKNWpDSm0?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "Global",
+      "title": "Denmark Strengthens Its Position as a Global Pharmaceutical and Life Sciences Hub: Driving Foreign Investment, Manufacturing Expansion and Innovation",
+      "description": "Denmark Strengthens Its Position as a Global Pharmaceutical and Life Sciences Hub: Driving Foreign Investment, Manufacturing Expansion and Innovation",
+      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNWWo2MGYxeDdpZnZ3MF9nRDVTT2xsdzJlWFlMbVRyTnBBRXc4aUV6QzVndl9wWGVKTTBLdXYyU21GaWZ2czlmdmlNdlpWWEt3SnRHT0RMUlJSYjlpdEp0cS1tNmFVaUJWdVZJWVB0ZG1nZGRZTllCbWtUczR2WDdzZ2NjaXNrdHhVVF8ycmZaejR6M0FJUTZVMEpHLU9Dd3JPMERERGxtTFhYVzItLUFIRWh0aDdFR0lVNzNjcGNNXzcxaEQ4NHM1eXpaZkRZMnR2bm1rRnUta0REX0ZBUmhMclZLeXJYaFlBam1zLVlHOWVUSW9VYzFuRDVQRlVUaWZxMWJQNEQ3SkZpTXVSQ2xQQUloNGE?oc=5",
+      "published": "2026-12-03T18:11:39+00:00",
+      "source": "Spherical Insights",
       "signal": "Watch",
-      "business_area": "Regulatory",
+      "business_area": "Investment / Expansion",
       "priority": "Medium",
       "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
       "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
-      "md_action": "Monitor the regulatory development and check for implications to products, approvals or export markets.",
+      "md_action": "Monitor the development for further commercial or operational implications.",
+      "companies": [],
+      "project_signals": [
+        "investment"
+      ],
+      "numbers": [],
+      "source_name": "Spherical Insights",
+      "source_credibility": "Standard",
+      "location": "Global",
+      "event_type": "Industry Development",
+      "what_happened": "Denmark Strengthens Its Position as a Global Pharmaceutical and Life Sciences Hub: Driving Foreign Investment, Manufacturing Expansion and Innovation.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 9,
+      "fact_status": "Reported by Spherical Insights; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "Spherical Insights",
+          "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNWWo2MGYxeDdpZnZ3MF9nRDVTT2xsdzJlWFlMbVRyTnBBRXc4aUV6QzVndl9wWGVKTTBLdXYyU21GaWZ2czlmdmlNdlpWWEt3SnRHT0RMUlJSYjlpdEp0cS1tNmFVaUJWdVZJWVB0ZG1nZGRZTllCbWtUczR2WDdzZ2NjaXNrdHhVVF8ycmZaejR6M0FJUTZVMEpHLU9Dd3JPMERERGxtTFhYVzItLUFIRWh0aDdFR0lVNzNjcGNNXzcxaEQ4NHM1eXpaZkRZMnR2bm1rRnUta0REX0ZBUmhMclZLeXJYaFlBam1zLVlHOWVUSW9VYzFuRDVQRlVUaWZxMWJQNEQ3SkZpTXVSQ2xQQUloNGE?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "India",
+      "title": "Piramal Pharma’s UK facility clears USFDA inspection",
+      "description": "Piramal Pharma’s UK facility clears USFDA inspection",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSG9aUFJ2aEJmX1pDQ29CUlAyRUZ4clFDUU9QMl9oSFNKX091c0lmT0lvVkQxQU9PUTRyME9QOEN0QmhkdU1NWEQxTXdVVm9ub1dqYWJpVjhtZ2VyT3hReGpFN1JZaUdfUl83bFZRc0RqdkNzMnZIdzdrQzhhVnRTOTdWekV5WmE5TkFwWEFR?oc=5",
+      "published": "2026-12-03T13:12:15+00:00",
+      "source": "India Business Trade",
+      "signal": "Watch",
+      "business_area": "Manufacturing / Plants",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
+      "md_action": "Monitor the development for further commercial or operational implications.",
       "companies": [
         "Piramal Pharma"
       ],
       "project_signals": [],
       "numbers": [],
-      "source_name": "Business Upturn",
+      "source_name": "India Business Trade",
       "source_credibility": "Standard",
       "location": "India",
       "event_type": "Regulatory Inspection / Observations",
-      "what_happened": "Piramal Pharma successfully concludes US FDA inspection at Morpeth facility.",
+      "what_happened": "Piramal Pharma’s UK facility clears USFDA inspection.",
       "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
       "risk": "No specific material risk identified from the available evidence.",
       "investigation_question": "What observations were recorded, what is the company's response, and has the regulator issued any subsequent enforcement action?",
       "evidence_level": "Medium",
       "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by Business Upturn; primary source or underlying documents not independently verified",
+      "importance_score": 11,
+      "fact_status": "Reported by India Business Trade; primary source or underlying documents not independently verified",
       "opportunity_status": "Not applicable",
       "related_sources": [
         {
-          "source": "Business Upturn",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOXhqWkQyWWZiOTlMVy0wMmx0cXc1T1BSUHF4WVlGcFdtTERQd1RZQ3NFNlZtWk1hRVdhQlRyUXRiN1BHQ2V6eVlDOHAzMk16QWgzTFZ0MDRTM25lbVYtSDJiLVYtdmlHeGk0SWtWWXVfNUFnX21vWVhnTkxEbm5MdHB6Sk9oOUFsSE1CanlvZnJiR2ZWcGFJa1pWNFVnTXQ4VDZxOGUzM0ZlR0o4azgxMkFn?oc=5"
+          "source": "India Business Trade",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSG9aUFJ2aEJmX1pDQ29CUlAyRUZ4clFDUU9QMl9oSFNKX091c0lmT0lvVkQxQU9PUTRyME9QOEN0QmhkdU1NWEQxTXdVVm9ub1dqYWJpVjhtZ2VyT3hReGpFN1JZaUdfUl83bFZRc0RqdkNzMnZIdzdrQzhhVnRTOTdWekV5WmE5TkFwWEFR?oc=5"
         }
       ]
     },
@@ -452,125 +492,80 @@
       ]
     },
     {
-      "category": "India",
-      "title": "Coca-Cola partners with Mankind Pharma to enter India's men's wellness drinks market with Nyte Don",
-      "description": "Coca-Cola partners with Mankind Pharma to enter India's men's wellness drinks market with Nyte Don",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNa05YdUtGYmM5N01ONi1uZWlvSTlJQ0dYVWJYRzQyeFFXVWowRkpaWEFCNVNRSmJrbUtFZUhPcnhwOVJ2UGhSTG5xQVZyTkRoWk9tMkZRaHZFRU1fUXNiajhiWW53SWFzOHVsMmo0WHd6azNGYXZHVFZQMlBQemoyUHJMbENOaERTMGp3VVJJZVBTZkJ1Y3dPMjRwWkxiMVcxdjBySHE1VlpQck5oWTlQb0NoaG5uVHdtbVhuRkEzQmd2Z0VvVTdBVWF0TGw1UGRQQ3IxZzBtWU9TS0ozMkR3cW9uWk1xWS0xdTdj0gHwAUFVX3lxTFA3dVdMUFhaVms1WDRNSmN1T01rRnp0VUk3Um9OZ2lIaEp6MUhrMDJzSDgzOEZPMUkzTi1zYnBubUJlWG5XM1IzVnBhXzBuMXpWbGY3VjJxYUk1QURScXFCTm1HYXU5bmdZa2lsLTRuTGpjRUNZVUV3R3laNHZVcXA0MnZDVWpOa04xRTRScTRkbElqZmlndEJuWWNwaTJUdlhaZUcwdkJPaHdqeFV4dGx0aGV5SC1CbFJkQmZvSldhTURETC05VWwwWW4xT1ZrMWVmYlhkczI0SEFYTDJiMmVqU0x1cFNMaENFNVcyQk9nYQ?oc=5",
-      "published": "2026-12-02T14:00:32+00:00",
-      "source": "Livemint",
+      "category": "Global",
+      "title": "WuXi AppTec begins operations at its largest US pharmaceutical manufacturing facility in Delaware following $500m investment",
+      "description": "WuXi AppTec begins operations at its largest US pharmaceutical manufacturing facility in Delaware following $500m investment",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNY25aT3ZpX2VweW9wbml5cGhPQTFkU0NQRW5WR2gxUEJGT000eGtOTHZyczl0eWRmUjBQVXpmNjJqczNEekhSVTFoUGhhSVJWMm11TUkzeVExajhUOUpZbF9iZURQenhPLUlwVWdHTENYX2lKemlPTW00TVN0aXhleWZzcGFEdw?oc=5",
+      "published": "2026-12-02T16:10:02+00:00",
+      "source": "Cleanroom Technology",
       "signal": "Watch",
-      "business_area": "Exports / Markets",
-      "priority": "Low",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established.",
-      "md_action": "Identify the organisations, technology or product scope, geography and whether the arrangement covers APIs, intermediates or contract manufacturing. Keep it as market context unless a direct customer, supplier or product link is evidenced.",
-      "companies": [
-        "Mankind Pharma"
-      ],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "Livemint",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Partnership / Collaboration",
-      "what_happened": "Coca-Cola partners with Mankind Pharma to enter India's men's wellness drinks market with Nyte Don.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 3,
-      "fact_status": "Reported by Livemint; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "Livemint",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNa05YdUtGYmM5N01ONi1uZWlvSTlJQ0dYVWJYRzQyeFFXVWowRkpaWEFCNVNRSmJrbUtFZUhPcnhwOVJ2UGhSTG5xQVZyTkRoWk9tMkZRaHZFRU1fUXNiajhiWW53SWFzOHVsMmo0WHd6azNGYXZHVFZQMlBQemoyUHJMbENOaERTMGp3VVJJZVBTZkJ1Y3dPMjRwWkxiMVcxdjBySHE1VlpQck5oWTlQb0NoaG5uVHdtbVhuRkEzQmd2Z0VvVTdBVWF0TGw1UGRQQ3IxZzBtWU9TS0ozMkR3cW9uWk1xWS0xdTdj0gHwAUFVX3lxTFA3dVdMUFhaVms1WDRNSmN1T01rRnp0VUk3Um9OZ2lIaEp6MUhrMDJzSDgzOEZPMUkzTi1zYnBubUJlWG5XM1IzVnBhXzBuMXpWbGY3VjJxYUk1QURScXFCTm1HYXU5bmdZa2lsLTRuTGpjRUNZVUV3R3laNHZVcXA0MnZDVWpOa04xRTRScTRkbElqZmlndEJuWWNwaTJUdlhaZUcwdkJPaHdqeFV4dGx0aGV5SC1CbFJkQmZvSldhTURETC05VWwwWW4xT1ZrMWVmYlhkczI0SEFYTDJiMmVqU0x1cFNMaENFNVcyQk9nYQ?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "India",
-      "title": "Piramal Pharma Solutions to Expand API Manufacturing Capacity at its Digwal, India Facility",
-      "description": "Piramal Pharma Solutions to Expand API Manufacturing Capacity at its Digwal, India Facility",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOLXZHZFRpY0h4NTNiUEZtNHQ5Wlp3Qng2S0pxLUE4VE81cmhFdmFxWmVCMnUtWjEzcFVFWklLMl9rZW5MQTJEdmtqM2FHM0x1TjBlcVJTa09Da012b3k4N2J4bTROZHFWV0xQUE9wQmhNUWlBYk0zd1AyUTgxbFZSdTNVYjF0YmpLTDBBUmJsaElVUy1VaVh6bWxOaGtjNE5zdTQ2LWxJcnZqOHJQamFKTjQwS2VSTDBLMzBIS0RmcW91aTRSZEFaQTZkMEJKdG8?oc=5",
-      "published": "2026-12-02T12:36:38+00:00",
-      "source": "The Malaysian Reserve",
-      "signal": "General",
       "business_area": "Manufacturing / Plants",
-      "priority": "Low",
-      "relevance": "No specific management signal established from the available report.",
-      "why_it_matters": "The article does not yet contain a sufficiently specific commercial signal for management action.",
-      "md_action": "Monitor for further developments and assess possible business relevance.",
-      "companies": [
-        "Piramal Pharma",
-        "India Facility Piramal Pharma"
-      ],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "The Malaysian Reserve",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Industry Development",
-      "what_happened": "Piramal Pharma Solutions to Expand API Manufacturing Capacity at its Digwal, India Facility.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What evidence would link this Manufacturing / Plants development to Sri Aditya's products, customers or suppliers?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 5,
-      "fact_status": "Reported by The Malaysian Reserve; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "The Malaysian Reserve",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOLXZHZFRpY0h4NTNiUEZtNHQ5Wlp3Qng2S0pxLUE4VE81cmhFdmFxWmVCMnUtWjEzcFVFWklLMl9rZW5MQTJEdmtqM2FHM0x1TjBlcVJTa09Da012b3k4N2J4bTROZHFWV0xQUE9wQmhNUWlBYk0zd1AyUTgxbFZSdTNVYjF0YmpLTDBBUmJsaElVUy1VaVh6bWxOaGtjNE5zdTQ2LWxJcnZqOHJQamFKTjQwS2VSTDBLMzBIS0RmcW91aTRSZEFaQTZkMEJKdG8?oc=5"
-        },
-        {
-          "source": "TheWire.in",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTzlPS0t5VUVHd2tKZkk2RlZqaTdLT3JMWUUxbHZrNlBRUmNIeGJxNVpvY2RucGV2NWxTQl9yMzZKVTdMN1htZ3FwYnNPWTliSXE2LV8zNmZBYW9KcFpqZUtzLXVSSGxUMm1yZ3ZYVHg0Zi12THFlU3NxdXh0ay03UEpGa3pSSVJGMHJSMms5ZlpoRGF3NFZIdWFPUXhuUzNvNEFaSFM4cVpUdmVHY0tNTV9CRlJMVDB5WkJYak01ekpEY1NVR05NNGpINzY4UdIBzgFBVV95cUxQTzlPS0t5VUVHd2tKZkk2RlZqaTdLT3JMWUUxbHZrNlBRUmNIeGJxNVpvY2RucGV2NWxTQl9yMzZKVTdMN1htZ3FwYnNPWTliSXE2LV8zNmZBYW9KcFpqZUtzLXVSSGxUMm1yZ3ZYVHg0Zi12THFlU3NxdXh0ay03UEpGa3pSSVJGMHJSMms5ZlpoRGF3NFZIdWFPUXhuUzNvNEFaSFM4cVpUdmVHY0tNTV9CRlJMVDB5WkJYak01ekpEY1NVR05NNGpINzY4UQ?oc=5"
-        },
-        {
-          "source": "Magzter",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYVhFcnV2ZVQ1aUZPM1RJSXFvUFh3b1otcHB3NEg0cFd3V2c3ZHcwQ0VSMWxnSDM4M0NsNER2Vl9qSkxIeEg1SXc1dGFnUDJJT3gwTlVURTl5LWpQVFpLaGFHNy15dnhieVU1Q1d2QXhLQjE5YlZJbXhFbzRlRVFEU1FIaXMzeWVBdlJhcmJmbE9fdURLSEFvVC1pZFRhMGRvdzgyeGdJU251NDRtbHFCLWh4QzdtWUQyUDNfVFFjU3lTOHFnYkM3X2gxbVk2QW4zM1JLbzVB?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "India",
-      "title": "Piramal Pharma Invests $50M for API Capacity Expansion in Telangana",
-      "description": "Piramal Pharma Invests $50M for API Capacity Expansion in Telangana",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMVJTQnFWNm0xZEpoMkdLcnVsQVI1Nlg5aVd5ZFRvdnZxeVVPa3A1Qm43MHlyYk01SUtWb2RvYThIdTF1djZGRG9ETHFqeV9lUkNrLTZoWndRMVBoX2NXUjc0WllibWNZQjBSTkpqREJidHBsdzFMMDNiazMxSHBVY3JSZHBGekIwOWRVODVKeC1rbGR3U1VsN1UyMGt3dmxwb0tMNU5qTzRacFdKYlV6QnNRZFFaQ2dpY1HSAb8BQVVfeXFMTXozSm9waXliYjlJaWQwU056UGszTFBoMFVyYWdGUmVVM280MmRTQy13SlMwUllaTWwzZ1VGNkhUc1BrQzZjY0JWanVXQjFXS1dUUVdsTGFMUFpuY3Z4QXBQOWNFenE4Sm0tUE85TUxRZFhIRFloZEpTdFB3SkpRbUZHYzk0ckhSUldZSjk4X3pSbW9RUmM0Y29RLTFTbW9UcjJFRjF4TDB1QlhicXcyNXBSeUtidjdvQmNnSXMtYVE?oc=5",
-      "published": "2026-12-02T10:27:20+00:00",
-      "source": "Rediff MoneyWiz",
-      "signal": "Watch",
-      "business_area": "Investment / Expansion",
-      "priority": "High",
+      "priority": "Medium",
       "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
       "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
       "md_action": "Monitor the development for further commercial or operational implications.",
-      "companies": [
-        "Piramal Pharma",
-        "Telangana Piramal Pharma"
-      ],
+      "companies": [],
       "project_signals": [
-        "capacity expansion"
+        "manufacturing facility",
+        "investment"
       ],
       "numbers": [
-        "$50"
+        "$500"
       ],
-      "source_name": "Rediff MoneyWiz",
+      "source_name": "Cleanroom Technology",
       "source_credibility": "Standard",
-      "location": "India",
+      "location": "Global",
       "event_type": "Capacity Expansion",
-      "what_happened": "Piramal Pharma Invests $50M for API Capacity Expansion in Telangana.",
+      "what_happened": "WuXi AppTec begins operations at its largest US pharmaceutical manufacturing facility in Delaware following $500m investment.",
       "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
       "risk": "No specific material risk identified from the available evidence.",
       "investigation_question": "Which products, capacity, location and commissioning timeline are confirmed?",
       "evidence_level": "Medium",
       "confidence": 50,
-      "importance_score": 14,
-      "fact_status": "Reported by Rediff MoneyWiz; primary source or underlying documents not independently verified",
+      "importance_score": 11,
+      "fact_status": "Reported by Cleanroom Technology; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "Cleanroom Technology",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNY25aT3ZpX2VweW9wbml5cGhPQTFkU0NQRW5WR2gxUEJGT000eGtOTHZyczl0eWRmUjBQVXpmNjJqczNEekhSVTFoUGhhSVJWMm11TUkzeVExajhUOUpZbF9iZURQenhPLUlwVWdHTENYX2lKemlPTW00TVN0aXhleWZzcGFEdw?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "Hyderabad",
+      "title": "Piramal Pharma to invest $50 million to expand API manufacturing capacity at Digwal plant in Telangana",
+      "description": "Piramal Pharma to invest $50 million to expand API manufacturing capacity at Digwal plant in Telangana",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPa2pwM3VlN3h5ckxZdlFkS2VwX3kxbFFUZGdTQnFMT1F4V1NHWW9fQ051Rzg5Q0pxekpzbmpacE10WVViamhfa3FDeUd6R0Z1UmVMellhM1FoMkppRW5UNUxkV255R0pqWlZjVEc3b1FPV1JxX1U1RENRQUdoeWRJbjRLUFVNeTJBWUR5S3VKSVhUSWJId01hd2piekczWmxLNlJCb2JVVERxdXZmd1dOaEZHRlA1V2ZTcUdwNVUyXzR0MWUwQzJIZE5ZLXV0dFprUG4ybnVFZXNPdnpRYmx6TDQ2S2E1b2hJYnRlR19QSm1waGV2ZG94Y0VTTFBGTVg4UTdveEtJRHVSZ9IBjwJBVV95cUxNb3dMUjdqaFBfRzJYdmpoVEJWcDQxaTY1d0RDV09LM21MTFRyM0tiZE1XbEVFNUE3WW5uNDdGQTVtQWZVUnFCYi12MDJ0c21xQmlxQ0gxN3NybjRxY1JkZFNfYWlSSVFwQUk0czlXbFVYMk9ua3hEbDlXbF94cnRPejVoTk9hcHJkM2lYTllLUS1hQUNseUlFRno3S2ZEcklycWVpcmZiUXpIOFcyTzdEaTlNMkhDRDViSlpPQmxlNEozeTdMZVhHbDREaGhzbFJpVEh0d0lwdWNhM3ZSa1lqSFlCZkh2RTd5M1FKTlBZdzgzOHNfeWFDenBKME90QjFLV0s4ekU1aVNYSFBHZkdV?oc=5",
+      "published": "2026-12-02T15:05:00+00:00",
+      "source": "The Times of India",
+      "signal": "General",
+      "business_area": "Manufacturing / Plants",
+      "priority": "Medium",
+      "relevance": "No specific management signal established from the available report.",
+      "why_it_matters": "The article does not yet contain a sufficiently specific commercial signal for management action.",
+      "md_action": "Monitor for further developments and assess possible business relevance.",
+      "companies": [
+        "Piramal Pharma",
+        "Telangana Piramal Pharma"
+      ],
+      "project_signals": [],
+      "numbers": [
+        "50 million",
+        "$50 million"
+      ],
+      "source_name": "The Times of India",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Industry Development",
+      "what_happened": "Piramal Pharma to invest $50 million to expand API manufacturing capacity at Digwal plant in Telangana.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What evidence would link this Manufacturing / Plants development to Sri Aditya's products, customers or suppliers?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 13,
+      "fact_status": "Reported by The Times of India; primary source or underlying documents not independently verified",
       "opportunity_status": "Not applicable",
       "related_sources": [
         {
@@ -578,28 +573,12 @@
           "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPa2pwM3VlN3h5ckxZdlFkS2VwX3kxbFFUZGdTQnFMT1F4V1NHWW9fQ051Rzg5Q0pxekpzbmpacE10WVViamhfa3FDeUd6R0Z1UmVMellhM1FoMkppRW5UNUxkV255R0pqWlZjVEc3b1FPV1JxX1U1RENRQUdoeWRJbjRLUFVNeTJBWUR5S3VKSVhUSWJId01hd2piekczWmxLNlJCb2JVVERxdXZmd1dOaEZHRlA1V2ZTcUdwNVUyXzR0MWUwQzJIZE5ZLXV0dFprUG4ybnVFZXNPdnpRYmx6TDQ2S2E1b2hJYnRlR19QSm1waGV2ZG94Y0VTTFBGTVg4UTdveEtJRHVSZ9IBjwJBVV95cUxNb3dMUjdqaFBfRzJYdmpoVEJWcDQxaTY1d0RDV09LM21MTFRyM0tiZE1XbEVFNUE3WW5uNDdGQTVtQWZVUnFCYi12MDJ0c21xQmlxQ0gxN3NybjRxY1JkZFNfYWlSSVFwQUk0czlXbFVYMk9ua3hEbDlXbF94cnRPejVoTk9hcHJkM2lYTllLUS1hQUNseUlFRno3S2ZEcklycWVpcmZiUXpIOFcyTzdEaTlNMkhDRDViSlpPQmxlNEozeTdMZVhHbDREaGhzbFJpVEh0d0lwdWNhM3ZSa1lqSFlCZkh2RTd5M1FKTlBZdzgzOHNfeWFDenBKME90QjFLV0s4ekU1aVNYSFBHZkdV?oc=5"
         },
         {
-          "source": "The Siasat Daily",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSDNlVTRzOHVZN1QzLThDaFA5TEZ6bTh0aklRTGh5ZExhVS1jOF9DbzV1azRHQVd1UTc1U1FiQ1BfX1VSb1V0N0ZrMkdndy0zS1lCQV9rbjhMNE91NUd6N0JMSEs4b0I0NG1PX2VLdlB1NXdqWG5xSG5hSlU0eHRNczduamJzMk5YcVktblhfd2p0TWxjdVVHMmt6bVJHYmPSAaQBQVVfeXFMT1ZOSDBfSy1JSXI0MzNBdGloR1phSy1EbEpKMkQ5eUU2UEZScFhZQUVzY3ZLTkUzSEtEQWhMZEpBTDJUTk1PZUtxZy1NbzNaSW5NN3UtTjJDZ1BaSDZoX2ZUNDlGLTlrQ0hSRWhyUDBHUFl2Sy05UHEzaFFueGg5TldabjVpcUNIaVRXSmxsOXUtVGVxbjBLejVhOHhXeTVpanl6UFo?oc=5"
+          "source": "The Malaysian Reserve",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOLXZHZFRpY0h4NTNiUEZtNHQ5Wlp3Qng2S0pxLUE4VE81cmhFdmFxWmVCMnUtWjEzcFVFWklLMl9rZW5MQTJEdmtqM2FHM0x1TjBlcVJTa09Da012b3k4N2J4bTROZHFWV0xQUE9wQmhNUWlBYk0zd1AyUTgxbFZSdTNVYjF0YmpLTDBBUmJsaElVUy1VaVh6bWxOaGtjNE5zdTQ2LWxJcnZqOHJQamFKTjQwS2VSTDBLMzBIS0RmcW91aTRSZEFaQTZkMEJKdG8?oc=5"
         },
         {
-          "source": "The Times of India",
-          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNb3dMUjdqaFBfRzJYdmpoVEJWcDQxaTY1d0RDV09LM21MTFRyM0tiZE1XbEVFNUE3WW5uNDdGQTVtQWZVUnFCYi12MDJ0c21xQmlxQ0gxN3NybjRxY1JkZFNfYWlSSVFwQUk0czlXbFVYMk9ua3hEbDlXbF94cnRPejVoTk9hcHJkM2lYTllLUS1hQUNseUlFRno3S2ZEcklycWVpcmZiUXpIOFcyTzdEaTlNMkhDRDViSlpPQmxlNEozeTdMZVhHbDREaGhzbFJpVEh0d0lwdWNhM3ZSa1lqSFlCZkh2RTd5M1FKTlBZdzgzOHNfeWFDenBKME90QjFLV0s4ekU1aVNYSFBHZkdV0gGPAkFVX3lxTE1vd0xSN2poUF9HMlh2amhUQlZwNDFpNjV3RENXT0szbUxMVHIzS2JkTVdsRUU1QTdZbm40N0ZBNW1BZlVScUJiLXYwMnRzbXFCaXFDSDE3c3JuNHFjUmRkU19haVJJUXBBSTRzOVdsVVgyT25reERsOVdsX3hydE96NWhOT2FwcmQzaVhOWUtRLWFBQ2x5SUVGejdLZkRySXJxZWlyZmJRekg4VzJPN0RpOU0ySENENWJKWk9CbGU0SjN5N0xlWEdsNERoaHNsUmlUSHR3SXB1Y2EzdlJrWWpIWUJmSHZFN3kzUUpOUFl3ODM4c195YUN6cEowT3RCMUtXSzh6RTVpU1hIUEdmR1U?oc=5"
-        },
-        {
-          "source": "NYOOOZ",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaXNXb3hOUTJCSXRZazFlY3U1R1ZGUFNFbW1TaEhFRlJJX3RNQUx1ejJpWk9UR2xqLWlHTkMzS0thSHI4UFUtZW9HZXpiSV9XSk5scWNSNlY4NWdCN3JPNWw2RVM2dlBjMUlESnM2cWpsbjRraGp5N3NscnpiYkRyQlowd3B6VXhDVjBsRTFIb0FqaGVPUXc0anpuNmRvOG9O?oc=5"
-        },
-        {
-          "source": "Indian Pharma Post",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZEhRZFVhanNvT1dGaVVJcXdlUTlGZ21TUXF3NkstVENYeEpHaGJJd1g5Z2xwdlktc3NTZDJXRHVac1M3NHowRFQ2LXdYUjJzODJHMWhmY1FRc3piQUZuQ2tDaURZcFptZzJDZ2M5QUZTRklva2xHZEtERlphRjJSc003V094aUdjNU45ZEV6MGdHbWpqZTRWQVlsd3hRMDRMNFJNWkJ0SWlQVTBGT3hjaFlSUmhpcmVrajZWStIBwwFBVV95cUxOUFB5Y3VsN21YbEFhRHVRWExzYmJJdmFNQXZfMkxEbS16MnFJSEVDM3QwVzV0WXVnYlZQbVM0aWJMdmJRM0ZIbWEwWjFpcVU0RURvMkRqWnZnZkRaSkQzb0NRVjRZbElNT1Y5Mzg1cWYxeFRvaFZfRFc0T21kYVpYR2hpcGNGVVNoQ0hPMnBNS1Rabm9lOW9ydU5ETVYxOENLM1NYeUNGX1pXRDdLdldtZkM5NHIyZVdnaXJCM2xmVGxueG8?oc=5"
-        },
-        {
-          "source": "HDFC Sky",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zMnpHSk9DU0dxT1p5TU9GRldnbWJtQ0RkazNpeTM0MmlIS0QxQ2YtbU5jSTkzWVdvNGlWc1ptRFJYTVoySm5kN3ZROXNUTldndVB1aFRnSFpXS1d4Y2JuaGZTcGw4RjdfTjVESURveXhEMUpGRmVwQjZ6V2k3MFE?oc=5"
-        },
-        {
-          "source": "Rediff MoneyWiz",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMVJTQnFWNm0xZEpoMkdLcnVsQVI1Nlg5aVd5ZFRvdnZxeVVPa3A1Qm43MHlyYk01SUtWb2RvYThIdTF1djZGRG9ETHFqeV9lUkNrLTZoWndRMVBoX2NXUjc0WllibWNZQjBSTkpqREJidHBsdzFMMDNiazMxSHBVY3JSZHBGekIwOWRVODVKeC1rbGR3U1VsN1UyMGt3dmxwb0tMNU5qTzRacFdKYlV6QnNRZFFaQ2dpY1HSAb8BQVVfeXFMTXozSm9waXliYjlJaWQwU056UGszTFBoMFVyYWdGUmVVM280MmRTQy13SlMwUllaTWwzZ1VGNkhUc1BrQzZjY0JWanVXQjFXS1dUUVdsTGFMUFpuY3Z4QXBQOWNFenE4Sm0tUE85TUxRZFhIRFloZEpTdFB3SkpRbUZHYzk0ckhSUldZSjk4X3pSbW9RUmM0Y29RLTFTbW9UcjJFRjF4TDB1QlhicXcyNXBSeUtidjdvQmNnSXMtYVE?oc=5"
+          "source": "Digital Health News",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOTBtNWVSdnZqRk9ZcVVKazZ4NEhCdW91aWZXVnNLVEFxaVI5bGZNYmxpWlRqYjNLX1k2RTdRQUVuNkxhYWlieGdvMERHSHpPUldkMEFnSkNhemRGRkJEdmdWTmJ3dElzREM1NnJnWHg5S0Q5eUxfS2VxSjI1aXZZQk1xVGRDUUZ3MjRjNGlCWHVoaFhMLVdVWlNqSTAtbmJlNFhRVDVvNElHVHhY?oc=5"
         },
         {
           "source": "Thailand Business News",
@@ -610,86 +589,8 @@
           "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMGJ2b1JWeHB5NXJLZUV2d2NPa0dmV0V5T0k3U3Fsb2Y5eDdpN2xPQzduU1hiR0I4bnFBc2FDVjJBX2lTSlF3b01xU3Y5cVh6U2dvYW9HOEdIZHVoWFEwUnprc0FwTDE5SEdOQ0V5bWprSzRGUDNVYk9QRWl6S0FSOUlfQ2dtZ2VqbEpQeWZxME0tWjBKZHNWU0Q4VERyb1FyMHRNLU1taE11UTh6d1F2ZDBKaWxXNmVsaGFaWVRIby0wal9HWWpORTVBTzFXdHZKaGVrXzBoNnB2cUljekxF?oc=5"
         },
         {
-          "source": "The Malaysian Reserve",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOLXZHZFRpY0h4NTNiUEZtNHQ5Wlp3Qng2S0pxLUE4VE81cmhFdmFxWmVCMnUtWjEzcFVFWklLMl9rZW5MQTJEdmtqM2FHM0x1TjBlcVJTa09Da012b3k4N2J4bTROZHFWV0xQUE9wQmhNUWlBYk0zd1AyUTgxbFZSdTNVYjF0YmpLTDBBUmJsaElVUy1VaVh6bWxOaGtjNE5zdTQ2LWxJcnZqOHJQamFKTjQwS2VSTDBLMzBIS0RmcW91aTRSZEFaQTZkMEJKdG8?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "Global",
-      "title": "WuXi Biologics Expands Global Manufacturing Network with Hangzhou Site Acquisition to Meet Strong Market Demand, Increasing DS Capacity by 20% and DP Facilities to 21",
-      "description": "WuXi Biologics Expands Global Manufacturing Network with Hangzhou Site Acquisition to Meet Strong Market Demand, Increasing DS Capacity by 20% and DP Facilities to 21",
-      "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOSmo2b1JhQ2k4ZnJiZGstNW94TFRrZTd3QWY5dGxyaEVXdnZwQ0pxWjVRWlBEOVdUM3hJVjdCcm96dnVoem1pOXJYb0dVQnR3bE1iMkVUWXI0VFY4VnRIZ1VGWUlDTHlXdHNOY0RDbkNCb2t5Yy1ZelZKa3c3aUN2Vk9HUXZ0d2xyTFNENENway1KRjZwOTFkbGVkMzVkZG56YW5SWnlDeTlDcy1rOHRMd3R5eHZOeXRIbW9QX2hNYlNWbExpdjNQNGpYdkY0Z1gtOGg5eHozRW1ad08zVXhWR3ppYzB0TTlUXzB2T0s4T0FKLXA2Q1A4RzZKcEdMd2hNek1leEJkRUloTGxPQkR1YkhUVkhfM1Q1SnZ3R1lhXy0tY0Mya1VPRmRSZnRCZWhtNXBLd0d2cFR0VUVhRTJqWmQ2QVlfb194?oc=5",
-      "published": "2026-12-02T03:28:00+00:00",
-      "source": "TradingView",
-      "signal": "Watch",
-      "business_area": "Manufacturing / Plants",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The report concerns an ownership change involving the reported buyer and the target company. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting.",
-      "md_action": "Confirm the reported transaction between the reported buyer and the target company, including regulatory/closing status. Review their product portfolios, sites and sourcing model; record a Sri Aditya implication only if a specific customer, supplier, competitor or capacity link is evidenced.",
-      "companies": [],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "TradingView",
-      "source_credibility": "Standard",
-      "location": "Global",
-      "event_type": "Investment / Acquisition",
-      "what_happened": "WuXi Biologics Expands Global Manufacturing Network with Hangzhou Site Acquisition to Meet Strong Market Demand, Increasing DS Capacity by 20% and DP Facilities to 21.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What are the buyer, target, transaction status, product portfolio and facility implications?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 11,
-      "fact_status": "Reported by TradingView; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOSmo2b1JhQ2k4ZnJiZGstNW94TFRrZTd3QWY5dGxyaEVXdnZwQ0pxWjVRWlBEOVdUM3hJVjdCcm96dnVoem1pOXJYb0dVQnR3bE1iMkVUWXI0VFY4VnRIZ1VGWUlDTHlXdHNOY0RDbkNCb2t5Yy1ZelZKa3c3aUN2Vk9HUXZ0d2xyTFNENENway1KRjZwOTFkbGVkMzVkZG56YW5SWnlDeTlDcy1rOHRMd3R5eHZOeXRIbW9QX2hNYlNWbExpdjNQNGpYdkY0Z1gtOGg5eHozRW1ad08zVXhWR3ppYzB0TTlUXzB2T0s4T0FKLXA2Q1A4RzZKcEdMd2hNek1leEJkRUloTGxPQkR1YkhUVkhfM1Q1SnZ3R1lhXy0tY0Mya1VPRmRSZnRCZWhtNXBLd0d2cFR0VUVhRTJqWmQ2QVlfb194?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "Vizag / AP",
-      "title": "Govt clears Rs 13,506 cr investments in cement, green steel and bulk drugs",
-      "description": "Govt clears Rs 13,506 cr investments in cement, green steel and bulk drugs",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUkpzLWlGNTgxYVM3ai13eFJEMjN5SEN4bGNzVjJBWE9sVkxwcTJPUTZoY0Y3MjJCdUpNMzlvNFl0S2J3OUx0cnBpYk0wbTRWTVlLU3QtQTlKMUhrVmF1S0I2bHVsR2dzbXA0cEswR2Z2N3BTdDVBei1KMXBsZzFma1dsaUFtM3pFXzVOUGc2U0tad2J4RGJmakl1VlpGOWdpLURtZDd5SzBtYkEtd0J3cThQSlcxQUVTN0gxa21tekxTcElGUUxWN3VYTdIB0AFBVV95cUxNYy1Rc1dVNlhiRXBrQmtIOEo3N1JhQUxBMkFoTy1Xd1Q4OHhRbi1lcE1GS3lra0dhMEhfS2FMTzRqSGJ3QTlXODVOdERzOHJsVlEwdDBmM3M1TWtWZERUVW9NWXF4RWhQbHNqbU9NODVUdS1HaU5Lcm9jZ0ZyMmtoVTJZYmNOTmpsVE5sR1EyTGlsTzdsNlVjMVN4R1B1TXVaalgyZzVvU1V5RGZKNUh3eHl3VzFmdHMyRFRrLS1oLWJwMmFhU0lFVGpOUlNwSjRw?oc=5",
-      "published": "2026-12-01T20:48:05+00:00",
-      "source": "The Hans India",
-      "signal": "Watch",
-      "business_area": "Investment / Expansion",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
-      "md_action": "Monitor the development for further commercial or operational implications.",
-      "companies": [],
-      "project_signals": [
-        "investment",
-        "investments"
-      ],
-      "numbers": [
-        "rs 13,506 cr",
-        "13,506 cr"
-      ],
-      "source_name": "The Hans India",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Industry Development",
-      "what_happened": "Govt clears Rs 13,506 cr investments in cement, green steel and bulk drugs.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 11,
-      "fact_status": "Reported by The Hans India; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "The Hans India",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUkpzLWlGNTgxYVM3ai13eFJEMjN5SEN4bGNzVjJBWE9sVkxwcTJPUTZoY0Y3MjJCdUpNMzlvNFl0S2J3OUx0cnBpYk0wbTRWTVlLU3QtQTlKMUhrVmF1S0I2bHVsR2dzbXA0cEswR2Z2N3BTdDVBei1KMXBsZzFma1dsaUFtM3pFXzVOUGc2U0tad2J4RGJmakl1VlpGOWdpLURtZDd5SzBtYkEtd0J3cThQSlcxQUVTN0gxa21tekxTcElGUUxWN3VYTdIB0AFBVV95cUxNYy1Rc1dVNlhiRXBrQmtIOEo3N1JhQUxBMkFoTy1Xd1Q4OHhRbi1lcE1GS3lra0dhMEhfS2FMTzRqSGJ3QTlXODVOdERzOHJsVlEwdDBmM3M1TWtWZERUVW9NWXF4RWhQbHNqbU9NODVUdS1HaU5Lcm9jZ0ZyMmtoVTJZYmNOTmpsVE5sR1EyTGlsTzdsNlVjMVN4R1B1TXVaalgyZzVvU1V5RGZKNUh3eHl3VzFmdHMyRFRrLS1oLWJwMmFhU0lFVGpOUlNwSjRw?oc=5"
+          "source": "Magzter",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYVhFcnV2ZVQ1aUZPM1RJSXFvUFh3b1otcHB3NEg0cFd3V2c3ZHcwQ0VSMWxnSDM4M0NsNER2Vl9qSkxIeEg1SXc1dGFnUDJJT3gwTlVURTl5LWpQVFpLaGFHNy15dnhieVU1Q1d2QXhLQjE5YlZJbXhFbzRlRVFEU1FIaXMzeWVBdlJhcmJmbE9fdURLSEFvVC1pZFRhMGRvdzgyeGdJU251NDRtbHFCLWh4QzdtWUQyUDNfVFFjU3lTOHFnYkM3X2gxbVk2QW4zM1JLbzVB?oc=5"
         }
       ]
     }
