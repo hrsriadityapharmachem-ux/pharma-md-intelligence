@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T09:16:22.430268+00:00",
+  "updated": "2026-12-05T18:13:59.172105+00:00",
   "engine_version": "3.11.2",
   "article_count": 2,
   "opportunity_count": 0,
@@ -168,11 +168,11 @@
     },
     {
       "category": "India",
-      "title": "Piramal Plans $50 Mn Expansion to Boost API Manufacturing Capacity in India",
-      "description": "Piramal Plans $50 Mn Expansion to Boost API Manufacturing Capacity in India",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOTBtNWVSdnZqRk9ZcVVKazZ4NEhCdW91aWZXVnNLVEFxaVI5bGZNYmxpWlRqYjNLX1k2RTdRQUVuNkxhYWlieGdvMERHSHpPUldkMEFnSkNhemRGRkJEdmdWTmJ3dElzREM1NnJnWHg5S0Q5eUxfS2VxSjI1aXZZQk1xVGRDUUZ3MjRjNGlCWHVoaFhMLVdVWlNqSTAtbmJlNFhRVDVvNElHVHhY?oc=5",
-      "published": "2026-12-04T07:53:00+00:00",
-      "source": "Digital Health News",
+      "title": "Piramal plans $50M expansion at India API manufacturing site",
+      "description": "Piramal plans $50M expansion at India API manufacturing site",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTHptdWplWmV2UlJZUXU4U09nanpwc0lpUXFfUFl0dVFDX2xTbFY3cW01U1F4ZkF0dmNNOTYzNDB0dWNWa3hQdFJpU3hsZ085X1JVRWdBTmZoWG5PU09BLWd2aU5jdmw2RE9DcUVqamV6T3FzbXBSbHVLY3RUeU4wX1JwZmtWXzYzc1dkd1JVLWhZTUdYSjVKNWpDSm0?oc=5",
+      "published": "2026-12-03T21:29:55+00:00",
+      "source": "https://megaproject.com/",
       "signal": "General",
       "business_area": "Manufacturing / Plants",
       "priority": "Medium",
@@ -182,30 +182,25 @@
       "companies": [],
       "project_signals": [],
       "numbers": [
-        "50 mn",
-        "$50 mn"
+        "$50"
       ],
-      "source_name": "Digital Health News",
+      "source_name": "https://megaproject.com/",
       "source_credibility": "Standard",
       "location": "India",
       "event_type": "Industry Development",
-      "what_happened": "Piramal Plans $50 Mn Expansion to Boost API Manufacturing Capacity in India.",
+      "what_happened": "Piramal plans $50M expansion at India API manufacturing site.",
       "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
       "risk": "No specific material risk identified from the available evidence.",
       "investigation_question": "What evidence would link this Manufacturing / Plants development to Sri Aditya's products, customers or suppliers?",
       "evidence_level": "Medium",
       "confidence": 45,
       "importance_score": 11,
-      "fact_status": "Reported by Digital Health News; primary source or underlying documents not independently verified",
+      "fact_status": "Reported by https://megaproject.com/; primary source or underlying documents not independently verified",
       "opportunity_status": "Not applicable",
       "related_sources": [
         {
           "source": "https://megaproject.com/",
           "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTHptdWplWmV2UlJZUXU4U09nanpwc0lpUXFfUFl0dVFDX2xTbFY3cW01U1F4ZkF0dmNNOTYzNDB0dWNWa3hQdFJpU3hsZ085X1JVRWdBTmZoWG5PU09BLWd2aU5jdmw2RE9DcUVqamV6T3FzbXBSbHVLY3RUeU4wX1JwZmtWXzYzc1dkd1JVLWhZTUdYSjVKNWpDSm0?oc=5"
-        },
-        {
-          "source": "Digital Health News",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOTBtNWVSdnZqRk9ZcVVKazZ4NEhCdW91aWZXVnNLVEFxaVI5bGZNYmxpWlRqYjNLX1k2RTdRQUVuNkxhYWlieGdvMERHSHpPUldkMEFnSkNhemRGRkJEdmdWTmJ3dElzREM1NnJnWHg5S0Q5eUxfS2VxSjI1aXZZQk1xVGRDUUZ3MjRjNGlCWHVoaFhMLVdVWlNqSTAtbmJlNFhRVDVvNElHVHhY?oc=5"
         }
       ]
     }
