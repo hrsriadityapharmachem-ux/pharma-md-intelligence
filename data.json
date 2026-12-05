@@ -1,50 +1,14 @@
 {
-  "updated": "2026-12-04T18:23:42.583355+00:00",
+  "updated": "2026-12-05T01:17:35.639410+00:00",
   "engine_version": "3.11.2",
-  "article_count": 8,
+  "article_count": 6,
   "opportunity_count": 0,
   "risk_count": 0,
-  "watch_count": 4,
+  "watch_count": 2,
   "high_priority_count": 2,
   "successful_feeds": 20,
   "failed_feeds": 0,
   "must_know": [
-    {
-      "category": "Global",
-      "title": "WuXi Biologics Plans Hangzhou Site Acquisition to Double Clinical Drug Substance Capacity",
-      "description": "WuXi Biologics Plans Hangzhou Site Acquisition to Double Clinical Drug Substance Capacity",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNHlYUVNzdVBqcGh3cU91SEZWN2NtRDhBa21odVlIS3pqUTRfb2NRVkUzV2QwYVZJUG1UNl94S0hPRy1JLWVodndZUjg0cnBZVmE5ZFV4a05fQVE0ZE9UQjJXb1BqaFA5VFpqeHpUTWpDc054V1JhX0ItbXlISjJ4YnhiZGVfeE5ON3lCMUF0Zm1GckFlYmZHcEVkbUZYNUpOd01PQVVpcnpIR3FieGhkQnYyUTBWRU1JX3FDbHZiamluS1VoaDNMb05tM25VZw?oc=5",
-      "published": "2026-12-02T18:30:36+00:00",
-      "source": "BioPharma APAC",
-      "signal": "Watch",
-      "business_area": "Manufacturing / Plants",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The report concerns an ownership change involving the reported buyer and the target company. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting.",
-      "md_action": "Confirm the reported transaction between the reported buyer and the target company, including regulatory/closing status. Review their product portfolios, sites and sourcing model; record a Sri Aditya implication only if a specific customer, supplier, competitor or capacity link is evidenced.",
-      "companies": [],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "BioPharma APAC",
-      "source_credibility": "Standard",
-      "location": "Global",
-      "event_type": "Investment / Acquisition",
-      "what_happened": "WuXi Biologics Plans Hangzhou Site Acquisition to Double Clinical Drug Substance Capacity.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What are the buyer, target, transaction status, product portfolio and facility implications?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 11,
-      "fact_status": "Reported by BioPharma APAC; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "BioPharma APAC",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNHlYUVNzdVBqcGh3cU91SEZWN2NtRDhBa21odVlIS3pqUTRfb2NRVkUzV2QwYVZJUG1UNl94S0hPRy1JLWVodndZUjg0cnBZVmE5ZFV4a05fQVE0ZE9UQjJXb1BqaFA5VFpqeHpUTWpDc054V1JhX0ItbXlISjJ4YnhiZGVfeE5ON3lCMUF0Zm1GckFlYmZHcEVkbUZYNUpOd01PQVVpcnpIR3FieGhkQnYyUTBWRU1JX3FDbHZiamluS1VoaDNMb05tM25VZw?oc=5"
-        }
-      ]
-    },
     {
       "category": "India",
       "title": "Piramal Pharma’s UK facility clears USFDA inspection",
@@ -84,40 +48,40 @@
       ]
     },
     {
-      "category": "India",
-      "title": "Aurobindo Pharma stock gets USFDA inspection closure update",
-      "description": "Aurobindo Pharma stock gets USFDA inspection closure update",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPU01jaTA0RW5LNV9sc0tmUW5wS0lrOXNQbVAxQXdGOThMbGxBZ0M4ckFUajVUX1FJZVBYWUFkZmRZUXlUWDhBQ19TRm5nSU5XLXUyYURrNGExMGRhdlVmbUNoZ2prU1ZWZmdVYmdjSHpRcnpvQUk2S3hzRUFqSkQteV9oM01NX2tHb1Voem5QOFFoaldneUJMMDlvWW9KX0tEalZFd0hFT3VMU0llTFE0RUtKLW5lVk9FREE?oc=5",
-      "published": "2026-12-04T00:23:00+00:00",
-      "source": "AD HOC NEWS",
+      "category": "Global",
+      "title": "Denmark Strengthens Its Position as a Global Pharmaceutical and Life Sciences Hub: Driving Foreign Investment, Manufacturing Expansion and Innovation",
+      "description": "Denmark Strengthens Its Position as a Global Pharmaceutical and Life Sciences Hub: Driving Foreign Investment, Manufacturing Expansion and Innovation",
+      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNWWo2MGYxeDdpZnZ3MF9nRDVTT2xsdzJlWFlMbVRyTnBBRXc4aUV6QzVndl9wWGVKTTBLdXYyU21GaWZ2czlmdmlNdlpWWEt3SnRHT0RMUlJSYjlpdEp0cS1tNmFVaUJWdVZJWVB0ZG1nZGRZTllCbWtUczR2WDdzZ2NjaXNrdHhVVF8ycmZaejR6M0FJUTZVMEpHLU9Dd3JPMERERGxtTFhYVzItLUFIRWh0aDdFR0lVNzNjcGNNXzcxaEQ4NHM1eXpaZkRZMnR2bm1rRnUta0REX0ZBUmhMclZLeXJYaFlBam1zLVlHOWVUSW9VYzFuRDVQRlVUaWZxMWJQNEQ3SkZpTXVSQ2xQQUloNGE?oc=5",
+      "published": "2026-12-03T18:11:39+00:00",
+      "source": "Spherical Insights",
       "signal": "Watch",
-      "business_area": "Regulatory",
+      "business_area": "Investment / Expansion",
       "priority": "Medium",
       "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
       "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
-      "md_action": "Monitor the regulatory development and check for implications to products, approvals or export markets.",
-      "companies": [
-        "Aurobindo Pharma"
+      "md_action": "Monitor the development for further commercial or operational implications.",
+      "companies": [],
+      "project_signals": [
+        "investment"
       ],
-      "project_signals": [],
       "numbers": [],
-      "source_name": "AD HOC NEWS",
+      "source_name": "Spherical Insights",
       "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Regulatory Inspection / Observations",
-      "what_happened": "Aurobindo Pharma stock gets USFDA inspection closure update.",
+      "location": "Global",
+      "event_type": "Industry Development",
+      "what_happened": "Denmark Strengthens Its Position as a Global Pharmaceutical and Life Sciences Hub: Driving Foreign Investment, Manufacturing Expansion and Innovation.",
       "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
       "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What observations were recorded, what is the company's response, and has the regulator issued any subsequent enforcement action?",
+      "investigation_question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?",
       "evidence_level": "Medium",
       "confidence": 45,
       "importance_score": 9,
-      "fact_status": "Reported by AD HOC NEWS; primary source or underlying documents not independently verified",
+      "fact_status": "Reported by Spherical Insights; primary source or underlying documents not independently verified",
       "opportunity_status": "Not applicable",
       "related_sources": [
         {
-          "source": "AD HOC NEWS",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPU01jaTA0RW5LNV9sc0tmUW5wS0lrOXNQbVAxQXdGOThMbGxBZ0M4ckFUajVUX1FJZVBYWUFkZmRZUXlUWDhBQ19TRm5nSU5XLXUyYURrNGExMGRhdlVmbUNoZ2prU1ZWZmdVYmdjSHpRcnpvQUk2S3hzRUFqSkQteV9oM01NX2tHb1Voem5QOFFoaldneUJMMDlvWW9KX0tEalZFd0hFT3VMU0llTFE0RUtKLW5lVk9FREE?oc=5"
+          "source": "Spherical Insights",
+          "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNWWo2MGYxeDdpZnZ3MF9nRDVTT2xsdzJlWFlMbVRyTnBBRXc4aUV6QzVndl9wWGVKTTBLdXYyU21GaWZ2czlmdmlNdlpWWEt3SnRHT0RMUlJSYjlpdEp0cS1tNmFVaUJWdVZJWVB0ZG1nZGRZTllCbWtUczR2WDdzZ2NjaXNrdHhVVF8ycmZaejR6M0FJUTZVMEpHLU9Dd3JPMERERGxtTFhYVzItLUFIRWh0aDdFR0lVNzNjcGNNXzcxaEQ4NHM1eXpaZkRZMnR2bm1rRnUta0REX0ZBUmhMclZLeXJYaFlBam1zLVlHOWVUSW9VYzFuRDVQRlVUaWZxMWJQNEQ3SkZpTXVSQ2xQQUloNGE?oc=5"
         }
       ]
     }
@@ -159,10 +123,10 @@
       "total": 1
     },
     "Manufacturing / Plants": {
-      "watch": 2,
+      "watch": 1,
       "opportunities": 0,
       "risks": 0,
-      "total": 2
+      "total": 1
     },
     "Pharma Industry": {
       "watch": 0,
@@ -171,10 +135,10 @@
       "total": 0
     },
     "Regulatory": {
-      "watch": 1,
+      "watch": 0,
       "opportunities": 0,
       "risks": 0,
-      "total": 1
+      "total": 0
     },
     "Specialty Chemicals": {
       "watch": 0,
@@ -192,29 +156,24 @@
   "daily_brief": {
     "attention": [
       {
-        "title": "WuXi Biologics Plans Hangzhou Site Acquisition to Double Clinical Drug Substance Capacity",
-        "signal": "Watch",
-        "why": "The report concerns an ownership change involving the reported buyer and the target company. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting."
-      },
-      {
         "title": "Piramal Pharma’s UK facility clears USFDA inspection",
         "signal": "Watch",
         "why": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity."
       },
       {
-        "title": "Aurobindo Pharma stock gets USFDA inspection closure update",
+        "title": "Denmark Strengthens Its Position as a Global Pharmaceutical and Life Sciences Hub: Driving Foreign Investment, Manufacturing Expansion and Innovation",
         "signal": "Watch",
         "why": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity."
       }
     ],
     "investigate": [
       {
-        "title": "WuXi Biologics Plans Hangzhou Site Acquisition to Double Clinical Drug Substance Capacity",
-        "question": "What are the buyer, target, transaction status, product portfolio and facility implications?"
-      },
-      {
         "title": "Piramal Pharma’s UK facility clears USFDA inspection",
         "question": "What observations were recorded, what is the company's response, and has the regulator issued any subsequent enforcement action?"
+      },
+      {
+        "title": "Denmark Strengthens Its Position as a Global Pharmaceutical and Life Sciences Hub: Driving Foreign Investment, Manufacturing Expansion and Innovation",
+        "question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?"
       }
     ],
     "management_question": "Which development has the clearest link to our products, customers, suppliers or planned capacity - and what evidence do we need before acting?"
@@ -222,39 +181,44 @@
   "articles": [
     {
       "category": "India",
-      "title": "Aurobindo Pharma stock gets USFDA inspection closure update",
-      "description": "Aurobindo Pharma stock gets USFDA inspection closure update",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPU01jaTA0RW5LNV9sc0tmUW5wS0lrOXNQbVAxQXdGOThMbGxBZ0M4ckFUajVUX1FJZVBYWUFkZmRZUXlUWDhBQ19TRm5nSU5XLXUyYURrNGExMGRhdlVmbUNoZ2prU1ZWZmdVYmdjSHpRcnpvQUk2S3hzRUFqSkQteV9oM01NX2tHb1Voem5QOFFoaldneUJMMDlvWW9KX0tEalZFd0hFT3VMU0llTFE0RUtKLW5lVk9FREE?oc=5",
-      "published": "2026-12-04T00:23:00+00:00",
-      "source": "AD HOC NEWS",
-      "signal": "Watch",
-      "business_area": "Regulatory",
+      "title": "Piramal Plans $50 Mn Expansion to Boost API Manufacturing Capacity in India",
+      "description": "Piramal Plans $50 Mn Expansion to Boost API Manufacturing Capacity in India",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOTBtNWVSdnZqRk9ZcVVKazZ4NEhCdW91aWZXVnNLVEFxaVI5bGZNYmxpWlRqYjNLX1k2RTdRQUVuNkxhYWlieGdvMERHSHpPUldkMEFnSkNhemRGRkJEdmdWTmJ3dElzREM1NnJnWHg5S0Q5eUxfS2VxSjI1aXZZQk1xVGRDUUZ3MjRjNGlCWHVoaFhMLVdVWlNqSTAtbmJlNFhRVDVvNElHVHhY?oc=5",
+      "published": "2026-12-04T07:53:00+00:00",
+      "source": "Digital Health News",
+      "signal": "General",
+      "business_area": "Manufacturing / Plants",
       "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
-      "md_action": "Monitor the regulatory development and check for implications to products, approvals or export markets.",
-      "companies": [
-        "Aurobindo Pharma"
-      ],
+      "relevance": "No specific management signal established from the available report.",
+      "why_it_matters": "The article does not yet contain a sufficiently specific commercial signal for management action.",
+      "md_action": "Monitor for further developments and assess possible business relevance.",
+      "companies": [],
       "project_signals": [],
-      "numbers": [],
-      "source_name": "AD HOC NEWS",
+      "numbers": [
+        "50 mn",
+        "$50 mn"
+      ],
+      "source_name": "Digital Health News",
       "source_credibility": "Standard",
       "location": "India",
-      "event_type": "Regulatory Inspection / Observations",
-      "what_happened": "Aurobindo Pharma stock gets USFDA inspection closure update.",
+      "event_type": "Industry Development",
+      "what_happened": "Piramal Plans $50 Mn Expansion to Boost API Manufacturing Capacity in India.",
       "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
       "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What observations were recorded, what is the company's response, and has the regulator issued any subsequent enforcement action?",
+      "investigation_question": "What evidence would link this Manufacturing / Plants development to Sri Aditya's products, customers or suppliers?",
       "evidence_level": "Medium",
       "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by AD HOC NEWS; primary source or underlying documents not independently verified",
+      "importance_score": 11,
+      "fact_status": "Reported by Digital Health News; primary source or underlying documents not independently verified",
       "opportunity_status": "Not applicable",
       "related_sources": [
         {
-          "source": "AD HOC NEWS",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPU01jaTA0RW5LNV9sc0tmUW5wS0lrOXNQbVAxQXdGOThMbGxBZ0M4ckFUajVUX1FJZVBYWUFkZmRZUXlUWDhBQ19TRm5nSU5XLXUyYURrNGExMGRhdlVmbUNoZ2prU1ZWZmdVYmdjSHpRcnpvQUk2S3hzRUFqSkQteV9oM01NX2tHb1Voem5QOFFoaldneUJMMDlvWW9KX0tEalZFd0hFT3VMU0llTFE0RUtKLW5lVk9FREE?oc=5"
+          "source": "Digital Health News",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOTBtNWVSdnZqRk9ZcVVKazZ4NEhCdW91aWZXVnNLVEFxaVI5bGZNYmxpWlRqYjNLX1k2RTdRQUVuNkxhYWlieGdvMERHSHpPUldkMEFnSkNhemRGRkJEdmdWTmJ3dElzREM1NnJnWHg5S0Q5eUxfS2VxSjI1aXZZQk1xVGRDUUZ3MjRjNGlCWHVoaFhMLVdVWlNqSTAtbmJlNFhRVDVvNElHVHhY?oc=5"
+        },
+        {
+          "source": "https://megaproject.com/",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTHptdWplWmV2UlJZUXU4U09nanpwc0lpUXFfUFl0dVFDX2xTbFY3cW01U1F4ZkF0dmNNOTYzNDB0dWNWa3hQdFJpU3hsZ085X1JVRWdBTmZoWG5PU09BLWd2aU5jdmw2RE9DcUVqamV6T3FzbXBSbHVLY3RUeU4wX1JwZmtWXzYzc1dkd1JVLWhZTUdYSjVKNWpDSm0?oc=5"
         }
       ]
     },
@@ -449,92 +413,6 @@
         {
           "source": "BioEnergy Times",
           "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd1ZDQ2JSSmdSSzZnVXRpY0toVGxKRm93cTkya09EZTN2TnZPODMyLWhJbHQ4UEVWZEsyNWkwQ2k1bmFqX1pEQW5sMklnS01IQ3VocVgtYW4tWDFmaHJzUWFwRjNSRUlfNjlWOXp5UFhZQXU3RUNjcEJiTTFsaHZXTFhHOVdLendoY0JUc0lsblRPTXZsOGxmdzZyYWhPMU1GQXd6Skpjb09jTWdEdmZ4MDVSLVA?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "Hyderabad",
-      "title": "Piramal Pharma plans $50 million expansion at its Digwal manufacturing site — Hyderabad",
-      "description": "Piramal Pharma plans $50 million expansion at its Digwal manufacturing site — Hyderabad",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaXNXb3hOUTJCSXRZazFlY3U1R1ZGUFNFbW1TaEhFRlJJX3RNQUx1ejJpWk9UR2xqLWlHTkMzS0thSHI4UFUtZW9HZXpiSV9XSk5scWNSNlY4NWdCN3JPNWw2RVM2dlBjMUlESnM2cWpsbjRraGp5N3NscnpiYkRyQlowd3B6VXhDVjBsRTFIb0FqaGVPUXc0anpuNmRvOG9O?oc=5",
-      "published": "2026-12-03T02:26:07+00:00",
-      "source": "NYOOOZ",
-      "signal": "General",
-      "business_area": "Manufacturing / Plants",
-      "priority": "Medium",
-      "relevance": "No specific management signal established from the available report.",
-      "why_it_matters": "The article does not yet contain a sufficiently specific commercial signal for management action.",
-      "md_action": "Monitor for further developments and assess possible business relevance.",
-      "companies": [
-        "Piramal Pharma",
-        "Hyderabad Piramal Pharma"
-      ],
-      "project_signals": [],
-      "numbers": [
-        "50 million",
-        "$50 million"
-      ],
-      "source_name": "NYOOOZ",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Industry Development",
-      "what_happened": "Piramal Pharma plans $50 million expansion at its Digwal manufacturing site — Hyderabad.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What evidence would link this Manufacturing / Plants development to Sri Aditya's products, customers or suppliers?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 13,
-      "fact_status": "Reported by NYOOOZ; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "NYOOOZ",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaXNXb3hOUTJCSXRZazFlY3U1R1ZGUFNFbW1TaEhFRlJJX3RNQUx1ejJpWk9UR2xqLWlHTkMzS0thSHI4UFUtZW9HZXpiSV9XSk5scWNSNlY4NWdCN3JPNWw2RVM2dlBjMUlESnM2cWpsbjRraGp5N3NscnpiYkRyQlowd3B6VXhDVjBsRTFIb0FqaGVPUXc0anpuNmRvOG9O?oc=5"
-        },
-        {
-          "source": "https://megaproject.com/",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTHptdWplWmV2UlJZUXU4U09nanpwc0lpUXFfUFl0dVFDX2xTbFY3cW01U1F4ZkF0dmNNOTYzNDB0dWNWa3hQdFJpU3hsZ085X1JVRWdBTmZoWG5PU09BLWd2aU5jdmw2RE9DcUVqamV6T3FzbXBSbHVLY3RUeU4wX1JwZmtWXzYzc1dkd1JVLWhZTUdYSjVKNWpDSm0?oc=5"
-        },
-        {
-          "source": "Digital Health News",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOTBtNWVSdnZqRk9ZcVVKazZ4NEhCdW91aWZXVnNLVEFxaVI5bGZNYmxpWlRqYjNLX1k2RTdRQUVuNkxhYWlieGdvMERHSHpPUldkMEFnSkNhemRGRkJEdmdWTmJ3dElzREM1NnJnWHg5S0Q5eUxfS2VxSjI1aXZZQk1xVGRDUUZ3MjRjNGlCWHVoaFhMLVdVWlNqSTAtbmJlNFhRVDVvNElHVHhY?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "Global",
-      "title": "WuXi Biologics Plans Hangzhou Site Acquisition to Double Clinical Drug Substance Capacity",
-      "description": "WuXi Biologics Plans Hangzhou Site Acquisition to Double Clinical Drug Substance Capacity",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNHlYUVNzdVBqcGh3cU91SEZWN2NtRDhBa21odVlIS3pqUTRfb2NRVkUzV2QwYVZJUG1UNl94S0hPRy1JLWVodndZUjg0cnBZVmE5ZFV4a05fQVE0ZE9UQjJXb1BqaFA5VFpqeHpUTWpDc054V1JhX0ItbXlISjJ4YnhiZGVfeE5ON3lCMUF0Zm1GckFlYmZHcEVkbUZYNUpOd01PQVVpcnpIR3FieGhkQnYyUTBWRU1JX3FDbHZiamluS1VoaDNMb05tM25VZw?oc=5",
-      "published": "2026-12-02T18:30:36+00:00",
-      "source": "BioPharma APAC",
-      "signal": "Watch",
-      "business_area": "Manufacturing / Plants",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The report concerns an ownership change involving the reported buyer and the target company. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting.",
-      "md_action": "Confirm the reported transaction between the reported buyer and the target company, including regulatory/closing status. Review their product portfolios, sites and sourcing model; record a Sri Aditya implication only if a specific customer, supplier, competitor or capacity link is evidenced.",
-      "companies": [],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "BioPharma APAC",
-      "source_credibility": "Standard",
-      "location": "Global",
-      "event_type": "Investment / Acquisition",
-      "what_happened": "WuXi Biologics Plans Hangzhou Site Acquisition to Double Clinical Drug Substance Capacity.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What are the buyer, target, transaction status, product portfolio and facility implications?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 11,
-      "fact_status": "Reported by BioPharma APAC; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "BioPharma APAC",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNHlYUVNzdVBqcGh3cU91SEZWN2NtRDhBa21odVlIS3pqUTRfb2NRVkUzV2QwYVZJUG1UNl94S0hPRy1JLWVodndZUjg0cnBZVmE5ZFV4a05fQVE0ZE9UQjJXb1BqaFA5VFpqeHpUTWpDc054V1JhX0ItbXlISjJ4YnhiZGVfeE5ON3lCMUF0Zm1GckFlYmZHcEVkbUZYNUpOd01PQVVpcnpIR3FieGhkQnYyUTBWRU1JX3FDbHZiamluS1VoaDNMb05tM25VZw?oc=5"
         }
       ]
     }

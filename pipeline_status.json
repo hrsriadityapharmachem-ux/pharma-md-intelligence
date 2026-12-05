@@ -1,12 +1,12 @@
 {
   "status": "success",
-  "last_attempt_at": "2026-12-04T18:23:42.688136+00:00",
-  "last_success_at": "2026-12-04T18:23:42.688148+00:00",
-  "last_content_update_at": "2026-12-04T18:23:42.583355+00:00",
+  "last_attempt_at": "2026-12-05T01:17:35.738929+00:00",
+  "last_success_at": "2026-12-05T01:17:35.738937+00:00",
+  "last_content_update_at": "2026-12-05T01:17:35.639410+00:00",
   "successful_feeds": 20,
   "failed_feeds": 0,
-  "eligible_articles_seen": 11,
-  "published_article_count": 8,
+  "eligible_articles_seen": 8,
+  "published_article_count": 6,
   "message": "All feeds collected and validation passed.",
-  "workflow_run": "https://github.com/hrsriadityapharmachem-ux/pharma-md-intelligence/actions/runs/47397152027"
+  "workflow_run": "https://github.com/hrsriadityapharmachem-ux/pharma-md-intelligence/actions/runs/47460297935"
 }
