@@ -1,87 +1,47 @@
 {
-  "updated": "2026-12-05T01:17:35.639410+00:00",
+  "updated": "2026-12-05T09:16:22.430268+00:00",
   "engine_version": "3.11.2",
-  "article_count": 6,
+  "article_count": 2,
   "opportunity_count": 0,
   "risk_count": 0,
-  "watch_count": 2,
-  "high_priority_count": 2,
+  "watch_count": 1,
+  "high_priority_count": 0,
   "successful_feeds": 20,
   "failed_feeds": 0,
   "must_know": [
     {
-      "category": "India",
-      "title": "Piramal Pharma’s UK facility clears USFDA inspection",
-      "description": "Piramal Pharma’s UK facility clears USFDA inspection",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSG9aUFJ2aEJmX1pDQ29CUlAyRUZ4clFDUU9QMl9oSFNKX091c0lmT0lvVkQxQU9PUTRyME9QOEN0QmhkdU1NWEQxTXdVVm9ub1dqYWJpVjhtZ2VyT3hReGpFN1JZaUdfUl83bFZRc0RqdkNzMnZIdzdrQzhhVnRTOTdWekV5WmE5TkFwWEFR?oc=5",
-      "published": "2026-12-03T13:12:15+00:00",
-      "source": "India Business Trade",
+      "category": "Global",
+      "title": "Palantir Technologies, FIS Sign Five-Year Partnership to Advance AI in Pharmaceutical Manufacturing",
+      "description": "Palantir Technologies, FIS Sign Five-Year Partnership to Advance AI in Pharmaceutical Manufacturing",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWDJtcnEtWlZIbF9zcEhfNl9SMDFIS21rQ3liWVp3M2JnR3dOVXdiLTY2eVZoN3JHdFFLWjlsWC1ySUd0TTZwaEpDRnlVYVdHcC1IWGI0WTR4UW1BTERyZkpaclh3OGptTHNQYXV1V2RHVlkxbERqZWxCeUhPbHNhN0xqM0tHVi1HQnpMWlkyUlc5YXBhM041bmw0RVNGcXJ0VGVTX3h0MnlsTDlIVll3d3VyclM1MUk1TkFEanVLeld3WWVQWWxOcGtzRXg?oc=5",
+      "published": "2026-12-05T06:12:00+00:00",
+      "source": "Digital Health News",
       "signal": "Watch",
       "business_area": "Manufacturing / Plants",
       "priority": "Medium",
       "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
-      "md_action": "Monitor the development for further commercial or operational implications.",
-      "companies": [
-        "Piramal Pharma"
-      ],
+      "why_it_matters": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established.",
+      "md_action": "Identify the organisations, technology or product scope, geography and whether the arrangement covers APIs, intermediates or contract manufacturing. Keep it as market context unless a direct customer, supplier or product link is evidenced.",
+      "companies": [],
       "project_signals": [],
       "numbers": [],
-      "source_name": "India Business Trade",
+      "source_name": "Digital Health News",
       "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Regulatory Inspection / Observations",
-      "what_happened": "Piramal Pharma’s UK facility clears USFDA inspection.",
+      "location": "Global",
+      "event_type": "Partnership / Collaboration",
+      "what_happened": "Palantir Technologies, FIS Sign Five-Year Partnership to Advance AI in Pharmaceutical Manufacturing.",
       "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
       "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What observations were recorded, what is the company's response, and has the regulator issued any subsequent enforcement action?",
+      "investigation_question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?",
       "evidence_level": "Medium",
       "confidence": 45,
       "importance_score": 11,
-      "fact_status": "Reported by India Business Trade; primary source or underlying documents not independently verified",
+      "fact_status": "Reported by Digital Health News; primary source or underlying documents not independently verified",
       "opportunity_status": "Not applicable",
       "related_sources": [
         {
-          "source": "India Business Trade",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSG9aUFJ2aEJmX1pDQ29CUlAyRUZ4clFDUU9QMl9oSFNKX091c0lmT0lvVkQxQU9PUTRyME9QOEN0QmhkdU1NWEQxTXdVVm9ub1dqYWJpVjhtZ2VyT3hReGpFN1JZaUdfUl83bFZRc0RqdkNzMnZIdzdrQzhhVnRTOTdWekV5WmE5TkFwWEFR?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "Global",
-      "title": "Denmark Strengthens Its Position as a Global Pharmaceutical and Life Sciences Hub: Driving Foreign Investment, Manufacturing Expansion and Innovation",
-      "description": "Denmark Strengthens Its Position as a Global Pharmaceutical and Life Sciences Hub: Driving Foreign Investment, Manufacturing Expansion and Innovation",
-      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNWWo2MGYxeDdpZnZ3MF9nRDVTT2xsdzJlWFlMbVRyTnBBRXc4aUV6QzVndl9wWGVKTTBLdXYyU21GaWZ2czlmdmlNdlpWWEt3SnRHT0RMUlJSYjlpdEp0cS1tNmFVaUJWdVZJWVB0ZG1nZGRZTllCbWtUczR2WDdzZ2NjaXNrdHhVVF8ycmZaejR6M0FJUTZVMEpHLU9Dd3JPMERERGxtTFhYVzItLUFIRWh0aDdFR0lVNzNjcGNNXzcxaEQ4NHM1eXpaZkRZMnR2bm1rRnUta0REX0ZBUmhMclZLeXJYaFlBam1zLVlHOWVUSW9VYzFuRDVQRlVUaWZxMWJQNEQ3SkZpTXVSQ2xQQUloNGE?oc=5",
-      "published": "2026-12-03T18:11:39+00:00",
-      "source": "Spherical Insights",
-      "signal": "Watch",
-      "business_area": "Investment / Expansion",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
-      "md_action": "Monitor the development for further commercial or operational implications.",
-      "companies": [],
-      "project_signals": [
-        "investment"
-      ],
-      "numbers": [],
-      "source_name": "Spherical Insights",
-      "source_credibility": "Standard",
-      "location": "Global",
-      "event_type": "Industry Development",
-      "what_happened": "Denmark Strengthens Its Position as a Global Pharmaceutical and Life Sciences Hub: Driving Foreign Investment, Manufacturing Expansion and Innovation.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by Spherical Insights; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "Spherical Insights",
-          "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNWWo2MGYxeDdpZnZ3MF9nRDVTT2xsdzJlWFlMbVRyTnBBRXc4aUV6QzVndl9wWGVKTTBLdXYyU21GaWZ2czlmdmlNdlpWWEt3SnRHT0RMUlJSYjlpdEp0cS1tNmFVaUJWdVZJWVB0ZG1nZGRZTllCbWtUczR2WDdzZ2NjaXNrdHhVVF8ycmZaejR6M0FJUTZVMEpHLU9Dd3JPMERERGxtTFhYVzItLUFIRWh0aDdFR0lVNzNjcGNNXzcxaEQ4NHM1eXpaZkRZMnR2bm1rRnUta0REX0ZBUmhMclZLeXJYaFlBam1zLVlHOWVUSW9VYzFuRDVQRlVUaWZxMWJQNEQ3SkZpTXVSQ2xQQUloNGE?oc=5"
+          "source": "Digital Health News",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWDJtcnEtWlZIbF9zcEhfNl9SMDFIS21rQ3liWVp3M2JnR3dOVXdiLTY2eVZoN3JHdFFLWjlsWC1ySUd0TTZwaEpDRnlVYVdHcC1IWGI0WTR4UW1BTERyZkpaclh3OGptTHNQYXV1V2RHVlkxbERqZWxCeUhPbHNhN0xqM0tHVi1HQnpMWlkyUlc5YXBhM041bmw0RVNGcXJ0VGVTX3h0MnlsTDlIVll3d3VyclM1MUk1TkFEanVLeld3WWVQWWxOcGtzRXg?oc=5"
         }
       ]
     }
@@ -117,10 +77,10 @@
       "total": 0
     },
     "Investment / Expansion": {
-      "watch": 1,
+      "watch": 0,
       "opportunities": 0,
       "risks": 0,
-      "total": 1
+      "total": 0
     },
     "Manufacturing / Plants": {
       "watch": 1,
@@ -156,29 +116,56 @@
   "daily_brief": {
     "attention": [
       {
-        "title": "Piramal Pharma’s UK facility clears USFDA inspection",
+        "title": "Palantir Technologies, FIS Sign Five-Year Partnership to Advance AI in Pharmaceutical Manufacturing",
         "signal": "Watch",
-        "why": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity."
-      },
-      {
-        "title": "Denmark Strengthens Its Position as a Global Pharmaceutical and Life Sciences Hub: Driving Foreign Investment, Manufacturing Expansion and Innovation",
-        "signal": "Watch",
-        "why": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity."
+        "why": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established."
       }
     ],
     "investigate": [
       {
-        "title": "Piramal Pharma’s UK facility clears USFDA inspection",
-        "question": "What observations were recorded, what is the company's response, and has the regulator issued any subsequent enforcement action?"
-      },
-      {
-        "title": "Denmark Strengthens Its Position as a Global Pharmaceutical and Life Sciences Hub: Driving Foreign Investment, Manufacturing Expansion and Innovation",
-        "question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?"
+        "title": "Palantir Technologies, FIS Sign Five-Year Partnership to Advance AI in Pharmaceutical Manufacturing",
+        "question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?"
       }
     ],
     "management_question": "Which development has the clearest link to our products, customers, suppliers or planned capacity - and what evidence do we need before acting?"
   },
   "articles": [
+    {
+      "category": "Global",
+      "title": "Palantir Technologies, FIS Sign Five-Year Partnership to Advance AI in Pharmaceutical Manufacturing",
+      "description": "Palantir Technologies, FIS Sign Five-Year Partnership to Advance AI in Pharmaceutical Manufacturing",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWDJtcnEtWlZIbF9zcEhfNl9SMDFIS21rQ3liWVp3M2JnR3dOVXdiLTY2eVZoN3JHdFFLWjlsWC1ySUd0TTZwaEpDRnlVYVdHcC1IWGI0WTR4UW1BTERyZkpaclh3OGptTHNQYXV1V2RHVlkxbERqZWxCeUhPbHNhN0xqM0tHVi1HQnpMWlkyUlc5YXBhM041bmw0RVNGcXJ0VGVTX3h0MnlsTDlIVll3d3VyclM1MUk1TkFEanVLeld3WWVQWWxOcGtzRXg?oc=5",
+      "published": "2026-12-05T06:12:00+00:00",
+      "source": "Digital Health News",
+      "signal": "Watch",
+      "business_area": "Manufacturing / Plants",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established.",
+      "md_action": "Identify the organisations, technology or product scope, geography and whether the arrangement covers APIs, intermediates or contract manufacturing. Keep it as market context unless a direct customer, supplier or product link is evidenced.",
+      "companies": [],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "Digital Health News",
+      "source_credibility": "Standard",
+      "location": "Global",
+      "event_type": "Partnership / Collaboration",
+      "what_happened": "Palantir Technologies, FIS Sign Five-Year Partnership to Advance AI in Pharmaceutical Manufacturing.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 11,
+      "fact_status": "Reported by Digital Health News; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "Digital Health News",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWDJtcnEtWlZIbF9zcEhfNl9SMDFIS21rQ3liWVp3M2JnR3dOVXdiLTY2eVZoN3JHdFFLWjlsWC1ySUd0TTZwaEpDRnlVYVdHcC1IWGI0WTR4UW1BTERyZkpaclh3OGptTHNQYXV1V2RHVlkxbERqZWxCeUhPbHNhN0xqM0tHVi1HQnpMWlkyUlc5YXBhM041bmw0RVNGcXJ0VGVTX3h0MnlsTDlIVll3d3VyclM1MUk1TkFEanVLeld3WWVQWWxOcGtzRXg?oc=5"
+        }
+      ]
+    },
     {
       "category": "India",
       "title": "Piramal Plans $50 Mn Expansion to Boost API Manufacturing Capacity in India",
@@ -213,206 +200,12 @@
       "opportunity_status": "Not applicable",
       "related_sources": [
         {
-          "source": "Digital Health News",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOTBtNWVSdnZqRk9ZcVVKazZ4NEhCdW91aWZXVnNLVEFxaVI5bGZNYmxpWlRqYjNLX1k2RTdRQUVuNkxhYWlieGdvMERHSHpPUldkMEFnSkNhemRGRkJEdmdWTmJ3dElzREM1NnJnWHg5S0Q5eUxfS2VxSjI1aXZZQk1xVGRDUUZ3MjRjNGlCWHVoaFhMLVdVWlNqSTAtbmJlNFhRVDVvNElHVHhY?oc=5"
-        },
-        {
           "source": "https://megaproject.com/",
           "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTHptdWplWmV2UlJZUXU4U09nanpwc0lpUXFfUFl0dVFDX2xTbFY3cW01U1F4ZkF0dmNNOTYzNDB0dWNWa3hQdFJpU3hsZ085X1JVRWdBTmZoWG5PU09BLWd2aU5jdmw2RE9DcUVqamV6T3FzbXBSbHVLY3RUeU4wX1JwZmtWXzYzc1dkd1JVLWhZTUdYSjVKNWpDSm0?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "Global",
-      "title": "Denmark Strengthens Its Position as a Global Pharmaceutical and Life Sciences Hub: Driving Foreign Investment, Manufacturing Expansion and Innovation",
-      "description": "Denmark Strengthens Its Position as a Global Pharmaceutical and Life Sciences Hub: Driving Foreign Investment, Manufacturing Expansion and Innovation",
-      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNWWo2MGYxeDdpZnZ3MF9nRDVTT2xsdzJlWFlMbVRyTnBBRXc4aUV6QzVndl9wWGVKTTBLdXYyU21GaWZ2czlmdmlNdlpWWEt3SnRHT0RMUlJSYjlpdEp0cS1tNmFVaUJWdVZJWVB0ZG1nZGRZTllCbWtUczR2WDdzZ2NjaXNrdHhVVF8ycmZaejR6M0FJUTZVMEpHLU9Dd3JPMERERGxtTFhYVzItLUFIRWh0aDdFR0lVNzNjcGNNXzcxaEQ4NHM1eXpaZkRZMnR2bm1rRnUta0REX0ZBUmhMclZLeXJYaFlBam1zLVlHOWVUSW9VYzFuRDVQRlVUaWZxMWJQNEQ3SkZpTXVSQ2xQQUloNGE?oc=5",
-      "published": "2026-12-03T18:11:39+00:00",
-      "source": "Spherical Insights",
-      "signal": "Watch",
-      "business_area": "Investment / Expansion",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
-      "md_action": "Monitor the development for further commercial or operational implications.",
-      "companies": [],
-      "project_signals": [
-        "investment"
-      ],
-      "numbers": [],
-      "source_name": "Spherical Insights",
-      "source_credibility": "Standard",
-      "location": "Global",
-      "event_type": "Industry Development",
-      "what_happened": "Denmark Strengthens Its Position as a Global Pharmaceutical and Life Sciences Hub: Driving Foreign Investment, Manufacturing Expansion and Innovation.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by Spherical Insights; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
+        },
         {
-          "source": "Spherical Insights",
-          "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNWWo2MGYxeDdpZnZ3MF9nRDVTT2xsdzJlWFlMbVRyTnBBRXc4aUV6QzVndl9wWGVKTTBLdXYyU21GaWZ2czlmdmlNdlpWWEt3SnRHT0RMUlJSYjlpdEp0cS1tNmFVaUJWdVZJWVB0ZG1nZGRZTllCbWtUczR2WDdzZ2NjaXNrdHhVVF8ycmZaejR6M0FJUTZVMEpHLU9Dd3JPMERERGxtTFhYVzItLUFIRWh0aDdFR0lVNzNjcGNNXzcxaEQ4NHM1eXpaZkRZMnR2bm1rRnUta0REX0ZBUmhMclZLeXJYaFlBam1zLVlHOWVUSW9VYzFuRDVQRlVUaWZxMWJQNEQ3SkZpTXVSQ2xQQUloNGE?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "India",
-      "title": "Piramal Pharma’s UK facility clears USFDA inspection",
-      "description": "Piramal Pharma’s UK facility clears USFDA inspection",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSG9aUFJ2aEJmX1pDQ29CUlAyRUZ4clFDUU9QMl9oSFNKX091c0lmT0lvVkQxQU9PUTRyME9QOEN0QmhkdU1NWEQxTXdVVm9ub1dqYWJpVjhtZ2VyT3hReGpFN1JZaUdfUl83bFZRc0RqdkNzMnZIdzdrQzhhVnRTOTdWekV5WmE5TkFwWEFR?oc=5",
-      "published": "2026-12-03T13:12:15+00:00",
-      "source": "India Business Trade",
-      "signal": "Watch",
-      "business_area": "Manufacturing / Plants",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
-      "md_action": "Monitor the development for further commercial or operational implications.",
-      "companies": [
-        "Piramal Pharma"
-      ],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "India Business Trade",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Regulatory Inspection / Observations",
-      "what_happened": "Piramal Pharma’s UK facility clears USFDA inspection.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What observations were recorded, what is the company's response, and has the regulator issued any subsequent enforcement action?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 11,
-      "fact_status": "Reported by India Business Trade; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "India Business Trade",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSG9aUFJ2aEJmX1pDQ29CUlAyRUZ4clFDUU9QMl9oSFNKX091c0lmT0lvVkQxQU9PUTRyME9QOEN0QmhkdU1NWEQxTXdVVm9ub1dqYWJpVjhtZ2VyT3hReGpFN1JZaUdfUl83bFZRc0RqdkNzMnZIdzdrQzhhVnRTOTdWekV5WmE5TkFwWEFR?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "Hyderabad",
-      "title": "Fire breaks out at Metrochem API factory in Hyderabad’s Jeedimetla",
-      "description": "Fire breaks out at Metrochem API factory in Hyderabad’s Jeedimetla",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9CQmNuRXFjOVNsRDJiRm14Rnh4ZkpnZFlWRHJRN2xhc1lwT3NyMVRaZWZNWFBQMkkzNXNFeXVkaXJydmdCYXR4ak1rNlFpMWJUUllVR1hhTENSWmtaRmpLcFI0U0wwdTRXZ2MyZ1dWYS0xUQ?oc=5",
-      "published": "2026-12-03T08:28:05+00:00",
-      "source": "Hyderabad Mail",
-      "signal": "General",
-      "business_area": "API / Intermediates",
-      "priority": "Medium",
-      "relevance": "No specific management signal established from the available report.",
-      "why_it_matters": "The article does not yet contain a sufficiently specific commercial signal for management action.",
-      "md_action": "Monitor for further developments and assess possible business relevance.",
-      "companies": [],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "Hyderabad Mail",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Industry Development",
-      "what_happened": "Fire breaks out at Metrochem API factory in Hyderabad’s Jeedimetla.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What evidence would link this API / Intermediates development to Sri Aditya's products, customers or suppliers?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 13,
-      "fact_status": "Reported by Hyderabad Mail; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "Hyderabad Mail",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9CQmNuRXFjOVNsRDJiRm14Rnh4ZkpnZFlWRHJRN2xhc1lwT3NyMVRaZWZNWFBQMkkzNXNFeXVkaXJydmdCYXR4ak1rNlFpMWJUUllVR1hhTENSWmtaRmpLcFI0U0wwdTRXZ2MyZ1dWYS0xUQ?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "Vizag / AP",
-      "title": "Steamhouse India Wins ₹409.32 Crore GIDC Contract for Jambusar Bulk Drug Park",
-      "description": "Steamhouse India Wins ₹409.32 Crore GIDC Contract for Jambusar Bulk Drug Park",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRHd5bHVnR1JVdkZPVzNUVzFTR2FiQkhpaTBjOWdndTZOdlc1MmJzNU9zUTlrSlJMRHYybGx2ZzJwY3h3b3FiRkItN1VNa0dzUldWZzM3azRzTjBXMVQxRE1mYUZsSlo5bnkzRVpabmxjd096ajdKVXh6TzNBMXJvLWJ4NGZwTE5HNGw1U19QYWFRNUc5aXVsUk5LZkFYMHRsTlNNc05tLXExelhPTW1VeHpYdm5LTWo0ZTVF?oc=5",
-      "published": "2026-12-03T08:23:27+00:00",
-      "source": "Machine Maker",
-      "signal": "General",
-      "business_area": "API / Intermediates",
-      "priority": "High",
-      "relevance": "No specific management signal established from the available report.",
-      "why_it_matters": "The article does not yet contain a sufficiently specific commercial signal for management action.",
-      "md_action": "Monitor for further developments and assess possible business relevance.",
-      "companies": [],
-      "project_signals": [
-        "bulk drug park"
-      ],
-      "numbers": [
-        "₹409.32 crore",
-        "409.32 crore"
-      ],
-      "source_name": "Machine Maker",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Industry Development",
-      "what_happened": "Steamhouse India Wins ₹409.32 Crore GIDC Contract for Jambusar Bulk Drug Park.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What evidence would link this API / Intermediates development to Sri Aditya's products, customers or suppliers?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 18,
-      "fact_status": "Reported by Machine Maker; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "Machine Maker",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRHd5bHVnR1JVdkZPVzNUVzFTR2FiQkhpaTBjOWdndTZOdlc1MmJzNU9zUTlrSlJMRHYybGx2ZzJwY3h3b3FiRkItN1VNa0dzUldWZzM3azRzTjBXMVQxRE1mYUZsSlo5bnkzRVpabmxjd096ajdKVXh6TzNBMXJvLWJ4NGZwTE5HNGw1U19QYWFRNUc5aXVsUk5LZkFYMHRsTlNNc05tLXExelhPTW1VeHpYdm5LTWo0ZTVF?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "Vizag / AP",
-      "title": "Steamhouse India awarded ₹409.32 crore GIDC project at Bulk Drug Park, Jambusar",
-      "description": "Steamhouse India awarded ₹409.32 crore GIDC project at Bulk Drug Park, Jambusar",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd1ZDQ2JSSmdSSzZnVXRpY0toVGxKRm93cTkya09EZTN2TnZPODMyLWhJbHQ4UEVWZEsyNWkwQ2k1bmFqX1pEQW5sMklnS01IQ3VocVgtYW4tWDFmaHJzUWFwRjNSRUlfNjlWOXp5UFhZQXU3RUNjcEJiTTFsaHZXTFhHOVdLendoY0JUc0lsblRPTXZsOGxmdzZyYWhPMU1GQXd6Skpjb09jTWdEdmZ4MDVSLVA?oc=5",
-      "published": "2026-12-03T07:54:03+00:00",
-      "source": "BioEnergy Times",
-      "signal": "General",
-      "business_area": "API / Intermediates",
-      "priority": "High",
-      "relevance": "No specific management signal established from the available report.",
-      "why_it_matters": "The article does not yet contain a sufficiently specific commercial signal for management action.",
-      "md_action": "Monitor for further developments and assess possible business relevance.",
-      "companies": [],
-      "project_signals": [
-        "bulk drug park"
-      ],
-      "numbers": [
-        "₹409.32 crore",
-        "409.32 crore"
-      ],
-      "source_name": "BioEnergy Times",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Industry Development",
-      "what_happened": "Steamhouse India awarded ₹409.32 crore GIDC project at Bulk Drug Park, Jambusar.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What evidence would link this API / Intermediates development to Sri Aditya's products, customers or suppliers?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 18,
-      "fact_status": "Reported by BioEnergy Times; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "BioEnergy Times",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd1ZDQ2JSSmdSSzZnVXRpY0toVGxKRm93cTkya09EZTN2TnZPODMyLWhJbHQ4UEVWZEsyNWkwQ2k1bmFqX1pEQW5sMklnS01IQ3VocVgtYW4tWDFmaHJzUWFwRjNSRUlfNjlWOXp5UFhZQXU3RUNjcEJiTTFsaHZXTFhHOVdLendoY0JUc0lsblRPTXZsOGxmdzZyYWhPMU1GQXd6Skpjb09jTWdEdmZ4MDVSLVA?oc=5"
+          "source": "Digital Health News",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOTBtNWVSdnZqRk9ZcVVKazZ4NEhCdW91aWZXVnNLVEFxaVI5bGZNYmxpWlRqYjNLX1k2RTdRQUVuNkxhYWlieGdvMERHSHpPUldkMEFnSkNhemRGRkJEdmdWTmJ3dElzREM1NnJnWHg5S0Q5eUxfS2VxSjI1aXZZQk1xVGRDUUZ3MjRjNGlCWHVoaFhMLVdVWlNqSTAtbmJlNFhRVDVvNElHVHhY?oc=5"
         }
       ]
     }
