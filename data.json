@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-06T00:18:50.656788+00:00",
+  "updated": "2026-12-06T07:52:29.430042+00:00",
   "engine_version": "3.11.2",
-  "article_count": 1,
+  "article_count": 2,
   "opportunity_count": 0,
   "risk_count": 0,
-  "watch_count": 1,
+  "watch_count": 2,
   "high_priority_count": 0,
   "successful_feeds": 20,
   "failed_feeds": 0,
@@ -42,6 +42,44 @@
         {
           "source": "Digital Health News",
           "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWDJtcnEtWlZIbF9zcEhfNl9SMDFIS21rQ3liWVp3M2JnR3dOVXdiLTY2eVZoN3JHdFFLWjlsWC1ySUd0TTZwaEpDRnlVYVdHcC1IWGI0WTR4UW1BTERyZkpaclh3OGptTHNQYXV1V2RHVlkxbERqZWxCeUhPbHNhN0xqM0tHVi1HQnpMWlkyUlc5YXBhM041bmw0RVNGcXJ0VGVTX3h0MnlsTDlIVll3d3VyclM1MUk1TkFEanVLeld3WWVQWWxOcGtzRXg?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "Global",
+      "title": "Beximco Pharma wins Scrip Awards 2026 for ‘Community Partnership of the Year’",
+      "description": "Beximco Pharma wins Scrip Awards 2026 for ‘Community Partnership of the Year’",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMlR1Yi1hYTJrd0dENVFJeWVzX1Q2NzJheEN1bkdwSlNybHZBc2Ric3V3bHEyUjZnY0l1OTkwbWJRY0lKMkFFd0pBUDYtd3lXLS1iRGg0cFRmWXhvM3FSVjM5cHNfQ3A3SUFfUHIwLXZiXzZ5T3BxbFNVZDRZXzR1X2lQWEpmcTNfOENYX0xZaklDMTloMlZFMFVQc0FBT2w3aExpdEg1anVueGFhc1g0R0lvNWxIOWs?oc=5",
+      "published": "2026-12-06T06:04:07+00:00",
+      "source": "The Financial Express",
+      "signal": "Watch",
+      "business_area": "Pharma Industry",
+      "priority": "Low",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established.",
+      "md_action": "Identify the organisations, technology or product scope, geography and whether the arrangement covers APIs, intermediates or contract manufacturing. Keep it as market context unless a direct customer, supplier or product link is evidenced.",
+      "companies": [
+        "Beximco Pharma"
+      ],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "The Financial Express",
+      "source_credibility": "Standard",
+      "location": "Global",
+      "event_type": "Partnership / Collaboration",
+      "what_happened": "Beximco Pharma wins Scrip Awards 2026 for ‘Community Partnership of the Year’.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 3,
+      "fact_status": "Reported by The Financial Express; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "The Financial Express",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMlR1Yi1hYTJrd0dENVFJeWVzX1Q2NzJheEN1bkdwSlNybHZBc2Ric3V3bHEyUjZnY0l1OTkwbWJRY0lKMkFFd0pBUDYtd3lXLS1iRGg0cFRmWXhvM3FSVjM5cHNfQ3A3SUFfUHIwLXZiXzZ5T3BxbFNVZDRZXzR1X2lQWEpmcTNfOENYX0xZaklDMTloMlZFMFVQc0FBT2w3aExpdEg1anVueGFhc1g0R0lvNWxIOWs?oc=5"
         }
       ]
     }
@@ -89,10 +127,10 @@
       "total": 1
     },
     "Pharma Industry": {
-      "watch": 0,
+      "watch": 1,
       "opportunities": 0,
       "risks": 0,
-      "total": 0
+      "total": 1
     },
     "Regulatory": {
       "watch": 0,
@@ -119,17 +157,64 @@
         "title": "Palantir Technologies, FIS Sign Five-Year Partnership to Advance AI in Pharmaceutical Manufacturing",
         "signal": "Watch",
         "why": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established."
+      },
+      {
+        "title": "Beximco Pharma wins Scrip Awards 2026 for ‘Community Partnership of the Year’",
+        "signal": "Watch",
+        "why": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established."
       }
     ],
     "investigate": [
       {
         "title": "Palantir Technologies, FIS Sign Five-Year Partnership to Advance AI in Pharmaceutical Manufacturing",
         "question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?"
+      },
+      {
+        "title": "Beximco Pharma wins Scrip Awards 2026 for ‘Community Partnership of the Year’",
+        "question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?"
       }
     ],
     "management_question": "Which development has the clearest link to our products, customers, suppliers or planned capacity - and what evidence do we need before acting?"
   },
   "articles": [
+    {
+      "category": "Global",
+      "title": "Beximco Pharma wins Scrip Awards 2026 for ‘Community Partnership of the Year’",
+      "description": "Beximco Pharma wins Scrip Awards 2026 for ‘Community Partnership of the Year’",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMlR1Yi1hYTJrd0dENVFJeWVzX1Q2NzJheEN1bkdwSlNybHZBc2Ric3V3bHEyUjZnY0l1OTkwbWJRY0lKMkFFd0pBUDYtd3lXLS1iRGg0cFRmWXhvM3FSVjM5cHNfQ3A3SUFfUHIwLXZiXzZ5T3BxbFNVZDRZXzR1X2lQWEpmcTNfOENYX0xZaklDMTloMlZFMFVQc0FBT2w3aExpdEg1anVueGFhc1g0R0lvNWxIOWs?oc=5",
+      "published": "2026-12-06T06:04:07+00:00",
+      "source": "The Financial Express",
+      "signal": "Watch",
+      "business_area": "Pharma Industry",
+      "priority": "Low",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established.",
+      "md_action": "Identify the organisations, technology or product scope, geography and whether the arrangement covers APIs, intermediates or contract manufacturing. Keep it as market context unless a direct customer, supplier or product link is evidenced.",
+      "companies": [
+        "Beximco Pharma"
+      ],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "The Financial Express",
+      "source_credibility": "Standard",
+      "location": "Global",
+      "event_type": "Partnership / Collaboration",
+      "what_happened": "Beximco Pharma wins Scrip Awards 2026 for ‘Community Partnership of the Year’.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 3,
+      "fact_status": "Reported by The Financial Express; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "The Financial Express",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMlR1Yi1hYTJrd0dENVFJeWVzX1Q2NzJheEN1bkdwSlNybHZBc2Ric3V3bHEyUjZnY0l1OTkwbWJRY0lKMkFFd0pBUDYtd3lXLS1iRGg0cFRmWXhvM3FSVjM5cHNfQ3A3SUFfUHIwLXZiXzZ5T3BxbFNVZDRZXzR1X2lQWEpmcTNfOENYX0xZaklDMTloMlZFMFVQc0FBT2w3aExpdEg1anVueGFhc1g0R0lvNWxIOWs?oc=5"
+        }
+      ]
+    },
     {
       "category": "Global",
       "title": "Palantir Technologies, FIS Sign Five-Year Partnership to Advance AI in Pharmaceutical Manufacturing",
