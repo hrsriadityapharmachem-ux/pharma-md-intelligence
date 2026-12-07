@@ -1,85 +1,52 @@
 {
-  "updated": "2026-12-07T04:10:13.344703+00:00",
+  "updated": "2026-12-07T15:23:25.096608+00:00",
   "engine_version": "3.11.2",
-  "article_count": 3,
+  "article_count": 2,
   "opportunity_count": 0,
   "risk_count": 0,
-  "watch_count": 2,
+  "watch_count": 1,
   "high_priority_count": 0,
   "successful_feeds": 20,
   "failed_feeds": 0,
   "must_know": [
     {
-      "category": "Global",
-      "title": "Palantir Technologies, FIS Sign Five-Year Partnership to Advance AI in Pharmaceutical Manufacturing",
-      "description": "Palantir Technologies, FIS Sign Five-Year Partnership to Advance AI in Pharmaceutical Manufacturing",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWDJtcnEtWlZIbF9zcEhfNl9SMDFIS21rQ3liWVp3M2JnR3dOVXdiLTY2eVZoN3JHdFFLWjlsWC1ySUd0TTZwaEpDRnlVYVdHcC1IWGI0WTR4UW1BTERyZkpaclh3OGptTHNQYXV1V2RHVlkxbERqZWxCeUhPbHNhN0xqM0tHVi1HQnpMWlkyUlc5YXBhM041bmw0RVNGcXJ0VGVTX3h0MnlsTDlIVll3d3VyclM1MUk1TkFEanVLeld3WWVQWWxOcGtzRXg?oc=5",
-      "published": "2026-12-05T06:12:00+00:00",
-      "source": "Digital Health News",
+      "category": "India",
+      "title": "Govt commits US$1 billion to local drug production, invites Indian Pharmaceutical Investment",
+      "description": "Govt commits US$1 billion to local drug production, invites Indian Pharmaceutical Investment",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdXpvbDFLOUZOb2hBODRJRUhId0ZBLVJiT3BMNU5ETk5Rd1FXY1JOZ3BaUVhmUUVFZ180aG9KS090QWxsZklnMk5xWE41SndPM0Mtd3Y3UUZlTHdHcjI5b3lEQmNodlVZeGxVRDZHQnItX093LVVsdk5OUFYtWFdfT0VadEZaWElFbnhQUUxCX2dQZmt2UGNoWVc1RdIBmgFBVV95cUxNcnVfR2RHMjg4U1Z5Z3VVMW01a3FYZGNJc0x4SWJXWHBmOUd6OXVodTBoYWNad0VwbFRhWTJVRVpPUk1rN3p6TWZoS1dOQWJrWDNrdzNjRWUxM0VrUFhwRlotdVFKOEtnQkl6TDRzTFlUbWg2Q3I4eEdLWmJBZDR0VTFmcEJnSHFxMjBSS2toc1hkR0d6SXQyek1n?oc=5",
+      "published": "2026-12-07T12:34:00+00:00",
+      "source": "Modern Ghana",
       "signal": "Watch",
-      "business_area": "Manufacturing / Plants",
+      "business_area": "Investment / Expansion",
       "priority": "Medium",
       "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established.",
-      "md_action": "Identify the organisations, technology or product scope, geography and whether the arrangement covers APIs, intermediates or contract manufacturing. Keep it as market context unless a direct customer, supplier or product link is evidenced.",
+      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
+      "md_action": "Monitor the development for further commercial or operational implications.",
       "companies": [],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "Digital Health News",
-      "source_credibility": "Standard",
-      "location": "Global",
-      "event_type": "Partnership / Collaboration",
-      "what_happened": "Palantir Technologies, FIS Sign Five-Year Partnership to Advance AI in Pharmaceutical Manufacturing.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 11,
-      "fact_status": "Reported by Digital Health News; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "Digital Health News",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWDJtcnEtWlZIbF9zcEhfNl9SMDFIS21rQ3liWVp3M2JnR3dOVXdiLTY2eVZoN3JHdFFLWjlsWC1ySUd0TTZwaEpDRnlVYVdHcC1IWGI0WTR4UW1BTERyZkpaclh3OGptTHNQYXV1V2RHVlkxbERqZWxCeUhPbHNhN0xqM0tHVi1HQnpMWlkyUlc5YXBhM041bmw0RVNGcXJ0VGVTX3h0MnlsTDlIVll3d3VyclM1MUk1TkFEanVLeld3WWVQWWxOcGtzRXg?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "Global",
-      "title": "Beximco Pharma wins Scrip Awards 2026 for ‘Community Partnership of the Year’",
-      "description": "Beximco Pharma wins Scrip Awards 2026 for ‘Community Partnership of the Year’",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMlR1Yi1hYTJrd0dENVFJeWVzX1Q2NzJheEN1bkdwSlNybHZBc2Ric3V3bHEyUjZnY0l1OTkwbWJRY0lKMkFFd0pBUDYtd3lXLS1iRGg0cFRmWXhvM3FSVjM5cHNfQ3A3SUFfUHIwLXZiXzZ5T3BxbFNVZDRZXzR1X2lQWEpmcTNfOENYX0xZaklDMTloMlZFMFVQc0FBT2w3aExpdEg1anVueGFhc1g0R0lvNWxIOWs?oc=5",
-      "published": "2026-12-06T06:04:07+00:00",
-      "source": "The Financial Express",
-      "signal": "Watch",
-      "business_area": "Pharma Industry",
-      "priority": "Low",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established.",
-      "md_action": "Identify the organisations, technology or product scope, geography and whether the arrangement covers APIs, intermediates or contract manufacturing. Keep it as market context unless a direct customer, supplier or product link is evidenced.",
-      "companies": [
-        "Beximco Pharma"
+      "project_signals": [
+        "investment"
       ],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "The Financial Express",
+      "numbers": [
+        "1 billion",
+        "$1 billion"
+      ],
+      "source_name": "Modern Ghana",
       "source_credibility": "Standard",
-      "location": "Global",
-      "event_type": "Partnership / Collaboration",
-      "what_happened": "Beximco Pharma wins Scrip Awards 2026 for ‘Community Partnership of the Year’.",
+      "location": "India",
+      "event_type": "Industry Development",
+      "what_happened": "Govt commits US$1 billion to local drug production, invites Indian Pharmaceutical Investment.",
       "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
       "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?",
+      "investigation_question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?",
       "evidence_level": "Medium",
       "confidence": 45,
-      "importance_score": 3,
-      "fact_status": "Reported by The Financial Express; primary source or underlying documents not independently verified",
+      "importance_score": 9,
+      "fact_status": "Reported by Modern Ghana; primary source or underlying documents not independently verified",
       "opportunity_status": "Not applicable",
       "related_sources": [
         {
-          "source": "The Financial Express",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMlR1Yi1hYTJrd0dENVFJeWVzX1Q2NzJheEN1bkdwSlNybHZBc2Ric3V3bHEyUjZnY0l1OTkwbWJRY0lKMkFFd0pBUDYtd3lXLS1iRGg0cFRmWXhvM3FSVjM5cHNfQ3A3SUFfUHIwLXZiXzZ5T3BxbFNVZDRZXzR1X2lQWEpmcTNfOENYX0xZaklDMTloMlZFMFVQc0FBT2w3aExpdEg1anVueGFhc1g0R0lvNWxIOWs?oc=5"
+          "source": "Modern Ghana",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdXpvbDFLOUZOb2hBODRJRUhId0ZBLVJiT3BMNU5ETk5Rd1FXY1JOZ3BaUVhmUUVFZ180aG9KS090QWxsZklnMk5xWE41SndPM0Mtd3Y3UUZlTHdHcjI5b3lEQmNodlVZeGxVRDZHQnItX093LVVsdk5OUFYtWFdfT0VadEZaWElFbnhQUUxCX2dQZmt2UGNoWVc1RdIBmgFBVV95cUxNcnVfR2RHMjg4U1Z5Z3VVMW01a3FYZGNJc0x4SWJXWHBmOUd6OXVodTBoYWNad0VwbFRhWTJVRVpPUk1rN3p6TWZoS1dOQWJrWDNrdzNjRWUxM0VrUFhwRlotdVFKOEtnQkl6TDRzTFlUbWg2Q3I4eEdLWmJBZDR0VTFmcEJnSHFxMjBSS2toc1hkR0d6SXQyek1n?oc=5"
         }
       ]
     }
@@ -115,22 +82,22 @@
       "total": 0
     },
     "Investment / Expansion": {
+      "watch": 1,
+      "opportunities": 0,
+      "risks": 0,
+      "total": 1
+    },
+    "Manufacturing / Plants": {
       "watch": 0,
       "opportunities": 0,
       "risks": 0,
       "total": 0
     },
-    "Manufacturing / Plants": {
-      "watch": 1,
-      "opportunities": 0,
-      "risks": 0,
-      "total": 1
-    },
     "Pharma Industry": {
-      "watch": 1,
+      "watch": 0,
       "opportunities": 0,
       "risks": 0,
-      "total": 1
+      "total": 0
     },
     "Regulatory": {
       "watch": 0,
@@ -154,29 +121,61 @@
   "daily_brief": {
     "attention": [
       {
-        "title": "Palantir Technologies, FIS Sign Five-Year Partnership to Advance AI in Pharmaceutical Manufacturing",
+        "title": "Govt commits US$1 billion to local drug production, invites Indian Pharmaceutical Investment",
         "signal": "Watch",
-        "why": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established."
-      },
-      {
-        "title": "Beximco Pharma wins Scrip Awards 2026 for ‘Community Partnership of the Year’",
-        "signal": "Watch",
-        "why": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established."
+        "why": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity."
       }
     ],
     "investigate": [
       {
-        "title": "Palantir Technologies, FIS Sign Five-Year Partnership to Advance AI in Pharmaceutical Manufacturing",
-        "question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?"
-      },
-      {
-        "title": "Beximco Pharma wins Scrip Awards 2026 for ‘Community Partnership of the Year’",
-        "question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?"
+        "title": "Govt commits US$1 billion to local drug production, invites Indian Pharmaceutical Investment",
+        "question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?"
       }
     ],
     "management_question": "Which development has the clearest link to our products, customers, suppliers or planned capacity - and what evidence do we need before acting?"
   },
   "articles": [
+    {
+      "category": "India",
+      "title": "Govt commits US$1 billion to local drug production, invites Indian Pharmaceutical Investment",
+      "description": "Govt commits US$1 billion to local drug production, invites Indian Pharmaceutical Investment",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdXpvbDFLOUZOb2hBODRJRUhId0ZBLVJiT3BMNU5ETk5Rd1FXY1JOZ3BaUVhmUUVFZ180aG9KS090QWxsZklnMk5xWE41SndPM0Mtd3Y3UUZlTHdHcjI5b3lEQmNodlVZeGxVRDZHQnItX093LVVsdk5OUFYtWFdfT0VadEZaWElFbnhQUUxCX2dQZmt2UGNoWVc1RdIBmgFBVV95cUxNcnVfR2RHMjg4U1Z5Z3VVMW01a3FYZGNJc0x4SWJXWHBmOUd6OXVodTBoYWNad0VwbFRhWTJVRVpPUk1rN3p6TWZoS1dOQWJrWDNrdzNjRWUxM0VrUFhwRlotdVFKOEtnQkl6TDRzTFlUbWg2Q3I4eEdLWmJBZDR0VTFmcEJnSHFxMjBSS2toc1hkR0d6SXQyek1n?oc=5",
+      "published": "2026-12-07T12:34:00+00:00",
+      "source": "Modern Ghana",
+      "signal": "Watch",
+      "business_area": "Investment / Expansion",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
+      "md_action": "Monitor the development for further commercial or operational implications.",
+      "companies": [],
+      "project_signals": [
+        "investment"
+      ],
+      "numbers": [
+        "1 billion",
+        "$1 billion"
+      ],
+      "source_name": "Modern Ghana",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Industry Development",
+      "what_happened": "Govt commits US$1 billion to local drug production, invites Indian Pharmaceutical Investment.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 9,
+      "fact_status": "Reported by Modern Ghana; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "Modern Ghana",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdXpvbDFLOUZOb2hBODRJRUhId0ZBLVJiT3BMNU5ETk5Rd1FXY1JOZ3BaUVhmUUVFZ180aG9KS090QWxsZklnMk5xWE41SndPM0Mtd3Y3UUZlTHdHcjI5b3lEQmNodlVZeGxVRDZHQnItX093LVVsdk5OUFYtWFdfT0VadEZaWElFbnhQUUxCX2dQZmt2UGNoWVc1RdIBmgFBVV95cUxNcnVfR2RHMjg4U1Z5Z3VVMW01a3FYZGNJc0x4SWJXWHBmOUd6OXVodTBoYWNad0VwbFRhWTJVRVpPUk1rN3p6TWZoS1dOQWJrWDNrdzNjRWUxM0VrUFhwRlotdVFKOEtnQkl6TDRzTFlUbWg2Q3I4eEdLWmJBZDR0VTFmcEJnSHFxMjBSS2toc1hkR0d6SXQyek1n?oc=5"
+        }
+      ]
+    },
     {
       "category": "Vizag / AP",
       "title": "Aurobindo Pharma sets up wholly owned subsidiary in Zambia for pharma manufacturing operations",
@@ -212,80 +211,6 @@
         {
           "source": "CNBC TV18",
           "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNOHlhWmlRdVZtbkpqNzJfYjFhMzBRdXRjZXZZYXlxSDRFWnAtS1B5dzhodFdJVXAyOHhCeVhGNFQ1cl9IaE4wY1MxQWNjQlVoVEl6aFV0eFVpOWlyT20zeFpTMGRELUpIU1BQZTRHRHdIdWMzVnBld082d195SDRkX0dIUy1sUS0yNnFrallYU3BpcUR1OEc2TU9FV2hTUjVxTVFjaTlDRl9UVW9DdDVYUjlOWDhnREIwOFVSVW84UzI0OVhxbzZTQVRUeDFsd3hvYlAteDdTX3pBNW5USkQtMklnSDVud9IB6wFBVV95cUxPS2VFVGlLQkhwd0FsbDN5SkRNaXB6MDNHVHZ1aWhOSVZESjEydnVmWkk2SDBQbjZmSGhwRWZUbzRMUWVqWUhLWlYxd2ZBMDZ2Q0pBM2Z1T0t5dF9oSm9qNWhpRTR5S2l4eFZmaVVWMVZKSzltYnM0TGJFRUdTTWFrYVJ5anpIclFIUFFCV3Z4MWprZnhiWno2NkVBZHIzQnBPX3U4YUxBTGNHbzJWbHdfaWZ1M3oxZ2pnYXcyRzM1V2pMSXpfUzZLRFNqN0hqUkY3bk1ud2NMUWsydm03OXMzUENEWmJWWkVGcDVJ?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "Global",
-      "title": "Beximco Pharma wins Scrip Awards 2026 for ‘Community Partnership of the Year’",
-      "description": "Beximco Pharma wins Scrip Awards 2026 for ‘Community Partnership of the Year’",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMlR1Yi1hYTJrd0dENVFJeWVzX1Q2NzJheEN1bkdwSlNybHZBc2Ric3V3bHEyUjZnY0l1OTkwbWJRY0lKMkFFd0pBUDYtd3lXLS1iRGg0cFRmWXhvM3FSVjM5cHNfQ3A3SUFfUHIwLXZiXzZ5T3BxbFNVZDRZXzR1X2lQWEpmcTNfOENYX0xZaklDMTloMlZFMFVQc0FBT2w3aExpdEg1anVueGFhc1g0R0lvNWxIOWs?oc=5",
-      "published": "2026-12-06T06:04:07+00:00",
-      "source": "The Financial Express",
-      "signal": "Watch",
-      "business_area": "Pharma Industry",
-      "priority": "Low",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established.",
-      "md_action": "Identify the organisations, technology or product scope, geography and whether the arrangement covers APIs, intermediates or contract manufacturing. Keep it as market context unless a direct customer, supplier or product link is evidenced.",
-      "companies": [
-        "Beximco Pharma"
-      ],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "The Financial Express",
-      "source_credibility": "Standard",
-      "location": "Global",
-      "event_type": "Partnership / Collaboration",
-      "what_happened": "Beximco Pharma wins Scrip Awards 2026 for ‘Community Partnership of the Year’.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 3,
-      "fact_status": "Reported by The Financial Express; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "The Financial Express",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMlR1Yi1hYTJrd0dENVFJeWVzX1Q2NzJheEN1bkdwSlNybHZBc2Ric3V3bHEyUjZnY0l1OTkwbWJRY0lKMkFFd0pBUDYtd3lXLS1iRGg0cFRmWXhvM3FSVjM5cHNfQ3A3SUFfUHIwLXZiXzZ5T3BxbFNVZDRZXzR1X2lQWEpmcTNfOENYX0xZaklDMTloMlZFMFVQc0FBT2w3aExpdEg1anVueGFhc1g0R0lvNWxIOWs?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "Global",
-      "title": "Palantir Technologies, FIS Sign Five-Year Partnership to Advance AI in Pharmaceutical Manufacturing",
-      "description": "Palantir Technologies, FIS Sign Five-Year Partnership to Advance AI in Pharmaceutical Manufacturing",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWDJtcnEtWlZIbF9zcEhfNl9SMDFIS21rQ3liWVp3M2JnR3dOVXdiLTY2eVZoN3JHdFFLWjlsWC1ySUd0TTZwaEpDRnlVYVdHcC1IWGI0WTR4UW1BTERyZkpaclh3OGptTHNQYXV1V2RHVlkxbERqZWxCeUhPbHNhN0xqM0tHVi1HQnpMWlkyUlc5YXBhM041bmw0RVNGcXJ0VGVTX3h0MnlsTDlIVll3d3VyclM1MUk1TkFEanVLeld3WWVQWWxOcGtzRXg?oc=5",
-      "published": "2026-12-05T06:12:00+00:00",
-      "source": "Digital Health News",
-      "signal": "Watch",
-      "business_area": "Manufacturing / Plants",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established.",
-      "md_action": "Identify the organisations, technology or product scope, geography and whether the arrangement covers APIs, intermediates or contract manufacturing. Keep it as market context unless a direct customer, supplier or product link is evidenced.",
-      "companies": [],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "Digital Health News",
-      "source_credibility": "Standard",
-      "location": "Global",
-      "event_type": "Partnership / Collaboration",
-      "what_happened": "Palantir Technologies, FIS Sign Five-Year Partnership to Advance AI in Pharmaceutical Manufacturing.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 11,
-      "fact_status": "Reported by Digital Health News; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "Digital Health News",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWDJtcnEtWlZIbF9zcEhfNl9SMDFIS21rQ3liWVp3M2JnR3dOVXdiLTY2eVZoN3JHdFFLWjlsWC1ySUd0TTZwaEpDRnlVYVdHcC1IWGI0WTR4UW1BTERyZkpaclh3OGptTHNQYXV1V2RHVlkxbERqZWxCeUhPbHNhN0xqM0tHVi1HQnpMWlkyUlc5YXBhM041bmw0RVNGcXJ0VGVTX3h0MnlsTDlIVll3d3VyclM1MUk1TkFEanVLeld3WWVQWWxOcGtzRXg?oc=5"
         }
       ]
     }
