@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-07T15:23:25.096608+00:00",
+  "updated": "2026-12-08T04:32:09.173329+00:00",
   "engine_version": "3.11.2",
-  "article_count": 2,
+  "article_count": 3,
   "opportunity_count": 0,
   "risk_count": 0,
-  "watch_count": 1,
+  "watch_count": 2,
   "high_priority_count": 0,
   "successful_feeds": 20,
   "failed_feeds": 0,
@@ -47,6 +47,44 @@
         {
           "source": "Modern Ghana",
           "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdXpvbDFLOUZOb2hBODRJRUhId0ZBLVJiT3BMNU5ETk5Rd1FXY1JOZ3BaUVhmUUVFZ180aG9KS090QWxsZklnMk5xWE41SndPM0Mtd3Y3UUZlTHdHcjI5b3lEQmNodlVZeGxVRDZHQnItX093LVVsdk5OUFYtWFdfT0VadEZaWElFbnhQUUxCX2dQZmt2UGNoWVc1RdIBmgFBVV95cUxNcnVfR2RHMjg4U1Z5Z3VVMW01a3FYZGNJc0x4SWJXWHBmOUd6OXVodTBoYWNad0VwbFRhWTJVRVpPUk1rN3p6TWZoS1dOQWJrWDNrdzNjRWUxM0VrUFhwRlotdVFKOEtnQkl6TDRzTFlUbWg2Q3I4eEdLWmJBZDR0VTFmcEJnSHFxMjBSS2toc1hkR0d6SXQyek1n?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "Global",
+      "title": "Prestige Biopharma Signs 'Tuznue' Partnership with Canada's JAMP Pharma",
+      "description": "Prestige Biopharma Signs 'Tuznue' Partnership with Canada's JAMP Pharma",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2aU14RF8zQlVtODJZTmUyM0JNNDFiLWN2TzA0WGpQWXk0Q2x5dWlpMVpHbURNSWRPWXlIcUptWkEtZ1JZRi1aXzk5a01MdU5SaUF0NGxZdVZhNG1hMG1nRmRoXzI?oc=5",
+      "published": "2026-12-07T23:15:29+00:00",
+      "source": "아시아경제",
+      "signal": "Watch",
+      "business_area": "Pharma Industry",
+      "priority": "Low",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established.",
+      "md_action": "Identify the organisations, technology or product scope, geography and whether the arrangement covers APIs, intermediates or contract manufacturing. Keep it as market context unless a direct customer, supplier or product link is evidenced.",
+      "companies": [
+        "Canada's JAMP Pharma"
+      ],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "아시아경제",
+      "source_credibility": "Standard",
+      "location": "Global",
+      "event_type": "Partnership / Collaboration",
+      "what_happened": "Prestige Biopharma Signs 'Tuznue' Partnership with Canada's JAMP Pharma.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 3,
+      "fact_status": "Reported by 아시아경제; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "아시아경제",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2aU14RF8zQlVtODJZTmUyM0JNNDFiLWN2TzA0WGpQWXk0Q2x5dWlpMVpHbURNSWRPWXlIcUptWkEtZ1JZRi1aXzk5a01MdU5SaUF0NGxZdVZhNG1hMG1nRmRoXzI?oc=5"
         }
       ]
     }
@@ -94,10 +132,10 @@
       "total": 0
     },
     "Pharma Industry": {
-      "watch": 0,
+      "watch": 1,
       "opportunities": 0,
       "risks": 0,
-      "total": 0
+      "total": 1
     },
     "Regulatory": {
       "watch": 0,
@@ -124,17 +162,64 @@
         "title": "Govt commits US$1 billion to local drug production, invites Indian Pharmaceutical Investment",
         "signal": "Watch",
         "why": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity."
+      },
+      {
+        "title": "Prestige Biopharma Signs 'Tuznue' Partnership with Canada's JAMP Pharma",
+        "signal": "Watch",
+        "why": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established."
       }
     ],
     "investigate": [
       {
         "title": "Govt commits US$1 billion to local drug production, invites Indian Pharmaceutical Investment",
         "question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?"
+      },
+      {
+        "title": "Prestige Biopharma Signs 'Tuznue' Partnership with Canada's JAMP Pharma",
+        "question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?"
       }
     ],
     "management_question": "Which development has the clearest link to our products, customers, suppliers or planned capacity - and what evidence do we need before acting?"
   },
   "articles": [
+    {
+      "category": "Global",
+      "title": "Prestige Biopharma Signs 'Tuznue' Partnership with Canada's JAMP Pharma",
+      "description": "Prestige Biopharma Signs 'Tuznue' Partnership with Canada's JAMP Pharma",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2aU14RF8zQlVtODJZTmUyM0JNNDFiLWN2TzA0WGpQWXk0Q2x5dWlpMVpHbURNSWRPWXlIcUptWkEtZ1JZRi1aXzk5a01MdU5SaUF0NGxZdVZhNG1hMG1nRmRoXzI?oc=5",
+      "published": "2026-12-07T23:15:29+00:00",
+      "source": "아시아경제",
+      "signal": "Watch",
+      "business_area": "Pharma Industry",
+      "priority": "Low",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established.",
+      "md_action": "Identify the organisations, technology or product scope, geography and whether the arrangement covers APIs, intermediates or contract manufacturing. Keep it as market context unless a direct customer, supplier or product link is evidenced.",
+      "companies": [
+        "Canada's JAMP Pharma"
+      ],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "아시아경제",
+      "source_credibility": "Standard",
+      "location": "Global",
+      "event_type": "Partnership / Collaboration",
+      "what_happened": "Prestige Biopharma Signs 'Tuznue' Partnership with Canada's JAMP Pharma.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 3,
+      "fact_status": "Reported by 아시아경제; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "아시아경제",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2aU14RF8zQlVtODJZTmUyM0JNNDFiLWN2TzA0WGpQWXk0Q2x5dWlpMVpHbURNSWRPWXlIcUptWkEtZ1JZRi1aXzk5a01MdU5SaUF0NGxZdVZhNG1hMG1nRmRoXzI?oc=5"
+        }
+      ]
+    },
     {
       "category": "India",
       "title": "Govt commits US$1 billion to local drug production, invites Indian Pharmaceutical Investment",
