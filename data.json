@@ -1,90 +1,122 @@
 {
-  "updated": "2026-12-08T04:32:09.173329+00:00",
+  "updated": "2026-12-08T15:52:50.002541+00:00",
   "engine_version": "3.11.2",
-  "article_count": 3,
+  "article_count": 4,
   "opportunity_count": 0,
   "risk_count": 0,
-  "watch_count": 2,
+  "watch_count": 4,
   "high_priority_count": 0,
   "successful_feeds": 20,
   "failed_feeds": 0,
   "must_know": [
     {
       "category": "India",
-      "title": "Govt commits US$1 billion to local drug production, invites Indian Pharmaceutical Investment",
-      "description": "Govt commits US$1 billion to local drug production, invites Indian Pharmaceutical Investment",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdXpvbDFLOUZOb2hBODRJRUhId0ZBLVJiT3BMNU5ETk5Rd1FXY1JOZ3BaUVhmUUVFZ180aG9KS090QWxsZklnMk5xWE41SndPM0Mtd3Y3UUZlTHdHcjI5b3lEQmNodlVZeGxVRDZHQnItX093LVVsdk5OUFYtWFdfT0VadEZaWElFbnhQUUxCX2dQZmt2UGNoWVc1RdIBmgFBVV95cUxNcnVfR2RHMjg4U1Z5Z3VVMW01a3FYZGNJc0x4SWJXWHBmOUd6OXVodTBoYWNad0VwbFRhWTJVRVpPUk1rN3p6TWZoS1dOQWJrWDNrdzNjRWUxM0VrUFhwRlotdVFKOEtnQkl6TDRzTFlUbWg2Q3I4eEdLWmJBZDR0VTFmcEJnSHFxMjBSS2toc1hkR0d6SXQyek1n?oc=5",
-      "published": "2026-12-07T12:34:00+00:00",
-      "source": "Modern Ghana",
+      "title": "Kenya proposes pharmaceutical manufacturing partnership with India",
+      "description": "Kenya proposes pharmaceutical manufacturing partnership with India",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORVI5YS1DLW9CZDdPdmRXMktYV0JZRnJZTzZ6NHNBZlFFY3kyVVFtVG5ieUUwZzBWSExLdmtJTUJ2cjFKNXlCcEU5Z09QMUNDdC1yUXV1TzdWOFFmSHJvczVxWVZjU0JMeWR5UWg4bUEtWlllX1ZFeEZaY3hqOWZ1V3V3THk2NjBCLVNsa0dQVGYzdERyemRQdDEwQQ?oc=5",
+      "published": "2026-12-08T12:03:51+00:00",
+      "source": "TV BRICS",
       "signal": "Watch",
-      "business_area": "Investment / Expansion",
+      "business_area": "Manufacturing / Plants",
       "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
-      "md_action": "Monitor the development for further commercial or operational implications.",
-      "companies": [],
-      "project_signals": [
-        "investment"
-      ],
-      "numbers": [
-        "1 billion",
-        "$1 billion"
-      ],
-      "source_name": "Modern Ghana",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Industry Development",
-      "what_happened": "Govt commits US$1 billion to local drug production, invites Indian Pharmaceutical Investment.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by Modern Ghana; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "Modern Ghana",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdXpvbDFLOUZOb2hBODRJRUhId0ZBLVJiT3BMNU5ETk5Rd1FXY1JOZ3BaUVhmUUVFZ180aG9KS090QWxsZklnMk5xWE41SndPM0Mtd3Y3UUZlTHdHcjI5b3lEQmNodlVZeGxVRDZHQnItX093LVVsdk5OUFYtWFdfT0VadEZaWElFbnhQUUxCX2dQZmt2UGNoWVc1RdIBmgFBVV95cUxNcnVfR2RHMjg4U1Z5Z3VVMW01a3FYZGNJc0x4SWJXWHBmOUd6OXVodTBoYWNad0VwbFRhWTJVRVpPUk1rN3p6TWZoS1dOQWJrWDNrdzNjRWUxM0VrUFhwRlotdVFKOEtnQkl6TDRzTFlUbWg2Q3I4eEdLWmJBZDR0VTFmcEJnSHFxMjBSS2toc1hkR0d6SXQyek1n?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "Global",
-      "title": "Prestige Biopharma Signs 'Tuznue' Partnership with Canada's JAMP Pharma",
-      "description": "Prestige Biopharma Signs 'Tuznue' Partnership with Canada's JAMP Pharma",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2aU14RF8zQlVtODJZTmUyM0JNNDFiLWN2TzA0WGpQWXk0Q2x5dWlpMVpHbURNSWRPWXlIcUptWkEtZ1JZRi1aXzk5a01MdU5SaUF0NGxZdVZhNG1hMG1nRmRoXzI?oc=5",
-      "published": "2026-12-07T23:15:29+00:00",
-      "source": "아시아경제",
-      "signal": "Watch",
-      "business_area": "Pharma Industry",
-      "priority": "Low",
       "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
       "why_it_matters": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established.",
       "md_action": "Identify the organisations, technology or product scope, geography and whether the arrangement covers APIs, intermediates or contract manufacturing. Keep it as market context unless a direct customer, supplier or product link is evidenced.",
-      "companies": [
-        "Canada's JAMP Pharma"
-      ],
+      "companies": [],
       "project_signals": [],
       "numbers": [],
-      "source_name": "아시아경제",
+      "source_name": "TV BRICS",
       "source_credibility": "Standard",
-      "location": "Global",
+      "location": "India",
       "event_type": "Partnership / Collaboration",
-      "what_happened": "Prestige Biopharma Signs 'Tuznue' Partnership with Canada's JAMP Pharma.",
+      "what_happened": "Kenya proposes pharmaceutical manufacturing partnership with India.",
       "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
       "risk": "No specific material risk identified from the available evidence.",
       "investigation_question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?",
       "evidence_level": "Medium",
       "confidence": 45,
-      "importance_score": 3,
-      "fact_status": "Reported by 아시아경제; primary source or underlying documents not independently verified",
+      "importance_score": 11,
+      "fact_status": "Reported by TV BRICS; primary source or underlying documents not independently verified",
       "opportunity_status": "Not applicable",
       "related_sources": [
         {
-          "source": "아시아경제",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2aU14RF8zQlVtODJZTmUyM0JNNDFiLWN2TzA0WGpQWXk0Q2x5dWlpMVpHbURNSWRPWXlIcUptWkEtZ1JZRi1aXzk5a01MdU5SaUF0NGxZdVZhNG1hMG1nRmRoXzI?oc=5"
+          "source": "TV BRICS",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORVI5YS1DLW9CZDdPdmRXMktYV0JZRnJZTzZ6NHNBZlFFY3kyVVFtVG5ieUUwZzBWSExLdmtJTUJ2cjFKNXlCcEU5Z09QMUNDdC1yUXV1TzdWOFFmSHJvczVxWVZjU0JMeWR5UWg4bUEtWlllX1ZFeEZaY3hqOWZ1V3V3THk2NjBCLVNsa0dQVGYzdERyemRQdDEwQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "India",
+      "title": "AstraZeneca Pharma India receives CDSCO approval for Datopotamab Deruxtecan",
+      "description": "AstraZeneca Pharma India receives CDSCO approval for Datopotamab Deruxtecan",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQM0g4WFpoRzJ1S0hGU0pWN1JHcUl2MEVfSVlSVzVXUmhvWUI5M2pROHJjUGNiOW10bm9ST3dtcFNQVXZxUFlIVUdDVm5HLVp1T015SXZPcUF1Z3pDaUFLdlRqMFBCX1hUVS1EbTNPWUwwRUxUVFBUc1lPX1EyT1Y5NUJSdXdjUldlOGZyS3pLdmdBRDg4cUhKX1dqLUVFbjlkZmkyNTJmanZzR1ZzRC1mcUtrd0JoU0FweU5zcUZyajVqdTN6NWc?oc=5",
+      "published": "2026-12-08T13:31:34+00:00",
+      "source": "BioSpectrum India",
+      "signal": "Watch",
+      "business_area": "Regulatory",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "A regulatory approval can change competitive supply or market access; the approved product, manufacturer and market should be verified.",
+      "md_action": "Monitor the regulatory development and check for implications to products, approvals or export markets.",
+      "companies": [
+        "AstraZeneca Pharma",
+        "Datopotamab Deruxtecan AstraZeneca Pharma"
+      ],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "BioSpectrum India",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Regulatory Approval",
+      "what_happened": "AstraZeneca Pharma India receives CDSCO approval for Datopotamab Deruxtecan.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "Which products, facilities, jurisdictions and compliance obligations are explicitly affected?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 9,
+      "fact_status": "Reported by BioSpectrum India; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "BioSpectrum India",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQM0g4WFpoRzJ1S0hGU0pWN1JHcUl2MEVfSVlSVzVXUmhvWUI5M2pROHJjUGNiOW10bm9ST3dtcFNQVXZxUFlIVUdDVm5HLVp1T015SXZPcUF1Z3pDaUFLdlRqMFBCX1hUVS1EbTNPWUwwRUxUVFBUc1lPX1EyT1Y5NUJSdXdjUldlOGZyS3pLdmdBRDg4cUhKX1dqLUVFbjlkZmkyNTJmanZzR1ZzRC1mcUtrd0JoU0FweU5zcUZyajVqdTN6NWc?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "India",
+      "title": "AstraZeneca gets CDSCO approval for breast cancer drug Datopotamab Deruxtecan",
+      "description": "AstraZeneca gets CDSCO approval for breast cancer drug Datopotamab Deruxtecan",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPazBlOWVBYWtNcXdNTVhwVmhNZnhlTWk1aHVTNmhXUkQ0ajRsS1NvaHgtRnBid0dTVGo0Q2w1Yi1yUFpRV0g1MjgzSl9DeWh5SnI1cVhNampBWDhvck1tMXkwMUdsc1pWQWNvNWFXSEh1cHBiWlR0MDNJbV90UVV3cXN0aklFUmloSm9Wcm54dXVYOFg3Q0x6eDNveE81NnU5LWxSNE8yUmo1ZWRIZm1OTlFMVndGVjd5TEg3YktR0gHEAUFVX3lxTE92R2pnbDdXZ2gyc2FRNmd3MlRVZFUzVGlKb1lYMTVmZ01QSy14M3R0b3pINVRzbnlEVV9uRDZhLUdNSUFnTXhZNTF6MUtFZjNobUtsX09EcmxiRlZyTGs0cVVNQjdpR3liZFZOMzRCaVBBNmM3RnNHcFlMa2lFS1RyR3VIMFpvM2pRZWYycGM3cXEwdU5jYnFUNWdjM09sU0N0Wm5uTzdhRERxOXN2ZEhLb0trYmhnVXFvcDF2NUFQU3dZYTY?oc=5",
+      "published": "2026-12-08T12:52:33+00:00",
+      "source": "Indian Pharma Post",
+      "signal": "Watch",
+      "business_area": "Regulatory",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "A regulatory approval can change competitive supply or market access; the approved product, manufacturer and market should be verified.",
+      "md_action": "Monitor the regulatory development and check for implications to products, approvals or export markets.",
+      "companies": [],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "Indian Pharma Post",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Regulatory Approval",
+      "what_happened": "AstraZeneca gets CDSCO approval for breast cancer drug Datopotamab Deruxtecan.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "Which products, facilities, jurisdictions and compliance obligations are explicitly affected?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 9,
+      "fact_status": "Reported by Indian Pharma Post; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "Indian Pharma Post",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPazBlOWVBYWtNcXdNTVhwVmhNZnhlTWk1aHVTNmhXUkQ0ajRsS1NvaHgtRnBid0dTVGo0Q2w1Yi1yUFpRV0g1MjgzSl9DeWh5SnI1cVhNampBWDhvck1tMXkwMUdsc1pWQWNvNWFXSEh1cHBiWlR0MDNJbV90UVV3cXN0aklFUmloSm9Wcm54dXVYOFg3Q0x6eDNveE81NnU5LWxSNE8yUmo1ZWRIZm1OTlFMVndGVjd5TEg3YktR0gHEAUFVX3lxTE92R2pnbDdXZ2gyc2FRNmd3MlRVZFUzVGlKb1lYMTVmZ01QSy14M3R0b3pINVRzbnlEVV9uRDZhLUdNSUFnTXhZNTF6MUtFZjNobUtsX09EcmxiRlZyTGs0cVVNQjdpR3liZFZOMzRCaVBBNmM3RnNHcFlMa2lFS1RyR3VIMFpvM2pRZWYycGM3cXEwdU5jYnFUNWdjM09sU0N0Wm5uTzdhRERxOXN2ZEhLb0trYmhnVXFvcDF2NUFQU3dZYTY?oc=5"
         }
       ]
     }
@@ -120,16 +152,16 @@
       "total": 0
     },
     "Investment / Expansion": {
-      "watch": 1,
-      "opportunities": 0,
-      "risks": 0,
-      "total": 1
-    },
-    "Manufacturing / Plants": {
       "watch": 0,
       "opportunities": 0,
       "risks": 0,
       "total": 0
+    },
+    "Manufacturing / Plants": {
+      "watch": 1,
+      "opportunities": 0,
+      "risks": 0,
+      "total": 1
     },
     "Pharma Industry": {
       "watch": 1,
@@ -138,10 +170,10 @@
       "total": 1
     },
     "Regulatory": {
-      "watch": 0,
+      "watch": 2,
       "opportunities": 0,
       "risks": 0,
-      "total": 0
+      "total": 2
     },
     "Specialty Chemicals": {
       "watch": 0,
@@ -159,29 +191,145 @@
   "daily_brief": {
     "attention": [
       {
-        "title": "Govt commits US$1 billion to local drug production, invites Indian Pharmaceutical Investment",
-        "signal": "Watch",
-        "why": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity."
-      },
-      {
-        "title": "Prestige Biopharma Signs 'Tuznue' Partnership with Canada's JAMP Pharma",
+        "title": "Kenya proposes pharmaceutical manufacturing partnership with India",
         "signal": "Watch",
         "why": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established."
+      },
+      {
+        "title": "AstraZeneca Pharma India receives CDSCO approval for Datopotamab Deruxtecan",
+        "signal": "Watch",
+        "why": "A regulatory approval can change competitive supply or market access; the approved product, manufacturer and market should be verified."
+      },
+      {
+        "title": "AstraZeneca gets CDSCO approval for breast cancer drug Datopotamab Deruxtecan",
+        "signal": "Watch",
+        "why": "A regulatory approval can change competitive supply or market access; the approved product, manufacturer and market should be verified."
       }
     ],
     "investigate": [
       {
-        "title": "Govt commits US$1 billion to local drug production, invites Indian Pharmaceutical Investment",
-        "question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?"
+        "title": "Kenya proposes pharmaceutical manufacturing partnership with India",
+        "question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?"
       },
       {
-        "title": "Prestige Biopharma Signs 'Tuznue' Partnership with Canada's JAMP Pharma",
-        "question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?"
+        "title": "AstraZeneca Pharma India receives CDSCO approval for Datopotamab Deruxtecan",
+        "question": "Which products, facilities, jurisdictions and compliance obligations are explicitly affected?"
       }
     ],
     "management_question": "Which development has the clearest link to our products, customers, suppliers or planned capacity - and what evidence do we need before acting?"
   },
   "articles": [
+    {
+      "category": "India",
+      "title": "AstraZeneca Pharma India receives CDSCO approval for Datopotamab Deruxtecan",
+      "description": "AstraZeneca Pharma India receives CDSCO approval for Datopotamab Deruxtecan",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQM0g4WFpoRzJ1S0hGU0pWN1JHcUl2MEVfSVlSVzVXUmhvWUI5M2pROHJjUGNiOW10bm9ST3dtcFNQVXZxUFlIVUdDVm5HLVp1T015SXZPcUF1Z3pDaUFLdlRqMFBCX1hUVS1EbTNPWUwwRUxUVFBUc1lPX1EyT1Y5NUJSdXdjUldlOGZyS3pLdmdBRDg4cUhKX1dqLUVFbjlkZmkyNTJmanZzR1ZzRC1mcUtrd0JoU0FweU5zcUZyajVqdTN6NWc?oc=5",
+      "published": "2026-12-08T13:31:34+00:00",
+      "source": "BioSpectrum India",
+      "signal": "Watch",
+      "business_area": "Regulatory",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "A regulatory approval can change competitive supply or market access; the approved product, manufacturer and market should be verified.",
+      "md_action": "Monitor the regulatory development and check for implications to products, approvals or export markets.",
+      "companies": [
+        "AstraZeneca Pharma",
+        "Datopotamab Deruxtecan AstraZeneca Pharma"
+      ],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "BioSpectrum India",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Regulatory Approval",
+      "what_happened": "AstraZeneca Pharma India receives CDSCO approval for Datopotamab Deruxtecan.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "Which products, facilities, jurisdictions and compliance obligations are explicitly affected?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 9,
+      "fact_status": "Reported by BioSpectrum India; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "BioSpectrum India",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQM0g4WFpoRzJ1S0hGU0pWN1JHcUl2MEVfSVlSVzVXUmhvWUI5M2pROHJjUGNiOW10bm9ST3dtcFNQVXZxUFlIVUdDVm5HLVp1T015SXZPcUF1Z3pDaUFLdlRqMFBCX1hUVS1EbTNPWUwwRUxUVFBUc1lPX1EyT1Y5NUJSdXdjUldlOGZyS3pLdmdBRDg4cUhKX1dqLUVFbjlkZmkyNTJmanZzR1ZzRC1mcUtrd0JoU0FweU5zcUZyajVqdTN6NWc?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "India",
+      "title": "AstraZeneca gets CDSCO approval for breast cancer drug Datopotamab Deruxtecan",
+      "description": "AstraZeneca gets CDSCO approval for breast cancer drug Datopotamab Deruxtecan",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPazBlOWVBYWtNcXdNTVhwVmhNZnhlTWk1aHVTNmhXUkQ0ajRsS1NvaHgtRnBid0dTVGo0Q2w1Yi1yUFpRV0g1MjgzSl9DeWh5SnI1cVhNampBWDhvck1tMXkwMUdsc1pWQWNvNWFXSEh1cHBiWlR0MDNJbV90UVV3cXN0aklFUmloSm9Wcm54dXVYOFg3Q0x6eDNveE81NnU5LWxSNE8yUmo1ZWRIZm1OTlFMVndGVjd5TEg3YktR0gHEAUFVX3lxTE92R2pnbDdXZ2gyc2FRNmd3MlRVZFUzVGlKb1lYMTVmZ01QSy14M3R0b3pINVRzbnlEVV9uRDZhLUdNSUFnTXhZNTF6MUtFZjNobUtsX09EcmxiRlZyTGs0cVVNQjdpR3liZFZOMzRCaVBBNmM3RnNHcFlMa2lFS1RyR3VIMFpvM2pRZWYycGM3cXEwdU5jYnFUNWdjM09sU0N0Wm5uTzdhRERxOXN2ZEhLb0trYmhnVXFvcDF2NUFQU3dZYTY?oc=5",
+      "published": "2026-12-08T12:52:33+00:00",
+      "source": "Indian Pharma Post",
+      "signal": "Watch",
+      "business_area": "Regulatory",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "A regulatory approval can change competitive supply or market access; the approved product, manufacturer and market should be verified.",
+      "md_action": "Monitor the regulatory development and check for implications to products, approvals or export markets.",
+      "companies": [],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "Indian Pharma Post",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Regulatory Approval",
+      "what_happened": "AstraZeneca gets CDSCO approval for breast cancer drug Datopotamab Deruxtecan.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "Which products, facilities, jurisdictions and compliance obligations are explicitly affected?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 9,
+      "fact_status": "Reported by Indian Pharma Post; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "Indian Pharma Post",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPazBlOWVBYWtNcXdNTVhwVmhNZnhlTWk1aHVTNmhXUkQ0ajRsS1NvaHgtRnBid0dTVGo0Q2w1Yi1yUFpRV0g1MjgzSl9DeWh5SnI1cVhNampBWDhvck1tMXkwMUdsc1pWQWNvNWFXSEh1cHBiWlR0MDNJbV90UVV3cXN0aklFUmloSm9Wcm54dXVYOFg3Q0x6eDNveE81NnU5LWxSNE8yUmo1ZWRIZm1OTlFMVndGVjd5TEg3YktR0gHEAUFVX3lxTE92R2pnbDdXZ2gyc2FRNmd3MlRVZFUzVGlKb1lYMTVmZ01QSy14M3R0b3pINVRzbnlEVV9uRDZhLUdNSUFnTXhZNTF6MUtFZjNobUtsX09EcmxiRlZyTGs0cVVNQjdpR3liZFZOMzRCaVBBNmM3RnNHcFlMa2lFS1RyR3VIMFpvM2pRZWYycGM3cXEwdU5jYnFUNWdjM09sU0N0Wm5uTzdhRERxOXN2ZEhLb0trYmhnVXFvcDF2NUFQU3dZYTY?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "India",
+      "title": "Kenya proposes pharmaceutical manufacturing partnership with India",
+      "description": "Kenya proposes pharmaceutical manufacturing partnership with India",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORVI5YS1DLW9CZDdPdmRXMktYV0JZRnJZTzZ6NHNBZlFFY3kyVVFtVG5ieUUwZzBWSExLdmtJTUJ2cjFKNXlCcEU5Z09QMUNDdC1yUXV1TzdWOFFmSHJvczVxWVZjU0JMeWR5UWg4bUEtWlllX1ZFeEZaY3hqOWZ1V3V3THk2NjBCLVNsa0dQVGYzdERyemRQdDEwQQ?oc=5",
+      "published": "2026-12-08T12:03:51+00:00",
+      "source": "TV BRICS",
+      "signal": "Watch",
+      "business_area": "Manufacturing / Plants",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established.",
+      "md_action": "Identify the organisations, technology or product scope, geography and whether the arrangement covers APIs, intermediates or contract manufacturing. Keep it as market context unless a direct customer, supplier or product link is evidenced.",
+      "companies": [],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "TV BRICS",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Partnership / Collaboration",
+      "what_happened": "Kenya proposes pharmaceutical manufacturing partnership with India.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 11,
+      "fact_status": "Reported by TV BRICS; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "TV BRICS",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORVI5YS1DLW9CZDdPdmRXMktYV0JZRnJZTzZ6NHNBZlFFY3kyVVFtVG5ieUUwZzBWSExLdmtJTUJ2cjFKNXlCcEU5Z09QMUNDdC1yUXV1TzdWOFFmSHJvczVxWVZjU0JMeWR5UWg4bUEtWlllX1ZFeEZaY3hqOWZ1V3V3THk2NjBCLVNsa0dQVGYzdERyemRQdDEwQQ?oc=5"
+        }
+      ]
+    },
     {
       "category": "Global",
       "title": "Prestige Biopharma Signs 'Tuznue' Partnership with Canada's JAMP Pharma",
@@ -217,85 +365,6 @@
         {
           "source": "아시아경제",
           "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2aU14RF8zQlVtODJZTmUyM0JNNDFiLWN2TzA0WGpQWXk0Q2x5dWlpMVpHbURNSWRPWXlIcUptWkEtZ1JZRi1aXzk5a01MdU5SaUF0NGxZdVZhNG1hMG1nRmRoXzI?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "India",
-      "title": "Govt commits US$1 billion to local drug production, invites Indian Pharmaceutical Investment",
-      "description": "Govt commits US$1 billion to local drug production, invites Indian Pharmaceutical Investment",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdXpvbDFLOUZOb2hBODRJRUhId0ZBLVJiT3BMNU5ETk5Rd1FXY1JOZ3BaUVhmUUVFZ180aG9KS090QWxsZklnMk5xWE41SndPM0Mtd3Y3UUZlTHdHcjI5b3lEQmNodlVZeGxVRDZHQnItX093LVVsdk5OUFYtWFdfT0VadEZaWElFbnhQUUxCX2dQZmt2UGNoWVc1RdIBmgFBVV95cUxNcnVfR2RHMjg4U1Z5Z3VVMW01a3FYZGNJc0x4SWJXWHBmOUd6OXVodTBoYWNad0VwbFRhWTJVRVpPUk1rN3p6TWZoS1dOQWJrWDNrdzNjRWUxM0VrUFhwRlotdVFKOEtnQkl6TDRzTFlUbWg2Q3I4eEdLWmJBZDR0VTFmcEJnSHFxMjBSS2toc1hkR0d6SXQyek1n?oc=5",
-      "published": "2026-12-07T12:34:00+00:00",
-      "source": "Modern Ghana",
-      "signal": "Watch",
-      "business_area": "Investment / Expansion",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
-      "md_action": "Monitor the development for further commercial or operational implications.",
-      "companies": [],
-      "project_signals": [
-        "investment"
-      ],
-      "numbers": [
-        "1 billion",
-        "$1 billion"
-      ],
-      "source_name": "Modern Ghana",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Industry Development",
-      "what_happened": "Govt commits US$1 billion to local drug production, invites Indian Pharmaceutical Investment.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by Modern Ghana; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "Modern Ghana",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdXpvbDFLOUZOb2hBODRJRUhId0ZBLVJiT3BMNU5ETk5Rd1FXY1JOZ3BaUVhmUUVFZ180aG9KS090QWxsZklnMk5xWE41SndPM0Mtd3Y3UUZlTHdHcjI5b3lEQmNodlVZeGxVRDZHQnItX093LVVsdk5OUFYtWFdfT0VadEZaWElFbnhQUUxCX2dQZmt2UGNoWVc1RdIBmgFBVV95cUxNcnVfR2RHMjg4U1Z5Z3VVMW01a3FYZGNJc0x4SWJXWHBmOUd6OXVodTBoYWNad0VwbFRhWTJVRVpPUk1rN3p6TWZoS1dOQWJrWDNrdzNjRWUxM0VrUFhwRlotdVFKOEtnQkl6TDRzTFlUbWg2Q3I4eEdLWmJBZDR0VTFmcEJnSHFxMjBSS2toc1hkR0d6SXQyek1n?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "Vizag / AP",
-      "title": "Aurobindo Pharma sets up wholly owned subsidiary in Zambia for pharma manufacturing operations",
-      "description": "Aurobindo Pharma sets up wholly owned subsidiary in Zambia for pharma manufacturing operations",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNOHlhWmlRdVZtbkpqNzJfYjFhMzBRdXRjZXZZYXlxSDRFWnAtS1B5dzhodFdJVXAyOHhCeVhGNFQ1cl9IaE4wY1MxQWNjQlVoVEl6aFV0eFVpOWlyT20zeFpTMGRELUpIU1BQZTRHRHdIdWMzVnBld082d195SDRkX0dIUy1sUS0yNnFrallYU3BpcUR1OEc2TU9FV2hTUjVxTVFjaTlDRl9UVW9DdDVYUjlOWDhnREIwOFVSVW84UzI0OVhxbzZTQVRUeDFsd3hvYlAteDdTX3pBNW5USkQtMklnSDVud9IB6wFBVV95cUxPS2VFVGlLQkhwd0FsbDN5SkRNaXB6MDNHVHZ1aWhOSVZESjEydnVmWkk2SDBQbjZmSGhwRWZUbzRMUWVqWUhLWlYxd2ZBMDZ2Q0pBM2Z1T0t5dF9oSm9qNWhpRTR5S2l4eFZmaVVWMVZKSzltYnM0TGJFRUdTTWFrYVJ5anpIclFIUFFCV3Z4MWprZnhiWno2NkVBZHIzQnBPX3U4YUxBTGNHbzJWbHdfaWZ1M3oxZ2pnYXcyRzM1V2pMSXpfUzZLRFNqN0hqUkY3bk1ud2NMUWsydm03OXMzUENEWmJWWkVGcDVJ?oc=5",
-      "published": "2026-12-06T12:05:19+00:00",
-      "source": "CNBC TV18",
-      "signal": "General",
-      "business_area": "Manufacturing / Plants",
-      "priority": "Medium",
-      "relevance": "No specific management signal established from the available report.",
-      "why_it_matters": "The article does not yet contain a sufficiently specific commercial signal for management action.",
-      "md_action": "Monitor for further developments and assess possible business relevance.",
-      "companies": [
-        "Aurobindo Pharma"
-      ],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "CNBC TV18",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Industry Development",
-      "what_happened": "Aurobindo Pharma sets up wholly owned subsidiary in Zambia for pharma manufacturing operations.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What evidence would link this Manufacturing / Plants development to Sri Aditya's products, customers or suppliers?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 13,
-      "fact_status": "Reported by CNBC TV18; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "CNBC TV18",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNOHlhWmlRdVZtbkpqNzJfYjFhMzBRdXRjZXZZYXlxSDRFWnAtS1B5dzhodFdJVXAyOHhCeVhGNFQ1cl9IaE4wY1MxQWNjQlVoVEl6aFV0eFVpOWlyT20zeFpTMGRELUpIU1BQZTRHRHdIdWMzVnBld082d195SDRkX0dIUy1sUS0yNnFrallYU3BpcUR1OEc2TU9FV2hTUjVxTVFjaTlDRl9UVW9DdDVYUjlOWDhnREIwOFVSVW84UzI0OVhxbzZTQVRUeDFsd3hvYlAteDdTX3pBNW5USkQtMklnSDVud9IB6wFBVV95cUxPS2VFVGlLQkhwd0FsbDN5SkRNaXB6MDNHVHZ1aWhOSVZESjEydnVmWkk2SDBQbjZmSGhwRWZUbzRMUWVqWUhLWlYxd2ZBMDZ2Q0pBM2Z1T0t5dF9oSm9qNWhpRTR5S2l4eFZmaVVWMVZKSzltYnM0TGJFRUdTTWFrYVJ5anpIclFIUFFCV3Z4MWprZnhiWno2NkVBZHIzQnBPX3U4YUxBTGNHbzJWbHdfaWZ1M3oxZ2pnYXcyRzM1V2pMSXpfUzZLRFNqN0hqUkY3bk1ud2NMUWsydm03OXMzUENEWmJWWkVGcDVJ?oc=5"
         }
       ]
     }
