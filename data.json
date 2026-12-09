@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-08T15:52:50.002541+00:00",
+  "updated": "2026-12-09T01:37:02.933803+00:00",
   "engine_version": "3.11.2",
   "article_count": 4,
   "opportunity_count": 0,
   "risk_count": 0,
-  "watch_count": 4,
+  "watch_count": 3,
   "high_priority_count": 0,
   "successful_feeds": 20,
   "failed_feeds": 0,
@@ -14,7 +14,7 @@
       "title": "Kenya proposes pharmaceutical manufacturing partnership with India",
       "description": "Kenya proposes pharmaceutical manufacturing partnership with India",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORVI5YS1DLW9CZDdPdmRXMktYV0JZRnJZTzZ6NHNBZlFFY3kyVVFtVG5ieUUwZzBWSExLdmtJTUJ2cjFKNXlCcEU5Z09QMUNDdC1yUXV1TzdWOFFmSHJvczVxWVZjU0JMeWR5UWg4bUEtWlllX1ZFeEZaY3hqOWZ1V3V3THk2NjBCLVNsa0dQVGYzdERyemRQdDEwQQ?oc=5",
-      "published": "2026-12-08T12:03:51+00:00",
+      "published": "2026-12-07T21:00:00+00:00",
       "source": "TV BRICS",
       "signal": "Watch",
       "business_area": "Manufacturing / Plants",
@@ -50,7 +50,7 @@
       "title": "AstraZeneca Pharma India receives CDSCO approval for Datopotamab Deruxtecan",
       "description": "AstraZeneca Pharma India receives CDSCO approval for Datopotamab Deruxtecan",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQM0g4WFpoRzJ1S0hGU0pWN1JHcUl2MEVfSVlSVzVXUmhvWUI5M2pROHJjUGNiOW10bm9ST3dtcFNQVXZxUFlIVUdDVm5HLVp1T015SXZPcUF1Z3pDaUFLdlRqMFBCX1hUVS1EbTNPWUwwRUxUVFBUc1lPX1EyT1Y5NUJSdXdjUldlOGZyS3pLdmdBRDg4cUhKX1dqLUVFbjlkZmkyNTJmanZzR1ZzRC1mcUtrd0JoU0FweU5zcUZyajVqdTN6NWc?oc=5",
-      "published": "2026-12-08T13:31:34+00:00",
+      "published": "2026-12-08T16:51:06+00:00",
       "source": "BioSpectrum India",
       "signal": "Watch",
       "business_area": "Regulatory",
@@ -164,10 +164,10 @@
       "total": 1
     },
     "Pharma Industry": {
-      "watch": 1,
+      "watch": 0,
       "opportunities": 0,
       "risks": 0,
-      "total": 1
+      "total": 0
     },
     "Regulatory": {
       "watch": 2,
@@ -224,7 +224,7 @@
       "title": "AstraZeneca Pharma India receives CDSCO approval for Datopotamab Deruxtecan",
       "description": "AstraZeneca Pharma India receives CDSCO approval for Datopotamab Deruxtecan",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQM0g4WFpoRzJ1S0hGU0pWN1JHcUl2MEVfSVlSVzVXUmhvWUI5M2pROHJjUGNiOW10bm9ST3dtcFNQVXZxUFlIVUdDVm5HLVp1T015SXZPcUF1Z3pDaUFLdlRqMFBCX1hUVS1EbTNPWUwwRUxUVFBUc1lPX1EyT1Y5NUJSdXdjUldlOGZyS3pLdmdBRDg4cUhKX1dqLUVFbjlkZmkyNTJmanZzR1ZzRC1mcUtrd0JoU0FweU5zcUZyajVqdTN6NWc?oc=5",
-      "published": "2026-12-08T13:31:34+00:00",
+      "published": "2026-12-08T16:51:06+00:00",
       "source": "BioSpectrum India",
       "signal": "Watch",
       "business_area": "Regulatory",
@@ -295,11 +295,47 @@
       ]
     },
     {
+      "category": "Hyderabad",
+      "title": "TG launches statewide crackdown on drug manufacturing units",
+      "description": "TG launches statewide crackdown on drug manufacturing units",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUzBQUjlfLUJ1QVdfUjZ4dU5vOHJsT1FfaC1yV2g2ZEkybG52WS03SzlkZ2s5d0RyOEVWc19ydTNRZVNfcnp5V242RVpLSDlSTlF4S0dXOTRVNlkxSlYzRTZQMEtaYVR2SHRrSFdPbndvcTRfOEV6WTUyMnNHUDM3UldnSTU1M001dlpwTEQyQ2RGRmZSd2hvYlljOEtkWFB5SlAwb3I4bXVUS1daVTJtZ3NQcUxxem9oX2fSAb8BQVVfeXFMTkRRWHJvWTlSTVhaTG5pMUQ3MjVvY3ZTeDRxNXp6UmpXdTZPLS1QVElVb0FMUDdjQVBvc0RQcTBuV0g5b2xlZ3o4a1VNUmpzTGV0emVqN1AtRW1qQzE1allYejhRRGxQREhUaGNabElnVE9iY1gzMzZlUUNhOHVhaE82Y0xYSTh4OVlLN2lMc3A0eUNpaGVfSWYtSmliVXVXQXlYNllkRmNuU0E4UUgzTWtGRjZIZTh4Y3BrMlJ3WkE?oc=5",
+      "published": "2026-12-08T00:07:00+00:00",
+      "source": "The Hans India",
+      "signal": "General",
+      "business_area": "Manufacturing / Plants",
+      "priority": "Medium",
+      "relevance": "No specific management signal established from the available report.",
+      "why_it_matters": "The article does not yet contain a sufficiently specific commercial signal for management action.",
+      "md_action": "Monitor for further developments and assess possible business relevance.",
+      "companies": [],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "The Hans India",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Industry Development",
+      "what_happened": "TG launches statewide crackdown on drug manufacturing units.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What evidence would link this Manufacturing / Plants development to Sri Aditya's products, customers or suppliers?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 13,
+      "fact_status": "Reported by The Hans India; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "The Hans India",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUzBQUjlfLUJ1QVdfUjZ4dU5vOHJsT1FfaC1yV2g2ZEkybG52WS03SzlkZ2s5d0RyOEVWc19ydTNRZVNfcnp5V242RVpLSDlSTlF4S0dXOTRVNlkxSlYzRTZQMEtaYVR2SHRrSFdPbndvcTRfOEV6WTUyMnNHUDM3UldnSTU1M001dlpwTEQyQ2RGRmZSd2hvYlljOEtkWFB5SlAwb3I4bXVUS1daVTJtZ3NQcUxxem9oX2fSAb8BQVVfeXFMTkRRWHJvWTlSTVhaTG5pMUQ3MjVvY3ZTeDRxNXp6UmpXdTZPLS1QVElVb0FMUDdjQVBvc0RQcTBuV0g5b2xlZ3o4a1VNUmpzTGV0emVqN1AtRW1qQzE1allYejhRRGxQREhUaGNabElnVE9iY1gzMzZlUUNhOHVhaE82Y0xYSTh4OVlLN2lMc3A0eUNpaGVfSWYtSmliVXVXQXlYNllkRmNuU0E4UUgzTWtGRjZIZTh4Y3BrMlJ3WkE?oc=5"
+        }
+      ]
+    },
+    {
       "category": "India",
       "title": "Kenya proposes pharmaceutical manufacturing partnership with India",
       "description": "Kenya proposes pharmaceutical manufacturing partnership with India",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORVI5YS1DLW9CZDdPdmRXMktYV0JZRnJZTzZ6NHNBZlFFY3kyVVFtVG5ieUUwZzBWSExLdmtJTUJ2cjFKNXlCcEU5Z09QMUNDdC1yUXV1TzdWOFFmSHJvczVxWVZjU0JMeWR5UWg4bUEtWlllX1ZFeEZaY3hqOWZ1V3V3THk2NjBCLVNsa0dQVGYzdERyemRQdDEwQQ?oc=5",
-      "published": "2026-12-08T12:03:51+00:00",
+      "published": "2026-12-07T21:00:00+00:00",
       "source": "TV BRICS",
       "signal": "Watch",
       "business_area": "Manufacturing / Plants",
@@ -327,44 +363,6 @@
         {
           "source": "TV BRICS",
           "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORVI5YS1DLW9CZDdPdmRXMktYV0JZRnJZTzZ6NHNBZlFFY3kyVVFtVG5ieUUwZzBWSExLdmtJTUJ2cjFKNXlCcEU5Z09QMUNDdC1yUXV1TzdWOFFmSHJvczVxWVZjU0JMeWR5UWg4bUEtWlllX1ZFeEZaY3hqOWZ1V3V3THk2NjBCLVNsa0dQVGYzdERyemRQdDEwQQ?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "Global",
-      "title": "Prestige Biopharma Signs 'Tuznue' Partnership with Canada's JAMP Pharma",
-      "description": "Prestige Biopharma Signs 'Tuznue' Partnership with Canada's JAMP Pharma",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2aU14RF8zQlVtODJZTmUyM0JNNDFiLWN2TzA0WGpQWXk0Q2x5dWlpMVpHbURNSWRPWXlIcUptWkEtZ1JZRi1aXzk5a01MdU5SaUF0NGxZdVZhNG1hMG1nRmRoXzI?oc=5",
-      "published": "2026-12-07T23:15:29+00:00",
-      "source": "아시아경제",
-      "signal": "Watch",
-      "business_area": "Pharma Industry",
-      "priority": "Low",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established.",
-      "md_action": "Identify the organisations, technology or product scope, geography and whether the arrangement covers APIs, intermediates or contract manufacturing. Keep it as market context unless a direct customer, supplier or product link is evidenced.",
-      "companies": [
-        "Canada's JAMP Pharma"
-      ],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "아시아경제",
-      "source_credibility": "Standard",
-      "location": "Global",
-      "event_type": "Partnership / Collaboration",
-      "what_happened": "Prestige Biopharma Signs 'Tuznue' Partnership with Canada's JAMP Pharma.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 3,
-      "fact_status": "Reported by 아시아경제; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "아시아경제",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2aU14RF8zQlVtODJZTmUyM0JNNDFiLWN2TzA0WGpQWXk0Q2x5dWlpMVpHbURNSWRPWXlIcUptWkEtZ1JZRi1aXzk5a01MdU5SaUF0NGxZdVZhNG1hMG1nRmRoXzI?oc=5"
         }
       ]
     }
