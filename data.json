@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-09T01:37:02.933803+00:00",
+  "updated": "2026-12-09T13:40:22.259079+00:00",
   "engine_version": "3.11.2",
-  "article_count": 4,
+  "article_count": 3,
   "opportunity_count": 0,
   "risk_count": 0,
   "watch_count": 3,
@@ -291,42 +291,6 @@
         {
           "source": "Indian Pharma Post",
           "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPazBlOWVBYWtNcXdNTVhwVmhNZnhlTWk1aHVTNmhXUkQ0ajRsS1NvaHgtRnBid0dTVGo0Q2w1Yi1yUFpRV0g1MjgzSl9DeWh5SnI1cVhNampBWDhvck1tMXkwMUdsc1pWQWNvNWFXSEh1cHBiWlR0MDNJbV90UVV3cXN0aklFUmloSm9Wcm54dXVYOFg3Q0x6eDNveE81NnU5LWxSNE8yUmo1ZWRIZm1OTlFMVndGVjd5TEg3YktR0gHEAUFVX3lxTE92R2pnbDdXZ2gyc2FRNmd3MlRVZFUzVGlKb1lYMTVmZ01QSy14M3R0b3pINVRzbnlEVV9uRDZhLUdNSUFnTXhZNTF6MUtFZjNobUtsX09EcmxiRlZyTGs0cVVNQjdpR3liZFZOMzRCaVBBNmM3RnNHcFlMa2lFS1RyR3VIMFpvM2pRZWYycGM3cXEwdU5jYnFUNWdjM09sU0N0Wm5uTzdhRERxOXN2ZEhLb0trYmhnVXFvcDF2NUFQU3dZYTY?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "Hyderabad",
-      "title": "TG launches statewide crackdown on drug manufacturing units",
-      "description": "TG launches statewide crackdown on drug manufacturing units",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUzBQUjlfLUJ1QVdfUjZ4dU5vOHJsT1FfaC1yV2g2ZEkybG52WS03SzlkZ2s5d0RyOEVWc19ydTNRZVNfcnp5V242RVpLSDlSTlF4S0dXOTRVNlkxSlYzRTZQMEtaYVR2SHRrSFdPbndvcTRfOEV6WTUyMnNHUDM3UldnSTU1M001dlpwTEQyQ2RGRmZSd2hvYlljOEtkWFB5SlAwb3I4bXVUS1daVTJtZ3NQcUxxem9oX2fSAb8BQVVfeXFMTkRRWHJvWTlSTVhaTG5pMUQ3MjVvY3ZTeDRxNXp6UmpXdTZPLS1QVElVb0FMUDdjQVBvc0RQcTBuV0g5b2xlZ3o4a1VNUmpzTGV0emVqN1AtRW1qQzE1allYejhRRGxQREhUaGNabElnVE9iY1gzMzZlUUNhOHVhaE82Y0xYSTh4OVlLN2lMc3A0eUNpaGVfSWYtSmliVXVXQXlYNllkRmNuU0E4UUgzTWtGRjZIZTh4Y3BrMlJ3WkE?oc=5",
-      "published": "2026-12-08T00:07:00+00:00",
-      "source": "The Hans India",
-      "signal": "General",
-      "business_area": "Manufacturing / Plants",
-      "priority": "Medium",
-      "relevance": "No specific management signal established from the available report.",
-      "why_it_matters": "The article does not yet contain a sufficiently specific commercial signal for management action.",
-      "md_action": "Monitor for further developments and assess possible business relevance.",
-      "companies": [],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "The Hans India",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Industry Development",
-      "what_happened": "TG launches statewide crackdown on drug manufacturing units.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What evidence would link this Manufacturing / Plants development to Sri Aditya's products, customers or suppliers?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 13,
-      "fact_status": "Reported by The Hans India; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "The Hans India",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUzBQUjlfLUJ1QVdfUjZ4dU5vOHJsT1FfaC1yV2g2ZEkybG52WS03SzlkZ2s5d0RyOEVWc19ydTNRZVNfcnp5V242RVpLSDlSTlF4S0dXOTRVNlkxSlYzRTZQMEtaYVR2SHRrSFdPbndvcTRfOEV6WTUyMnNHUDM3UldnSTU1M001dlpwTEQyQ2RGRmZSd2hvYlljOEtkWFB5SlAwb3I4bXVUS1daVTJtZ3NQcUxxem9oX2fSAb8BQVVfeXFMTkRRWHJvWTlSTVhaTG5pMUQ3MjVvY3ZTeDRxNXp6UmpXdTZPLS1QVElVb0FMUDdjQVBvc0RQcTBuV0g5b2xlZ3o4a1VNUmpzTGV0emVqN1AtRW1qQzE1allYejhRRGxQREhUaGNabElnVE9iY1gzMzZlUUNhOHVhaE82Y0xYSTh4OVlLN2lMc3A0eUNpaGVfSWYtSmliVXVXQXlYNllkRmNuU0E4UUgzTWtGRjZIZTh4Y3BrMlJ3WkE?oc=5"
         }
       ]
     },
