@@ -1,47 +1,90 @@
 {
-  "updated": "2026-12-09T13:40:22.259079+00:00",
+  "updated": "2026-12-10T04:39:08.204174+00:00",
   "engine_version": "3.11.2",
   "article_count": 3,
   "opportunity_count": 0,
-  "risk_count": 0,
-  "watch_count": 3,
-  "high_priority_count": 0,
+  "risk_count": 1,
+  "watch_count": 2,
+  "high_priority_count": 1,
   "successful_feeds": 20,
   "failed_feeds": 0,
   "must_know": [
     {
       "category": "India",
-      "title": "Kenya proposes pharmaceutical manufacturing partnership with India",
-      "description": "Kenya proposes pharmaceutical manufacturing partnership with India",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORVI5YS1DLW9CZDdPdmRXMktYV0JZRnJZTzZ6NHNBZlFFY3kyVVFtVG5ieUUwZzBWSExLdmtJTUJ2cjFKNXlCcEU5Z09QMUNDdC1yUXV1TzdWOFFmSHJvczVxWVZjU0JMeWR5UWg4bUEtWlllX1ZFeEZaY3hqOWZ1V3V3THk2NjBCLVNsa0dQVGYzdERyemRQdDEwQQ?oc=5",
-      "published": "2026-12-07T21:00:00+00:00",
-      "source": "TV BRICS",
-      "signal": "Watch",
-      "business_area": "Manufacturing / Plants",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established.",
-      "md_action": "Identify the organisations, technology or product scope, geography and whether the arrangement covers APIs, intermediates or contract manufacturing. Keep it as market context unless a direct customer, supplier or product link is evidenced.",
-      "companies": [],
+      "title": "US FDA Closes Inspection at Strides Pharma's Chennai Plant Without Regulatory Action",
+      "description": "US FDA Closes Inspection at Strides Pharma's Chennai Plant Without Regulatory Action",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNUZpc0hjQTJEeGdjcElzenNnbDc5YXVsc1VkY2lWRkpuNEx0VDhVRDdEVDA2eEl5dlFoV3hGcmNQSG9NWW9jUHFjZjBlNjJPaWNDY0M5c2k0VG5ZQWdtejJUVmpoalRyb0FZYnBNTi1EMnBHMVRJZ0JyNWs5VHBkSU4tSmowTVJSeHVSalFoV2dUalFNb09qX2NaTVV0T1F5Tk5pTkNjdjJyOEItbWJIWUliQUNmWmpqbHdJRkR3?oc=5",
+      "published": "2026-12-10T02:00:05+00:00",
+      "source": "Industry Odisha",
+      "signal": "Risk",
+      "business_area": "Regulatory",
+      "priority": "High",
+      "relevance": "Potential regulatory exposure; affected products, facilities and market access need verification.",
+      "why_it_matters": "Strides Pharma: a regulatory action or compliance issue can affect plant operations, approvals or product availability. The affected company, products and status need to be verified.",
+      "md_action": "Review the regulatory development, check whether any products, customers or export markets could be affected, and assign a compliance follow-up.",
+      "companies": [
+        "Strides Pharma"
+      ],
       "project_signals": [],
       "numbers": [],
-      "source_name": "TV BRICS",
+      "source_name": "Industry Odisha",
       "source_credibility": "Standard",
       "location": "India",
-      "event_type": "Partnership / Collaboration",
-      "what_happened": "Kenya proposes pharmaceutical manufacturing partnership with India.",
+      "event_type": "Regulatory Action",
+      "what_happened": "US FDA Closes Inspection at Strides Pharma's Chennai Plant Without Regulatory Action.",
       "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?",
+      "risk": "Potential regulatory or compliance exposure exists. Affected companies, products and markets should be verified.",
+      "investigation_question": "Which products, facilities, jurisdictions and compliance obligations are explicitly affected?",
       "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 11,
-      "fact_status": "Reported by TV BRICS; primary source or underlying documents not independently verified",
+      "confidence": 55,
+      "importance_score": 16,
+      "fact_status": "Reported by Industry Odisha; primary source or underlying documents not independently verified",
       "opportunity_status": "Not applicable",
       "related_sources": [
         {
-          "source": "TV BRICS",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORVI5YS1DLW9CZDdPdmRXMktYV0JZRnJZTzZ6NHNBZlFFY3kyVVFtVG5ieUUwZzBWSExLdmtJTUJ2cjFKNXlCcEU5Z09QMUNDdC1yUXV1TzdWOFFmSHJvczVxWVZjU0JMeWR5UWg4bUEtWlllX1ZFeEZaY3hqOWZ1V3V3THk2NjBCLVNsa0dQVGYzdERyemRQdDEwQQ?oc=5"
+          "source": "Industry Odisha",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNUZpc0hjQTJEeGdjcElzenNnbDc5YXVsc1VkY2lWRkpuNEx0VDhVRDdEVDA2eEl5dlFoV3hGcmNQSG9NWW9jUHFjZjBlNjJPaWNDY0M5c2k0VG5ZQWdtejJUVmpoalRyb0FZYnBNTi1EMnBHMVRJZ0JyNWs5VHBkSU4tSmowTVJSeHVSalFoV2dUalFNb09qX2NaTVV0T1F5Tk5pTkNjdjJyOEItbWJIWUliQUNmWmpqbHdJRkR3?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "India",
+      "title": "Seven pharma firms eye ₹500cr investment in UP",
+      "description": "Seven pharma firms eye ₹500cr investment in UP",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMVhjWUhlMDlTWEpJQXFMdFNIdFJxaWF1SlZBUWZBNVBPdkVldlZoR3ZvU2w2TW9hMDZveE5leVVDX3FBcHBPdGhrR21iWHdpWnFNb05Kdm5JRkRqWlcxSGk4QUdZTno2d0EwUnQ2T1BwTEtDNFptMFZ4SlNjSld6dVBFVndNXzN2eGxUSTNzRnVUVHlzYzQ0VzhtM2VpQ0NlUUZ3N2FhSF9Oak9UU1NuNmVMV2pGTXNyb1k3YdIBwgFBVV95cUxNYy02bHptZlo2UkVvdW5xcERpWERqMHdvNDQwRXNaM2pOR01yYWdDa2laSHZWbjZYN2J3eHRBSlJkeHhESmlNUC1vaHdqMVVMR3dNVkxsU3ZKakRoWVhMOFFKVkRYRklLdmVKMGlwR0dDTm5vYldRN3pzTjZMX1JLSTF2dDVyMkJVeWFzZko3RTNJdHNZOFdVdW1nM0J0bE9zeUtXVS1KdEl2clIwU3FvMVpRR1V1VEpMS01rLXd6ZGNMZw?oc=5",
+      "published": "2026-12-10T03:22:00+00:00",
+      "source": "The Times of India",
+      "signal": "Watch",
+      "business_area": "Investment / Expansion",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
+      "md_action": "Monitor the development for further commercial or operational implications.",
+      "companies": [],
+      "project_signals": [
+        "investment"
+      ],
+      "numbers": [
+        "₹500cr",
+        "500cr"
+      ],
+      "source_name": "The Times of India",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Industry Development",
+      "what_happened": "Seven pharma firms eye ₹500cr investment in UP.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 9,
+      "fact_status": "Reported by The Times of India; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMVhjWUhlMDlTWEpJQXFMdFNIdFJxaWF1SlZBUWZBNVBPdkVldlZoR3ZvU2w2TW9hMDZveE5leVVDX3FBcHBPdGhrR21iWHdpWnFNb05Kdm5JRkRqWlcxSGk4QUdZTno2d0EwUnQ2T1BwTEtDNFptMFZ4SlNjSld6dVBFVndNXzN2eGxUSTNzRnVUVHlzYzQ0VzhtM2VpQ0NlUUZ3N2FhSF9Oak9UU1NuNmVMV2pGTXNyb1k3YdIBwgFBVV95cUxNYy02bHptZlo2UkVvdW5xcERpWERqMHdvNDQwRXNaM2pOR01yYWdDa2laSHZWbjZYN2J3eHRBSlJkeHhESmlNUC1vaHdqMVVMR3dNVkxsU3ZKakRoWVhMOFFKVkRYRklLdmVKMGlwR0dDTm5vYldRN3pzTjZMX1JLSTF2dDVyMkJVeWFzZko3RTNJdHNZOFdVdW1nM0J0bE9zeUtXVS1KdEl2clIwU3FvMVpRR1V1VEpMS01rLXd6ZGNMZw?oc=5"
         }
       ]
     },
@@ -83,42 +126,6 @@
           "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQM0g4WFpoRzJ1S0hGU0pWN1JHcUl2MEVfSVlSVzVXUmhvWUI5M2pROHJjUGNiOW10bm9ST3dtcFNQVXZxUFlIVUdDVm5HLVp1T015SXZPcUF1Z3pDaUFLdlRqMFBCX1hUVS1EbTNPWUwwRUxUVFBUc1lPX1EyT1Y5NUJSdXdjUldlOGZyS3pLdmdBRDg4cUhKX1dqLUVFbjlkZmkyNTJmanZzR1ZzRC1mcUtrd0JoU0FweU5zcUZyajVqdTN6NWc?oc=5"
         }
       ]
-    },
-    {
-      "category": "India",
-      "title": "AstraZeneca gets CDSCO approval for breast cancer drug Datopotamab Deruxtecan",
-      "description": "AstraZeneca gets CDSCO approval for breast cancer drug Datopotamab Deruxtecan",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPazBlOWVBYWtNcXdNTVhwVmhNZnhlTWk1aHVTNmhXUkQ0ajRsS1NvaHgtRnBid0dTVGo0Q2w1Yi1yUFpRV0g1MjgzSl9DeWh5SnI1cVhNampBWDhvck1tMXkwMUdsc1pWQWNvNWFXSEh1cHBiWlR0MDNJbV90UVV3cXN0aklFUmloSm9Wcm54dXVYOFg3Q0x6eDNveE81NnU5LWxSNE8yUmo1ZWRIZm1OTlFMVndGVjd5TEg3YktR0gHEAUFVX3lxTE92R2pnbDdXZ2gyc2FRNmd3MlRVZFUzVGlKb1lYMTVmZ01QSy14M3R0b3pINVRzbnlEVV9uRDZhLUdNSUFnTXhZNTF6MUtFZjNobUtsX09EcmxiRlZyTGs0cVVNQjdpR3liZFZOMzRCaVBBNmM3RnNHcFlMa2lFS1RyR3VIMFpvM2pRZWYycGM3cXEwdU5jYnFUNWdjM09sU0N0Wm5uTzdhRERxOXN2ZEhLb0trYmhnVXFvcDF2NUFQU3dZYTY?oc=5",
-      "published": "2026-12-08T12:52:33+00:00",
-      "source": "Indian Pharma Post",
-      "signal": "Watch",
-      "business_area": "Regulatory",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "A regulatory approval can change competitive supply or market access; the approved product, manufacturer and market should be verified.",
-      "md_action": "Monitor the regulatory development and check for implications to products, approvals or export markets.",
-      "companies": [],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "Indian Pharma Post",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Regulatory Approval",
-      "what_happened": "AstraZeneca gets CDSCO approval for breast cancer drug Datopotamab Deruxtecan.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which products, facilities, jurisdictions and compliance obligations are explicitly affected?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by Indian Pharma Post; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "Indian Pharma Post",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPazBlOWVBYWtNcXdNTVhwVmhNZnhlTWk1aHVTNmhXUkQ0ajRsS1NvaHgtRnBid0dTVGo0Q2w1Yi1yUFpRV0g1MjgzSl9DeWh5SnI1cVhNampBWDhvck1tMXkwMUdsc1pWQWNvNWFXSEh1cHBiWlR0MDNJbV90UVV3cXN0aklFUmloSm9Wcm54dXVYOFg3Q0x6eDNveE81NnU5LWxSNE8yUmo1ZWRIZm1OTlFMVndGVjd5TEg3YktR0gHEAUFVX3lxTE92R2pnbDdXZ2gyc2FRNmd3MlRVZFUzVGlKb1lYMTVmZ01QSy14M3R0b3pINVRzbnlEVV9uRDZhLUdNSUFnTXhZNTF6MUtFZjNobUtsX09EcmxiRlZyTGs0cVVNQjdpR3liZFZOMzRCaVBBNmM3RnNHcFlMa2lFS1RyR3VIMFpvM2pRZWYycGM3cXEwdU5jYnFUNWdjM09sU0N0Wm5uTzdhRERxOXN2ZEhLb0trYmhnVXFvcDF2NUFQU3dZYTY?oc=5"
-        }
-      ]
     }
   ],
   "business_signals": {
@@ -127,7 +134,7 @@
     "Investment / Expansion": 0,
     "Manufacturing / Plants": 0,
     "Supply Chain": 0,
-    "Regulatory": 0,
+    "Regulatory": 1,
     "Exports / Markets": 0,
     "Specialty Chemicals": 0,
     "Pharma Industry": 0
@@ -152,16 +159,16 @@
       "total": 0
     },
     "Investment / Expansion": {
-      "watch": 0,
-      "opportunities": 0,
-      "risks": 0,
-      "total": 0
-    },
-    "Manufacturing / Plants": {
       "watch": 1,
       "opportunities": 0,
       "risks": 0,
       "total": 1
+    },
+    "Manufacturing / Plants": {
+      "watch": 0,
+      "opportunities": 0,
+      "risks": 0,
+      "total": 0
     },
     "Pharma Industry": {
       "watch": 0,
@@ -170,9 +177,9 @@
       "total": 0
     },
     "Regulatory": {
-      "watch": 2,
+      "watch": 1,
       "opportunities": 0,
-      "risks": 0,
+      "risks": 1,
       "total": 2
     },
     "Specialty Chemicals": {
@@ -191,34 +198,113 @@
   "daily_brief": {
     "attention": [
       {
-        "title": "Kenya proposes pharmaceutical manufacturing partnership with India",
+        "title": "US FDA Closes Inspection at Strides Pharma's Chennai Plant Without Regulatory Action",
+        "signal": "Risk",
+        "why": "Strides Pharma: a regulatory action or compliance issue can affect plant operations, approvals or product availability. The affected company, products and status need to be verified."
+      },
+      {
+        "title": "Seven pharma firms eye ₹500cr investment in UP",
         "signal": "Watch",
-        "why": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established."
+        "why": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity."
       },
       {
         "title": "AstraZeneca Pharma India receives CDSCO approval for Datopotamab Deruxtecan",
-        "signal": "Watch",
-        "why": "A regulatory approval can change competitive supply or market access; the approved product, manufacturer and market should be verified."
-      },
-      {
-        "title": "AstraZeneca gets CDSCO approval for breast cancer drug Datopotamab Deruxtecan",
         "signal": "Watch",
         "why": "A regulatory approval can change competitive supply or market access; the approved product, manufacturer and market should be verified."
       }
     ],
     "investigate": [
       {
-        "title": "Kenya proposes pharmaceutical manufacturing partnership with India",
-        "question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?"
+        "title": "US FDA Closes Inspection at Strides Pharma's Chennai Plant Without Regulatory Action",
+        "question": "Which products, facilities, jurisdictions and compliance obligations are explicitly affected?"
       },
       {
-        "title": "AstraZeneca Pharma India receives CDSCO approval for Datopotamab Deruxtecan",
-        "question": "Which products, facilities, jurisdictions and compliance obligations are explicitly affected?"
+        "title": "Seven pharma firms eye ₹500cr investment in UP",
+        "question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?"
       }
     ],
     "management_question": "Which development has the clearest link to our products, customers, suppliers or planned capacity - and what evidence do we need before acting?"
   },
   "articles": [
+    {
+      "category": "India",
+      "title": "Seven pharma firms eye ₹500cr investment in UP",
+      "description": "Seven pharma firms eye ₹500cr investment in UP",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMVhjWUhlMDlTWEpJQXFMdFNIdFJxaWF1SlZBUWZBNVBPdkVldlZoR3ZvU2w2TW9hMDZveE5leVVDX3FBcHBPdGhrR21iWHdpWnFNb05Kdm5JRkRqWlcxSGk4QUdZTno2d0EwUnQ2T1BwTEtDNFptMFZ4SlNjSld6dVBFVndNXzN2eGxUSTNzRnVUVHlzYzQ0VzhtM2VpQ0NlUUZ3N2FhSF9Oak9UU1NuNmVMV2pGTXNyb1k3YdIBwgFBVV95cUxNYy02bHptZlo2UkVvdW5xcERpWERqMHdvNDQwRXNaM2pOR01yYWdDa2laSHZWbjZYN2J3eHRBSlJkeHhESmlNUC1vaHdqMVVMR3dNVkxsU3ZKakRoWVhMOFFKVkRYRklLdmVKMGlwR0dDTm5vYldRN3pzTjZMX1JLSTF2dDVyMkJVeWFzZko3RTNJdHNZOFdVdW1nM0J0bE9zeUtXVS1KdEl2clIwU3FvMVpRR1V1VEpMS01rLXd6ZGNMZw?oc=5",
+      "published": "2026-12-10T03:22:00+00:00",
+      "source": "The Times of India",
+      "signal": "Watch",
+      "business_area": "Investment / Expansion",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
+      "md_action": "Monitor the development for further commercial or operational implications.",
+      "companies": [],
+      "project_signals": [
+        "investment"
+      ],
+      "numbers": [
+        "₹500cr",
+        "500cr"
+      ],
+      "source_name": "The Times of India",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Industry Development",
+      "what_happened": "Seven pharma firms eye ₹500cr investment in UP.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 9,
+      "fact_status": "Reported by The Times of India; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMVhjWUhlMDlTWEpJQXFMdFNIdFJxaWF1SlZBUWZBNVBPdkVldlZoR3ZvU2w2TW9hMDZveE5leVVDX3FBcHBPdGhrR21iWHdpWnFNb05Kdm5JRkRqWlcxSGk4QUdZTno2d0EwUnQ2T1BwTEtDNFptMFZ4SlNjSld6dVBFVndNXzN2eGxUSTNzRnVUVHlzYzQ0VzhtM2VpQ0NlUUZ3N2FhSF9Oak9UU1NuNmVMV2pGTXNyb1k3YdIBwgFBVV95cUxNYy02bHptZlo2UkVvdW5xcERpWERqMHdvNDQwRXNaM2pOR01yYWdDa2laSHZWbjZYN2J3eHRBSlJkeHhESmlNUC1vaHdqMVVMR3dNVkxsU3ZKakRoWVhMOFFKVkRYRklLdmVKMGlwR0dDTm5vYldRN3pzTjZMX1JLSTF2dDVyMkJVeWFzZko3RTNJdHNZOFdVdW1nM0J0bE9zeUtXVS1KdEl2clIwU3FvMVpRR1V1VEpMS01rLXd6ZGNMZw?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "India",
+      "title": "US FDA Closes Inspection at Strides Pharma's Chennai Plant Without Regulatory Action",
+      "description": "US FDA Closes Inspection at Strides Pharma's Chennai Plant Without Regulatory Action",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNUZpc0hjQTJEeGdjcElzenNnbDc5YXVsc1VkY2lWRkpuNEx0VDhVRDdEVDA2eEl5dlFoV3hGcmNQSG9NWW9jUHFjZjBlNjJPaWNDY0M5c2k0VG5ZQWdtejJUVmpoalRyb0FZYnBNTi1EMnBHMVRJZ0JyNWs5VHBkSU4tSmowTVJSeHVSalFoV2dUalFNb09qX2NaTVV0T1F5Tk5pTkNjdjJyOEItbWJIWUliQUNmWmpqbHdJRkR3?oc=5",
+      "published": "2026-12-10T02:00:05+00:00",
+      "source": "Industry Odisha",
+      "signal": "Risk",
+      "business_area": "Regulatory",
+      "priority": "High",
+      "relevance": "Potential regulatory exposure; affected products, facilities and market access need verification.",
+      "why_it_matters": "Strides Pharma: a regulatory action or compliance issue can affect plant operations, approvals or product availability. The affected company, products and status need to be verified.",
+      "md_action": "Review the regulatory development, check whether any products, customers or export markets could be affected, and assign a compliance follow-up.",
+      "companies": [
+        "Strides Pharma"
+      ],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "Industry Odisha",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Regulatory Action",
+      "what_happened": "US FDA Closes Inspection at Strides Pharma's Chennai Plant Without Regulatory Action.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "Potential regulatory or compliance exposure exists. Affected companies, products and markets should be verified.",
+      "investigation_question": "Which products, facilities, jurisdictions and compliance obligations are explicitly affected?",
+      "evidence_level": "Medium",
+      "confidence": 55,
+      "importance_score": 16,
+      "fact_status": "Reported by Industry Odisha; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "Industry Odisha",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNUZpc0hjQTJEeGdjcElzenNnbDc5YXVsc1VkY2lWRkpuNEx0VDhVRDdEVDA2eEl5dlFoV3hGcmNQSG9NWW9jUHFjZjBlNjJPaWNDY0M5c2k0VG5ZQWdtejJUVmpoalRyb0FZYnBNTi1EMnBHMVRJZ0JyNWs5VHBkSU4tSmowTVJSeHVSalFoV2dUalFNb09qX2NaTVV0T1F5Tk5pTkNjdjJyOEItbWJIWUliQUNmWmpqbHdJRkR3?oc=5"
+        }
+      ]
+    },
     {
       "category": "India",
       "title": "AstraZeneca Pharma India receives CDSCO approval for Datopotamab Deruxtecan",
@@ -255,78 +341,6 @@
         {
           "source": "BioSpectrum India",
           "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQM0g4WFpoRzJ1S0hGU0pWN1JHcUl2MEVfSVlSVzVXUmhvWUI5M2pROHJjUGNiOW10bm9ST3dtcFNQVXZxUFlIVUdDVm5HLVp1T015SXZPcUF1Z3pDaUFLdlRqMFBCX1hUVS1EbTNPWUwwRUxUVFBUc1lPX1EyT1Y5NUJSdXdjUldlOGZyS3pLdmdBRDg4cUhKX1dqLUVFbjlkZmkyNTJmanZzR1ZzRC1mcUtrd0JoU0FweU5zcUZyajVqdTN6NWc?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "India",
-      "title": "AstraZeneca gets CDSCO approval for breast cancer drug Datopotamab Deruxtecan",
-      "description": "AstraZeneca gets CDSCO approval for breast cancer drug Datopotamab Deruxtecan",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPazBlOWVBYWtNcXdNTVhwVmhNZnhlTWk1aHVTNmhXUkQ0ajRsS1NvaHgtRnBid0dTVGo0Q2w1Yi1yUFpRV0g1MjgzSl9DeWh5SnI1cVhNampBWDhvck1tMXkwMUdsc1pWQWNvNWFXSEh1cHBiWlR0MDNJbV90UVV3cXN0aklFUmloSm9Wcm54dXVYOFg3Q0x6eDNveE81NnU5LWxSNE8yUmo1ZWRIZm1OTlFMVndGVjd5TEg3YktR0gHEAUFVX3lxTE92R2pnbDdXZ2gyc2FRNmd3MlRVZFUzVGlKb1lYMTVmZ01QSy14M3R0b3pINVRzbnlEVV9uRDZhLUdNSUFnTXhZNTF6MUtFZjNobUtsX09EcmxiRlZyTGs0cVVNQjdpR3liZFZOMzRCaVBBNmM3RnNHcFlMa2lFS1RyR3VIMFpvM2pRZWYycGM3cXEwdU5jYnFUNWdjM09sU0N0Wm5uTzdhRERxOXN2ZEhLb0trYmhnVXFvcDF2NUFQU3dZYTY?oc=5",
-      "published": "2026-12-08T12:52:33+00:00",
-      "source": "Indian Pharma Post",
-      "signal": "Watch",
-      "business_area": "Regulatory",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "A regulatory approval can change competitive supply or market access; the approved product, manufacturer and market should be verified.",
-      "md_action": "Monitor the regulatory development and check for implications to products, approvals or export markets.",
-      "companies": [],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "Indian Pharma Post",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Regulatory Approval",
-      "what_happened": "AstraZeneca gets CDSCO approval for breast cancer drug Datopotamab Deruxtecan.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which products, facilities, jurisdictions and compliance obligations are explicitly affected?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by Indian Pharma Post; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "Indian Pharma Post",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPazBlOWVBYWtNcXdNTVhwVmhNZnhlTWk1aHVTNmhXUkQ0ajRsS1NvaHgtRnBid0dTVGo0Q2w1Yi1yUFpRV0g1MjgzSl9DeWh5SnI1cVhNampBWDhvck1tMXkwMUdsc1pWQWNvNWFXSEh1cHBiWlR0MDNJbV90UVV3cXN0aklFUmloSm9Wcm54dXVYOFg3Q0x6eDNveE81NnU5LWxSNE8yUmo1ZWRIZm1OTlFMVndGVjd5TEg3YktR0gHEAUFVX3lxTE92R2pnbDdXZ2gyc2FRNmd3MlRVZFUzVGlKb1lYMTVmZ01QSy14M3R0b3pINVRzbnlEVV9uRDZhLUdNSUFnTXhZNTF6MUtFZjNobUtsX09EcmxiRlZyTGs0cVVNQjdpR3liZFZOMzRCaVBBNmM3RnNHcFlMa2lFS1RyR3VIMFpvM2pRZWYycGM3cXEwdU5jYnFUNWdjM09sU0N0Wm5uTzdhRERxOXN2ZEhLb0trYmhnVXFvcDF2NUFQU3dZYTY?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "India",
-      "title": "Kenya proposes pharmaceutical manufacturing partnership with India",
-      "description": "Kenya proposes pharmaceutical manufacturing partnership with India",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORVI5YS1DLW9CZDdPdmRXMktYV0JZRnJZTzZ6NHNBZlFFY3kyVVFtVG5ieUUwZzBWSExLdmtJTUJ2cjFKNXlCcEU5Z09QMUNDdC1yUXV1TzdWOFFmSHJvczVxWVZjU0JMeWR5UWg4bUEtWlllX1ZFeEZaY3hqOWZ1V3V3THk2NjBCLVNsa0dQVGYzdERyemRQdDEwQQ?oc=5",
-      "published": "2026-12-07T21:00:00+00:00",
-      "source": "TV BRICS",
-      "signal": "Watch",
-      "business_area": "Manufacturing / Plants",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established.",
-      "md_action": "Identify the organisations, technology or product scope, geography and whether the arrangement covers APIs, intermediates or contract manufacturing. Keep it as market context unless a direct customer, supplier or product link is evidenced.",
-      "companies": [],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "TV BRICS",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Partnership / Collaboration",
-      "what_happened": "Kenya proposes pharmaceutical manufacturing partnership with India.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 11,
-      "fact_status": "Reported by TV BRICS; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "TV BRICS",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORVI5YS1DLW9CZDdPdmRXMktYV0JZRnJZTzZ6NHNBZlFFY3kyVVFtVG5ieUUwZzBWSExLdmtJTUJ2cjFKNXlCcEU5Z09QMUNDdC1yUXV1TzdWOFFmSHJvczVxWVZjU0JMeWR5UWg4bUEtWlllX1ZFeEZaY3hqOWZ1V3V3THk2NjBCLVNsa0dQVGYzdERyemRQdDEwQQ?oc=5"
         }
       ]
     }
