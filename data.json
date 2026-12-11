@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-10T20:16:46.672344+00:00",
+  "updated": "2026-12-11T10:27:12.702899+00:00",
   "engine_version": "3.11.2",
   "article_count": 5,
   "opportunity_count": 0,
   "risk_count": 1,
-  "watch_count": 2,
+  "watch_count": 3,
   "high_priority_count": 1,
-  "successful_feeds": 19,
-  "failed_feeds": 1,
+  "successful_feeds": 20,
+  "failed_feeds": 0,
   "must_know": [
     {
       "category": "India",
       "title": "US FDA Closes Inspection at Strides Pharma's Chennai Plant Without Regulatory Action",
       "description": "US FDA Closes Inspection at Strides Pharma's Chennai Plant Without Regulatory Action",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNUZpc0hjQTJEeGdjcElzenNnbDc5YXVsc1VkY2lWRkpuNEx0VDhVRDdEVDA2eEl5dlFoV3hGcmNQSG9NWW9jUHFjZjBlNjJPaWNDY0M5c2k0VG5ZQWdtejJUVmpoalRyb0FZYnBNTi1EMnBHMVRJZ0JyNWs5VHBkSU4tSmowTVJSeHVSalFoV2dUalFNb09qX2NaTVV0T1F5Tk5pTkNjdjJyOEItbWJIWUliQUNmWmpqbHdJRkR3?oc=5",
-      "published": "2026-12-10T02:00:05+00:00",
+      "published": "2026-12-10T00:00:05+00:00",
       "source": "Industry Odisha",
       "signal": "Risk",
       "business_area": "Regulatory",
@@ -44,6 +44,44 @@
         {
           "source": "Industry Odisha",
           "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNUZpc0hjQTJEeGdjcElzenNnbDc5YXVsc1VkY2lWRkpuNEx0VDhVRDdEVDA2eEl5dlFoV3hGcmNQSG9NWW9jUHFjZjBlNjJPaWNDY0M5c2k0VG5ZQWdtejJUVmpoalRyb0FZYnBNTi1EMnBHMVRJZ0JyNWs5VHBkSU4tSmowTVJSeHVSalFoV2dUalFNb09qX2NaTVV0T1F5Tk5pTkNjdjJyOEItbWJIWUliQUNmWmpqbHdJRkR3?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "Global",
+      "title": "UK weighs NHS drug rebate cuts to attract pharma investment: Reuters By Investing.com",
+      "description": "UK weighs NHS drug rebate cuts to attract pharma investment: Reuters By Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeU9HcTdLLWVpVUdTNUZmWmxrSmlQMmRFblJaaHpJbG9sOXpnMy0wZDVhbHVkdGp2YzhLM1p5aVZBd1MwdXJaLUJOU1d1bG04MW43VWp6elh3M2pISnpObUJPdmFqNS1xTTN6QlRTcGlNSWdFOVhQZnNPaGhKVVdDR1JjT0xoWFhlY0NNVmpPdVVHalh3Wm5qRDNUaHI3cHlNU3d3bHpOV280WFVpZzA1TzlFc1V2eXdJNlVjcHdGb3lsU2l4YnBoSQ?oc=5",
+      "published": "2026-12-11T08:49:05+00:00",
+      "source": "Investing.com",
+      "signal": "Watch",
+      "business_area": "Investment / Expansion",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
+      "md_action": "Monitor the development for further commercial or operational implications.",
+      "companies": [],
+      "project_signals": [
+        "investment"
+      ],
+      "numbers": [],
+      "source_name": "Investing.com",
+      "source_credibility": "Standard",
+      "location": "Global",
+      "event_type": "Industry Development",
+      "what_happened": "UK weighs NHS drug rebate cuts to attract pharma investment: Reuters By Investing.com.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 9,
+      "fact_status": "Reported by Investing.com; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "Investing.com",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeU9HcTdLLWVpVUdTNUZmWmxrSmlQMmRFblJaaHpJbG9sOXpnMy0wZDVhbHVkdGp2YzhLM1p5aVZBd1MwdXJaLUJOU1d1bG04MW43VWp6elh3M2pISnpObUJPdmFqNS1xTTN6QlRTcGlNSWdFOVhQZnNPaGhKVVdDR1JjT0xoWFhlY0NNVmpPdVVHalh3Wm5qRDNUaHI3cHlNU3d3bHpOV280WFVpZzA1TzlFc1V2eXdJNlVjcHdGb3lsU2l4YnBoSQ?oc=5"
         }
       ]
     },
@@ -90,47 +128,6 @@
           "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPc0puVDJ0WVIzXy1GSTNDaHV5SmVhOHVxczU4MTZhcnlEZVlPY3kwNTg0ZndCWDVxWmlYdWM2c1drVHlMVHVNczVTaEx2NS1iYVlieTJWOUd4VUxPOU45eDc2RmpoV0NjaVpZT0VUREZhM1lBS1EyZjVnODAzTVA2TVd0ZDBzeDB5bEpia0xQODlqcDkxSmo5YThUV0M?oc=5"
         }
       ]
-    },
-    {
-      "category": "India",
-      "title": "Seven pharma firms eye ₹500cr investment in UP",
-      "description": "Seven pharma firms eye ₹500cr investment in UP",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMVhjWUhlMDlTWEpJQXFMdFNIdFJxaWF1SlZBUWZBNVBPdkVldlZoR3ZvU2w2TW9hMDZveE5leVVDX3FBcHBPdGhrR21iWHdpWnFNb05Kdm5JRkRqWlcxSGk4QUdZTno2d0EwUnQ2T1BwTEtDNFptMFZ4SlNjSld6dVBFVndNXzN2eGxUSTNzRnVUVHlzYzQ0VzhtM2VpQ0NlUUZ3N2FhSF9Oak9UU1NuNmVMV2pGTXNyb1k3YQ?oc=5",
-      "published": "2026-12-10T03:22:00+00:00",
-      "source": "The Times of India",
-      "signal": "Watch",
-      "business_area": "Investment / Expansion",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
-      "md_action": "Monitor the development for further commercial or operational implications.",
-      "companies": [],
-      "project_signals": [
-        "investment"
-      ],
-      "numbers": [
-        "₹500cr",
-        "500cr"
-      ],
-      "source_name": "The Times of India",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Industry Development",
-      "what_happened": "Seven pharma firms eye ₹500cr investment in UP.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by The Times of India; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "The Times of India",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMVhjWUhlMDlTWEpJQXFMdFNIdFJxaWF1SlZBUWZBNVBPdkVldlZoR3ZvU2w2TW9hMDZveE5leVVDX3FBcHBPdGhrR21iWHdpWnFNb05Kdm5JRkRqWlcxSGk4QUdZTno2d0EwUnQ2T1BwTEtDNFptMFZ4SlNjSld6dVBFVndNXzN2eGxUSTNzRnVUVHlzYzQ0VzhtM2VpQ0NlUUZ3N2FhSF9Oak9UU1NuNmVMV2pGTXNyb1k3YQ?oc=5"
-        }
-      ]
     }
   ],
   "business_signals": {
@@ -164,10 +161,10 @@
       "total": 0
     },
     "Investment / Expansion": {
-      "watch": 1,
+      "watch": 2,
       "opportunities": 0,
       "risks": 0,
-      "total": 1
+      "total": 2
     },
     "Manufacturing / Plants": {
       "watch": 0,
@@ -208,12 +205,12 @@
         "why": "Strides Pharma: a regulatory action or compliance issue can affect plant operations, approvals or product availability. The affected company, products and status need to be verified."
       },
       {
-        "title": "Aurobindo Pharma Completes US FDA Inspection At APL Healthcare Unit-IV",
+        "title": "UK weighs NHS drug rebate cuts to attract pharma investment: Reuters By Investing.com",
         "signal": "Watch",
         "why": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity."
       },
       {
-        "title": "Seven pharma firms eye ₹500cr investment in UP",
+        "title": "Aurobindo Pharma Completes US FDA Inspection At APL Healthcare Unit-IV",
         "signal": "Watch",
         "why": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity."
       }
@@ -224,13 +221,51 @@
         "question": "Which products, facilities, jurisdictions and compliance obligations are explicitly affected?"
       },
       {
-        "title": "Aurobindo Pharma Completes US FDA Inspection At APL Healthcare Unit-IV",
-        "question": "What observations were recorded, what is the company's response, and has the regulator issued any subsequent enforcement action?"
+        "title": "UK weighs NHS drug rebate cuts to attract pharma investment: Reuters By Investing.com",
+        "question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?"
       }
     ],
     "management_question": "Which development has the clearest link to our products, customers, suppliers or planned capacity - and what evidence do we need before acting?"
   },
   "articles": [
+    {
+      "category": "Global",
+      "title": "UK weighs NHS drug rebate cuts to attract pharma investment: Reuters By Investing.com",
+      "description": "UK weighs NHS drug rebate cuts to attract pharma investment: Reuters By Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeU9HcTdLLWVpVUdTNUZmWmxrSmlQMmRFblJaaHpJbG9sOXpnMy0wZDVhbHVkdGp2YzhLM1p5aVZBd1MwdXJaLUJOU1d1bG04MW43VWp6elh3M2pISnpObUJPdmFqNS1xTTN6QlRTcGlNSWdFOVhQZnNPaGhKVVdDR1JjT0xoWFhlY0NNVmpPdVVHalh3Wm5qRDNUaHI3cHlNU3d3bHpOV280WFVpZzA1TzlFc1V2eXdJNlVjcHdGb3lsU2l4YnBoSQ?oc=5",
+      "published": "2026-12-11T08:49:05+00:00",
+      "source": "Investing.com",
+      "signal": "Watch",
+      "business_area": "Investment / Expansion",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
+      "md_action": "Monitor the development for further commercial or operational implications.",
+      "companies": [],
+      "project_signals": [
+        "investment"
+      ],
+      "numbers": [],
+      "source_name": "Investing.com",
+      "source_credibility": "Standard",
+      "location": "Global",
+      "event_type": "Industry Development",
+      "what_happened": "UK weighs NHS drug rebate cuts to attract pharma investment: Reuters By Investing.com.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 9,
+      "fact_status": "Reported by Investing.com; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "Investing.com",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeU9HcTdLLWVpVUdTNUZmWmxrSmlQMmRFblJaaHpJbG9sOXpnMy0wZDVhbHVkdGp2YzhLM1p5aVZBd1MwdXJaLUJOU1d1bG04MW43VWp6elh3M2pISnpObUJPdmFqNS1xTTN6QlRTcGlNSWdFOVhQZnNPaGhKVVdDR1JjT0xoWFhlY0NNVmpPdVVHalh3Wm5qRDNUaHI3cHlNU3d3bHpOV280WFVpZzA1TzlFc1V2eXdJNlVjcHdGb3lsU2l4YnBoSQ?oc=5"
+        }
+      ]
+    },
     {
       "category": "India",
       "title": "PLI schemes strengthen India’s pharmaceutical, bulk drugs and medical devices manufacturing ecosystem",
@@ -264,44 +299,6 @@
         {
           "source": "DD News",
           "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbk80cVZnekdZSG84U1R2X0d5ZkkzT3RJdjZBM1kzajdaQmZVaXdOZGR1cGY1SDVvS09weHRPR2hOVmwzV3hmbEJydnFOS0hzS0hLUGx5aUR3c3VRZXVfYnFIQlZ2NTh4d1Q3MzJLcnRuSlFFYUVwQWU3TnQ2aVROci1SdTNGdHdaYXBzcGFDaWpvdGFfWmExdURCNkRVYlhTWDhPN2ZtbHBfOUo0WGt1OWV1V25yRTdxZnc1Uk50XzRnaXM?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "India",
-      "title": "Hindustan Foods Limited plans CDMO shift and exports by 2029",
-      "description": "Hindustan Foods Limited plans CDMO shift and exports by 2029",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZVFWUWVEalBKRmdyRzVrUkVxOG14R1ZJNHFvbV9YMVQzMVJmcWFQTjI5WS1nRnhBb3NQLWtfNmZJcDFqeG5JRWJIeHpodDNuUmg4T3g1R0Y3YlJIRGlVNEVSdzV2VVZHOU5xMzlfRzJGWFVkM3BOZDh0UV9xTURSdTNBdjUwVmR2Vk96RGdIWkQ3dEViYmV1a19aMWxnNUtwOGhTb1hkaVV4Smk2ZTlHcThhMDdsR2tmQ1ppN0JjeUxkZw?oc=5",
-      "published": "2026-12-10T10:27:20+00:00",
-      "source": "Multibagg AI",
-      "signal": "General",
-      "business_area": "Exports / Markets",
-      "priority": "Low",
-      "relevance": "No specific management signal established from the available report.",
-      "why_it_matters": "The development is relevant to the monitored pharma/chemical landscape, but its direct business impact is not yet established.",
-      "md_action": "Monitor for further developments and assess possible business relevance.",
-      "companies": [
-        "Hindustan Foods Limited"
-      ],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "Multibagg AI",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Market / Export Move",
-      "what_happened": "Hindustan Foods Limited plans CDMO shift and exports by 2029.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which target market and product categories are involved, and what access requirements apply?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 3,
-      "fact_status": "Reported by Multibagg AI; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "Multibagg AI",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZVFWUWVEalBKRmdyRzVrUkVxOG14R1ZJNHFvbV9YMVQzMVJmcWFQTjI5WS1nRnhBb3NQLWtfNmZJcDFqeG5JRWJIeHpodDNuUmg4T3g1R0Y3YlJIRGlVNEVSdzV2VVZHOU5xMzlfRzJGWFVkM3BOZDh0UV9xTURSdTNBdjUwVmR2Vk96RGdIWkQ3dEViYmV1a19aMWxnNUtwOGhTb1hkaVV4Smk2ZTlHcThhMDdsR2tmQ1ppN0JjeUxkZw?oc=5"
         }
       ]
     },
@@ -395,7 +392,7 @@
       "title": "US FDA Closes Inspection at Strides Pharma's Chennai Plant Without Regulatory Action",
       "description": "US FDA Closes Inspection at Strides Pharma's Chennai Plant Without Regulatory Action",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNUZpc0hjQTJEeGdjcElzenNnbDc5YXVsc1VkY2lWRkpuNEx0VDhVRDdEVDA2eEl5dlFoV3hGcmNQSG9NWW9jUHFjZjBlNjJPaWNDY0M5c2k0VG5ZQWdtejJUVmpoalRyb0FZYnBNTi1EMnBHMVRJZ0JyNWs5VHBkSU4tSmowTVJSeHVSalFoV2dUalFNb09qX2NaTVV0T1F5Tk5pTkNjdjJyOEItbWJIWUliQUNmWmpqbHdJRkR3?oc=5",
-      "published": "2026-12-10T02:00:05+00:00",
+      "published": "2026-12-10T00:00:05+00:00",
       "source": "Industry Odisha",
       "signal": "Risk",
       "business_area": "Regulatory",
