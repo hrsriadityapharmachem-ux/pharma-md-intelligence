@@ -1,49 +1,84 @@
 {
-  "updated": "2026-12-11T10:27:12.702899+00:00",
+  "updated": "2026-12-12T03:40:36.807555+00:00",
   "engine_version": "3.11.2",
   "article_count": 5,
   "opportunity_count": 0,
-  "risk_count": 1,
+  "risk_count": 0,
   "watch_count": 3,
-  "high_priority_count": 1,
+  "high_priority_count": 0,
   "successful_feeds": 20,
   "failed_feeds": 0,
   "must_know": [
     {
       "category": "India",
-      "title": "US FDA Closes Inspection at Strides Pharma's Chennai Plant Without Regulatory Action",
-      "description": "US FDA Closes Inspection at Strides Pharma's Chennai Plant Without Regulatory Action",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNUZpc0hjQTJEeGdjcElzenNnbDc5YXVsc1VkY2lWRkpuNEx0VDhVRDdEVDA2eEl5dlFoV3hGcmNQSG9NWW9jUHFjZjBlNjJPaWNDY0M5c2k0VG5ZQWdtejJUVmpoalRyb0FZYnBNTi1EMnBHMVRJZ0JyNWs5VHBkSU4tSmowTVJSeHVSalFoV2dUalFNb09qX2NaTVV0T1F5Tk5pTkNjdjJyOEItbWJIWUliQUNmWmpqbHdJRkR3?oc=5",
-      "published": "2026-12-10T00:00:05+00:00",
-      "source": "Industry Odisha",
-      "signal": "Risk",
-      "business_area": "Regulatory",
-      "priority": "High",
-      "relevance": "Potential regulatory exposure; affected products, facilities and market access need verification.",
-      "why_it_matters": "Strides Pharma: a regulatory action or compliance issue can affect plant operations, approvals or product availability. The affected company, products and status need to be verified.",
-      "md_action": "Review the regulatory development, check whether any products, customers or export markets could be affected, and assign a compliance follow-up.",
+      "title": "Sun Pharma completes Organon acquisition in India's biggest overseas pharma deal; targets $350 million in cost synergies",
+      "description": "Sun Pharma completes Organon acquisition in India's biggest overseas pharma deal; targets $350 million in cost synergies",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQMC1fN1g4d0dLM2FNSUZUeFJOX2dmbGF3WkdQMmluNmJjM2piWFNhaUsyUmZpOGx3LUkzejU4eGozNV9QdUplMlRJZDRrWnlSaDdkVjdUekY3LUFYalR3MUx1eklUaXBIbGxPdEx5eGN2WThmc0Fsc2xZUmNJWVpfYUlRelFSSkQxeFhHcnQ3aXVxQ1AwR0psS0F5dEhUQ05SQjVNZlc3Z3h4TThxcmlzY0piV05vUnNvaTlxaUo1MzNNaXE4NEVsandHZ2VDNlBBMmNfTTFRQUR5bVh4bmtjQnlGQlRCTVhoYmx3c09EWTFzaXNOSDNIZkE1TdIBiAJBVV95cUxQN25EVENhRmNqUjVmdTZ6ZG1DUEdvbjlQOHdPN3ZJTTdxMW1rLXdqTzRBYzhMOXNQTklDTkVsRzVMNlpaNnVfcjN4OEJRbHpNNGRPZFNfU1B1M1JhZkQzZk5GbDQ0eG1mRGY5Q040VENwQi1pTXg5NG5TTjM1d3VsUUd4c1AzWHB1eUFXV2JvNUxzR1JwSTlWdnR0Sk13TFpkX0VjdlVqRnVHRkx0SXJGeEpyUUlBb1pXWjlaZWNvTm4tV21tdUhmNkFzUmRuUFp6T296b2o3blhrTk9RcklEZ29HRGJWRVA0SDdlVU9zQ1VMM2tUaFRRczYwVjMtb3JVMkE2eUVMUmo?oc=5",
+      "published": "2026-12-11T15:58:04+00:00",
+      "source": "Fortune India",
+      "signal": "Watch",
+      "business_area": "Pharma Industry",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The report concerns an ownership change involving Sun Pharma and the target company. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting.",
+      "md_action": "Confirm the reported transaction between Sun Pharma and the target company, including regulatory/closing status. Review their product portfolios, sites and sourcing model; record a Sri Aditya implication only if a specific customer, supplier, competitor or capacity link is evidenced.",
       "companies": [
-        "Strides Pharma"
+        "Sun Pharma"
       ],
       "project_signals": [],
-      "numbers": [],
-      "source_name": "Industry Odisha",
+      "numbers": [
+        "350 million",
+        "$350 million"
+      ],
+      "source_name": "Fortune India",
       "source_credibility": "Standard",
       "location": "India",
-      "event_type": "Regulatory Action",
-      "what_happened": "US FDA Closes Inspection at Strides Pharma's Chennai Plant Without Regulatory Action.",
+      "event_type": "Investment / Acquisition",
+      "what_happened": "Sun Pharma completes Organon acquisition in India's biggest overseas pharma deal; targets $350 million in cost synergies.",
       "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "Potential regulatory or compliance exposure exists. Affected companies, products and markets should be verified.",
-      "investigation_question": "Which products, facilities, jurisdictions and compliance obligations are explicitly affected?",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What are the buyer, target, transaction status, product portfolio and facility implications?",
       "evidence_level": "Medium",
-      "confidence": 55,
-      "importance_score": 16,
-      "fact_status": "Reported by Industry Odisha; primary source or underlying documents not independently verified",
+      "confidence": 45,
+      "importance_score": 9,
+      "fact_status": "Reported by Fortune India; primary source or underlying documents not independently verified",
       "opportunity_status": "Not applicable",
       "related_sources": [
         {
-          "source": "Industry Odisha",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNUZpc0hjQTJEeGdjcElzenNnbDc5YXVsc1VkY2lWRkpuNEx0VDhVRDdEVDA2eEl5dlFoV3hGcmNQSG9NWW9jUHFjZjBlNjJPaWNDY0M5c2k0VG5ZQWdtejJUVmpoalRyb0FZYnBNTi1EMnBHMVRJZ0JyNWs5VHBkSU4tSmowTVJSeHVSalFoV2dUalFNb09qX2NaTVV0T1F5Tk5pTkNjdjJyOEItbWJIWUliQUNmWmpqbHdJRkR3?oc=5"
+          "source": "Fortune India",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQMC1fN1g4d0dLM2FNSUZUeFJOX2dmbGF3WkdQMmluNmJjM2piWFNhaUsyUmZpOGx3LUkzejU4eGozNV9QdUplMlRJZDRrWnlSaDdkVjdUekY3LUFYalR3MUx1eklUaXBIbGxPdEx5eGN2WThmc0Fsc2xZUmNJWVpfYUlRelFSSkQxeFhHcnQ3aXVxQ1AwR0psS0F5dEhUQ05SQjVNZlc3Z3h4TThxcmlzY0piV05vUnNvaTlxaUo1MzNNaXE4NEVsandHZ2VDNlBBMmNfTTFRQUR5bVh4bmtjQnlGQlRCTVhoYmx3c09EWTFzaXNOSDNIZkE1TdIBiAJBVV95cUxQN25EVENhRmNqUjVmdTZ6ZG1DUEdvbjlQOHdPN3ZJTTdxMW1rLXdqTzRBYzhMOXNQTklDTkVsRzVMNlpaNnVfcjN4OEJRbHpNNGRPZFNfU1B1M1JhZkQzZk5GbDQ0eG1mRGY5Q040VENwQi1pTXg5NG5TTjM1d3VsUUd4c1AzWHB1eUFXV2JvNUxzR1JwSTlWdnR0Sk13TFpkX0VjdlVqRnVHRkx0SXJGeEpyUUlBb1pXWjlaZWNvTm4tV21tdUhmNkFzUmRuUFp6T296b2o3blhrTk9RcklEZ29HRGJWRVA0SDdlVU9zQ1VMM2tUaFRRczYwVjMtb3JVMkE2eUVMUmo?oc=5"
+        },
+        {
+          "source": "Multibagg AI",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbG5hRlh1WTdSV0pkZEZEeVRnZEpsM2JiYjVoWTBnamxNWEVENXlzQXJLc2JnSHU1d0JtSkF5WGJqRFJvM3pvSi03S0lIZm9KSjJzS3o0cmtuTGNiV1ZaNUIySHdYS0phaE9TdDBHcmtpY3R0ZlVHTDcxZzVBSU9XbEg0a2tXTFNlNDFqYmNHLVhoZldRamgzNlR4VnhIZ0RZOUI5a0h2UFZrZkhlUHBfOXhwMA?oc=5"
+        },
+        {
+          "source": "The Hindu",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdndfTGpSb0t4eXoxbFRsZEQyUlFvM045bDNfc0FNcUNGYVl2cElHWllOa3RjaWhUcGlNemdlc0pZamk4Nm1QU3FFMXJsT3dnTVcyZjNrMExzSmtjdEp0TERhazNLREZLS29XUk02SjNma3FkZDBaOGtPWUQtdlBfWDBIdlR2U1BHbE5pc2xtcWtpMTRXZjlWeUNVN193TFlLcVNueTJRS0ZMQWFrU1FSYWhXNHNCcDQ1bzB0d0pFTHhUekxYZVItTGtDaGJoZjlCeU1ta3p0WdIB3gFBVV95cUxQZUZhWmJxc1czVVAtaUZjT3pDTmhMQV8wNWJmazhCYWFYREhDMnA3SnlDZWhKdEZ0bDJ6THl3NWVWVVNDTmJ5Vm16V0g2ay10YlJXdFRpeWhhVE5iVkt6ZVlfRjVfRUxUTGVLZ19UVWQzX3c2RVJ2NzdJNWJlaFE5empGb2FXUnpWbndCNW1nN0ExbTU4dTRsNk5CTVNlWUlvYjRxYTJOang4ZkFrQW5FR29uOHJ6REx5M29oaUVmdDNvTHlabXBBTWlDdjVoNy10VGw1am9VM0JvUklPT1E?oc=5"
+        },
+        {
+          "source": "PR Newswire",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRXRSS0toNUo3Wm1pRnQ2M1dpakd4M1dCX0dqSC0zTFdHOTg5VlZ3R0ZWMHpwSDFjRVBqS1dJeW8tTHl5UFNBMElza1lCRmFRdGRHZnktT3VNRDNzLUlrY2tOZVU2RUxRYzdVOHU0XzROWUNuWkdocGZmYWoyX245S3VrNDVJWm9mWTV6T2dwLXdSVk1DQzRYUVI4d2hVTlRMenk0aHVsNE1keVJuT2lCaVV3Mm9SWTRVTGppRVV4bjJuVzRidnhjeVpTTVlMMzR5SjlXRlIzRGFyNGxlTWVhUQ?oc=5"
+        },
+        {
+          "source": "Sahi",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTTByR2NyUGJRdFJLMU9NeG5wM1lBQUZiXzQ3TmtBcUFVZEFZVXRVUU1lb1MyUUhLRWVaYVdZQXc4VHh0dGpCMGNxbGNOZlo5Z0JDS1ExWHFvRXMzdGwzSjAyUGw5VHRWTmM1Qzg1OTAycmg4dUszZXhHNGhNVDlHMU5QT0RlNHZSbUhxX1llM2cwaVFMQzk2cVZWREx0Mm15YUNV?oc=5"
+        },
+        {
+          "source": "Thailand Business News",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaHJhOFo2Q0U5MmlsVkpZNjcxZVhxLU55SV9yZWNVOVBiSk5UOGJCWHJmTDlOX0pqRnBRa0lrZEJtWXd6c053ODhqWW9KU3JLX3VMZDFpTm9nUHpObFJsWV9ad1B0bU1manljaXByYTdfLWRkTXIyY2dYWkstUDJ6a2tiX0VOS1hUYjRuck1qWmYwV1BPYllqLUtNcFdiMGdwZEc1Q1RVRDliemtFd1FYSlhvaWNQM3dtRXE2eHB2dVhkemN3NGp4Q0txU0RZMWZmSFpMQw?oc=5"
+        },
+        {
+          "source": "Contract Pharma",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORllmWUo3VGRHME5IekpqWTZMbHVpTENIVE9IMzNxQWZkamRzaENVQmpHMFN1aU5rMHUxamk5YXZNSmJHUUtTRE1QU3ZReWs4RUttd0V2YVJfUm5VVERWT0cxTFBoUTZLd2JxazVEOUF4dmNTOVVtRjktQ1JfdVE5SWpuNXdfZWZVT3VDLTI3RQ?oc=5"
+        },
+        {
+          "source": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNbU1jaWRNMEJKQU4tLV9tNlF6S0xKUGdrbFNDV0ljLXpVUTdxVEtvblVnOFk0dVRKZGlaUWQ4a3FZZThSZWVWWTE1emxscWJqVjhBeTM5SHdNMFJWVXEtQlIzbm8tOVpRNW9qWGdrNFFTNDNDNENMMl9VM0VRWjdBWVIyNDBzWG0zWExXNXhYa05OMURFSWIyOXgxN243b3V3MC1JcTk3Y3dKczBNYW1xa1NBZHRzM2JsTUxYWkk2Y0U5NjV6U055UlN5am1fbGROdnNKRnhnQy1HNVdRQkVOLXd5VGZSNXljLUZxeWlidkN5M0UtWlhMODJzOA?oc=5"
+        },
+        {
+          "source": "Pulse 2.0",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWGY5UDRNNnJiT1BWYlFYc21ITjBMMGxYbk5yTlp1OTNSZmZoeTJGLWhLTll1WXRmR20tQzc4YmpZSnNERk5PdDY3YldsV1VZc0xhdmg1bGEySnUzSjRCOWpjUHhSMDlFckJlQ3JYRnplbEQwaFRzN1BMb3lSRGF3RFBrdDJZd0tzbzUzSEZ1bF90VF92VXVaZDhVa19vWGxqcmVLeFdhcGxjN0g2akxfaF9DRm9HNUpWd2FHMHpfQ1E?oc=5"
         }
       ]
     },
@@ -52,7 +87,7 @@
       "title": "UK weighs NHS drug rebate cuts to attract pharma investment: Reuters By Investing.com",
       "description": "UK weighs NHS drug rebate cuts to attract pharma investment: Reuters By Investing.com",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeU9HcTdLLWVpVUdTNUZmWmxrSmlQMmRFblJaaHpJbG9sOXpnMy0wZDVhbHVkdGp2YzhLM1p5aVZBd1MwdXJaLUJOU1d1bG04MW43VWp6elh3M2pISnpObUJPdmFqNS1xTTN6QlRTcGlNSWdFOVhQZnNPaGhKVVdDR1JjT0xoWFhlY0NNVmpPdVVHalh3Wm5qRDNUaHI3cHlNU3d3bHpOV280WFVpZzA1TzlFc1V2eXdJNlVjcHdGb3lsU2l4YnBoSQ?oc=5",
-      "published": "2026-12-11T08:49:05+00:00",
+      "published": "2026-12-11T10:02:51+00:00",
       "source": "Investing.com",
       "signal": "Watch",
       "business_area": "Investment / Expansion",
@@ -136,7 +171,7 @@
     "Investment / Expansion": 0,
     "Manufacturing / Plants": 0,
     "Supply Chain": 0,
-    "Regulatory": 1,
+    "Regulatory": 0,
     "Exports / Markets": 0,
     "Specialty Chemicals": 0,
     "Pharma Industry": 0
@@ -161,10 +196,10 @@
       "total": 0
     },
     "Investment / Expansion": {
-      "watch": 2,
+      "watch": 1,
       "opportunities": 0,
       "risks": 0,
-      "total": 2
+      "total": 1
     },
     "Manufacturing / Plants": {
       "watch": 0,
@@ -173,16 +208,16 @@
       "total": 0
     },
     "Pharma Industry": {
-      "watch": 0,
+      "watch": 1,
       "opportunities": 0,
       "risks": 0,
-      "total": 0
+      "total": 1
     },
     "Regulatory": {
       "watch": 1,
       "opportunities": 0,
-      "risks": 1,
-      "total": 2
+      "risks": 0,
+      "total": 1
     },
     "Specialty Chemicals": {
       "watch": 0,
@@ -200,9 +235,9 @@
   "daily_brief": {
     "attention": [
       {
-        "title": "US FDA Closes Inspection at Strides Pharma's Chennai Plant Without Regulatory Action",
-        "signal": "Risk",
-        "why": "Strides Pharma: a regulatory action or compliance issue can affect plant operations, approvals or product availability. The affected company, products and status need to be verified."
+        "title": "Sun Pharma completes Organon acquisition in India's biggest overseas pharma deal; targets $350 million in cost synergies",
+        "signal": "Watch",
+        "why": "The report concerns an ownership change involving Sun Pharma and the target company. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting."
       },
       {
         "title": "UK weighs NHS drug rebate cuts to attract pharma investment: Reuters By Investing.com",
@@ -217,8 +252,8 @@
     ],
     "investigate": [
       {
-        "title": "US FDA Closes Inspection at Strides Pharma's Chennai Plant Without Regulatory Action",
-        "question": "Which products, facilities, jurisdictions and compliance obligations are explicitly affected?"
+        "title": "Sun Pharma completes Organon acquisition in India's biggest overseas pharma deal; targets $350 million in cost synergies",
+        "question": "What are the buyer, target, transaction status, product portfolio and facility implications?"
       },
       {
         "title": "UK weighs NHS drug rebate cuts to attract pharma investment: Reuters By Investing.com",
@@ -229,11 +264,120 @@
   },
   "articles": [
     {
+      "category": "India",
+      "title": "Sun Pharma completes Organon acquisition in India's biggest overseas pharma deal; targets $350 million in cost synergies",
+      "description": "Sun Pharma completes Organon acquisition in India's biggest overseas pharma deal; targets $350 million in cost synergies",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQMC1fN1g4d0dLM2FNSUZUeFJOX2dmbGF3WkdQMmluNmJjM2piWFNhaUsyUmZpOGx3LUkzejU4eGozNV9QdUplMlRJZDRrWnlSaDdkVjdUekY3LUFYalR3MUx1eklUaXBIbGxPdEx5eGN2WThmc0Fsc2xZUmNJWVpfYUlRelFSSkQxeFhHcnQ3aXVxQ1AwR0psS0F5dEhUQ05SQjVNZlc3Z3h4TThxcmlzY0piV05vUnNvaTlxaUo1MzNNaXE4NEVsandHZ2VDNlBBMmNfTTFRQUR5bVh4bmtjQnlGQlRCTVhoYmx3c09EWTFzaXNOSDNIZkE1TdIBiAJBVV95cUxQN25EVENhRmNqUjVmdTZ6ZG1DUEdvbjlQOHdPN3ZJTTdxMW1rLXdqTzRBYzhMOXNQTklDTkVsRzVMNlpaNnVfcjN4OEJRbHpNNGRPZFNfU1B1M1JhZkQzZk5GbDQ0eG1mRGY5Q040VENwQi1pTXg5NG5TTjM1d3VsUUd4c1AzWHB1eUFXV2JvNUxzR1JwSTlWdnR0Sk13TFpkX0VjdlVqRnVHRkx0SXJGeEpyUUlBb1pXWjlaZWNvTm4tV21tdUhmNkFzUmRuUFp6T296b2o3blhrTk9RcklEZ29HRGJWRVA0SDdlVU9zQ1VMM2tUaFRRczYwVjMtb3JVMkE2eUVMUmo?oc=5",
+      "published": "2026-12-11T15:58:04+00:00",
+      "source": "Fortune India",
+      "signal": "Watch",
+      "business_area": "Pharma Industry",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The report concerns an ownership change involving Sun Pharma and the target company. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting.",
+      "md_action": "Confirm the reported transaction between Sun Pharma and the target company, including regulatory/closing status. Review their product portfolios, sites and sourcing model; record a Sri Aditya implication only if a specific customer, supplier, competitor or capacity link is evidenced.",
+      "companies": [
+        "Sun Pharma"
+      ],
+      "project_signals": [],
+      "numbers": [
+        "350 million",
+        "$350 million"
+      ],
+      "source_name": "Fortune India",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Investment / Acquisition",
+      "what_happened": "Sun Pharma completes Organon acquisition in India's biggest overseas pharma deal; targets $350 million in cost synergies.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What are the buyer, target, transaction status, product portfolio and facility implications?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 9,
+      "fact_status": "Reported by Fortune India; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "Fortune India",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQMC1fN1g4d0dLM2FNSUZUeFJOX2dmbGF3WkdQMmluNmJjM2piWFNhaUsyUmZpOGx3LUkzejU4eGozNV9QdUplMlRJZDRrWnlSaDdkVjdUekY3LUFYalR3MUx1eklUaXBIbGxPdEx5eGN2WThmc0Fsc2xZUmNJWVpfYUlRelFSSkQxeFhHcnQ3aXVxQ1AwR0psS0F5dEhUQ05SQjVNZlc3Z3h4TThxcmlzY0piV05vUnNvaTlxaUo1MzNNaXE4NEVsandHZ2VDNlBBMmNfTTFRQUR5bVh4bmtjQnlGQlRCTVhoYmx3c09EWTFzaXNOSDNIZkE1TdIBiAJBVV95cUxQN25EVENhRmNqUjVmdTZ6ZG1DUEdvbjlQOHdPN3ZJTTdxMW1rLXdqTzRBYzhMOXNQTklDTkVsRzVMNlpaNnVfcjN4OEJRbHpNNGRPZFNfU1B1M1JhZkQzZk5GbDQ0eG1mRGY5Q040VENwQi1pTXg5NG5TTjM1d3VsUUd4c1AzWHB1eUFXV2JvNUxzR1JwSTlWdnR0Sk13TFpkX0VjdlVqRnVHRkx0SXJGeEpyUUlBb1pXWjlaZWNvTm4tV21tdUhmNkFzUmRuUFp6T296b2o3blhrTk9RcklEZ29HRGJWRVA0SDdlVU9zQ1VMM2tUaFRRczYwVjMtb3JVMkE2eUVMUmo?oc=5"
+        },
+        {
+          "source": "Multibagg AI",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbG5hRlh1WTdSV0pkZEZEeVRnZEpsM2JiYjVoWTBnamxNWEVENXlzQXJLc2JnSHU1d0JtSkF5WGJqRFJvM3pvSi03S0lIZm9KSjJzS3o0cmtuTGNiV1ZaNUIySHdYS0phaE9TdDBHcmtpY3R0ZlVHTDcxZzVBSU9XbEg0a2tXTFNlNDFqYmNHLVhoZldRamgzNlR4VnhIZ0RZOUI5a0h2UFZrZkhlUHBfOXhwMA?oc=5"
+        },
+        {
+          "source": "The Hindu",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdndfTGpSb0t4eXoxbFRsZEQyUlFvM045bDNfc0FNcUNGYVl2cElHWllOa3RjaWhUcGlNemdlc0pZamk4Nm1QU3FFMXJsT3dnTVcyZjNrMExzSmtjdEp0TERhazNLREZLS29XUk02SjNma3FkZDBaOGtPWUQtdlBfWDBIdlR2U1BHbE5pc2xtcWtpMTRXZjlWeUNVN193TFlLcVNueTJRS0ZMQWFrU1FSYWhXNHNCcDQ1bzB0d0pFTHhUekxYZVItTGtDaGJoZjlCeU1ta3p0WdIB3gFBVV95cUxQZUZhWmJxc1czVVAtaUZjT3pDTmhMQV8wNWJmazhCYWFYREhDMnA3SnlDZWhKdEZ0bDJ6THl3NWVWVVNDTmJ5Vm16V0g2ay10YlJXdFRpeWhhVE5iVkt6ZVlfRjVfRUxUTGVLZ19UVWQzX3c2RVJ2NzdJNWJlaFE5empGb2FXUnpWbndCNW1nN0ExbTU4dTRsNk5CTVNlWUlvYjRxYTJOang4ZkFrQW5FR29uOHJ6REx5M29oaUVmdDNvTHlabXBBTWlDdjVoNy10VGw1am9VM0JvUklPT1E?oc=5"
+        },
+        {
+          "source": "PR Newswire",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRXRSS0toNUo3Wm1pRnQ2M1dpakd4M1dCX0dqSC0zTFdHOTg5VlZ3R0ZWMHpwSDFjRVBqS1dJeW8tTHl5UFNBMElza1lCRmFRdGRHZnktT3VNRDNzLUlrY2tOZVU2RUxRYzdVOHU0XzROWUNuWkdocGZmYWoyX245S3VrNDVJWm9mWTV6T2dwLXdSVk1DQzRYUVI4d2hVTlRMenk0aHVsNE1keVJuT2lCaVV3Mm9SWTRVTGppRVV4bjJuVzRidnhjeVpTTVlMMzR5SjlXRlIzRGFyNGxlTWVhUQ?oc=5"
+        },
+        {
+          "source": "Sahi",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTTByR2NyUGJRdFJLMU9NeG5wM1lBQUZiXzQ3TmtBcUFVZEFZVXRVUU1lb1MyUUhLRWVaYVdZQXc4VHh0dGpCMGNxbGNOZlo5Z0JDS1ExWHFvRXMzdGwzSjAyUGw5VHRWTmM1Qzg1OTAycmg4dUszZXhHNGhNVDlHMU5QT0RlNHZSbUhxX1llM2cwaVFMQzk2cVZWREx0Mm15YUNV?oc=5"
+        },
+        {
+          "source": "Thailand Business News",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaHJhOFo2Q0U5MmlsVkpZNjcxZVhxLU55SV9yZWNVOVBiSk5UOGJCWHJmTDlOX0pqRnBRa0lrZEJtWXd6c053ODhqWW9KU3JLX3VMZDFpTm9nUHpObFJsWV9ad1B0bU1manljaXByYTdfLWRkTXIyY2dYWkstUDJ6a2tiX0VOS1hUYjRuck1qWmYwV1BPYllqLUtNcFdiMGdwZEc1Q1RVRDliemtFd1FYSlhvaWNQM3dtRXE2eHB2dVhkemN3NGp4Q0txU0RZMWZmSFpMQw?oc=5"
+        },
+        {
+          "source": "Contract Pharma",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORllmWUo3VGRHME5IekpqWTZMbHVpTENIVE9IMzNxQWZkamRzaENVQmpHMFN1aU5rMHUxamk5YXZNSmJHUUtTRE1QU3ZReWs4RUttd0V2YVJfUm5VVERWT0cxTFBoUTZLd2JxazVEOUF4dmNTOVVtRjktQ1JfdVE5SWpuNXdfZWZVT3VDLTI3RQ?oc=5"
+        },
+        {
+          "source": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNbU1jaWRNMEJKQU4tLV9tNlF6S0xKUGdrbFNDV0ljLXpVUTdxVEtvblVnOFk0dVRKZGlaUWQ4a3FZZThSZWVWWTE1emxscWJqVjhBeTM5SHdNMFJWVXEtQlIzbm8tOVpRNW9qWGdrNFFTNDNDNENMMl9VM0VRWjdBWVIyNDBzWG0zWExXNXhYa05OMURFSWIyOXgxN243b3V3MC1JcTk3Y3dKczBNYW1xa1NBZHRzM2JsTUxYWkk2Y0U5NjV6U055UlN5am1fbGROdnNKRnhnQy1HNVdRQkVOLXd5VGZSNXljLUZxeWlidkN5M0UtWlhMODJzOA?oc=5"
+        },
+        {
+          "source": "Pulse 2.0",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWGY5UDRNNnJiT1BWYlFYc21ITjBMMGxYbk5yTlp1OTNSZmZoeTJGLWhLTll1WXRmR20tQzc4YmpZSnNERk5PdDY3YldsV1VZc0xhdmg1bGEySnUzSjRCOWpjUHhSMDlFckJlQ3JYRnplbEQwaFRzN1BMb3lSRGF3RFBrdDJZd0tzbzUzSEZ1bF90VF92VXVaZDhVa19vWGxqcmVLeFdhcGxjN0g2akxfaF9DRm9HNUpWd2FHMHpfQ1E?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "India",
+      "title": "India must move beyond manufacturing capacity to build sustainable biotech innovation: Shreehas Tambe",
+      "description": "India must move beyond manufacturing capacity to build sustainable biotech innovation: Shreehas Tambe",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOYjhVR0dIczRmZUw4QXJfWERmS21oX3BjaV94dFRmaFdKemlOV0lfalNZN0xtaXA4SnlwV1RRNEZrM0ZPRXFORkZia01UWk14eDBhR0w4V0hELUZrdFFzRHhUTkRYNXBsckVpUWRWNU96bDlITzc5ZWZSOXJDRXItMEpGcWZBeTd0bjZYM1Q1MkVISW1UZlA3MmowUUdrN3B0bnlyczhCc01vTUl4eWttQWl1LVZjc25QeUI4UmdQMWx1dHpiWVFmdjBmR3dNN21OVlFiR3piWWNoNTBKNk9ENXhEVTFaREJ5Wkk0UldGZ1pycmNfc2Z5bGt1UWhMemQ2b0NTUzNR0gGLAkFVX3lxTE0wRGJ0WlN6MlM3b0J2M2pDUzg1SVZGcE5Lb1FvZG9OTXA1QlNOWHNFMnZNWFUtVjVvdkxUSTFLM0RpSnN4UTJoYTNFcVhOamU4TWNlWDBZUV9BZHl1SEhhd2dORldhUGdrMzFqUnAxYnRHSnBsaXF6T1RYTV9RSXJ6djV5NXc0cmNjekpZclozMlhrUVJud2dLTmRJdWJuR3FzZlZ0N3lPQUY2WEhjTjVrUG5EYnQ4LXVhSXQ5VU1ON0wtVDZIUHVJZkJQc2pnc2pBOFFMZ29lOXdJRmR1amNZYnI1UHJKUVJvR1R3ZHotbklhSk5zRTdkcjlEb2VqTDl4VkhqczAzaTZPRQ?oc=5",
+      "published": "2026-12-11T14:46:31+00:00",
+      "source": "pharma.economictimes.indiatimes.com",
+      "signal": "General",
+      "business_area": "Manufacturing / Plants",
+      "priority": "Low",
+      "relevance": "No specific management signal established from the available report.",
+      "why_it_matters": "The article does not yet contain a sufficiently specific commercial signal for management action.",
+      "md_action": "Monitor for further developments and assess possible business relevance.",
+      "companies": [],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "pharma.economictimes.indiatimes.com",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Industry Development",
+      "what_happened": "India must move beyond manufacturing capacity to build sustainable biotech innovation: Shreehas Tambe.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What evidence would link this Manufacturing / Plants development to Sri Aditya's products, customers or suppliers?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 5,
+      "fact_status": "Reported by pharma.economictimes.indiatimes.com; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "pharma.economictimes.indiatimes.com",
+          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOYjhVR0dIczRmZUw4QXJfWERmS21oX3BjaV94dFRmaFdKemlOV0lfalNZN0xtaXA4SnlwV1RRNEZrM0ZPRXFORkZia01UWk14eDBhR0w4V0hELUZrdFFzRHhUTkRYNXBsckVpUWRWNU96bDlITzc5ZWZSOXJDRXItMEpGcWZBeTd0bjZYM1Q1MkVISW1UZlA3MmowUUdrN3B0bnlyczhCc01vTUl4eWttQWl1LVZjc25QeUI4UmdQMWx1dHpiWVFmdjBmR3dNN21OVlFiR3piWWNoNTBKNk9ENXhEVTFaREJ5Wkk0UldGZ1pycmNfc2Z5bGt1UWhMemQ2b0NTUzNR0gGLAkFVX3lxTE0wRGJ0WlN6MlM3b0J2M2pDUzg1SVZGcE5Lb1FvZG9OTXA1QlNOWHNFMnZNWFUtVjVvdkxUSTFLM0RpSnN4UTJoYTNFcVhOamU4TWNlWDBZUV9BZHl1SEhhd2dORldhUGdrMzFqUnAxYnRHSnBsaXF6T1RYTV9RSXJ6djV5NXc0cmNjekpZclozMlhrUVJud2dLTmRJdWJuR3FzZlZ0N3lPQUY2WEhjTjVrUG5EYnQ4LXVhSXQ5VU1ON0wtVDZIUHVJZkJQc2pnc2pBOFFMZ29lOXdJRmR1amNZYnI1UHJKUVJvR1R3ZHotbklhSk5zRTdkcjlEb2VqTDl4VkhqczAzaTZPRQ?oc=5"
+        }
+      ]
+    },
+    {
       "category": "Global",
       "title": "UK weighs NHS drug rebate cuts to attract pharma investment: Reuters By Investing.com",
       "description": "UK weighs NHS drug rebate cuts to attract pharma investment: Reuters By Investing.com",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeU9HcTdLLWVpVUdTNUZmWmxrSmlQMmRFblJaaHpJbG9sOXpnMy0wZDVhbHVkdGp2YzhLM1p5aVZBd1MwdXJaLUJOU1d1bG04MW43VWp6elh3M2pISnpObUJPdmFqNS1xTTN6QlRTcGlNSWdFOVhQZnNPaGhKVVdDR1JjT0xoWFhlY0NNVmpPdVVHalh3Wm5qRDNUaHI3cHlNU3d3bHpOV280WFVpZzA1TzlFc1V2eXdJNlVjcHdGb3lsU2l4YnBoSQ?oc=5",
-      "published": "2026-12-11T08:49:05+00:00",
+      "published": "2026-12-11T10:02:51+00:00",
       "source": "Investing.com",
       "signal": "Watch",
       "business_area": "Investment / Expansion",
@@ -343,85 +487,6 @@
         {
           "source": "Sahi",
           "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPc0puVDJ0WVIzXy1GSTNDaHV5SmVhOHVxczU4MTZhcnlEZVlPY3kwNTg0ZndCWDVxWmlYdWM2c1drVHlMVHVNczVTaEx2NS1iYVlieTJWOUd4VUxPOU45eDc2RmpoV0NjaVpZT0VUREZhM1lBS1EyZjVnODAzTVA2TVd0ZDBzeDB5bEpia0xQODlqcDkxSmo5YThUV0M?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "India",
-      "title": "Seven pharma firms eye ₹500cr investment in UP",
-      "description": "Seven pharma firms eye ₹500cr investment in UP",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMVhjWUhlMDlTWEpJQXFMdFNIdFJxaWF1SlZBUWZBNVBPdkVldlZoR3ZvU2w2TW9hMDZveE5leVVDX3FBcHBPdGhrR21iWHdpWnFNb05Kdm5JRkRqWlcxSGk4QUdZTno2d0EwUnQ2T1BwTEtDNFptMFZ4SlNjSld6dVBFVndNXzN2eGxUSTNzRnVUVHlzYzQ0VzhtM2VpQ0NlUUZ3N2FhSF9Oak9UU1NuNmVMV2pGTXNyb1k3YQ?oc=5",
-      "published": "2026-12-10T03:22:00+00:00",
-      "source": "The Times of India",
-      "signal": "Watch",
-      "business_area": "Investment / Expansion",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
-      "md_action": "Monitor the development for further commercial or operational implications.",
-      "companies": [],
-      "project_signals": [
-        "investment"
-      ],
-      "numbers": [
-        "₹500cr",
-        "500cr"
-      ],
-      "source_name": "The Times of India",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Industry Development",
-      "what_happened": "Seven pharma firms eye ₹500cr investment in UP.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by The Times of India; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "The Times of India",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMVhjWUhlMDlTWEpJQXFMdFNIdFJxaWF1SlZBUWZBNVBPdkVldlZoR3ZvU2w2TW9hMDZveE5leVVDX3FBcHBPdGhrR21iWHdpWnFNb05Kdm5JRkRqWlcxSGk4QUdZTno2d0EwUnQ2T1BwTEtDNFptMFZ4SlNjSld6dVBFVndNXzN2eGxUSTNzRnVUVHlzYzQ0VzhtM2VpQ0NlUUZ3N2FhSF9Oak9UU1NuNmVMV2pGTXNyb1k3YQ?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "India",
-      "title": "US FDA Closes Inspection at Strides Pharma's Chennai Plant Without Regulatory Action",
-      "description": "US FDA Closes Inspection at Strides Pharma's Chennai Plant Without Regulatory Action",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNUZpc0hjQTJEeGdjcElzenNnbDc5YXVsc1VkY2lWRkpuNEx0VDhVRDdEVDA2eEl5dlFoV3hGcmNQSG9NWW9jUHFjZjBlNjJPaWNDY0M5c2k0VG5ZQWdtejJUVmpoalRyb0FZYnBNTi1EMnBHMVRJZ0JyNWs5VHBkSU4tSmowTVJSeHVSalFoV2dUalFNb09qX2NaTVV0T1F5Tk5pTkNjdjJyOEItbWJIWUliQUNmWmpqbHdJRkR3?oc=5",
-      "published": "2026-12-10T00:00:05+00:00",
-      "source": "Industry Odisha",
-      "signal": "Risk",
-      "business_area": "Regulatory",
-      "priority": "High",
-      "relevance": "Potential regulatory exposure; affected products, facilities and market access need verification.",
-      "why_it_matters": "Strides Pharma: a regulatory action or compliance issue can affect plant operations, approvals or product availability. The affected company, products and status need to be verified.",
-      "md_action": "Review the regulatory development, check whether any products, customers or export markets could be affected, and assign a compliance follow-up.",
-      "companies": [
-        "Strides Pharma"
-      ],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "Industry Odisha",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Regulatory Action",
-      "what_happened": "US FDA Closes Inspection at Strides Pharma's Chennai Plant Without Regulatory Action.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "Potential regulatory or compliance exposure exists. Affected companies, products and markets should be verified.",
-      "investigation_question": "Which products, facilities, jurisdictions and compliance obligations are explicitly affected?",
-      "evidence_level": "Medium",
-      "confidence": 55,
-      "importance_score": 16,
-      "fact_status": "Reported by Industry Odisha; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "Industry Odisha",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNUZpc0hjQTJEeGdjcElzenNnbDc5YXVsc1VkY2lWRkpuNEx0VDhVRDdEVDA2eEl5dlFoV3hGcmNQSG9NWW9jUHFjZjBlNjJPaWNDY0M5c2k0VG5ZQWdtejJUVmpoalRyb0FZYnBNTi1EMnBHMVRJZ0JyNWs5VHBkSU4tSmowTVJSeHVSalFoV2dUalFNb09qX2NaTVV0T1F5Tk5pTkNjdjJyOEItbWJIWUliQUNmWmpqbHdJRkR3?oc=5"
         }
       ]
     }
