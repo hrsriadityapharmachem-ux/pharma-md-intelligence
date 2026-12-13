@@ -1,14 +1,55 @@
 {
-  "updated": "2026-12-12T18:58:08.035279+00:00",
+  "updated": "2026-12-13T07:56:07.614502+00:00",
   "engine_version": "3.11.2",
-  "article_count": 5,
+  "article_count": 8,
   "opportunity_count": 0,
   "risk_count": 0,
-  "watch_count": 3,
+  "watch_count": 4,
   "high_priority_count": 0,
   "successful_feeds": 20,
   "failed_feeds": 0,
   "must_know": [
+    {
+      "category": "Global",
+      "title": "AstraZeneca Nears $10 Billion Rhythm Pharmaceuticals Acquisition",
+      "description": "AstraZeneca Nears $10 Billion Rhythm Pharmaceuticals Acquisition",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcVVoeE90OHEwRWhQRk85a0pQam00RVpwRVUtdFJoczlqaEEtVllxMmJ0TnFjeDFWemh5b1I3amdlWmJrZTZ3RFdSbnBMNlhtel9kRVRpYUhzTV9VckVQLWpUQk1aeXpjbEc2aXpWT2pNX2dTWktOaklPdTVNNldNZV9naW1tTi1PZFBuS2JTTEpTY05jNWpPWmY1WndkUEk?oc=5",
+      "published": "2026-12-13T05:22:50+00:00",
+      "source": "Global Banking & Finance Review",
+      "signal": "Watch",
+      "business_area": "Pharma Industry",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The report concerns an ownership change involving Billion Rhythm Pharmaceuticals and the target company. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting.",
+      "md_action": "Confirm the reported transaction between Billion Rhythm Pharmaceuticals and the target company, including regulatory/closing status. Review their product portfolios, sites and sourcing model; record a Sri Aditya implication only if a specific customer, supplier, competitor or capacity link is evidenced.",
+      "companies": [
+        "Billion Rhythm Pharmaceuticals"
+      ],
+      "project_signals": [],
+      "numbers": [
+        "10 billion",
+        "$10 billion"
+      ],
+      "source_name": "Global Banking & Finance Review",
+      "source_credibility": "Standard",
+      "location": "Global",
+      "event_type": "Investment / Acquisition",
+      "what_happened": "AstraZeneca Nears $10 Billion Rhythm Pharmaceuticals Acquisition.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What are the buyer, target, transaction status, product portfolio and facility implications?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 9,
+      "fact_status": "Reported by Global Banking & Finance Review; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "Global Banking & Finance Review",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcVVoeE90OHEwRWhQRk85a0pQam00RVpwRVUtdFJoczlqaEEtVllxMmJ0TnFjeDFWemh5b1I3amdlWmJrZTZ3RFdSbnBMNlhtel9kRVRpYUhzTV9VckVQLWpUQk1aeXpjbEc2aXpWT2pNX2dTWktOaklPdTVNNldNZV9naW1tTi1PZFBuS2JTTEpTY05jNWpPWmY1WndkUEk?oc=5"
+        }
+      ]
+    },
     {
       "category": "India",
       "title": "Manthan 2026 Highlights India’s Biopharma Innovation Potential, Calls for Stronger R&D Investments",
@@ -92,10 +133,6 @@
           "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbG5hRlh1WTdSV0pkZEZEeVRnZEpsM2JiYjVoWTBnamxNWEVENXlzQXJLc2JnSHU1d0JtSkF5WGJqRFJvM3pvSi03S0lIZm9KSjJzS3o0cmtuTGNiV1ZaNUIySHdYS0phaE9TdDBHcmtpY3R0ZlVHTDcxZzVBSU9XbEg0a2tXTFNlNDFqYmNHLVhoZldRamgzNlR4VnhIZ0RZOUI5a0h2UFZrZkhlUHBfOXhwMA?oc=5"
         },
         {
-          "source": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNN3dmYm1VNVpLQlBjaFdpalRkX3JUQUowYlg0X3BnTHFzMDhVM1NxYWtYOGx6UTF6Y2twWERGS0IwUG5nUEZod2IxdVdKYk5ERnUzQU9KRWZXUTFraWJHNWo3MkRqNjRoNXJxNVdveVhxSlBDSjRxUVljVWxjMXRYZ0Z1SG80M2JnV21VRTVCang4UFlGeUhneXdNc1hXNTctTW1jVDMtckM0VVZWSWk1T0l6bS1lRkdLMkpXOFZiaHNsU0hTYk1Cd2lZZzNvb09pdjR6eXZuNERPdw?oc=5"
-        },
-        {
           "source": "PR Newswire",
           "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRXRSS0toNUo3Wm1pRnQ2M1dpakd4M1dCX0dqSC0zTFdHOTg5VlZ3R0ZWMHpwSDFjRVBqS1dJeW8tTHl5UFNBMElza1lCRmFRdGRHZnktT3VNRDNzLUlrY2tOZVU2RUxRYzdVOHU0XzROWUNuWkdocGZmYWoyX245S3VrNDVJWm9mWTV6T2dwLXdSVk1DQzRYUVI4d2hVTlRMenk0aHVsNE1keVJuT2lCaVV3Mm9SWTRVTGppRVV4bjJuVzRidnhjeVpTTVlMMzR5SjlXRlIzRGFyNGxlTWVhUQ?oc=5"
         },
@@ -104,8 +141,16 @@
           "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdndfTGpSb0t4eXoxbFRsZEQyUlFvM045bDNfc0FNcUNGYVl2cElHWllOa3RjaWhUcGlNemdlc0pZamk4Nm1QU3FFMXJsT3dnTVcyZjNrMExzSmtjdEp0TERhazNLREZLS29XUk02SjNma3FkZDBaOGtPWUQtdlBfWDBIdlR2U1BHbE5pc2xtcWtpMTRXZjlWeUNVN193TFlLcVNueTJRS0ZMQWFrU1FSYWhXNHNCcDQ1bzB0d0pFTHhUekxYZVItTGtDaGJoZjlCeU1ta3p0WdIB3gFBVV95cUxQZUZhWmJxc1czVVAtaUZjT3pDTmhMQV8wNWJmazhCYWFYREhDMnA3SnlDZWhKdEZ0bDJ6THl3NWVWVVNDTmJ5Vm16V0g2ay10YlJXdFRpeWhhVE5iVkt6ZVlfRjVfRUxUTGVLZ19UVWQzX3c2RVJ2NzdJNWJlaFE5empGb2FXUnpWbndCNW1nN0ExbTU4dTRsNk5CTVNlWUlvYjRxYTJOang4ZkFrQW5FR29uOHJ6REx5M29oaUVmdDNvTHlabXBBTWlDdjVoNy10VGw1am9VM0JvUklPT1E?oc=5"
         },
         {
-          "source": "Rediff MoneyWiz",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNR3BfVVA1STctNW1rVWZTeHpRc2ZxQjZhdlV5bExleVRYd2g2dVFMLXk4N2hZWERLQ2FiNnBRa05zOEU2Vm5URFE4Mno1Q2xtaXoybm9Tck16d2o1SGNVc2JlTDF3M2dLTjF5OU1GekpuZWNjYkpBb1ZyTkJYMlVucWJ1MW1DOGJkcGJiZWNPZ3A1X25pQnVISEhsZ1hleGM5emxaQ1ZTQ0xkcFR10gGyAUFVX3lxTFAxZi1nT3pQTy1Rbk9NZ2lKaERFdDFFSC0tYmNzRjgxdFpSWm1URHRhSUxxY3JHamVaY09LcVNIeE1zaDYtS19hbVBDY0RSS0NlVzBhNnpYSXlsdXNEVzZxaUFkYUhVUlRhNU53WXIwNTAxRDdibFpLeFFDYmQzb1pnM2pYbHRlUXVmTXNjR0kyTlhrS1BWamhyZnNHdktQTUxTUE1LSVhsVWs5MHRGTUp5ZUE?oc=5"
+          "source": "CNBC TV18",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQWWdGWEZOR2c4MkJ0RkU0ZlNJbXdFQjE3OXZuaWM4bWVqLVdicGlsZmpEcDY5dkQ3aF9SOTBGWjhBVUlJX3cwZ0g4ZnE3a2x2TkFTckN1YVpxQUtBRk93UlhBR0dfR01CNE1IcTN2N2hYNDVtMzRzRXRQUzJyclRsREJTR2R5NUh2S0VvcjdBdzMtaVpQWS0tbzlXendVWXdfXzU0eHZPS3hRdmxVVFYyZTZHeTFPdUViMlhoSjlwdGJ6bVZGUTJtNkpBWW9pcnNSOGZrVUlvT3d3X3pLRHlSZW4xRmZUSzZpMU0zZm0td3NYN3hKM0E?oc=5"
+        },
+        {
+          "source": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNN3dmYm1VNVpLQlBjaFdpalRkX3JUQUowYlg0X3BnTHFzMDhVM1NxYWtYOGx6UTF6Y2twWERGS0IwUG5nUEZod2IxdVdKYk5ERnUzQU9KRWZXUTFraWJHNWo3MkRqNjRoNXJxNVdveVhxSlBDSjRxUVljVWxjMXRYZ0Z1SG80M2JnV21VRTVCang4UFlGeUhneXdNc1hXNTctTW1jVDMtckM0VVZWSWk1T0l6bS1lRkdLMkpXOFZiaHNsU0hTYk1Cd2lZZzNvb09pdjR6eXZuNERPdw?oc=5"
+        },
+        {
+          "source": "The Economic Times",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPa01pbXNvZm9SVU44elFKTmR5WFByZGthbG54ZllxTk9jaUphclVsMW5aekhEeFZvMzRyYkJTMnBvU0xNZU5va1R2RWVpRWlueTBHeUV0Y2JsS3NkTjlBUGFXcG1xT1B4Q1VQRGI0UDRiQUkxQ2FjN2F3enkxMWNOelRoNkdWem1XSlhSQ0JrbXc1dHpjMUg2WDc5dEFyVUJIaHdTdlJjc0I5VmQxbGU4NHBGV1lJMWxoSEpkZ2ZBdk85T0poNEh1ZHFjdHAyU25JTFd0am1LZnBwSjhCQTIzOU56WHJta3lFY2JKV2NQc0diXzTSAfgBQVVfeXFMTjVfbTJZN0N0TjFIa2QyNXpBVUQySmMwajRzcW9VX3p4QkoyaUFCYncxMW1zZlFlbndZNGs5N2VKU3FEYmt5ZFJmeWVQMlR5a3lJalozM2g5Xy05X2hGdHVuTnZfclQwTGlkejJ2MnFCUkxRd0pCZ1YyN3lwZEYyenZPUWk4cl9leHcxRVl5YlNDamVBVnc5UUpCaVNrTTZDaWVRN3BIV1JpYkpkV0duTXEwUFNqVXd6V0xXYmdGLWYxaGVpSEd0RFhJYmsxUTRJWXpqajZnWFNiRXRldmNXWUppajUxUEVJaUx3eWU3cC04Vmtxd1FxSU4?oc=5"
         },
         {
           "source": "Indian Pharma Post",
@@ -116,74 +161,28 @@
           "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTTByR2NyUGJRdFJLMU9NeG5wM1lBQUZiXzQ3TmtBcUFVZEFZVXRVUU1lb1MyUUhLRWVaYVdZQXc4VHh0dGpCMGNxbGNOZlo5Z0JDS1ExWHFvRXMzdGwzSjAyUGw5VHRWTmM1Qzg1OTAycmg4dUszZXhHNGhNVDlHMU5QT0RlNHZSbUhxX1llM2cwaVFMQzk2cVZWREx0Mm15YUNV?oc=5"
         },
         {
-          "source": "Free Press Kashmir",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZUpGSjdBb19lVFZxanZVYmpDUkRZSk5yMlNsR3RocHg2ZFdsQ0t6WFdSaEZwWWk1R0JPVzN6UmVEdkFhWVd5dDFxQmlxb3JvbHVwOFNXRFVQc0F0WFdZdl9VSHZKMHZyVWU2M0ZaOXFpQkN4WTlZaS14Wmc0TWRYQWdyM1hUOGxQQkMtV3c4aDdTdlM1bjFQZEpRUWxReHBreEdBWFNRZDFsOEhNelFOeWIxV3hHMEoyN3d0UEFadzJRZXpTa2hj0gHHAUFVX3lxTE5lSkZKN0FvX2VUVnFqdlViakNSRFlKTnIyU2xHdGhweDZkV2xDS3pYV1JoRnBZaTVHQk9XM3pSZUR2QWFZV3l0MXFCaXFvcm9sdXA4U1dEVVBzQXRYV1l2X1VIdkowdnJVZTYzRlo5cWlCQ3hZOVlpLXhaZzRNZFhBZ3IzWFQ4bFBCQy1XdzhoN1N2UzVuMVBkSlFRbFF4cGt4R0FYU1FkMWw4SE16UU55YjFXeEcwSjI3d3RQQVp3MlFlelNraGM?oc=5"
-        },
-        {
           "source": "Contract Pharma",
           "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORllmWUo3VGRHME5IekpqWTZMbHVpTENIVE9IMzNxQWZkamRzaENVQmpHMFN1aU5rMHUxamk5YXZNSmJHUUtTRE1QU3ZReWs4RUttd0V2YVJfUm5VVERWT0cxTFBoUTZLd2JxazVEOUF4dmNTOVVtRjktQ1JfdVE5SWpuNXdfZWZVT3VDLTI3RQ?oc=5"
-        },
-        {
-          "source": "Pharmacy Business",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxbGpnc09qeEhwY2VMOThXaURNcGJaZnBYRm5DVEJaODRjMVJJMUxSVWU1ZU1NaDlUZ3dONlQ1TG9zaFdPYjRUbGo2YTNEYUx2cWQwQTc1RUJMQzJDdk1CNGtFX3B1Q01XU1hMTC1NRVdQbDJ4?oc=5"
-        },
-        {
-          "source": "Indian Pharma Post",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOekdLdW5DdmpvOE1YMXhuY3oyMFpVY1cwckRrYWdwRW5lVVUzNVlwdXE2VjBXV0NFdWdoUWtwRXZRRW9qV09FTDYwQ2VQampZb0FtbXd5UmR0LXdrQVQ0anpZSGdNajZvN0szQW9hdWpaN2c4b2JMeFNwb1J0cC1OTThuZnhOUGNsUGFhRW9OVW1relcxUmtzWmtmaEI2dGRFZmwxR0FzQ2QzVWhHdDROMlV6MXZJcUpPdzQyaVR30gHEAUFVX3lxTE1EdTYtQUhnUkhuUlV5aFFoTEpoTU5jQ2VzZ0Z5elJZaTU3VkhoNzVobTVXSFhEMFhPMHl4R3JHV2d3Uk16OWJ4MzFsTTAwOXFXRG9kbHdZWElLLVVjWDRLSW51YnIwUkFTMk94TmxWajdWcWZLc2hkbFQ1NFEwQ3Z4aEdxdWZiZUFWY0xtVm1neEtLS1R1TTczOUphUkN2TV9ZNGx0R05BZjFlNlBJdTg4WkliQ0U5SmNhdDhrUUp0S3FTX0k?oc=5"
-        },
-        {
-          "source": "Moneycontrol.com",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxObWZ6R2k2ekRwSzliRGhVQzNvRkh1RTlNTDNjVXhCZmxBdzNsTUE4aERGNGdWTnhmVll3X2gzYzN2eHg0OTdNRF9TRlZYNGdaclpzdmtsWk85OU1WdHJ4ZllnNUg3M0Mxa2pCVW1scm9peVFsRklRT0MtNHNTcUN6ZmlOcDA4YzBsU1NpTk8yZlZjaFRoQnA0eFZ1NFZ0Qmd3NzNwN2FVTjAxcnF0ajU5dU9EX3NHYm5jc2Zld3ZkM3JhUVRWT1VWV2oydnNMT1BpNmxKTEZNUG1NMFhO0gHiAUFVX3lxTE92SU1QcjRoM1JyMXBKcC1zdVV4dDI1WmxSZUFkR1ZpRi1EclU5XzRZVU5YVjdncmZQMlRsblhFSHZTcUcwQTRNZ0tHcjRPbkF1MmhZNE1FdFJEM1BMdzF2S1FWN0NmVUJ3anpjQmZpaWJVZlpMOF92al9NelBtLVcxeV94bFRzdy1fbFQ0SU42M0QyLUYwOEdjNnJqR3dZNzRoZU9mR2ZtVkNUckZpdXZBLW5lWU9kS3NHOGNSSWhVQzltWHU3MVM4UzNDZTZyVWV2UUhSMC11N00tVkJsYXJ0REE?oc=5"
-        },
-        {
-          "source": "Pulse 2.0",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWGY5UDRNNnJiT1BWYlFYc21ITjBMMGxYbk5yTlp1OTNSZmZoeTJGLWhLTll1WXRmR20tQzc4YmpZSnNERk5PdDY3YldsV1VZc0xhdmg1bGEySnUzSjRCOWpjUHhSMDlFckJlQ3JYRnplbEQwaFRzN1BMb3lSRGF3RFBrdDJZd0tzbzUzSEZ1bF90VF92VXVaZDhVa19vWGxqcmVLeFdhcGxjN0g2akxfaF9DRm9HNUpWd2FHMHpfQ1E?oc=5"
         },
         {
           "source": "TradingView",
           "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNbU1jaWRNMEJKQU4tLV9tNlF6S0xKUGdrbFNDV0ljLXpVUTdxVEtvblVnOFk0dVRKZGlaUWQ4a3FZZThSZWVWWTE1emxscWJqVjhBeTM5SHdNMFJWVXEtQlIzbm8tOVpRNW9qWGdrNFFTNDNDNENMMl9VM0VRWjdBWVIyNDBzWG0zWExXNXhYa05OMURFSWIyOXgxN243b3V3MC1JcTk3Y3dKczBNYW1xa1NBZHRzM2JsTUxYWkk2Y0U5NjV6U055UlN5am1fbGROdnNKRnhnQy1HNVdRQkVOLXd5VGZSNXljLUZxeWlidkN5M0UtWlhMODJzOA?oc=5"
         },
         {
-          "source": "The Economic Times",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPa01pbXNvZm9SVU44elFKTmR5WFByZGthbG54ZllxTk9jaUphclVsMW5aekhEeFZvMzRyYkJTMnBvU0xNZU5va1R2RWVpRWlueTBHeUV0Y2JsS3NkTjlBUGFXcG1xT1B4Q1VQRGI0UDRiQUkxQ2FjN2F3enkxMWNOelRoNkdWem1XSlhSQ0JrbXc1dHpjMUg2WDc5dEFyVUJIaHdTdlJjc0I5VmQxbGU4NHBGV1lJMWxoSEpkZ2ZBdk85T0poNEh1ZHFjdHAyU25JTFd0am1LZnBwSjhCQTIzOU56WHJta3lFY2JKV2NQc0diXzTSAfgBQVVfeXFMTjVfbTJZN0N0TjFIa2QyNXpBVUQySmMwajRzcW9VX3p4QkoyaUFCYncxMW1zZlFlbndZNGs5N2VKU3FEYmt5ZFJmeWVQMlR5a3lJalozM2g5Xy05X2hGdHVuTnZfclQwTGlkejJ2MnFCUkxRd0pCZ1YyN3lwZEYyenZPUWk4cl9leHcxRVl5YlNDamVBVnc5UUpCaVNrTTZDaWVRN3BIV1JpYkpkV0duTXEwUFNqVXd6V0xXYmdGLWYxaGVpSEd0RFhJYmsxUTRJWXpqajZnWFNiRXRldmNXWUppajUxUEVJaUx3eWU3cC04Vmtxd1FxSU4?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "Global",
-      "title": "UK weighs NHS drug rebate cuts to attract pharma investment: Reuters By Investing.com",
-      "description": "UK weighs NHS drug rebate cuts to attract pharma investment: Reuters By Investing.com",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeU9HcTdLLWVpVUdTNUZmWmxrSmlQMmRFblJaaHpJbG9sOXpnMy0wZDVhbHVkdGp2YzhLM1p5aVZBd1MwdXJaLUJOU1d1bG04MW43VWp6elh3M2pISnpObUJPdmFqNS1xTTN6QlRTcGlNSWdFOVhQZnNPaGhKVVdDR1JjT0xoWFhlY0NNVmpPdVVHalh3Wm5qRDNUaHI3cHlNU3d3bHpOV280WFVpZzA1TzlFc1V2eXdJNlVjcHdGb3lsU2l4YnBoSQ?oc=5",
-      "published": "2026-12-11T10:02:51+00:00",
-      "source": "Investing.com",
-      "signal": "Watch",
-      "business_area": "Investment / Expansion",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
-      "md_action": "Monitor the development for further commercial or operational implications.",
-      "companies": [],
-      "project_signals": [
-        "investment"
-      ],
-      "numbers": [],
-      "source_name": "Investing.com",
-      "source_credibility": "Standard",
-      "location": "Global",
-      "event_type": "Industry Development",
-      "what_happened": "UK weighs NHS drug rebate cuts to attract pharma investment: Reuters By Investing.com.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by Investing.com; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
+          "source": "Pharmacy Business",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxbGpnc09qeEhwY2VMOThXaURNcGJaZnBYRm5DVEJaODRjMVJJMUxSVWU1ZU1NaDlUZ3dONlQ1TG9zaFdPYjRUbGo2YTNEYUx2cWQwQTc1RUJMQzJDdk1CNGtFX3B1Q01XU1hMTC1NRVdQbDJ4?oc=5"
+        },
         {
-          "source": "Investing.com",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeU9HcTdLLWVpVUdTNUZmWmxrSmlQMmRFblJaaHpJbG9sOXpnMy0wZDVhbHVkdGp2YzhLM1p5aVZBd1MwdXJaLUJOU1d1bG04MW43VWp6elh3M2pISnpObUJPdmFqNS1xTTN6QlRTcGlNSWdFOVhQZnNPaGhKVVdDR1JjT0xoWFhlY0NNVmpPdVVHalh3Wm5qRDNUaHI3cHlNU3d3bHpOV280WFVpZzA1TzlFc1V2eXdJNlVjcHdGb3lsU2l4YnBoSQ?oc=5"
+          "source": "Pulse 2.0",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWGY5UDRNNnJiT1BWYlFYc21ITjBMMGxYbk5yTlp1OTNSZmZoeTJGLWhLTll1WXRmR20tQzc4YmpZSnNERk5PdDY3YldsV1VZc0xhdmg1bGEySnUzSjRCOWpjUHhSMDlFckJlQ3JYRnplbEQwaFRzN1BMb3lSRGF3RFBrdDJZd0tzbzUzSEZ1bF90VF92VXVaZDhVa19vWGxqcmVLeFdhcGxjN0g2akxfaF9DRm9HNUpWd2FHMHpfQ1E?oc=5"
+        },
+        {
+          "source": "Free Press Kashmir",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZUpGSjdBb19lVFZxanZVYmpDUkRZSk5yMlNsR3RocHg2ZFdsQ0t6WFdSaEZwWWk1R0JPVzN6UmVEdkFhWVd5dDFxQmlxb3JvbHVwOFNXRFVQc0F0WFdZdl9VSHZKMHZyVWU2M0ZaOXFpQkN4WTlZaS14Wmc0TWRYQWdyM1hUOGxQQkMtV3c4aDdTdlM1bjFQZEpRUWxReHBreEdBWFNRZDFsOEhNelFOeWIxV3hHMEoyN3d0UEFadzJRZXpTa2hj0gHHAUFVX3lxTE5lSkZKN0FvX2VUVnFqdlViakNSRFlKTnIyU2xHdGhweDZkV2xDS3pYV1JoRnBZaTVHQk9XM3pSZUR2QWFZV3l0MXFCaXFvcm9sdXA4U1dEVVBzQXRYV1l2X1VIdkowdnJVZTYzRlo5cWlCQ3hZOVlpLXhaZzRNZFhBZ3IzWFQ4bFBCQy1XdzhoN1N2UzVuMVBkSlFRbFF4cGt4R0FYU1FkMWw4SE16UU55YjFXeEcwSjI3d3RQQVp3MlFlelNraGM?oc=5"
+        },
+        {
+          "source": "ETLegalWorld",
+          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOanQwNFhhYzNrcXBWWC05Z1hhSjFlMUVHV2FtZkNsN3owZTBKRHo4czhZekJIcmgtaktxaHVFb1huQk5ER3JDem81QkltRW9CY0ZoU0xKRTNqaWxhd1ZZS2pLSnlXclpjV00wVW9xNlNCd2hhdWhtZkdxbGtKWm5LSU9sSEdJeUFBYVc1UU1RdVlLSTc2VmtMaFUzYklXdkxvN0pXMVo0cklKWnFrY3Q5SGtXa2UzZ3JpTUxkd2ladTQtdWltcUREZzdnOF9qTl9FRW5IblMyREJwODgxS0tDT3FEVlVLbkJqeVV2aUNuLU9GSllOMnhFa0JUc3RuX01DMng0YmlzU23SAY4CQVVfeXFMTnYxbnVlOTI1LWFVcTlFZnRiVzNXUmtISzFwMk9BWkltcU5zMURCYXBiVHdhRVJPRXJfY0ZOb3hweVZjaThIakdJOWVEejlLOHY2alh3ejVMY1ZaWUZjclp2Q0xNN0FUaWNpbDFhX1BsOVZFQTdsVGJrYTk2TXJfRlBGMm5NVUZBMGRSdktEMnRQa2J0RnFXeXJNaWtxaTdNMnNhMC1adnQxaUpOdks5VGEyMlhFaXJNTk4wWUF6UmdSZUJlQmU3ajRTQWo2X3l2ZHZ4Zm9iVEg5SE94SFVmWDNObUlmaloxZHdaUW9uUWhaLWJ4eGZtZDhwa29SZk9iaFdHb1FCcnBaM1c5Q2ln?oc=5"
         }
       ]
     }
@@ -231,10 +230,10 @@
       "total": 0
     },
     "Pharma Industry": {
-      "watch": 1,
+      "watch": 2,
       "opportunities": 0,
       "risks": 0,
-      "total": 1
+      "total": 2
     },
     "Regulatory": {
       "watch": 0,
@@ -258,6 +257,11 @@
   "daily_brief": {
     "attention": [
       {
+        "title": "AstraZeneca Nears $10 Billion Rhythm Pharmaceuticals Acquisition",
+        "signal": "Watch",
+        "why": "The report concerns an ownership change involving Billion Rhythm Pharmaceuticals and the target company. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting."
+      },
+      {
         "title": "Manthan 2026 Highlights India’s Biopharma Innovation Potential, Calls for Stronger R&D Investments",
         "signal": "Watch",
         "why": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity."
@@ -266,26 +270,134 @@
         "title": "Sun Pharma completes Organon acquisition in India's biggest overseas pharma deal; targets $350 million in cost synergies",
         "signal": "Watch",
         "why": "The report concerns an ownership change involving Sun Pharma and the target company. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting."
-      },
-      {
-        "title": "UK weighs NHS drug rebate cuts to attract pharma investment: Reuters By Investing.com",
-        "signal": "Watch",
-        "why": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity."
       }
     ],
     "investigate": [
       {
-        "title": "Manthan 2026 Highlights India’s Biopharma Innovation Potential, Calls for Stronger R&D Investments",
-        "question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?"
+        "title": "AstraZeneca Nears $10 Billion Rhythm Pharmaceuticals Acquisition",
+        "question": "What are the buyer, target, transaction status, product portfolio and facility implications?"
       },
       {
-        "title": "Sun Pharma completes Organon acquisition in India's biggest overseas pharma deal; targets $350 million in cost synergies",
-        "question": "What are the buyer, target, transaction status, product portfolio and facility implications?"
+        "title": "Manthan 2026 Highlights India’s Biopharma Innovation Potential, Calls for Stronger R&D Investments",
+        "question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?"
       }
     ],
     "management_question": "Which development has the clearest link to our products, customers, suppliers or planned capacity - and what evidence do we need before acting?"
   },
   "articles": [
+    {
+      "category": "India",
+      "title": "India-Canada trade pact to boost exports of textiles, footwear and pharmaceuticals",
+      "description": "India-Canada trade pact to boost exports of textiles, footwear and pharmaceuticals",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOc2lrM2s4TjBvNjhFLWNwUEJ0XzkwR0FOc2hBaUExT1JuUGhsTFQ5djhvX29CRi1lNlpUaEc4WDMzaUVpZHQ0LVA0SFFfNkFvUmdHbnVUMTNNcFZtUWxfWldQYkJxME8zLVJHek5qdmhwUy12NXpOV29qem9oUVNiYlNQaUZtZnpGeDd3dk85cDRZVWJZR1c4MnFWd3hUNWU3UmlIQ2N4NjJWVkU1?oc=5",
+      "published": "2026-12-13T05:58:19+00:00",
+      "source": "Telangana Today",
+      "signal": "General",
+      "business_area": "Exports / Markets",
+      "priority": "Low",
+      "relevance": "No specific management signal established from the available report.",
+      "why_it_matters": "The development is relevant to the monitored pharma/chemical landscape, but its direct business impact is not yet established.",
+      "md_action": "Monitor for further developments and assess possible business relevance.",
+      "companies": [],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "Telangana Today",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Market / Export Move",
+      "what_happened": "India-Canada trade pact to boost exports of textiles, footwear and pharmaceuticals.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "Which target market and product categories are involved, and what access requirements apply?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 3,
+      "fact_status": "Reported by Telangana Today; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "Telangana Today",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOc2lrM2s4TjBvNjhFLWNwUEJ0XzkwR0FOc2hBaUExT1JuUGhsTFQ5djhvX29CRi1lNlpUaEc4WDMzaUVpZHQ0LVA0SFFfNkFvUmdHbnVUMTNNcFZtUWxfWldQYkJxME8zLVJHek5qdmhwUy12NXpOV29qem9oUVNiYlNQaUZtZnpGeDd3dk85cDRZVWJZR1c4MnFWd3hUNWU3UmlIQ2N4NjJWVkU1?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "Global",
+      "title": "AstraZeneca Nears $10 Billion Rhythm Pharmaceuticals Acquisition",
+      "description": "AstraZeneca Nears $10 Billion Rhythm Pharmaceuticals Acquisition",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcVVoeE90OHEwRWhQRk85a0pQam00RVpwRVUtdFJoczlqaEEtVllxMmJ0TnFjeDFWemh5b1I3amdlWmJrZTZ3RFdSbnBMNlhtel9kRVRpYUhzTV9VckVQLWpUQk1aeXpjbEc2aXpWT2pNX2dTWktOaklPdTVNNldNZV9naW1tTi1PZFBuS2JTTEpTY05jNWpPWmY1WndkUEk?oc=5",
+      "published": "2026-12-13T05:22:50+00:00",
+      "source": "Global Banking & Finance Review",
+      "signal": "Watch",
+      "business_area": "Pharma Industry",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The report concerns an ownership change involving Billion Rhythm Pharmaceuticals and the target company. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting.",
+      "md_action": "Confirm the reported transaction between Billion Rhythm Pharmaceuticals and the target company, including regulatory/closing status. Review their product portfolios, sites and sourcing model; record a Sri Aditya implication only if a specific customer, supplier, competitor or capacity link is evidenced.",
+      "companies": [
+        "Billion Rhythm Pharmaceuticals"
+      ],
+      "project_signals": [],
+      "numbers": [
+        "10 billion",
+        "$10 billion"
+      ],
+      "source_name": "Global Banking & Finance Review",
+      "source_credibility": "Standard",
+      "location": "Global",
+      "event_type": "Investment / Acquisition",
+      "what_happened": "AstraZeneca Nears $10 Billion Rhythm Pharmaceuticals Acquisition.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What are the buyer, target, transaction status, product portfolio and facility implications?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 9,
+      "fact_status": "Reported by Global Banking & Finance Review; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "Global Banking & Finance Review",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcVVoeE90OHEwRWhQRk85a0pQam00RVpwRVUtdFJoczlqaEEtVllxMmJ0TnFjeDFWemh5b1I3amdlWmJrZTZ3RFdSbnBMNlhtel9kRVRpYUhzTV9VckVQLWpUQk1aeXpjbEc2aXpWT2pNX2dTWktOaklPdTVNNldNZV9naW1tTi1PZFBuS2JTTEpTY05jNWpPWmY1WndkUEk?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "India",
+      "title": "India-Canada CEPA: Textiles, gems, leather, pharma exporters to gain as Canada offers duty-free access on...",
+      "description": "India-Canada CEPA: Textiles, gems, leather, pharma exporters to gain as Canada offers duty-free access on...",
+      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPNmZyUFhyVVVFOXFENjdiNmM4Zl81NTAxRENCOTYtTkR0a3h3eDFjcE1kVl9DUS1odHkzdE1Qc05zOUxKRG5ZZmIzejkxMlp6M0lCb2FnTWlVYno2MWlZUjlVTTVqV08xVmJGbjl4MWZJNkl6Q1czNmRkcWRzUnRuNlJZVnpWUE9vOXZ5QWhkRzg5czBlSHlUZlFlTlNNSkluMURGU29ReDYtNng5YjZPUUI2N0wwT1I3Tl92TGRCdHlzRTFUdTlzQ01VQjZoY0llMjlIRzRTOURnV0E0R1Jrc2trLXpEUGVLR2Z0c1M0MFNId3pVS0JkSkxYOE5lOUx3bmxmYkZBLW5ZUlpVZ3dRUFFZcDPSAZoCQVVfeXFMUGtIMTFZYkJNanZJa0FncVNSbjd1UGJ4SnVzdDFiWHdsRFB4ejl0U3hNa0w1OWt6bEM0S1FGNUwyQWxMRW4wd1I4TEZxRTZmVlJjNkY3YlVvUVNBMGJ2M1czRnkyODliVzRsV2luRFJzVGd4Ny1SOUk4R1VZQmViMmd4OWFEMHRncXRSdEljSnQzZkJka2gwNjFrd0FjS3ViMnZWdlNNTzJ6RS1yLVBVQU4yU21sSTFIOEJlNUJhRFhPcm5fYUd0MzNmVC0zUkxYQnh6UC13TTZ1STNEWWZtc25iUGxCRGRlUEhLeTdsRm13Qjc3UlBBQ0FHdFVwSEJ5YUVBSk81YmZiSm50Tmgya3lPNXliWExjZ2F3?oc=5",
+      "published": "2026-12-13T01:57:27+00:00",
+      "source": "Moneycontrol.com",
+      "signal": "General",
+      "business_area": "Exports / Markets",
+      "priority": "Low",
+      "relevance": "No specific management signal established from the available report.",
+      "why_it_matters": "The development is relevant to the monitored pharma/chemical landscape, but its direct business impact is not yet established.",
+      "md_action": "Monitor for further developments and assess possible business relevance.",
+      "companies": [],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "Moneycontrol.com",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Market / Export Move",
+      "what_happened": "India-Canada CEPA: Textiles, gems, leather, pharma exporters to gain as Canada offers duty-free access on.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "Which target market and product categories are involved, and what access requirements apply?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 3,
+      "fact_status": "Reported by Moneycontrol.com; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "Moneycontrol.com",
+          "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPNmZyUFhyVVVFOXFENjdiNmM4Zl81NTAxRENCOTYtTkR0a3h3eDFjcE1kVl9DUS1odHkzdE1Qc05zOUxKRG5ZZmIzejkxMlp6M0lCb2FnTWlVYno2MWlZUjlVTTVqV08xVmJGbjl4MWZJNkl6Q1czNmRkcWRzUnRuNlJZVnpWUE9vOXZ5QWhkRzg5czBlSHlUZlFlTlNNSkluMURGU29ReDYtNng5YjZPUUI2N0wwT1I3Tl92TGRCdHlzRTFUdTlzQ01VQjZoY0llMjlIRzRTOURnV0E0R1Jrc2trLXpEUGVLR2Z0c1M0MFNId3pVS0JkSkxYOE5lOUx3bmxmYkZBLW5ZUlpVZ3dRUFFZcDPSAZoCQVVfeXFMUGtIMTFZYkJNanZJa0FncVNSbjd1UGJ4SnVzdDFiWHdsRFB4ejl0U3hNa0w1OWt6bEM0S1FGNUwyQWxMRW4wd1I4TEZxRTZmVlJjNkY3YlVvUVNBMGJ2M1czRnkyODliVzRsV2luRFJzVGd4Ny1SOUk4R1VZQmViMmd4OWFEMHRncXRSdEljSnQzZkJka2gwNjFrd0FjS3ViMnZWdlNNTzJ6RS1yLVBVQU4yU21sSTFIOEJlNUJhRFhPcm5fYUd0MzNmVC0zUkxYQnh6UC13TTZ1STNEWWZtc25iUGxCRGRlUEhLeTdsRm13Qjc3UlBBQ0FHdFVwSEJ5YUVBSk81YmZiSm50Tmgya3lPNXliWExjZ2F3?oc=5"
+        }
+      ]
+    },
     {
       "category": "India",
       "title": "Manthan 2026 Highlights India’s Biopharma Innovation Potential, Calls for Stronger R&D Investments",
@@ -405,10 +517,6 @@
           "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbG5hRlh1WTdSV0pkZEZEeVRnZEpsM2JiYjVoWTBnamxNWEVENXlzQXJLc2JnSHU1d0JtSkF5WGJqRFJvM3pvSi03S0lIZm9KSjJzS3o0cmtuTGNiV1ZaNUIySHdYS0phaE9TdDBHcmtpY3R0ZlVHTDcxZzVBSU9XbEg0a2tXTFNlNDFqYmNHLVhoZldRamgzNlR4VnhIZ0RZOUI5a0h2UFZrZkhlUHBfOXhwMA?oc=5"
         },
         {
-          "source": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNN3dmYm1VNVpLQlBjaFdpalRkX3JUQUowYlg0X3BnTHFzMDhVM1NxYWtYOGx6UTF6Y2twWERGS0IwUG5nUEZod2IxdVdKYk5ERnUzQU9KRWZXUTFraWJHNWo3MkRqNjRoNXJxNVdveVhxSlBDSjRxUVljVWxjMXRYZ0Z1SG80M2JnV21VRTVCang4UFlGeUhneXdNc1hXNTctTW1jVDMtckM0VVZWSWk1T0l6bS1lRkdLMkpXOFZiaHNsU0hTYk1Cd2lZZzNvb09pdjR6eXZuNERPdw?oc=5"
-        },
-        {
           "source": "PR Newswire",
           "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRXRSS0toNUo3Wm1pRnQ2M1dpakd4M1dCX0dqSC0zTFdHOTg5VlZ3R0ZWMHpwSDFjRVBqS1dJeW8tTHl5UFNBMElza1lCRmFRdGRHZnktT3VNRDNzLUlrY2tOZVU2RUxRYzdVOHU0XzROWUNuWkdocGZmYWoyX245S3VrNDVJWm9mWTV6T2dwLXdSVk1DQzRYUVI4d2hVTlRMenk0aHVsNE1keVJuT2lCaVV3Mm9SWTRVTGppRVV4bjJuVzRidnhjeVpTTVlMMzR5SjlXRlIzRGFyNGxlTWVhUQ?oc=5"
         },
@@ -417,8 +525,16 @@
           "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdndfTGpSb0t4eXoxbFRsZEQyUlFvM045bDNfc0FNcUNGYVl2cElHWllOa3RjaWhUcGlNemdlc0pZamk4Nm1QU3FFMXJsT3dnTVcyZjNrMExzSmtjdEp0TERhazNLREZLS29XUk02SjNma3FkZDBaOGtPWUQtdlBfWDBIdlR2U1BHbE5pc2xtcWtpMTRXZjlWeUNVN193TFlLcVNueTJRS0ZMQWFrU1FSYWhXNHNCcDQ1bzB0d0pFTHhUekxYZVItTGtDaGJoZjlCeU1ta3p0WdIB3gFBVV95cUxQZUZhWmJxc1czVVAtaUZjT3pDTmhMQV8wNWJmazhCYWFYREhDMnA3SnlDZWhKdEZ0bDJ6THl3NWVWVVNDTmJ5Vm16V0g2ay10YlJXdFRpeWhhVE5iVkt6ZVlfRjVfRUxUTGVLZ19UVWQzX3c2RVJ2NzdJNWJlaFE5empGb2FXUnpWbndCNW1nN0ExbTU4dTRsNk5CTVNlWUlvYjRxYTJOang4ZkFrQW5FR29uOHJ6REx5M29oaUVmdDNvTHlabXBBTWlDdjVoNy10VGw1am9VM0JvUklPT1E?oc=5"
         },
         {
-          "source": "Rediff MoneyWiz",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNR3BfVVA1STctNW1rVWZTeHpRc2ZxQjZhdlV5bExleVRYd2g2dVFMLXk4N2hZWERLQ2FiNnBRa05zOEU2Vm5URFE4Mno1Q2xtaXoybm9Tck16d2o1SGNVc2JlTDF3M2dLTjF5OU1GekpuZWNjYkpBb1ZyTkJYMlVucWJ1MW1DOGJkcGJiZWNPZ3A1X25pQnVISEhsZ1hleGM5emxaQ1ZTQ0xkcFR10gGyAUFVX3lxTFAxZi1nT3pQTy1Rbk9NZ2lKaERFdDFFSC0tYmNzRjgxdFpSWm1URHRhSUxxY3JHamVaY09LcVNIeE1zaDYtS19hbVBDY0RSS0NlVzBhNnpYSXlsdXNEVzZxaUFkYUhVUlRhNU53WXIwNTAxRDdibFpLeFFDYmQzb1pnM2pYbHRlUXVmTXNjR0kyTlhrS1BWamhyZnNHdktQTUxTUE1LSVhsVWs5MHRGTUp5ZUE?oc=5"
+          "source": "CNBC TV18",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQWWdGWEZOR2c4MkJ0RkU0ZlNJbXdFQjE3OXZuaWM4bWVqLVdicGlsZmpEcDY5dkQ3aF9SOTBGWjhBVUlJX3cwZ0g4ZnE3a2x2TkFTckN1YVpxQUtBRk93UlhBR0dfR01CNE1IcTN2N2hYNDVtMzRzRXRQUzJyclRsREJTR2R5NUh2S0VvcjdBdzMtaVpQWS0tbzlXendVWXdfXzU0eHZPS3hRdmxVVFYyZTZHeTFPdUViMlhoSjlwdGJ6bVZGUTJtNkpBWW9pcnNSOGZrVUlvT3d3X3pLRHlSZW4xRmZUSzZpMU0zZm0td3NYN3hKM0E?oc=5"
+        },
+        {
+          "source": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNN3dmYm1VNVpLQlBjaFdpalRkX3JUQUowYlg0X3BnTHFzMDhVM1NxYWtYOGx6UTF6Y2twWERGS0IwUG5nUEZod2IxdVdKYk5ERnUzQU9KRWZXUTFraWJHNWo3MkRqNjRoNXJxNVdveVhxSlBDSjRxUVljVWxjMXRYZ0Z1SG80M2JnV21VRTVCang4UFlGeUhneXdNc1hXNTctTW1jVDMtckM0VVZWSWk1T0l6bS1lRkdLMkpXOFZiaHNsU0hTYk1Cd2lZZzNvb09pdjR6eXZuNERPdw?oc=5"
+        },
+        {
+          "source": "The Economic Times",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPa01pbXNvZm9SVU44elFKTmR5WFByZGthbG54ZllxTk9jaUphclVsMW5aekhEeFZvMzRyYkJTMnBvU0xNZU5va1R2RWVpRWlueTBHeUV0Y2JsS3NkTjlBUGFXcG1xT1B4Q1VQRGI0UDRiQUkxQ2FjN2F3enkxMWNOelRoNkdWem1XSlhSQ0JrbXc1dHpjMUg2WDc5dEFyVUJIaHdTdlJjc0I5VmQxbGU4NHBGV1lJMWxoSEpkZ2ZBdk85T0poNEh1ZHFjdHAyU25JTFd0am1LZnBwSjhCQTIzOU56WHJta3lFY2JKV2NQc0diXzTSAfgBQVVfeXFMTjVfbTJZN0N0TjFIa2QyNXpBVUQySmMwajRzcW9VX3p4QkoyaUFCYncxMW1zZlFlbndZNGs5N2VKU3FEYmt5ZFJmeWVQMlR5a3lJalozM2g5Xy05X2hGdHVuTnZfclQwTGlkejJ2MnFCUkxRd0pCZ1YyN3lwZEYyenZPUWk4cl9leHcxRVl5YlNDamVBVnc5UUpCaVNrTTZDaWVRN3BIV1JpYkpkV0duTXEwUFNqVXd6V0xXYmdGLWYxaGVpSEd0RFhJYmsxUTRJWXpqajZnWFNiRXRldmNXWUppajUxUEVJaUx3eWU3cC04Vmtxd1FxSU4?oc=5"
         },
         {
           "source": "Indian Pharma Post",
@@ -429,36 +545,28 @@
           "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTTByR2NyUGJRdFJLMU9NeG5wM1lBQUZiXzQ3TmtBcUFVZEFZVXRVUU1lb1MyUUhLRWVaYVdZQXc4VHh0dGpCMGNxbGNOZlo5Z0JDS1ExWHFvRXMzdGwzSjAyUGw5VHRWTmM1Qzg1OTAycmg4dUszZXhHNGhNVDlHMU5QT0RlNHZSbUhxX1llM2cwaVFMQzk2cVZWREx0Mm15YUNV?oc=5"
         },
         {
-          "source": "Free Press Kashmir",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZUpGSjdBb19lVFZxanZVYmpDUkRZSk5yMlNsR3RocHg2ZFdsQ0t6WFdSaEZwWWk1R0JPVzN6UmVEdkFhWVd5dDFxQmlxb3JvbHVwOFNXRFVQc0F0WFdZdl9VSHZKMHZyVWU2M0ZaOXFpQkN4WTlZaS14Wmc0TWRYQWdyM1hUOGxQQkMtV3c4aDdTdlM1bjFQZEpRUWxReHBreEdBWFNRZDFsOEhNelFOeWIxV3hHMEoyN3d0UEFadzJRZXpTa2hj0gHHAUFVX3lxTE5lSkZKN0FvX2VUVnFqdlViakNSRFlKTnIyU2xHdGhweDZkV2xDS3pYV1JoRnBZaTVHQk9XM3pSZUR2QWFZV3l0MXFCaXFvcm9sdXA4U1dEVVBzQXRYV1l2X1VIdkowdnJVZTYzRlo5cWlCQ3hZOVlpLXhaZzRNZFhBZ3IzWFQ4bFBCQy1XdzhoN1N2UzVuMVBkSlFRbFF4cGt4R0FYU1FkMWw4SE16UU55YjFXeEcwSjI3d3RQQVp3MlFlelNraGM?oc=5"
-        },
-        {
           "source": "Contract Pharma",
           "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORllmWUo3VGRHME5IekpqWTZMbHVpTENIVE9IMzNxQWZkamRzaENVQmpHMFN1aU5rMHUxamk5YXZNSmJHUUtTRE1QU3ZReWs4RUttd0V2YVJfUm5VVERWT0cxTFBoUTZLd2JxazVEOUF4dmNTOVVtRjktQ1JfdVE5SWpuNXdfZWZVT3VDLTI3RQ?oc=5"
-        },
-        {
-          "source": "Pharmacy Business",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxbGpnc09qeEhwY2VMOThXaURNcGJaZnBYRm5DVEJaODRjMVJJMUxSVWU1ZU1NaDlUZ3dONlQ1TG9zaFdPYjRUbGo2YTNEYUx2cWQwQTc1RUJMQzJDdk1CNGtFX3B1Q01XU1hMTC1NRVdQbDJ4?oc=5"
-        },
-        {
-          "source": "Indian Pharma Post",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOekdLdW5DdmpvOE1YMXhuY3oyMFpVY1cwckRrYWdwRW5lVVUzNVlwdXE2VjBXV0NFdWdoUWtwRXZRRW9qV09FTDYwQ2VQampZb0FtbXd5UmR0LXdrQVQ0anpZSGdNajZvN0szQW9hdWpaN2c4b2JMeFNwb1J0cC1OTThuZnhOUGNsUGFhRW9OVW1relcxUmtzWmtmaEI2dGRFZmwxR0FzQ2QzVWhHdDROMlV6MXZJcUpPdzQyaVR30gHEAUFVX3lxTE1EdTYtQUhnUkhuUlV5aFFoTEpoTU5jQ2VzZ0Z5elJZaTU3VkhoNzVobTVXSFhEMFhPMHl4R3JHV2d3Uk16OWJ4MzFsTTAwOXFXRG9kbHdZWElLLVVjWDRLSW51YnIwUkFTMk94TmxWajdWcWZLc2hkbFQ1NFEwQ3Z4aEdxdWZiZUFWY0xtVm1neEtLS1R1TTczOUphUkN2TV9ZNGx0R05BZjFlNlBJdTg4WkliQ0U5SmNhdDhrUUp0S3FTX0k?oc=5"
-        },
-        {
-          "source": "Moneycontrol.com",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxObWZ6R2k2ekRwSzliRGhVQzNvRkh1RTlNTDNjVXhCZmxBdzNsTUE4aERGNGdWTnhmVll3X2gzYzN2eHg0OTdNRF9TRlZYNGdaclpzdmtsWk85OU1WdHJ4ZllnNUg3M0Mxa2pCVW1scm9peVFsRklRT0MtNHNTcUN6ZmlOcDA4YzBsU1NpTk8yZlZjaFRoQnA0eFZ1NFZ0Qmd3NzNwN2FVTjAxcnF0ajU5dU9EX3NHYm5jc2Zld3ZkM3JhUVRWT1VWV2oydnNMT1BpNmxKTEZNUG1NMFhO0gHiAUFVX3lxTE92SU1QcjRoM1JyMXBKcC1zdVV4dDI1WmxSZUFkR1ZpRi1EclU5XzRZVU5YVjdncmZQMlRsblhFSHZTcUcwQTRNZ0tHcjRPbkF1MmhZNE1FdFJEM1BMdzF2S1FWN0NmVUJ3anpjQmZpaWJVZlpMOF92al9NelBtLVcxeV94bFRzdy1fbFQ0SU42M0QyLUYwOEdjNnJqR3dZNzRoZU9mR2ZtVkNUckZpdXZBLW5lWU9kS3NHOGNSSWhVQzltWHU3MVM4UzNDZTZyVWV2UUhSMC11N00tVkJsYXJ0REE?oc=5"
-        },
-        {
-          "source": "Pulse 2.0",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWGY5UDRNNnJiT1BWYlFYc21ITjBMMGxYbk5yTlp1OTNSZmZoeTJGLWhLTll1WXRmR20tQzc4YmpZSnNERk5PdDY3YldsV1VZc0xhdmg1bGEySnUzSjRCOWpjUHhSMDlFckJlQ3JYRnplbEQwaFRzN1BMb3lSRGF3RFBrdDJZd0tzbzUzSEZ1bF90VF92VXVaZDhVa19vWGxqcmVLeFdhcGxjN0g2akxfaF9DRm9HNUpWd2FHMHpfQ1E?oc=5"
         },
         {
           "source": "TradingView",
           "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNbU1jaWRNMEJKQU4tLV9tNlF6S0xKUGdrbFNDV0ljLXpVUTdxVEtvblVnOFk0dVRKZGlaUWQ4a3FZZThSZWVWWTE1emxscWJqVjhBeTM5SHdNMFJWVXEtQlIzbm8tOVpRNW9qWGdrNFFTNDNDNENMMl9VM0VRWjdBWVIyNDBzWG0zWExXNXhYa05OMURFSWIyOXgxN243b3V3MC1JcTk3Y3dKczBNYW1xa1NBZHRzM2JsTUxYWkk2Y0U5NjV6U055UlN5am1fbGROdnNKRnhnQy1HNVdRQkVOLXd5VGZSNXljLUZxeWlidkN5M0UtWlhMODJzOA?oc=5"
         },
         {
-          "source": "The Economic Times",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPa01pbXNvZm9SVU44elFKTmR5WFByZGthbG54ZllxTk9jaUphclVsMW5aekhEeFZvMzRyYkJTMnBvU0xNZU5va1R2RWVpRWlueTBHeUV0Y2JsS3NkTjlBUGFXcG1xT1B4Q1VQRGI0UDRiQUkxQ2FjN2F3enkxMWNOelRoNkdWem1XSlhSQ0JrbXc1dHpjMUg2WDc5dEFyVUJIaHdTdlJjc0I5VmQxbGU4NHBGV1lJMWxoSEpkZ2ZBdk85T0poNEh1ZHFjdHAyU25JTFd0am1LZnBwSjhCQTIzOU56WHJta3lFY2JKV2NQc0diXzTSAfgBQVVfeXFMTjVfbTJZN0N0TjFIa2QyNXpBVUQySmMwajRzcW9VX3p4QkoyaUFCYncxMW1zZlFlbndZNGs5N2VKU3FEYmt5ZFJmeWVQMlR5a3lJalozM2g5Xy05X2hGdHVuTnZfclQwTGlkejJ2MnFCUkxRd0pCZ1YyN3lwZEYyenZPUWk4cl9leHcxRVl5YlNDamVBVnc5UUpCaVNrTTZDaWVRN3BIV1JpYkpkV0duTXEwUFNqVXd6V0xXYmdGLWYxaGVpSEd0RFhJYmsxUTRJWXpqajZnWFNiRXRldmNXWUppajUxUEVJaUx3eWU3cC04Vmtxd1FxSU4?oc=5"
+          "source": "Pharmacy Business",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxbGpnc09qeEhwY2VMOThXaURNcGJaZnBYRm5DVEJaODRjMVJJMUxSVWU1ZU1NaDlUZ3dONlQ1TG9zaFdPYjRUbGo2YTNEYUx2cWQwQTc1RUJMQzJDdk1CNGtFX3B1Q01XU1hMTC1NRVdQbDJ4?oc=5"
+        },
+        {
+          "source": "Pulse 2.0",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWGY5UDRNNnJiT1BWYlFYc21ITjBMMGxYbk5yTlp1OTNSZmZoeTJGLWhLTll1WXRmR20tQzc4YmpZSnNERk5PdDY3YldsV1VZc0xhdmg1bGEySnUzSjRCOWpjUHhSMDlFckJlQ3JYRnplbEQwaFRzN1BMb3lSRGF3RFBrdDJZd0tzbzUzSEZ1bF90VF92VXVaZDhVa19vWGxqcmVLeFdhcGxjN0g2akxfaF9DRm9HNUpWd2FHMHpfQ1E?oc=5"
+        },
+        {
+          "source": "Free Press Kashmir",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZUpGSjdBb19lVFZxanZVYmpDUkRZSk5yMlNsR3RocHg2ZFdsQ0t6WFdSaEZwWWk1R0JPVzN6UmVEdkFhWVd5dDFxQmlxb3JvbHVwOFNXRFVQc0F0WFdZdl9VSHZKMHZyVWU2M0ZaOXFpQkN4WTlZaS14Wmc0TWRYQWdyM1hUOGxQQkMtV3c4aDdTdlM1bjFQZEpRUWxReHBreEdBWFNRZDFsOEhNelFOeWIxV3hHMEoyN3d0UEFadzJRZXpTa2hj0gHHAUFVX3lxTE5lSkZKN0FvX2VUVnFqdlViakNSRFlKTnIyU2xHdGhweDZkV2xDS3pYV1JoRnBZaTVHQk9XM3pSZUR2QWFZV3l0MXFCaXFvcm9sdXA4U1dEVVBzQXRYV1l2X1VIdkowdnJVZTYzRlo5cWlCQ3hZOVlpLXhaZzRNZFhBZ3IzWFQ4bFBCQy1XdzhoN1N2UzVuMVBkSlFRbFF4cGt4R0FYU1FkMWw4SE16UU55YjFXeEcwSjI3d3RQQVp3MlFlelNraGM?oc=5"
+        },
+        {
+          "source": "ETLegalWorld",
+          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOanQwNFhhYzNrcXBWWC05Z1hhSjFlMUVHV2FtZkNsN3owZTBKRHo4czhZekJIcmgtaktxaHVFb1huQk5ER3JDem81QkltRW9CY0ZoU0xKRTNqaWxhd1ZZS2pLSnlXclpjV00wVW9xNlNCd2hhdWhtZkdxbGtKWm5LSU9sSEdJeUFBYVc1UU1RdVlLSTc2VmtMaFUzYklXdkxvN0pXMVo0cklKWnFrY3Q5SGtXa2UzZ3JpTUxkd2ladTQtdWltcUREZzdnOF9qTl9FRW5IblMyREJwODgxS0tDT3FEVlVLbkJqeVV2aUNuLU9GSllOMnhFa0JUc3RuX01DMng0YmlzU23SAY4CQVVfeXFMTnYxbnVlOTI1LWFVcTlFZnRiVzNXUmtISzFwMk9BWkltcU5zMURCYXBiVHdhRVJPRXJfY0ZOb3hweVZjaThIakdJOWVEejlLOHY2alh3ejVMY1ZaWUZjclp2Q0xNN0FUaWNpbDFhX1BsOVZFQTdsVGJrYTk2TXJfRlBGMm5NVUZBMGRSdktEMnRQa2J0RnFXeXJNaWtxaTdNMnNhMC1adnQxaUpOdks5VGEyMlhFaXJNTk4wWUF6UmdSZUJlQmU3ajRTQWo2X3l2ZHZ4Zm9iVEg5SE94SFVmWDNObUlmaloxZHdaUW9uUWhaLWJ4eGZtZDhwa29SZk9iaFdHb1FCcnBaM1c5Q2ln?oc=5"
         }
       ]
     },
