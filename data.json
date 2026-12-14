@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-13T23:42:18.685494+00:00",
+  "updated": "2026-12-14T11:00:59.603132+00:00",
   "engine_version": "3.11.2",
-  "article_count": 7,
+  "article_count": 11,
   "opportunity_count": 0,
   "risk_count": 0,
-  "watch_count": 4,
+  "watch_count": 7,
   "high_priority_count": 0,
   "successful_feeds": 20,
   "failed_feeds": 0,
@@ -50,51 +50,11 @@
     },
     {
       "category": "Global",
-      "title": "AstraZeneca Nears $10B Acquisition of Rhythm Pharmaceuticals – FT",
-      "description": "AstraZeneca Nears $10B Acquisition of Rhythm Pharmaceuticals – FT",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcVVoeE90OHEwRWhQRk85a0pQam00RVpwRVUtdFJoczlqaEEtVllxMmJ0TnFjeDFWemh5b1I3amdlWmJrZTZ3RFdSbnBMNlhtel9kRVRpYUhzTV9VckVQLWpUQk1aeXpjbEc2aXpWT2pNX2dTWktOaklPdTVNNldNZV9naW1tTi1PZFBuS2JTTEpTY05jNWpPWmY1WndkUEk?oc=5",
-      "published": "2026-12-13T07:37:40+00:00",
-      "source": "Global Banking & Finance Review",
-      "signal": "Watch",
-      "business_area": "Pharma Industry",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The report concerns an ownership change involving Rhythm Pharmaceuticals and the target company. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting.",
-      "md_action": "Confirm the reported transaction between Rhythm Pharmaceuticals and the target company, including regulatory/closing status. Review their product portfolios, sites and sourcing model; record a Sri Aditya implication only if a specific customer, supplier, competitor or capacity link is evidenced.",
-      "companies": [
-        "Rhythm Pharmaceuticals"
-      ],
-      "project_signals": [],
-      "numbers": [
-        "$10"
-      ],
-      "source_name": "Global Banking & Finance Review",
-      "source_credibility": "Standard",
-      "location": "Global",
-      "event_type": "Investment / Acquisition",
-      "what_happened": "AstraZeneca Nears $10B Acquisition of Rhythm Pharmaceuticals – FT.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What are the buyer, target, transaction status, product portfolio and facility implications?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by Global Banking & Finance Review; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "Global Banking & Finance Review",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcVVoeE90OHEwRWhQRk85a0pQam00RVpwRVUtdFJoczlqaEEtVllxMmJ0TnFjeDFWemh5b1I3amdlWmJrZTZ3RFdSbnBMNlhtel9kRVRpYUhzTV9VckVQLWpUQk1aeXpjbEc2aXpWT2pNX2dTWktOaklPdTVNNldNZV9naW1tTi1PZFBuS2JTTEpTY05jNWpPWmY1WndkUEk?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "Global",
-      "title": "Sun Pharma completes Organon acquisition; White & Case, Freshfields, AZB, Sullivan & Cromwell and CAM advise",
-      "description": "Sun Pharma completes Organon acquisition; White & Case, Freshfields, AZB, Sullivan & Cromwell and CAM advise",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOanQwNFhhYzNrcXBWWC05Z1hhSjFlMUVHV2FtZkNsN3owZTBKRHo4czhZekJIcmgtaktxaHVFb1huQk5ER3JDem81QkltRW9CY0ZoU0xKRTNqaWxhd1ZZS2pLSnlXclpjV00wVW9xNlNCd2hhdWhtZkdxbGtKWm5LSU9sSEdJeUFBYVc1UU1RdVlLSTc2VmtMaFUzYklXdkxvN0pXMVo0cklKWnFrY3Q5SGtXa2UzZ3JpTUxkd2ladTQtdWltcUREZzdnOF9qTl9FRW5IblMyREJwODgxS0tDT3FEVlVLbkJqeVV2aUNuLU9GSllOMnhFa0JUc3RuX01DMng0YmlzU23SAY4CQVVfeXFMTnYxbnVlOTI1LWFVcTlFZnRiVzNXUmtISzFwMk9BWkltcU5zMURCYXBiVHdhRVJPRXJfY0ZOb3hweVZjaThIakdJOWVEejlLOHY2alh3ejVMY1ZaWUZjclp2Q0xNN0FUaWNpbDFhX1BsOVZFQTdsVGJrYTk2TXJfRlBGMm5NVUZBMGRSdktEMnRQa2J0RnFXeXJNaWtxaTdNMnNhMC1adnQxaUpOdks5VGEyMlhFaXJNTk4wWUF6UmdSZUJlQmU3ajRTQWo2X3l2ZHZ4Zm9iVEg5SE94SFVmWDNObUlmaloxZHdaUW9uUWhaLWJ4eGZtZDhwa29SZk9iaFdHb1FCcnBaM1c5Q2ln?oc=5",
-      "published": "2026-12-12T04:02:56+00:00",
-      "source": "ETLegalWorld",
+      "title": "Sun Pharma stock rises 3%, top Nifty gainer after $11.75 billion Organon acquisition; Nomura eyes synergy...",
+      "description": "Sun Pharma stock rises 3%, top Nifty gainer after $11.75 billion Organon acquisition; Nomura eyes synergy...",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOQ1V1LVo5ZzN1VDVCNXBpNlFBb3RvcVhNQXQzNFVNcDhBZ2M3em5lcEs1Wkd0QjBoVkZ4NDJkZVlxRkpxb0drSVYyVGF1VjJRdWxHMVE0ejFIUEw4YTJKalBNajZ3eFdDckM4bktxMHFSdFlVLXJCaW9ROTNWOEw3WUpQSjZhc3h0NXFMY1FJNkI4UVJOdTlIc0NEcDd3TXBucDVHOTczVjdpWkRhQXFaVHlycURCaWRyV2xmTTV3YmNiVlBRa2gwdUxNUk1EdHhmUW1hM1dkc0h6V1RpakNNNU1ZZE9XQWc0T2ZjVzlLNGlNa3N4RGVoN2ppSXZIaVgwbmfSAYcCQVVfeXFMUDFZRFMyR2dHMjFrSFlKT2dfSEZZcExKaDNDZmJ1Tl9sMHFRUW1PMWFRRmVjVGpsT0dnZERHSWt5NTlrNU81OEUwNjloLXJ3LXFPeE1hN2xiMjlvUzR1LXFwZ3RrTURjc2NKcEF2MXItN2x0aUNQNGlNQk5NRktfM2FVTnp0WnpQay1tLXpWRFBqaXRsR1dIYzZwYjBlMS1PX0hmWTVGM0Y0N00tc1puS29HeE1wcks0MWc4QW9BQzdXVjJoMlY0UXFCMjhNNzAxV2lRbEhDOC1FUVVub2d0aEhFblZQMGRIbHNGM0pXc21UVjNwdUJHSTRJbUNHR0x4dUc2azdBLUU?oc=5",
+      "published": "2026-12-14T03:53:50+00:00",
+      "source": "Moneycontrol.com",
       "signal": "Watch",
       "business_area": "Pharma Industry",
       "priority": "Medium",
@@ -105,36 +65,74 @@
         "Sun Pharma"
       ],
       "project_signals": [],
-      "numbers": [],
-      "source_name": "ETLegalWorld",
+      "numbers": [
+        "11.75 billion",
+        "$11.75 billion"
+      ],
+      "source_name": "Moneycontrol.com",
       "source_credibility": "Standard",
       "location": "Global",
       "event_type": "Investment / Acquisition",
-      "what_happened": "Sun Pharma completes Organon acquisition; White & Case, Freshfields, AZB, Sullivan & Cromwell and CAM advise.",
+      "what_happened": "Sun Pharma stock rises 3%, top Nifty gainer after $11.75 billion Organon acquisition; Nomura eyes synergy.",
       "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
       "risk": "No specific material risk identified from the available evidence.",
       "investigation_question": "What are the buyer, target, transaction status, product portfolio and facility implications?",
       "evidence_level": "Medium",
       "confidence": 45,
       "importance_score": 9,
-      "fact_status": "Reported by ETLegalWorld; primary source or underlying documents not independently verified",
+      "fact_status": "Reported by Moneycontrol.com; primary source or underlying documents not independently verified",
       "opportunity_status": "Not applicable",
       "related_sources": [
         {
-          "source": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNN3dmYm1VNVpLQlBjaFdpalRkX3JUQUowYlg0X3BnTHFzMDhVM1NxYWtYOGx6UTF6Y2twWERGS0IwUG5nUEZod2IxdVdKYk5ERnUzQU9KRWZXUTFraWJHNWo3MkRqNjRoNXJxNVdveVhxSlBDSjRxUVljVWxjMXRYZ0Z1SG80M2JnV21VRTVCang4UFlGeUhneXdNc1hXNTctTW1jVDMtckM0VVZWSWk1T0l6bS1lRkdLMkpXOFZiaHNsU0hTYk1Cd2lZZzNvb09pdjR6eXZuNERPdw?oc=5"
+          "source": "Moneycontrol.com",
+          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOQ1V1LVo5ZzN1VDVCNXBpNlFBb3RvcVhNQXQzNFVNcDhBZ2M3em5lcEs1Wkd0QjBoVkZ4NDJkZVlxRkpxb0drSVYyVGF1VjJRdWxHMVE0ejFIUEw4YTJKalBNajZ3eFdDckM4bktxMHFSdFlVLXJCaW9ROTNWOEw3WUpQSjZhc3h0NXFMY1FJNkI4UVJOdTlIc0NEcDd3TXBucDVHOTczVjdpWkRhQXFaVHlycURCaWRyV2xmTTV3YmNiVlBRa2gwdUxNUk1EdHhmUW1hM1dkc0h6V1RpakNNNU1ZZE9XQWc0T2ZjVzlLNGlNa3N4RGVoN2ppSXZIaVgwbmfSAYcCQVVfeXFMUDFZRFMyR2dHMjFrSFlKT2dfSEZZcExKaDNDZmJ1Tl9sMHFRUW1PMWFRRmVjVGpsT0dnZERHSWt5NTlrNU81OEUwNjloLXJ3LXFPeE1hN2xiMjlvUzR1LXFwZ3RrTURjc2NKcEF2MXItN2x0aUNQNGlNQk5NRktfM2FVTnp0WnpQay1tLXpWRFBqaXRsR1dIYzZwYjBlMS1PX0hmWTVGM0Y0N00tc1puS29HeE1wcks0MWc4QW9BQzdXVjJoMlY0UXFCMjhNNzAxV2lRbEhDOC1FUVVub2d0aEhFblZQMGRIbHNGM0pXc21UVjNwdUJHSTRJbUNHR0x4dUc2azdBLUU?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "Global",
+      "title": "Sun Pharma's Organon Acquisition Is A 'New Phase Of Evolution', Say Bullish Brokerages",
+      "description": "Sun Pharma's Organon Acquisition Is A 'New Phase Of Evolution', Say Bullish Brokerages",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNVhHeGJrWExGN1JmUnNOTWRkRVZMZ2VNVVhwUmN2VkUtTmZRRURYN29vSGFWdEgzcUQ2Q1J5YmhCV3pSdU44TGlsV2xnQ2d4Mmc4cVJ2MGRZSlBCMUl5ZEcyNDJwYWJzYk1BZzYyYWJBeWIwQUJ4ODhEdDk4bUEyYlduQjFBbVMxVGxTSlM4Q3J5QWhVZ2pOcFVlWmFFWjJjTkZQc25uN1lhOVBEU1NEVmNqOFByTlN4X0lMV2dOYl9mdGNa0gHMAUFVX3lxTE5EX1c5TFBwSTJfVm1GV2E4WUgwZXh4bzBZLXk5OGY1OUIyRVFqZF9WcVd2Xy10UXVZcWNnTVV2eng0SG9QbjNUQ2NYVVRsd001d0hnVTY2VUV1SEh6a3M5REtLc21GWVJRMVdiQlFBVTkyZ3NqNU9ISXBBc2hUME10RUg2YmtlUXVEdnU5VURBNTEyMFIxa3NxR19PU2NvNU5SaWEyanQySmJ5MkQ4ejlCbzVucjNZQllkWEpwczZwNHlLMEZ3clRzYUJ3Uw?oc=5",
+      "published": "2026-12-14T03:29:23+00:00",
+      "source": "NDTV Profit",
+      "signal": "Watch",
+      "business_area": "Pharma Industry",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The report concerns an ownership change involving Sun Pharma and Bullish Brokerages Sun Pharma. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting.",
+      "md_action": "Confirm the reported transaction between Sun Pharma and Bullish Brokerages Sun Pharma, including regulatory/closing status. Review their product portfolios, sites and sourcing model; record a Sri Aditya implication only if a specific customer, supplier, competitor or capacity link is evidenced.",
+      "companies": [
+        "Sun Pharma",
+        "Bullish Brokerages Sun Pharma"
+      ],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "NDTV Profit",
+      "source_credibility": "Standard",
+      "location": "Global",
+      "event_type": "Investment / Acquisition",
+      "what_happened": "Sun Pharma's Organon Acquisition Is A 'New Phase Of Evolution', Say Bullish Brokerages.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What are the buyer, target, transaction status, product portfolio and facility implications?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 9,
+      "fact_status": "Reported by NDTV Profit; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "FemTech World",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUjFaeTNJWGUzTTByQkMwQWNhMkxCcVNLLXZ4WVZVTDhkMUk0MXU1NEVzYUlCZ05YaHV3dGZLX3l2OEduTFJjMkttOFAyaF82WFVkN0NiX2JEZWVYd3RpaEVyNlNyT05ESDcybG1FRUduaHF2RzVwSkRCT3ZWRng5VTkzUTZlckhCamJSNGxncTUwem5SdlFHdVIwV1BGa3JiR3dVbUh6MUxzY3M?oc=5"
         },
         {
-          "source": "Free Press Kashmir",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZUpGSjdBb19lVFZxanZVYmpDUkRZSk5yMlNsR3RocHg2ZFdsQ0t6WFdSaEZwWWk1R0JPVzN6UmVEdkFhWVd5dDFxQmlxb3JvbHVwOFNXRFVQc0F0WFdZdl9VSHZKMHZyVWU2M0ZaOXFpQkN4WTlZaS14Wmc0TWRYQWdyM1hUOGxQQkMtV3c4aDdTdlM1bjFQZEpRUWxReHBreEdBWFNRZDFsOEhNelFOeWIxV3hHMEoyN3d0UEFadzJRZXpTa2hj0gHHAUFVX3lxTE5lSkZKN0FvX2VUVnFqdlViakNSRFlKTnIyU2xHdGhweDZkV2xDS3pYV1JoRnBZaTVHQk9XM3pSZUR2QWFZV3l0MXFCaXFvcm9sdXA4U1dEVVBzQXRYV1l2X1VIdkowdnJVZTYzRlo5cWlCQ3hZOVlpLXhaZzRNZFhBZ3IzWFQ4bFBCQy1XdzhoN1N2UzVuMVBkSlFRbFF4cGt4R0FYU1FkMWw4SE16UU55YjFXeEcwSjI3d3RQQVp3MlFlelNraGM?oc=5"
+          "source": "Express Pharma",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTmV5VHJfRzc0bzd4X3ZhbFJJQUJBVmtxYUMtbThZZE1HbUJOMTA0VnVZQmhEXy1JemhwRmVZY2ZVUWpfOF85V28wQlpFZFY4QV9STnFWTFFobVh6R25qWU02ZENNMGNrSlhRLS12c0ZQVnBKY05rM1RsM2lLVmZiaTgybjBrdk5QZW5nRFBCWUFIU3ZTNVJCU2J3MHhyTGtCVGlrdA?oc=5"
         },
         {
-          "source": "Pharmacy Business",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxbGpnc09qeEhwY2VMOThXaURNcGJaZnBYRm5DVEJaODRjMVJJMUxSVWU1ZU1NaDlUZ3dONlQ1TG9zaFdPYjRUbGo2YTNEYUx2cWQwQTc1RUJMQzJDdk1CNGtFX3B1Q01XU1hMTC1NRVdQbDJ4?oc=5"
-        },
-        {
-          "source": "ETLegalWorld",
-          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOanQwNFhhYzNrcXBWWC05Z1hhSjFlMUVHV2FtZkNsN3owZTBKRHo4czhZekJIcmgtaktxaHVFb1huQk5ER3JDem81QkltRW9CY0ZoU0xKRTNqaWxhd1ZZS2pLSnlXclpjV00wVW9xNlNCd2hhdWhtZkdxbGtKWm5LSU9sSEdJeUFBYVc1UU1RdVlLSTc2VmtMaFUzYklXdkxvN0pXMVo0cklKWnFrY3Q5SGtXa2UzZ3JpTUxkd2ladTQtdWltcUREZzdnOF9qTl9FRW5IblMyREJwODgxS0tDT3FEVlVLbkJqeVV2aUNuLU9GSllOMnhFa0JUc3RuX01DMng0YmlzU23SAY4CQVVfeXFMTnYxbnVlOTI1LWFVcTlFZnRiVzNXUmtISzFwMk9BWkltcU5zMURCYXBiVHdhRVJPRXJfY0ZOb3hweVZjaThIakdJOWVEejlLOHY2alh3ejVMY1ZaWUZjclp2Q0xNN0FUaWNpbDFhX1BsOVZFQTdsVGJrYTk2TXJfRlBGMm5NVUZBMGRSdktEMnRQa2J0RnFXeXJNaWtxaTdNMnNhMC1adnQxaUpOdks5VGEyMlhFaXJNTk4wWUF6UmdSZUJlQmU3ajRTQWo2X3l2ZHZ4Zm9iVEg5SE94SFVmWDNObUlmaloxZHdaUW9uUWhaLWJ4eGZtZDhwa29SZk9iaFdHb1FCcnBaM1c5Q2ln?oc=5"
+          "source": "NDTV Profit",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNVhHeGJrWExGN1JmUnNOTWRkRVZMZ2VNVVhwUmN2VkUtTmZRRURYN29vSGFWdEgzcUQ2Q1J5YmhCV3pSdU44TGlsV2xnQ2d4Mmc4cVJ2MGRZSlBCMUl5ZEcyNDJwYWJzYk1BZzYyYWJBeWIwQUJ4ODhEdDk4bUEyYlduQjFBbVMxVGxTSlM4Q3J5QWhVZ2pOcFVlWmFFWjJjTkZQc25uN1lhOVBEU1NEVmNqOFByTlN4X0lMV2dOYl9mdGNa0gHMAUFVX3lxTE5EX1c5TFBwSTJfVm1GV2E4WUgwZXh4bzBZLXk5OGY1OUIyRVFqZF9WcVd2Xy10UXVZcWNnTVV2eng0SG9QbjNUQ2NYVVRsd001d0hnVTY2VUV1SEh6a3M5REtLc21GWVJRMVdiQlFBVTkyZ3NqNU9ISXBBc2hUME10RUg2YmtlUXVEdnU5VURBNTEyMFIxa3NxR19PU2NvNU5SaWEyanQySmJ5MkQ4ejlCbzVucjNZQllkWEpwczZwNHlLMEZ3clRzYUJ3Uw?oc=5"
         }
       ]
     }
@@ -164,10 +162,10 @@
       "total": 0
     },
     "Exports / Markets": {
-      "watch": 1,
+      "watch": 2,
       "opportunities": 0,
       "risks": 0,
-      "total": 1
+      "total": 2
     },
     "Investment / Expansion": {
       "watch": 0,
@@ -182,10 +180,10 @@
       "total": 1
     },
     "Pharma Industry": {
-      "watch": 2,
+      "watch": 4,
       "opportunities": 0,
       "risks": 0,
-      "total": 2
+      "total": 4
     },
     "Regulatory": {
       "watch": 0,
@@ -214,14 +212,14 @@
         "why": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity."
       },
       {
-        "title": "AstraZeneca Nears $10B Acquisition of Rhythm Pharmaceuticals – FT",
-        "signal": "Watch",
-        "why": "The report concerns an ownership change involving Rhythm Pharmaceuticals and the target company. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting."
-      },
-      {
-        "title": "Sun Pharma completes Organon acquisition; White & Case, Freshfields, AZB, Sullivan & Cromwell and CAM advise",
+        "title": "Sun Pharma stock rises 3%, top Nifty gainer after $11.75 billion Organon acquisition; Nomura eyes synergy...",
         "signal": "Watch",
         "why": "The report concerns an ownership change involving Sun Pharma and the target company. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting."
+      },
+      {
+        "title": "Sun Pharma's Organon Acquisition Is A 'New Phase Of Evolution', Say Bullish Brokerages",
+        "signal": "Watch",
+        "why": "The report concerns an ownership change involving Sun Pharma and Bullish Brokerages Sun Pharma. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting."
       }
     ],
     "investigate": [
@@ -230,13 +228,213 @@
         "question": "What evidence would link this Manufacturing / Plants development to Sri Aditya's products, customers or suppliers?"
       },
       {
-        "title": "AstraZeneca Nears $10B Acquisition of Rhythm Pharmaceuticals – FT",
+        "title": "Sun Pharma stock rises 3%, top Nifty gainer after $11.75 billion Organon acquisition; Nomura eyes synergy...",
         "question": "What are the buyer, target, transaction status, product portfolio and facility implications?"
       }
     ],
     "management_question": "Which development has the clearest link to our products, customers, suppliers or planned capacity - and what evidence do we need before acting?"
   },
   "articles": [
+    {
+      "category": "India",
+      "title": "India-Canada CEPA to boost Telangana's turmeric, pharma exports",
+      "description": "India-Canada CEPA to boost Telangana's turmeric, pharma exports",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMFpPUWtza09iQWljWFB6b0VFWFkwazdMbVBwUnlvT19fSWtmaGM5SGd2TjNZZzZQRFltbW45Qi1EamtDb0xuaHR0aTVTckVvRkd3N2x6NFREV0tRVnIyaUMtbkhsckpYdHZtS2o3a0hYTnhCeWc1YjlfY09pSnBUMExTS0RxdmI4TVlzOG9nUjhSem5CWkdJMWNxYkQxNG4yQUQ2SWhjUThUbU1EWUtteTJmQnZlT3hXZ1F1c2l2akfSAc4BQVVfeXFMTmFiM1AyVTU2VkJfTUJheHY3THMzX2NuZ1oybTI3dHZqRGdDVHU1Ym5jVERiOUJLS3NDRnZ5Tk9SaW5JRURUU0hsSkYwYVRqMHdlMDJnOWZlNnh3OTktMVo1YlVtVTBybU5IM2dvT3R0VU9tZDJyZjNQQ1BkOE1lQkZQenNpR01wbGNvVmJsc2Nhd0xiSEhxcUFDWlExYm1UclpXZnVNWjFUbnkzZGRfWUNEWmRaTl9pVUJKSWxEdlBVbk40LXU3LXlZTElFdkE?oc=5",
+      "published": "2026-12-14T03:58:42+00:00",
+      "source": "The New Indian Express",
+      "signal": "Watch",
+      "business_area": "Exports / Markets",
+      "priority": "Low",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
+      "md_action": "Monitor the development for further commercial or operational implications.",
+      "companies": [],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "The New Indian Express",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Market / Export Move",
+      "what_happened": "India-Canada CEPA to boost Telangana's turmeric, pharma exports.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "Which target market and product categories are involved, and what access requirements apply?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 3,
+      "fact_status": "Reported by The New Indian Express; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "The New Indian Express",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMFpPUWtza09iQWljWFB6b0VFWFkwazdMbVBwUnlvT19fSWtmaGM5SGd2TjNZZzZQRFltbW45Qi1EamtDb0xuaHR0aTVTckVvRkd3N2x6NFREV0tRVnIyaUMtbkhsckpYdHZtS2o3a0hYTnhCeWc1YjlfY09pSnBUMExTS0RxdmI4TVlzOG9nUjhSem5CWkdJMWNxYkQxNG4yQUQ2SWhjUThUbU1EWUtteTJmQnZlT3hXZ1F1c2l2akfSAc4BQVVfeXFMTmFiM1AyVTU2VkJfTUJheHY3THMzX2NuZ1oybTI3dHZqRGdDVHU1Ym5jVERiOUJLS3NDRnZ5Tk9SaW5JRURUU0hsSkYwYVRqMHdlMDJnOWZlNnh3OTktMVo1YlVtVTBybU5IM2dvT3R0VU9tZDJyZjNQQ1BkOE1lQkZQenNpR01wbGNvVmJsc2Nhd0xiSEhxcUFDWlExYm1UclpXZnVNWjFUbnkzZGRfWUNEWmRaTl9pVUJKSWxEdlBVbk40LXU3LXlZTElFdkE?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "Global",
+      "title": "Sun Pharma stock rises 3%, top Nifty gainer after $11.75 billion Organon acquisition; Nomura eyes synergy...",
+      "description": "Sun Pharma stock rises 3%, top Nifty gainer after $11.75 billion Organon acquisition; Nomura eyes synergy...",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOQ1V1LVo5ZzN1VDVCNXBpNlFBb3RvcVhNQXQzNFVNcDhBZ2M3em5lcEs1Wkd0QjBoVkZ4NDJkZVlxRkpxb0drSVYyVGF1VjJRdWxHMVE0ejFIUEw4YTJKalBNajZ3eFdDckM4bktxMHFSdFlVLXJCaW9ROTNWOEw3WUpQSjZhc3h0NXFMY1FJNkI4UVJOdTlIc0NEcDd3TXBucDVHOTczVjdpWkRhQXFaVHlycURCaWRyV2xmTTV3YmNiVlBRa2gwdUxNUk1EdHhmUW1hM1dkc0h6V1RpakNNNU1ZZE9XQWc0T2ZjVzlLNGlNa3N4RGVoN2ppSXZIaVgwbmfSAYcCQVVfeXFMUDFZRFMyR2dHMjFrSFlKT2dfSEZZcExKaDNDZmJ1Tl9sMHFRUW1PMWFRRmVjVGpsT0dnZERHSWt5NTlrNU81OEUwNjloLXJ3LXFPeE1hN2xiMjlvUzR1LXFwZ3RrTURjc2NKcEF2MXItN2x0aUNQNGlNQk5NRktfM2FVTnp0WnpQay1tLXpWRFBqaXRsR1dIYzZwYjBlMS1PX0hmWTVGM0Y0N00tc1puS29HeE1wcks0MWc4QW9BQzdXVjJoMlY0UXFCMjhNNzAxV2lRbEhDOC1FUVVub2d0aEhFblZQMGRIbHNGM0pXc21UVjNwdUJHSTRJbUNHR0x4dUc2azdBLUU?oc=5",
+      "published": "2026-12-14T03:53:50+00:00",
+      "source": "Moneycontrol.com",
+      "signal": "Watch",
+      "business_area": "Pharma Industry",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The report concerns an ownership change involving Sun Pharma and the target company. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting.",
+      "md_action": "Confirm the reported transaction between Sun Pharma and the target company, including regulatory/closing status. Review their product portfolios, sites and sourcing model; record a Sri Aditya implication only if a specific customer, supplier, competitor or capacity link is evidenced.",
+      "companies": [
+        "Sun Pharma"
+      ],
+      "project_signals": [],
+      "numbers": [
+        "11.75 billion",
+        "$11.75 billion"
+      ],
+      "source_name": "Moneycontrol.com",
+      "source_credibility": "Standard",
+      "location": "Global",
+      "event_type": "Investment / Acquisition",
+      "what_happened": "Sun Pharma stock rises 3%, top Nifty gainer after $11.75 billion Organon acquisition; Nomura eyes synergy.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What are the buyer, target, transaction status, product portfolio and facility implications?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 9,
+      "fact_status": "Reported by Moneycontrol.com; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "Moneycontrol.com",
+          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOQ1V1LVo5ZzN1VDVCNXBpNlFBb3RvcVhNQXQzNFVNcDhBZ2M3em5lcEs1Wkd0QjBoVkZ4NDJkZVlxRkpxb0drSVYyVGF1VjJRdWxHMVE0ejFIUEw4YTJKalBNajZ3eFdDckM4bktxMHFSdFlVLXJCaW9ROTNWOEw3WUpQSjZhc3h0NXFMY1FJNkI4UVJOdTlIc0NEcDd3TXBucDVHOTczVjdpWkRhQXFaVHlycURCaWRyV2xmTTV3YmNiVlBRa2gwdUxNUk1EdHhmUW1hM1dkc0h6V1RpakNNNU1ZZE9XQWc0T2ZjVzlLNGlNa3N4RGVoN2ppSXZIaVgwbmfSAYcCQVVfeXFMUDFZRFMyR2dHMjFrSFlKT2dfSEZZcExKaDNDZmJ1Tl9sMHFRUW1PMWFRRmVjVGpsT0dnZERHSWt5NTlrNU81OEUwNjloLXJ3LXFPeE1hN2xiMjlvUzR1LXFwZ3RrTURjc2NKcEF2MXItN2x0aUNQNGlNQk5NRktfM2FVTnp0WnpQay1tLXpWRFBqaXRsR1dIYzZwYjBlMS1PX0hmWTVGM0Y0N00tc1puS29HeE1wcks0MWc4QW9BQzdXVjJoMlY0UXFCMjhNNzAxV2lRbEhDOC1FUVVub2d0aEhFblZQMGRIbHNGM0pXc21UVjNwdUJHSTRJbUNHR0x4dUc2azdBLUU?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "Vizag / AP",
+      "title": "India-Canada trade pact may boost exports from Visakhapatnam chemical, pharma sectors",
+      "description": "India-Canada trade pact may boost exports from Visakhapatnam chemical, pharma sectors",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQOFNJQnE3TjVPUW10RzhJYjBfVEJXTUp6TWhkdlFUdm5Oc2NQWUFfTlZWM0QtdFF6MTVtYkZVbDVRaVU5VUxudzBhQjY0S1pvYzAyTHZHMGkweTkyd1lfUy1oWlVOSVA4dGJlZUJMN09Xc2hEUlVrY2QycFRwZzVvUEhYR3hnSzl1QlRzVFlFRzViSnROZndfNGQtN1h5UERVN1dlNU1WZXowV3hicjMxMnROai0yeUtOU29FSHo5ZkVoaWhZdE12MDItbXdjTnl2dWFaWDU2Ui1XWjBpdXN5ZlZvN0ZZd9IB8wFBVV95cUxNVGtVWER4SVc1X2U3MXV3V2V3NnJlV1dSYmdNaVJ5Zm10SFdNR1Y4N2pjdHVkd3pQR2E4MC1YN0RIbnJJRFBKb2NZLXhVMVBRVHAyeWZBdmh5TU04bG9DbF9FYTZPcTlqV0ZiYW9rN2Nsa1IxSHk5cHNvLThNRDAzWnMtdlQ0amRxQWRoV2d1UVZvZkJ6MTd4ODNzZFBXVmpzeERVQWpvMncyeTFNY253U2VmYkJZODBBbU9LNFBCYWdHd09iNjlGcWVlUDI1alk1OUxac25IYUlwWURpekFpR0lfVlJyZmt4QllUVHdBbTB3M0E?oc=5",
+      "published": "2026-12-14T03:41:47+00:00",
+      "source": "The New Indian Express",
+      "signal": "General",
+      "business_area": "Exports / Markets",
+      "priority": "Low",
+      "relevance": "No specific management signal established from the available report.",
+      "why_it_matters": "The development is relevant to the monitored pharma/chemical landscape, but its direct business impact is not yet established.",
+      "md_action": "Monitor for further developments and assess possible business relevance.",
+      "companies": [],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "The New Indian Express",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Market / Export Move",
+      "what_happened": "India-Canada trade pact may boost exports from Visakhapatnam chemical, pharma sectors.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "Which target market and product categories are involved, and what access requirements apply?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 5,
+      "fact_status": "Reported by The New Indian Express; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "The New Indian Express",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQOFNJQnE3TjVPUW10RzhJYjBfVEJXTUp6TWhkdlFUdm5Oc2NQWUFfTlZWM0QtdFF6MTVtYkZVbDVRaVU5VUxudzBhQjY0S1pvYzAyTHZHMGkweTkyd1lfUy1oWlVOSVA4dGJlZUJMN09Xc2hEUlVrY2QycFRwZzVvUEhYR3hnSzl1QlRzVFlFRzViSnROZndfNGQtN1h5UERVN1dlNU1WZXowV3hicjMxMnROai0yeUtOU29FSHo5ZkVoaWhZdE12MDItbXdjTnl2dWFaWDU2Ui1XWjBpdXN5ZlZvN0ZZd9IB8wFBVV95cUxNVGtVWER4SVc1X2U3MXV3V2V3NnJlV1dSYmdNaVJ5Zm10SFdNR1Y4N2pjdHVkd3pQR2E4MC1YN0RIbnJJRFBKb2NZLXhVMVBRVHAyeWZBdmh5TU04bG9DbF9FYTZPcTlqV0ZiYW9rN2Nsa1IxSHk5cHNvLThNRDAzWnMtdlQ0amRxQWRoV2d1UVZvZkJ6MTd4ODNzZFBXVmpzeERVQWpvMncyeTFNY253U2VmYkJZODBBbU9LNFBCYWdHd09iNjlGcWVlUDI1alk1OUxac25IYUlwWURpekFpR0lfVlJyZmt4QllUVHdBbTB3M0E?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "Global",
+      "title": "Sun Pharma's Organon Acquisition Is A 'New Phase Of Evolution', Say Bullish Brokerages",
+      "description": "Sun Pharma's Organon Acquisition Is A 'New Phase Of Evolution', Say Bullish Brokerages",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNVhHeGJrWExGN1JmUnNOTWRkRVZMZ2VNVVhwUmN2VkUtTmZRRURYN29vSGFWdEgzcUQ2Q1J5YmhCV3pSdU44TGlsV2xnQ2d4Mmc4cVJ2MGRZSlBCMUl5ZEcyNDJwYWJzYk1BZzYyYWJBeWIwQUJ4ODhEdDk4bUEyYlduQjFBbVMxVGxTSlM4Q3J5QWhVZ2pOcFVlWmFFWjJjTkZQc25uN1lhOVBEU1NEVmNqOFByTlN4X0lMV2dOYl9mdGNa0gHMAUFVX3lxTE5EX1c5TFBwSTJfVm1GV2E4WUgwZXh4bzBZLXk5OGY1OUIyRVFqZF9WcVd2Xy10UXVZcWNnTVV2eng0SG9QbjNUQ2NYVVRsd001d0hnVTY2VUV1SEh6a3M5REtLc21GWVJRMVdiQlFBVTkyZ3NqNU9ISXBBc2hUME10RUg2YmtlUXVEdnU5VURBNTEyMFIxa3NxR19PU2NvNU5SaWEyanQySmJ5MkQ4ejlCbzVucjNZQllkWEpwczZwNHlLMEZ3clRzYUJ3Uw?oc=5",
+      "published": "2026-12-14T03:29:23+00:00",
+      "source": "NDTV Profit",
+      "signal": "Watch",
+      "business_area": "Pharma Industry",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The report concerns an ownership change involving Sun Pharma and Bullish Brokerages Sun Pharma. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting.",
+      "md_action": "Confirm the reported transaction between Sun Pharma and Bullish Brokerages Sun Pharma, including regulatory/closing status. Review their product portfolios, sites and sourcing model; record a Sri Aditya implication only if a specific customer, supplier, competitor or capacity link is evidenced.",
+      "companies": [
+        "Sun Pharma",
+        "Bullish Brokerages Sun Pharma"
+      ],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "NDTV Profit",
+      "source_credibility": "Standard",
+      "location": "Global",
+      "event_type": "Investment / Acquisition",
+      "what_happened": "Sun Pharma's Organon Acquisition Is A 'New Phase Of Evolution', Say Bullish Brokerages.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What are the buyer, target, transaction status, product portfolio and facility implications?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 9,
+      "fact_status": "Reported by NDTV Profit; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "FemTech World",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUjFaeTNJWGUzTTByQkMwQWNhMkxCcVNLLXZ4WVZVTDhkMUk0MXU1NEVzYUlCZ05YaHV3dGZLX3l2OEduTFJjMkttOFAyaF82WFVkN0NiX2JEZWVYd3RpaEVyNlNyT05ESDcybG1FRUduaHF2RzVwSkRCT3ZWRng5VTkzUTZlckhCamJSNGxncTUwem5SdlFHdVIwV1BGa3JiR3dVbUh6MUxzY3M?oc=5"
+        },
+        {
+          "source": "Express Pharma",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTmV5VHJfRzc0bzd4X3ZhbFJJQUJBVmtxYUMtbThZZE1HbUJOMTA0VnVZQmhEXy1JemhwRmVZY2ZVUWpfOF85V28wQlpFZFY4QV9STnFWTFFobVh6R25qWU02ZENNMGNrSlhRLS12c0ZQVnBKY05rM1RsM2lLVmZiaTgybjBrdk5QZW5nRFBCWUFIU3ZTNVJCU2J3MHhyTGtCVGlrdA?oc=5"
+        },
+        {
+          "source": "NDTV Profit",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNVhHeGJrWExGN1JmUnNOTWRkRVZMZ2VNVVhwUmN2VkUtTmZRRURYN29vSGFWdEgzcUQ2Q1J5YmhCV3pSdU44TGlsV2xnQ2d4Mmc4cVJ2MGRZSlBCMUl5ZEcyNDJwYWJzYk1BZzYyYWJBeWIwQUJ4ODhEdDk4bUEyYlduQjFBbVMxVGxTSlM4Q3J5QWhVZ2pOcFVlWmFFWjJjTkZQc25uN1lhOVBEU1NEVmNqOFByTlN4X0lMV2dOYl9mdGNa0gHMAUFVX3lxTE5EX1c5TFBwSTJfVm1GV2E4WUgwZXh4bzBZLXk5OGY1OUIyRVFqZF9WcVd2Xy10UXVZcWNnTVV2eng0SG9QbjNUQ2NYVVRsd001d0hnVTY2VUV1SEh6a3M5REtLc21GWVJRMVdiQlFBVTkyZ3NqNU9ISXBBc2hUME10RUg2YmtlUXVEdnU5VURBNTEyMFIxa3NxR19PU2NvNU5SaWEyanQySmJ5MkQ4ejlCbzVucjNZQllkWEpwczZwNHlLMEZ3clRzYUJ3Uw?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "Global",
+      "title": "Bausch Health Proposes $7 Per Share All-Cash Acquisition Of Vanda Pharmaceuticals At 66% Premium",
+      "description": "Bausch Health Proposes $7 Per Share All-Cash Acquisition Of Vanda Pharmaceuticals At 66% Premium",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNGZJaHRFUWZmSjRKWEhpREcxVjg4UVdrVmVqRjE3dEdzWklzdjFWOURCTW1tUElUbFRfTmh5N0g0YVpCZWN0aTZiOUZWM1JCODFETkpPdkNaM0h3YmJQakFjOElKTEJPcEpWUl9CNHg4QllOaWFkRGlwRTY1SGRBYzJfamdZVFZFQUVpTW5QalpPbUc2MWc4OVZuLXBjUnRGOFNwVF9LSHlLXzMxdnZwcDllZ2w?oc=5",
+      "published": "2026-12-14T02:29:24+00:00",
+      "source": "Pulse 2.0",
+      "signal": "Watch",
+      "business_area": "Pharma Industry",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The report concerns an ownership change involving Acquisition Of Vanda Pharmaceuticals and the target company. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting.",
+      "md_action": "Confirm the reported transaction between Acquisition Of Vanda Pharmaceuticals and the target company, including regulatory/closing status. Review their product portfolios, sites and sourcing model; record a Sri Aditya implication only if a specific customer, supplier, competitor or capacity link is evidenced.",
+      "companies": [
+        "Acquisition Of Vanda Pharmaceuticals"
+      ],
+      "project_signals": [],
+      "numbers": [
+        "$7"
+      ],
+      "source_name": "Pulse 2.0",
+      "source_credibility": "Standard",
+      "location": "Global",
+      "event_type": "Investment / Acquisition",
+      "what_happened": "Bausch Health Proposes $7 Per Share All-Cash Acquisition Of Vanda Pharmaceuticals At 66% Premium.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What are the buyer, target, transaction status, product portfolio and facility implications?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 9,
+      "fact_status": "Reported by Pulse 2.0; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "Pulse 2.0",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNGZJaHRFUWZmSjRKWEhpREcxVjg4UVdrVmVqRjE3dEdzWklzdjFWOURCTW1tUElUbFRfTmh5N0g0YVpCZWN0aTZiOUZWM1JCODFETkpPdkNaM0h3YmJQakFjOElKTEJPcEpWUl9CNHg4QllOaWFkRGlwRTY1SGRBYzJfamdZVFZFQUVpTW5QalpPbUc2MWc4OVZuLXBjUnRGOFNwVF9LSHlLXzMxdnZwcDllZ2w?oc=5"
+        }
+      ]
+    },
     {
       "category": "Vizag / AP",
       "title": "Dr Reddy’s API manufacturing plant hit by fire incident; operations briefly disrupted",
@@ -459,56 +657,6 @@
         {
           "source": "Moneycontrol.com",
           "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPNmZyUFhyVVVFOXFENjdiNmM4Zl81NTAxRENCOTYtTkR0a3h3eDFjcE1kVl9DUS1odHkzdE1Qc05zOUxKRG5ZZmIzejkxMlp6M0lCb2FnTWlVYno2MWlZUjlVTTVqV08xVmJGbjl4MWZJNkl6Q1czNmRkcWRzUnRuNlJZVnpWUE9vOXZ5QWhkRzg5czBlSHlUZlFlTlNNSkluMURGU29ReDYtNng5YjZPUUI2N0wwT1I3Tl92TGRCdHlzRTFUdTlzQ01VQjZoY0llMjlIRzRTOURnV0E0R1Jrc2trLXpEUGVLR2Z0c1M0MFNId3pVS0JkSkxYOE5lOUx3bmxmYkZBLW5ZUlpVZ3dRUFFZcDPSAZoCQVVfeXFMUGtIMTFZYkJNanZJa0FncVNSbjd1UGJ4SnVzdDFiWHdsRFB4ejl0U3hNa0w1OWt6bEM0S1FGNUwyQWxMRW4wd1I4TEZxRTZmVlJjNkY3YlVvUVNBMGJ2M1czRnkyODliVzRsV2luRFJzVGd4Ny1SOUk4R1VZQmViMmd4OWFEMHRncXRSdEljSnQzZkJka2gwNjFrd0FjS3ViMnZWdlNNTzJ6RS1yLVBVQU4yU21sSTFIOEJlNUJhRFhPcm5fYUd0MzNmVC0zUkxYQnh6UC13TTZ1STNEWWZtc25iUGxCRGRlUEhLeTdsRm13Qjc3UlBBQ0FHdFVwSEJ5YUVBSk81YmZiSm50Tmgya3lPNXliWExjZ2F3?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "Global",
-      "title": "Sun Pharma completes Organon acquisition; White & Case, Freshfields, AZB, Sullivan & Cromwell and CAM advise",
-      "description": "Sun Pharma completes Organon acquisition; White & Case, Freshfields, AZB, Sullivan & Cromwell and CAM advise",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOanQwNFhhYzNrcXBWWC05Z1hhSjFlMUVHV2FtZkNsN3owZTBKRHo4czhZekJIcmgtaktxaHVFb1huQk5ER3JDem81QkltRW9CY0ZoU0xKRTNqaWxhd1ZZS2pLSnlXclpjV00wVW9xNlNCd2hhdWhtZkdxbGtKWm5LSU9sSEdJeUFBYVc1UU1RdVlLSTc2VmtMaFUzYklXdkxvN0pXMVo0cklKWnFrY3Q5SGtXa2UzZ3JpTUxkd2ladTQtdWltcUREZzdnOF9qTl9FRW5IblMyREJwODgxS0tDT3FEVlVLbkJqeVV2aUNuLU9GSllOMnhFa0JUc3RuX01DMng0YmlzU23SAY4CQVVfeXFMTnYxbnVlOTI1LWFVcTlFZnRiVzNXUmtISzFwMk9BWkltcU5zMURCYXBiVHdhRVJPRXJfY0ZOb3hweVZjaThIakdJOWVEejlLOHY2alh3ejVMY1ZaWUZjclp2Q0xNN0FUaWNpbDFhX1BsOVZFQTdsVGJrYTk2TXJfRlBGMm5NVUZBMGRSdktEMnRQa2J0RnFXeXJNaWtxaTdNMnNhMC1adnQxaUpOdks5VGEyMlhFaXJNTk4wWUF6UmdSZUJlQmU3ajRTQWo2X3l2ZHZ4Zm9iVEg5SE94SFVmWDNObUlmaloxZHdaUW9uUWhaLWJ4eGZtZDhwa29SZk9iaFdHb1FCcnBaM1c5Q2ln?oc=5",
-      "published": "2026-12-12T04:02:56+00:00",
-      "source": "ETLegalWorld",
-      "signal": "Watch",
-      "business_area": "Pharma Industry",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The report concerns an ownership change involving Sun Pharma and the target company. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting.",
-      "md_action": "Confirm the reported transaction between Sun Pharma and the target company, including regulatory/closing status. Review their product portfolios, sites and sourcing model; record a Sri Aditya implication only if a specific customer, supplier, competitor or capacity link is evidenced.",
-      "companies": [
-        "Sun Pharma"
-      ],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "ETLegalWorld",
-      "source_credibility": "Standard",
-      "location": "Global",
-      "event_type": "Investment / Acquisition",
-      "what_happened": "Sun Pharma completes Organon acquisition; White & Case, Freshfields, AZB, Sullivan & Cromwell and CAM advise.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What are the buyer, target, transaction status, product portfolio and facility implications?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by ETLegalWorld; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNN3dmYm1VNVpLQlBjaFdpalRkX3JUQUowYlg0X3BnTHFzMDhVM1NxYWtYOGx6UTF6Y2twWERGS0IwUG5nUEZod2IxdVdKYk5ERnUzQU9KRWZXUTFraWJHNWo3MkRqNjRoNXJxNVdveVhxSlBDSjRxUVljVWxjMXRYZ0Z1SG80M2JnV21VRTVCang4UFlGeUhneXdNc1hXNTctTW1jVDMtckM0VVZWSWk1T0l6bS1lRkdLMkpXOFZiaHNsU0hTYk1Cd2lZZzNvb09pdjR6eXZuNERPdw?oc=5"
-        },
-        {
-          "source": "Free Press Kashmir",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZUpGSjdBb19lVFZxanZVYmpDUkRZSk5yMlNsR3RocHg2ZFdsQ0t6WFdSaEZwWWk1R0JPVzN6UmVEdkFhWVd5dDFxQmlxb3JvbHVwOFNXRFVQc0F0WFdZdl9VSHZKMHZyVWU2M0ZaOXFpQkN4WTlZaS14Wmc0TWRYQWdyM1hUOGxQQkMtV3c4aDdTdlM1bjFQZEpRUWxReHBreEdBWFNRZDFsOEhNelFOeWIxV3hHMEoyN3d0UEFadzJRZXpTa2hj0gHHAUFVX3lxTE5lSkZKN0FvX2VUVnFqdlViakNSRFlKTnIyU2xHdGhweDZkV2xDS3pYV1JoRnBZaTVHQk9XM3pSZUR2QWFZV3l0MXFCaXFvcm9sdXA4U1dEVVBzQXRYV1l2X1VIdkowdnJVZTYzRlo5cWlCQ3hZOVlpLXhaZzRNZFhBZ3IzWFQ4bFBCQy1XdzhoN1N2UzVuMVBkSlFRbFF4cGt4R0FYU1FkMWw4SE16UU55YjFXeEcwSjI3d3RQQVp3MlFlelNraGM?oc=5"
-        },
-        {
-          "source": "Pharmacy Business",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxbGpnc09qeEhwY2VMOThXaURNcGJaZnBYRm5DVEJaODRjMVJJMUxSVWU1ZU1NaDlUZ3dONlQ1TG9zaFdPYjRUbGo2YTNEYUx2cWQwQTc1RUJMQzJDdk1CNGtFX3B1Q01XU1hMTC1NRVdQbDJ4?oc=5"
-        },
-        {
-          "source": "ETLegalWorld",
-          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOanQwNFhhYzNrcXBWWC05Z1hhSjFlMUVHV2FtZkNsN3owZTBKRHo4czhZekJIcmgtaktxaHVFb1huQk5ER3JDem81QkltRW9CY0ZoU0xKRTNqaWxhd1ZZS2pLSnlXclpjV00wVW9xNlNCd2hhdWhtZkdxbGtKWm5LSU9sSEdJeUFBYVc1UU1RdVlLSTc2VmtMaFUzYklXdkxvN0pXMVo0cklKWnFrY3Q5SGtXa2UzZ3JpTUxkd2ladTQtdWltcUREZzdnOF9qTl9FRW5IblMyREJwODgxS0tDT3FEVlVLbkJqeVV2aUNuLU9GSllOMnhFa0JUc3RuX01DMng0YmlzU23SAY4CQVVfeXFMTnYxbnVlOTI1LWFVcTlFZnRiVzNXUmtISzFwMk9BWkltcU5zMURCYXBiVHdhRVJPRXJfY0ZOb3hweVZjaThIakdJOWVEejlLOHY2alh3ejVMY1ZaWUZjclp2Q0xNN0FUaWNpbDFhX1BsOVZFQTdsVGJrYTk2TXJfRlBGMm5NVUZBMGRSdktEMnRQa2J0RnFXeXJNaWtxaTdNMnNhMC1adnQxaUpOdks5VGEyMlhFaXJNTk4wWUF6UmdSZUJlQmU3ajRTQWo2X3l2ZHZ4Zm9iVEg5SE94SFVmWDNObUlmaloxZHdaUW9uUWhaLWJ4eGZtZDhwa29SZk9iaFdHb1FCcnBaM1c5Q2ln?oc=5"
         }
       ]
     }
