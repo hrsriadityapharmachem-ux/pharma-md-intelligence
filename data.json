@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-14T11:00:59.603132+00:00",
+  "updated": "2026-12-15T08:32:27.187950+00:00",
   "engine_version": "3.11.2",
-  "article_count": 11,
+  "article_count": 17,
   "opportunity_count": 0,
   "risk_count": 0,
-  "watch_count": 7,
+  "watch_count": 13,
   "high_priority_count": 0,
   "successful_feeds": 20,
   "failed_feeds": 0,
@@ -49,90 +49,76 @@
       ]
     },
     {
-      "category": "Global",
-      "title": "Sun Pharma stock rises 3%, top Nifty gainer after $11.75 billion Organon acquisition; Nomura eyes synergy...",
-      "description": "Sun Pharma stock rises 3%, top Nifty gainer after $11.75 billion Organon acquisition; Nomura eyes synergy...",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOQ1V1LVo5ZzN1VDVCNXBpNlFBb3RvcVhNQXQzNFVNcDhBZ2M3em5lcEs1Wkd0QjBoVkZ4NDJkZVlxRkpxb0drSVYyVGF1VjJRdWxHMVE0ejFIUEw4YTJKalBNajZ3eFdDckM4bktxMHFSdFlVLXJCaW9ROTNWOEw3WUpQSjZhc3h0NXFMY1FJNkI4UVJOdTlIc0NEcDd3TXBucDVHOTczVjdpWkRhQXFaVHlycURCaWRyV2xmTTV3YmNiVlBRa2gwdUxNUk1EdHhmUW1hM1dkc0h6V1RpakNNNU1ZZE9XQWc0T2ZjVzlLNGlNa3N4RGVoN2ppSXZIaVgwbmfSAYcCQVVfeXFMUDFZRFMyR2dHMjFrSFlKT2dfSEZZcExKaDNDZmJ1Tl9sMHFRUW1PMWFRRmVjVGpsT0dnZERHSWt5NTlrNU81OEUwNjloLXJ3LXFPeE1hN2xiMjlvUzR1LXFwZ3RrTURjc2NKcEF2MXItN2x0aUNQNGlNQk5NRktfM2FVTnp0WnpQay1tLXpWRFBqaXRsR1dIYzZwYjBlMS1PX0hmWTVGM0Y0N00tc1puS29HeE1wcks0MWc4QW9BQzdXVjJoMlY0UXFCMjhNNzAxV2lRbEhDOC1FUVVub2d0aEhFblZQMGRIbHNGM0pXc21UVjNwdUJHSTRJbUNHR0x4dUc2azdBLUU?oc=5",
-      "published": "2026-12-14T03:53:50+00:00",
-      "source": "Moneycontrol.com",
+      "category": "Vizag / AP",
+      "title": "India–Canada Trade Pact May Boost Vizag Chemical and Pharma Exports",
+      "description": "India–Canada Trade Pact May Boost Vizag Chemical and Pharma Exports",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcDlOYXNjTS1QRksybmNWTmZoWXBjN2RnakdvN1pORkxOdFlxaWpzMmEyUFFiYkx0ZUlSVFlHR3owTHpEVkRhUGtVN2w5bUxjdjlRMjNyX1VwN284VE03MDA0Z0FfaXNRX3pDOWRVM005elFJNGt6SENWc3hLbnpfelIteGRXRjF0SXBuSWFaV3RxZDZkanE4VkxR?oc=5",
+      "published": "2026-12-15T02:48:00+00:00",
+      "source": "Hello Vizag",
       "signal": "Watch",
-      "business_area": "Pharma Industry",
+      "business_area": "Exports / Markets",
       "priority": "Medium",
       "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The report concerns an ownership change involving Sun Pharma and the target company. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting.",
-      "md_action": "Confirm the reported transaction between Sun Pharma and the target company, including regulatory/closing status. Review their product portfolios, sites and sourcing model; record a Sri Aditya implication only if a specific customer, supplier, competitor or capacity link is evidenced.",
-      "companies": [
-        "Sun Pharma"
-      ],
+      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
+      "md_action": "Monitor the development for further commercial or operational implications.",
+      "companies": [],
       "project_signals": [],
-      "numbers": [
-        "11.75 billion",
-        "$11.75 billion"
-      ],
-      "source_name": "Moneycontrol.com",
+      "numbers": [],
+      "source_name": "Hello Vizag",
       "source_credibility": "Standard",
-      "location": "Global",
-      "event_type": "Investment / Acquisition",
-      "what_happened": "Sun Pharma stock rises 3%, top Nifty gainer after $11.75 billion Organon acquisition; Nomura eyes synergy.",
+      "location": "India",
+      "event_type": "Market / Export Move",
+      "what_happened": "India–Canada Trade Pact May Boost Vizag Chemical and Pharma Exports.",
       "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
       "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What are the buyer, target, transaction status, product portfolio and facility implications?",
+      "investigation_question": "Which target market and product categories are involved, and what access requirements apply?",
       "evidence_level": "Medium",
       "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by Moneycontrol.com; primary source or underlying documents not independently verified",
+      "importance_score": 11,
+      "fact_status": "Reported by Hello Vizag; primary source or underlying documents not independently verified",
       "opportunity_status": "Not applicable",
       "related_sources": [
         {
-          "source": "Moneycontrol.com",
-          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOQ1V1LVo5ZzN1VDVCNXBpNlFBb3RvcVhNQXQzNFVNcDhBZ2M3em5lcEs1Wkd0QjBoVkZ4NDJkZVlxRkpxb0drSVYyVGF1VjJRdWxHMVE0ejFIUEw4YTJKalBNajZ3eFdDckM4bktxMHFSdFlVLXJCaW9ROTNWOEw3WUpQSjZhc3h0NXFMY1FJNkI4UVJOdTlIc0NEcDd3TXBucDVHOTczVjdpWkRhQXFaVHlycURCaWRyV2xmTTV3YmNiVlBRa2gwdUxNUk1EdHhmUW1hM1dkc0h6V1RpakNNNU1ZZE9XQWc0T2ZjVzlLNGlNa3N4RGVoN2ppSXZIaVgwbmfSAYcCQVVfeXFMUDFZRFMyR2dHMjFrSFlKT2dfSEZZcExKaDNDZmJ1Tl9sMHFRUW1PMWFRRmVjVGpsT0dnZERHSWt5NTlrNU81OEUwNjloLXJ3LXFPeE1hN2xiMjlvUzR1LXFwZ3RrTURjc2NKcEF2MXItN2x0aUNQNGlNQk5NRktfM2FVTnp0WnpQay1tLXpWRFBqaXRsR1dIYzZwYjBlMS1PX0hmWTVGM0Y0N00tc1puS29HeE1wcks0MWc4QW9BQzdXVjJoMlY0UXFCMjhNNzAxV2lRbEhDOC1FUVVub2d0aEhFblZQMGRIbHNGM0pXc21UVjNwdUJHSTRJbUNHR0x4dUc2azdBLUU?oc=5"
+          "source": "Hello Vizag",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcDlOYXNjTS1QRksybmNWTmZoWXBjN2RnakdvN1pORkxOdFlxaWpzMmEyUFFiYkx0ZUlSVFlHR3owTHpEVkRhUGtVN2w5bUxjdjlRMjNyX1VwN284VE03MDA0Z0FfaXNRX3pDOWRVM005elFJNGt6SENWc3hLbnpfelIteGRXRjF0SXBuSWFaV3RxZDZkanE4VkxR?oc=5"
         }
       ]
     },
     {
       "category": "Global",
-      "title": "Sun Pharma's Organon Acquisition Is A 'New Phase Of Evolution', Say Bullish Brokerages",
-      "description": "Sun Pharma's Organon Acquisition Is A 'New Phase Of Evolution', Say Bullish Brokerages",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNVhHeGJrWExGN1JmUnNOTWRkRVZMZ2VNVVhwUmN2VkUtTmZRRURYN29vSGFWdEgzcUQ2Q1J5YmhCV3pSdU44TGlsV2xnQ2d4Mmc4cVJ2MGRZSlBCMUl5ZEcyNDJwYWJzYk1BZzYyYWJBeWIwQUJ4ODhEdDk4bUEyYlduQjFBbVMxVGxTSlM4Q3J5QWhVZ2pOcFVlWmFFWjJjTkZQc25uN1lhOVBEU1NEVmNqOFByTlN4X0lMV2dOYl9mdGNa0gHMAUFVX3lxTE5EX1c5TFBwSTJfVm1GV2E4WUgwZXh4bzBZLXk5OGY1OUIyRVFqZF9WcVd2Xy10UXVZcWNnTVV2eng0SG9QbjNUQ2NYVVRsd001d0hnVTY2VUV1SEh6a3M5REtLc21GWVJRMVdiQlFBVTkyZ3NqNU9ISXBBc2hUME10RUg2YmtlUXVEdnU5VURBNTEyMFIxa3NxR19PU2NvNU5SaWEyanQySmJ5MkQ4ejlCbzVucjNZQllkWEpwczZwNHlLMEZ3clRzYUJ3Uw?oc=5",
-      "published": "2026-12-14T03:29:23+00:00",
-      "source": "NDTV Profit",
+      "title": "Kingchem invests $35m to expand US API manufacturing capacity",
+      "description": "Kingchem invests $35m to expand US API manufacturing capacity",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcDZiYm05MWU4WTdxNHdaWTFlSUp1ejRjQjdsaVdKRDJzeXhCY05SOTMxYTV1bHUwc2lQUFNEZUQ5RWFVTU1aWERuLWY0OS04ZzZrQjI4VlhvUHJUWnBKaG1wXzA2blR4WUViU0tGcndLb1hsVVNzZHREYVN3T1MyQ2VOVTNHNmppRndDbVZB?oc=5",
+      "published": "2026-12-14T11:29:26+00:00",
+      "source": "Manufacturing Chemist",
       "signal": "Watch",
-      "business_area": "Pharma Industry",
+      "business_area": "Manufacturing / Plants",
       "priority": "Medium",
       "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The report concerns an ownership change involving Sun Pharma and Bullish Brokerages Sun Pharma. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting.",
-      "md_action": "Confirm the reported transaction between Sun Pharma and Bullish Brokerages Sun Pharma, including regulatory/closing status. Review their product portfolios, sites and sourcing model; record a Sri Aditya implication only if a specific customer, supplier, competitor or capacity link is evidenced.",
-      "companies": [
-        "Sun Pharma",
-        "Bullish Brokerages Sun Pharma"
-      ],
+      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
+      "md_action": "Monitor the development for further commercial or operational implications.",
+      "companies": [],
       "project_signals": [],
-      "numbers": [],
-      "source_name": "NDTV Profit",
+      "numbers": [
+        "$35"
+      ],
+      "source_name": "Manufacturing Chemist",
       "source_credibility": "Standard",
       "location": "Global",
-      "event_type": "Investment / Acquisition",
-      "what_happened": "Sun Pharma's Organon Acquisition Is A 'New Phase Of Evolution', Say Bullish Brokerages.",
+      "event_type": "Industry Development",
+      "what_happened": "Kingchem invests $35m to expand US API manufacturing capacity.",
       "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
       "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What are the buyer, target, transaction status, product portfolio and facility implications?",
+      "investigation_question": "What evidence would link this Manufacturing / Plants development to Sri Aditya's products, customers or suppliers?",
       "evidence_level": "Medium",
       "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by NDTV Profit; primary source or underlying documents not independently verified",
+      "importance_score": 11,
+      "fact_status": "Reported by Manufacturing Chemist; primary source or underlying documents not independently verified",
       "opportunity_status": "Not applicable",
       "related_sources": [
         {
-          "source": "FemTech World",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUjFaeTNJWGUzTTByQkMwQWNhMkxCcVNLLXZ4WVZVTDhkMUk0MXU1NEVzYUlCZ05YaHV3dGZLX3l2OEduTFJjMkttOFAyaF82WFVkN0NiX2JEZWVYd3RpaEVyNlNyT05ESDcybG1FRUduaHF2RzVwSkRCT3ZWRng5VTkzUTZlckhCamJSNGxncTUwem5SdlFHdVIwV1BGa3JiR3dVbUh6MUxzY3M?oc=5"
-        },
-        {
-          "source": "Express Pharma",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTmV5VHJfRzc0bzd4X3ZhbFJJQUJBVmtxYUMtbThZZE1HbUJOMTA0VnVZQmhEXy1JemhwRmVZY2ZVUWpfOF85V28wQlpFZFY4QV9STnFWTFFobVh6R25qWU02ZENNMGNrSlhRLS12c0ZQVnBKY05rM1RsM2lLVmZiaTgybjBrdk5QZW5nRFBCWUFIU3ZTNVJCU2J3MHhyTGtCVGlrdA?oc=5"
-        },
-        {
-          "source": "NDTV Profit",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNVhHeGJrWExGN1JmUnNOTWRkRVZMZ2VNVVhwUmN2VkUtTmZRRURYN29vSGFWdEgzcUQ2Q1J5YmhCV3pSdU44TGlsV2xnQ2d4Mmc4cVJ2MGRZSlBCMUl5ZEcyNDJwYWJzYk1BZzYyYWJBeWIwQUJ4ODhEdDk4bUEyYlduQjFBbVMxVGxTSlM4Q3J5QWhVZ2pOcFVlWmFFWjJjTkZQc25uN1lhOVBEU1NEVmNqOFByTlN4X0lMV2dOYl9mdGNa0gHMAUFVX3lxTE5EX1c5TFBwSTJfVm1GV2E4WUgwZXh4bzBZLXk5OGY1OUIyRVFqZF9WcVd2Xy10UXVZcWNnTVV2eng0SG9QbjNUQ2NYVVRsd001d0hnVTY2VUV1SEh6a3M5REtLc21GWVJRMVdiQlFBVTkyZ3NqNU9ISXBBc2hUME10RUg2YmtlUXVEdnU5VURBNTEyMFIxa3NxR19PU2NvNU5SaWEyanQySmJ5MkQ4ejlCbzVucjNZQllkWEpwczZwNHlLMEZ3clRzYUJ3Uw?oc=5"
+          "source": "Manufacturing Chemist",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcDZiYm05MWU4WTdxNHdaWTFlSUp1ejRjQjdsaVdKRDJzeXhCY05SOTMxYTV1bHUwc2lQUFNEZUQ5RWFVTU1aWERuLWY0OS04ZzZrQjI4VlhvUHJUWnBKaG1wXzA2blR4WUViU0tGcndLb1hsVVNzZHREYVN3T1MyQ2VOVTNHNmppRndDbVZB?oc=5"
         }
       ]
     }
@@ -162,22 +148,22 @@
       "total": 0
     },
     "Exports / Markets": {
-      "watch": 2,
+      "watch": 5,
       "opportunities": 0,
       "risks": 0,
-      "total": 2
+      "total": 5
     },
     "Investment / Expansion": {
-      "watch": 0,
-      "opportunities": 0,
-      "risks": 0,
-      "total": 0
-    },
-    "Manufacturing / Plants": {
       "watch": 1,
       "opportunities": 0,
       "risks": 0,
       "total": 1
+    },
+    "Manufacturing / Plants": {
+      "watch": 2,
+      "opportunities": 0,
+      "risks": 0,
+      "total": 2
     },
     "Pharma Industry": {
       "watch": 4,
@@ -192,10 +178,10 @@
       "total": 0
     },
     "Specialty Chemicals": {
-      "watch": 0,
+      "watch": 1,
       "opportunities": 0,
       "risks": 0,
-      "total": 0
+      "total": 1
     },
     "Supply Chain": {
       "watch": 0,
@@ -212,14 +198,14 @@
         "why": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity."
       },
       {
-        "title": "Sun Pharma stock rises 3%, top Nifty gainer after $11.75 billion Organon acquisition; Nomura eyes synergy...",
+        "title": "India–Canada Trade Pact May Boost Vizag Chemical and Pharma Exports",
         "signal": "Watch",
-        "why": "The report concerns an ownership change involving Sun Pharma and the target company. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting."
+        "why": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity."
       },
       {
-        "title": "Sun Pharma's Organon Acquisition Is A 'New Phase Of Evolution', Say Bullish Brokerages",
+        "title": "Kingchem invests $35m to expand US API manufacturing capacity",
         "signal": "Watch",
-        "why": "The report concerns an ownership change involving Sun Pharma and Bullish Brokerages Sun Pharma. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting."
+        "why": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity."
       }
     ],
     "investigate": [
@@ -228,13 +214,367 @@
         "question": "What evidence would link this Manufacturing / Plants development to Sri Aditya's products, customers or suppliers?"
       },
       {
-        "title": "Sun Pharma stock rises 3%, top Nifty gainer after $11.75 billion Organon acquisition; Nomura eyes synergy...",
-        "question": "What are the buyer, target, transaction status, product portfolio and facility implications?"
+        "title": "India–Canada Trade Pact May Boost Vizag Chemical and Pharma Exports",
+        "question": "Which target market and product categories are involved, and what access requirements apply?"
       }
     ],
     "management_question": "Which development has the clearest link to our products, customers, suppliers or planned capacity - and what evidence do we need before acting?"
   },
   "articles": [
+    {
+      "category": "India",
+      "title": "India-Canada CEPA can expand pharma exports: Pharmexcil chairman",
+      "description": "India-Canada CEPA can expand pharma exports: Pharmexcil chairman",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNzZrSGZRc0ZsZmV5eWhEdVRrZk9TVjhieTlLYkg1TmJLWVVaSTZ2QlZTTnFlTkxYOS1WZUNjaE1qSWRLSlVmMXZNWlJ4ZTRzQ3pNMGtmVHlGR3VZLUJ2Nm5USGtXLS1FRmVXMk5weDd3TktnRWs1akV1QXloZk1sRVdaYW5FbW12VmdYcVdtNWhCSVRnbS1qb2JvRThjemxYQ3I2RDJfQjUwOUxHSjlPZlhfNA?oc=5",
+      "published": "2026-12-15T05:52:07+00:00",
+      "source": "Awaz The Voice",
+      "signal": "Watch",
+      "business_area": "Exports / Markets",
+      "priority": "Low",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
+      "md_action": "Monitor the development for further commercial or operational implications.",
+      "companies": [],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "Awaz The Voice",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Market / Export Move",
+      "what_happened": "India-Canada CEPA can expand pharma exports: Pharmexcil chairman.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "Which target market and product categories are involved, and what access requirements apply?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 3,
+      "fact_status": "Reported by Awaz The Voice; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "Awaz The Voice",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNzZrSGZRc0ZsZmV5eWhEdVRrZk9TVjhieTlLYkg1TmJLWVVaSTZ2QlZTTnFlTkxYOS1WZUNjaE1qSWRLSlVmMXZNWlJ4ZTRzQ3pNMGtmVHlGR3VZLUJ2Nm5USGtXLS1FRmVXMk5weDd3TktnRWs1akV1QXloZk1sRVdaYW5FbW12VmdYcVdtNWhCSVRnbS1qb2JvRThjemxYQ3I2RDJfQjUwOUxHSjlPZlhfNA?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "India",
+      "title": "India-Canada CEPA offers zero-duty access for Indian pharma exports",
+      "description": "India-Canada CEPA offers zero-duty access for Indian pharma exports",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQd2ktTHJ4aEU1bUNfOEFpYnd6WFJSYXFlcmJXeVUxek5jZDZYalBFRV85eUViUm5pYUVxdl9RLUE5NGRDZ0c4d21jelQteWJob1B2RkZkdUdmYmxNS3I3YUlvUE9zYnlhX0pGcmQxRFJYV3JWU2x0REtnMmY2TWU0RXY5dmRCaTRxTXdZRjREa0MweXljQmpfZExOVkk0cWQ5ZUZ1ajBDTXZYZFJsdGM2WXMwcVdNOERVdldRSlBKOGJibG1KRjV3MUpCYUl1b3c1STBDTG5ZeW9PMFhjT3dB0gHmAUFVX3lxTE5FRDZVTTQ1QjZ2Zk5BQThEaW1vSGJRUm9RaTZlam12RkRpVGlTR1N1OXJXRnlraVNfaDI3TnF5dWZpQVdsQ2w1MklqcDRSTDNVeXBpcDRsQkRjZG5ndTU4MFVKVzNwdldtTFpzdTVaaUNBbEZDVmtjbzJwbFF1bE9zTVlVdXp4Y1lDempuazNNUHd0YkVEN2xYelkzQ21BMzl4bDV2WkJaVjNoY3FKNW1YZ3NyU3FjNlE1cTdqYkM2cS0tSjZWTnFhRnV2ejhRZVZEZDZya1dzR1VwbmQ2TFo0c00wS3hn?oc=5",
+      "published": "2026-12-15T04:33:26+00:00",
+      "source": "BusinessLine",
+      "signal": "Watch",
+      "business_area": "Exports / Markets",
+      "priority": "Low",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
+      "md_action": "Monitor the development for further commercial or operational implications.",
+      "companies": [],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "BusinessLine",
+      "source_credibility": "Established",
+      "location": "India",
+      "event_type": "Market / Export Move",
+      "what_happened": "India-Canada CEPA offers zero-duty access for Indian pharma exports.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "Which target market and product categories are involved, and what access requirements apply?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 3,
+      "fact_status": "Reported by BusinessLine; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "BusinessLine",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQd2ktTHJ4aEU1bUNfOEFpYnd6WFJSYXFlcmJXeVUxek5jZDZYalBFRV85eUViUm5pYUVxdl9RLUE5NGRDZ0c4d21jelQteWJob1B2RkZkdUdmYmxNS3I3YUlvUE9zYnlhX0pGcmQxRFJYV3JWU2x0REtnMmY2TWU0RXY5dmRCaTRxTXdZRjREa0MweXljQmpfZExOVkk0cWQ5ZUZ1ajBDTXZYZFJsdGM2WXMwcVdNOERVdldRSlBKOGJibG1KRjV3MUpCYUl1b3c1STBDTG5ZeW9PMFhjT3dB0gHmAUFVX3lxTE5FRDZVTTQ1QjZ2Zk5BQThEaW1vSGJRUm9RaTZlam12RkRpVGlTR1N1OXJXRnlraVNfaDI3TnF5dWZpQVdsQ2w1MklqcDRSTDNVeXBpcDRsQkRjZG5ndTU4MFVKVzNwdldtTFpzdTVaaUNBbEZDVmtjbzJwbFF1bE9zTVlVdXp4Y1lDempuazNNUHd0YkVEN2xYelkzQ21BMzl4bDV2WkJaVjNoY3FKNW1YZ3NyU3FjNlE1cTdqYkM2cS0tSjZWTnFhRnV2ejhRZVZEZDZya1dzR1VwbmQ2TFo0c00wS3hn?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "Global",
+      "title": "Sun Pharma Completes Organon Acquisition, Strengthening Its Global Ambitions in Women’s Health and Innovative Medicines",
+      "description": "Sun Pharma Completes Organon Acquisition, Strengthening Its Global Ambitions in Women’s Health and Innovative Medicines",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQaktiejM3OFN1a3FBb0ZxZHNxbmpvb2NuOFhZZzdJVzFaX1h1NHNzaEZZcU1LUldFT25RblhIUWJOQndxa2lNUW9VbVA0TVFmRUlDMFZhYWNqRnp1eF9BZnUtQUdGaHVSM1BpRHhyM2U4VzFEaTlCdmpmZXNkVjZ0dnBsTW8zdVFYUzBOWmNYb2JVaVlYNHpGVlhMX2QtZEVrN3NlZXNHd3lYalBhRE9fREV1MmtQR0RQdjNYRjJmUTQzTWN0U2ZqWHlNTDF0UU9RR2hOV0l3TGpzUDdCc3VyN1VrZzhRMV9ZallIc29TTklqZXpf?oc=5",
+      "published": "2026-12-15T03:43:18+00:00",
+      "source": "BioPharma APAC",
+      "signal": "Watch",
+      "business_area": "Pharma Industry",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The report concerns an ownership change involving Sun Pharma and Innovative Medicines Sun Pharma. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting.",
+      "md_action": "Confirm the reported transaction between Sun Pharma and Innovative Medicines Sun Pharma, including regulatory/closing status. Review their product portfolios, sites and sourcing model; record a Sri Aditya implication only if a specific customer, supplier, competitor or capacity link is evidenced.",
+      "companies": [
+        "Sun Pharma",
+        "Innovative Medicines Sun Pharma"
+      ],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "BioPharma APAC",
+      "source_credibility": "Standard",
+      "location": "Global",
+      "event_type": "Investment / Acquisition",
+      "what_happened": "Sun Pharma Completes Organon Acquisition, Strengthening Its Global Ambitions in Women’s Health and Innovative Medicines.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What are the buyer, target, transaction status, product portfolio and facility implications?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 9,
+      "fact_status": "Reported by BioPharma APAC; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "BioPharma APAC",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQaktiejM3OFN1a3FBb0ZxZHNxbmpvb2NuOFhZZzdJVzFaX1h1NHNzaEZZcU1LUldFT25RblhIUWJOQndxa2lNUW9VbVA0TVFmRUlDMFZhYWNqRnp1eF9BZnUtQUdGaHVSM1BpRHhyM2U4VzFEaTlCdmpmZXNkVjZ0dnBsTW8zdVFYUzBOWmNYb2JVaVlYNHpGVlhMX2QtZEVrN3NlZXNHd3lYalBhRE9fREV1MmtQR0RQdjNYRjJmUTQzTWN0U2ZqWHlNTDF0UU9RR2hOV0l3TGpzUDdCc3VyN1VrZzhRMV9ZallIc29TTklqZXpf?oc=5"
+        },
+        {
+          "source": "ChemAnalyst",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb3N5c3lsb2tuTElYRnFQeVE4WHNYQnN4TWRvZkF5U05fRjZxZnJKY2JZUTN3SGFDaUQ1a0w4eDZ2eE05T0tFYmN3Y3BieXVraW8tRDhxTExjbVh3N0dXLWctYXFwNlprQXJKWVFFYzdEeC1xTjBQSGdhRDgtUlFaWE9RdnR0OEsyM2VhMlNJOHBoeWNrQTdkZFQ3Nno0XzhrRWFrR1hfTXJmdGVpNTJEQlRpRQ?oc=5"
+        },
+        {
+          "source": "FemTech World",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUjFaeTNJWGUzTTByQkMwQWNhMkxCcVNLLXZ4WVZVTDhkMUk0MXU1NEVzYUlCZ05YaHV3dGZLX3l2OEduTFJjMkttOFAyaF82WFVkN0NiX2JEZWVYd3RpaEVyNlNyT05ESDcybG1FRUduaHF2RzVwSkRCT3ZWRng5VTkzUTZlckhCamJSNGxncTUwem5SdlFHdVIwV1BGa3JiR3dVbUh6MUxzY3M?oc=5"
+        },
+        {
+          "source": "Express Pharma",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTmV5VHJfRzc0bzd4X3ZhbFJJQUJBVmtxYUMtbThZZE1HbUJOMTA0VnVZQmhEXy1JemhwRmVZY2ZVUWpfOF85V28wQlpFZFY4QV9STnFWTFFobVh6R25qWU02ZENNMGNrSlhRLS12c0ZQVnBKY05rM1RsM2lLVmZiaTgybjBrdk5QZW5nRFBCWUFIU3ZTNVJCU2J3MHhyTGtCVGlrdA?oc=5"
+        },
+        {
+          "source": "Kotak Neo",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcTNkV2ZKay00blBubjlXbjl6VnVTdlBfbVk1Mm55SGM5eVRfNmpBOVRHM1lJMnZ4UklHY292YjlCMmI0cHlCQldVOGNBQXJySTR5NFlRMDZJdm43UTA4TEp6dVJaRDAzSFJhY1E0SzI0RFRPYjU1S2g0QWptZjdDVmc1cy12NDU4WllwQk0wc01tSWRYWDg3RVpjRk5xUVF6dnNYNUZ2UVdrQkNITFZxMGJ0Y3d6OGNkaDQyeEFJVmJIcHhOSnl3eFJUT1Bxd1poOFJ0MA?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "Vizag / AP",
+      "title": "India–Canada Trade Pact May Boost Vizag Chemical and Pharma Exports",
+      "description": "India–Canada Trade Pact May Boost Vizag Chemical and Pharma Exports",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcDlOYXNjTS1QRksybmNWTmZoWXBjN2RnakdvN1pORkxOdFlxaWpzMmEyUFFiYkx0ZUlSVFlHR3owTHpEVkRhUGtVN2w5bUxjdjlRMjNyX1VwN284VE03MDA0Z0FfaXNRX3pDOWRVM005elFJNGt6SENWc3hLbnpfelIteGRXRjF0SXBuSWFaV3RxZDZkanE4VkxR?oc=5",
+      "published": "2026-12-15T02:48:00+00:00",
+      "source": "Hello Vizag",
+      "signal": "Watch",
+      "business_area": "Exports / Markets",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
+      "md_action": "Monitor the development for further commercial or operational implications.",
+      "companies": [],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "Hello Vizag",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Market / Export Move",
+      "what_happened": "India–Canada Trade Pact May Boost Vizag Chemical and Pharma Exports.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "Which target market and product categories are involved, and what access requirements apply?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 11,
+      "fact_status": "Reported by Hello Vizag; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "Hello Vizag",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcDlOYXNjTS1QRksybmNWTmZoWXBjN2RnakdvN1pORkxOdFlxaWpzMmEyUFFiYkx0ZUlSVFlHR3owTHpEVkRhUGtVN2w5bUxjdjlRMjNyX1VwN284VE03MDA0Z0FfaXNRX3pDOWRVM005elFJNGt6SENWc3hLbnpfelIteGRXRjF0SXBuSWFaV3RxZDZkanE4VkxR?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "India",
+      "title": "India-US trade deal: Goyal says $247 billion pharma, $111 billion textile markets offer export...",
+      "description": "India-US trade deal: Goyal says $247 billion pharma, $111 billion textile markets offer export...",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOemYxdXYyRFB6Qmw4VUxtT3ZJQ3pUdG1fNkwxY2dXc1pYREVPSllORE01dndyb0J4dFk5UTZYaUxkZl9fM3FRMDlxTU9TbmdUaVV6Tnp0TGRIR1FJSTJ0TTJYdGp3bXZJM2pEZTBRRTUzdTFYZVVsa0JZVUZZRkhfVHZwM1BibG4xT0oxeVVBVDBQTVVuWm1RYmFhVUF2MlZBQ2xGSWNpbmpjalpxMTBaMDY4Z08xcnI5dG50V05LZXRydHdRQl8wYVhoNnBsMTRERzdfcDlka01hMFZ4YXdkalUxN0FiUmxaVDFyOGhielRYYzjSAfgBQVVfeXFMUDlPdXN5VzNqWnIzZDIxVG82S3Q4OFNHLTB3N1NLUXhXWlk0X2xkcjROUXA5bFFCWUtGNS13NU5JUnJEMk1rbGFIZHkwQWxzX2hubDlDa0R1QlJ1dUM1UlU0RFREX0g1VFA3NWRHS0VyZ2V1N3FqNzNxdmF4WEozNWlJSFNlaTJrXzhBRTlXNFA1dkFweEwwLUZIenR5Zi12WU53akJicVVUYzEyU3VVLXg5V1d3NnZqcXF3Y0lIX3dPTlZtcS1YVjJBZkxQVFR0dkJJcEljSEx5ZlpPSDBIanhid3owV2paeXBZVlRMUnRoNkJLREhsM1M?oc=5",
+      "published": "2026-12-15T01:49:29+00:00",
+      "source": "Moneycontrol.com",
+      "signal": "General",
+      "business_area": "Exports / Markets",
+      "priority": "Low",
+      "relevance": "No specific management signal established from the available report.",
+      "why_it_matters": "The development is relevant to the monitored pharma/chemical landscape, but its direct business impact is not yet established.",
+      "md_action": "Monitor for further developments and assess possible business relevance.",
+      "companies": [],
+      "project_signals": [],
+      "numbers": [
+        "247 billion",
+        "111 billion",
+        "$247 billion",
+        "$111 billion"
+      ],
+      "source_name": "Moneycontrol.com",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Market / Export Move",
+      "what_happened": "India-US trade deal: Goyal says $247 billion pharma, $111 billion textile markets offer export.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "Which target market and product categories are involved, and what access requirements apply?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 3,
+      "fact_status": "Reported by Moneycontrol.com; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "Moneycontrol.com",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOemYxdXYyRFB6Qmw4VUxtT3ZJQ3pUdG1fNkwxY2dXc1pYREVPSllORE01dndyb0J4dFk5UTZYaUxkZl9fM3FRMDlxTU9TbmdUaVV6Tnp0TGRIR1FJSTJ0TTJYdGp3bXZJM2pEZTBRRTUzdTFYZVVsa0JZVUZZRkhfVHZwM1BibG4xT0oxeVVBVDBQTVVuWm1RYmFhVUF2MlZBQ2xGSWNpbmpjalpxMTBaMDY4Z08xcnI5dG50V05LZXRydHdRQl8wYVhoNnBsMTRERzdfcDlka01hMFZ4YXdkalUxN0FiUmxaVDFyOGhielRYYzjSAfgBQVVfeXFMUDlPdXN5VzNqWnIzZDIxVG82S3Q4OFNHLTB3N1NLUXhXWlk0X2xkcjROUXA5bFFCWUtGNS13NU5JUnJEMk1rbGFIZHkwQWxzX2hubDlDa0R1QlJ1dUM1UlU0RFREX0g1VFA3NWRHS0VyZ2V1N3FqNzNxdmF4WEozNWlJSFNlaTJrXzhBRTlXNFA1dkFweEwwLUZIenR5Zi12WU53akJicVVUYzEyU3VVLXg5V1d3NnZqcXF3Y0lIX3dPTlZtcS1YVjJBZkxQVFR0dkJJcEljSEx5ZlpPSDBIanhid3owV2paeXBZVlRMUnRoNkJLREhsM1M?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "Global",
+      "title": "The Investment Disconnect Holding Pharma Back",
+      "description": "The Investment Disconnect Holding Pharma Back",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WWkh3ZVEzRG4ycnhfT2VMMU03eDRqNGJidENEamVGUUNvdkVUdTI4RkotVkpLTkF1Q3hoemQwNmFBeGtENUVZTzlEdXNBemF3b0w1ZkZjMWhEbXlpcHlHSVV5YmE4cmJldW8zTE5TWEVDYVU?oc=5",
+      "published": "2026-12-14T15:03:04+00:00",
+      "source": "Pharmaceutical Executive",
+      "signal": "Watch",
+      "business_area": "Investment / Expansion",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
+      "md_action": "Monitor the development for further commercial or operational implications.",
+      "companies": [
+        "Investment Disconnect Holding Pharma"
+      ],
+      "project_signals": [
+        "investment"
+      ],
+      "numbers": [],
+      "source_name": "Pharmaceutical Executive",
+      "source_credibility": "Standard",
+      "location": "Global",
+      "event_type": "Industry Development",
+      "what_happened": "The Investment Disconnect Holding Pharma Back.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 9,
+      "fact_status": "Reported by Pharmaceutical Executive; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "Pharmaceutical Executive",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WWkh3ZVEzRG4ycnhfT2VMMU03eDRqNGJidENEamVGUUNvdkVUdTI4RkotVkpLTkF1Q3hoemQwNmFBeGtENUVZTzlEdXNBemF3b0w1ZkZjMWhEbXlpcHlHSVV5YmE4cmJldW8zTE5TWEVDYVU?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "India",
+      "title": "PLI schemes strengthen India’s pharmaceutical, bulk drugs and medical devices manufacturing ecosystem",
+      "description": "PLI schemes strengthen India’s pharmaceutical, bulk drugs and medical devices manufacturing ecosystem",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbk80cVZnekdZSG84U1R2X0d5ZkkzT3RJdjZBM1kzajdaQmZVaXdOZGR1cGY1SDVvS09weHRPR2hOVmwzV3hmbEJydnFOS0hzS0hLUGx5aUR3c3VRZXVfYnFIQlZ2NTh4d1Q3MzJLcnRuSlFFYUVwQWU3TnQ2aVROci1SdTNGdHdaYXBzcGFDaWpvdGFfWmExdURCNkRVYlhTWDhPN2ZtbHBfOUo0WGt1OWV1V25yRTdxZnc1Uk50XzRnaXM?oc=5",
+      "published": "2026-12-14T13:09:04+00:00",
+      "source": "DD News",
+      "signal": "General",
+      "business_area": "API / Intermediates",
+      "priority": "Medium",
+      "relevance": "No specific management signal established from the available report.",
+      "why_it_matters": "The article does not yet contain a sufficiently specific commercial signal for management action.",
+      "md_action": "Monitor for further developments and assess possible business relevance.",
+      "companies": [],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "DD News",
+      "source_credibility": "Established",
+      "location": "India",
+      "event_type": "Industry Development",
+      "what_happened": "PLI schemes strengthen India’s pharmaceutical, bulk drugs and medical devices manufacturing ecosystem.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What evidence would link this API / Intermediates development to Sri Aditya's products, customers or suppliers?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 11,
+      "fact_status": "Reported by DD News; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "DD News",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbk80cVZnekdZSG84U1R2X0d5ZkkzT3RJdjZBM1kzajdaQmZVaXdOZGR1cGY1SDVvS09weHRPR2hOVmwzV3hmbEJydnFOS0hzS0hLUGx5aUR3c3VRZXVfYnFIQlZ2NTh4d1Q3MzJLcnRuSlFFYUVwQWU3TnQ2aVROci1SdTNGdHdaYXBzcGFDaWpvdGFfWmExdURCNkRVYlhTWDhPN2ZtbHBfOUo0WGt1OWV1V25yRTdxZnc1Uk50XzRnaXM?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "India",
+      "title": "India-Canada CEPA anchors economic partnership, unlocking zero-duty access for chemicals and pharma",
+      "description": "India-Canada CEPA anchors economic partnership, unlocking zero-duty access for chemicals and pharma",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPeTFHWndGWjRURnp3SFZzNlJSc3BXQndZY2pIRzktUzdyR1lzT09uZE1OME9WdVdFOVlrYUZmVC02d3JvbkgtN0w2b0EtcVVnSXFfVE9Ia0x5NXU5ejJYRHhrX2JIcnotUmhoWTB1TkVCT0N5MUdkTFFKUEtYOEpGaF81TGZwTVhOTjA1UGtzSU8xUS1nMkFUYTc4dkJVTDFjM1ZzWFBpZWRSdzZwQ3NOVTFKX0hvcms4c2prTkVrQUZyeUlZUTNnMzN6TC1IbDdHM291Tk1EaGhNdDR0OUxBM3VQWk7SAesBQVVfeXFMT1dHRjdhVVJ4OWk2TkxWbVRaV1AzdGlOY1g2RTVpZDItdjk3bllFVkpENGhtTU1hM2psUm9HV05yRjJib1RYWk5zSURadTVZV2wxeWhmaENRcll6MDJ1SnVISmlQUG5MdjdNVENfcG12NnJrWHFFUjJ0VWtnZnUwQzFCS2NhQlRhdGlfOE5TXzFkc25KdGN4VDh0b1BndFh0VXpZR3pvb2lKMjBYYmdrb0ttS081ajR2ZkFIb1VHVjRxRkNudnFhYUs3YWV0WFdtN0pQYnJ4ODdfdmprUFN4WHpvSW5nd2lJaGR0MA?oc=5",
+      "published": "2026-12-14T12:37:09+00:00",
+      "source": "Indian Chemical News",
+      "signal": "Watch",
+      "business_area": "Specialty Chemicals",
+      "priority": "Low",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established.",
+      "md_action": "Identify the organisations, technology or product scope, geography and whether the arrangement covers APIs, intermediates or contract manufacturing. Keep it as market context unless a direct customer, supplier or product link is evidenced.",
+      "companies": [],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "Indian Chemical News",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Partnership / Collaboration",
+      "what_happened": "India-Canada CEPA anchors economic partnership, unlocking zero-duty access for chemicals and pharma.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 3,
+      "fact_status": "Reported by Indian Chemical News; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "Indian Chemical News",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPeTFHWndGWjRURnp3SFZzNlJSc3BXQndZY2pIRzktUzdyR1lzT09uZE1OME9WdVdFOVlrYUZmVC02d3JvbkgtN0w2b0EtcVVnSXFfVE9Ia0x5NXU5ejJYRHhrX2JIcnotUmhoWTB1TkVCT0N5MUdkTFFKUEtYOEpGaF81TGZwTVhOTjA1UGtzSU8xUS1nMkFUYTc4dkJVTDFjM1ZzWFBpZWRSdzZwQ3NOVTFKX0hvcms4c2prTkVrQUZyeUlZUTNnMzN6TC1IbDdHM291Tk1EaGhNdDR0OUxBM3VQWk7SAesBQVVfeXFMT1dHRjdhVVJ4OWk2TkxWbVRaV1AzdGlOY1g2RTVpZDItdjk3bllFVkpENGhtTU1hM2psUm9HV05yRjJib1RYWk5zSURadTVZV2wxeWhmaENRcll6MDJ1SnVISmlQUG5MdjdNVENfcG12NnJrWHFFUjJ0VWtnZnUwQzFCS2NhQlRhdGlfOE5TXzFkc25KdGN4VDh0b1BndFh0VXpZR3pvb2lKMjBYYmdrb0ttS081ajR2ZkFIb1VHVjRxRkNudnFhYUs3YWV0WFdtN0pQYnJ4ODdfdmprUFN4WHpvSW5nd2lJaGR0MA?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "Global",
+      "title": "Kingchem invests $35m to expand US API manufacturing capacity",
+      "description": "Kingchem invests $35m to expand US API manufacturing capacity",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcDZiYm05MWU4WTdxNHdaWTFlSUp1ejRjQjdsaVdKRDJzeXhCY05SOTMxYTV1bHUwc2lQUFNEZUQ5RWFVTU1aWERuLWY0OS04ZzZrQjI4VlhvUHJUWnBKaG1wXzA2blR4WUViU0tGcndLb1hsVVNzZHREYVN3T1MyQ2VOVTNHNmppRndDbVZB?oc=5",
+      "published": "2026-12-14T11:29:26+00:00",
+      "source": "Manufacturing Chemist",
+      "signal": "Watch",
+      "business_area": "Manufacturing / Plants",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
+      "md_action": "Monitor the development for further commercial or operational implications.",
+      "companies": [],
+      "project_signals": [],
+      "numbers": [
+        "$35"
+      ],
+      "source_name": "Manufacturing Chemist",
+      "source_credibility": "Standard",
+      "location": "Global",
+      "event_type": "Industry Development",
+      "what_happened": "Kingchem invests $35m to expand US API manufacturing capacity.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What evidence would link this Manufacturing / Plants development to Sri Aditya's products, customers or suppliers?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 11,
+      "fact_status": "Reported by Manufacturing Chemist; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "Manufacturing Chemist",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcDZiYm05MWU4WTdxNHdaWTFlSUp1ejRjQjdsaVdKRDJzeXhCY05SOTMxYTV1bHUwc2lQUFNEZUQ5RWFVTU1aWERuLWY0OS04ZzZrQjI4VlhvUHJUWnBKaG1wXzA2blR4WUViU0tGcndLb1hsVVNzZHREYVN3T1MyQ2VOVTNHNmppRndDbVZB?oc=5"
+        }
+      ]
+    },
     {
       "category": "India",
       "title": "India-Canada CEPA to boost Telangana's turmeric, pharma exports",
@@ -381,14 +721,6 @@
       "fact_status": "Reported by NDTV Profit; primary source or underlying documents not independently verified",
       "opportunity_status": "Not applicable",
       "related_sources": [
-        {
-          "source": "FemTech World",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUjFaeTNJWGUzTTByQkMwQWNhMkxCcVNLLXZ4WVZVTDhkMUk0MXU1NEVzYUlCZ05YaHV3dGZLX3l2OEduTFJjMkttOFAyaF82WFVkN0NiX2JEZWVYd3RpaEVyNlNyT05ESDcybG1FRUduaHF2RzVwSkRCT3ZWRng5VTkzUTZlckhCamJSNGxncTUwem5SdlFHdVIwV1BGa3JiR3dVbUh6MUxzY3M?oc=5"
-        },
-        {
-          "source": "Express Pharma",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTmV5VHJfRzc0bzd4X3ZhbFJJQUJBVmtxYUMtbThZZE1HbUJOMTA0VnVZQmhEXy1JemhwRmVZY2ZVUWpfOF85V28wQlpFZFY4QV9STnFWTFFobVh6R25qWU02ZENNMGNrSlhRLS12c0ZQVnBKY05rM1RsM2lLVmZiaTgybjBrdk5QZW5nRFBCWUFIU3ZTNVJCU2J3MHhyTGtCVGlrdA?oc=5"
-        },
         {
           "source": "NDTV Profit",
           "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNVhHeGJrWExGN1JmUnNOTWRkRVZMZ2VNVVhwUmN2VkUtTmZRRURYN29vSGFWdEgzcUQ2Q1J5YmhCV3pSdU44TGlsV2xnQ2d4Mmc4cVJ2MGRZSlBCMUl5ZEcyNDJwYWJzYk1BZzYyYWJBeWIwQUJ4ODhEdDk4bUEyYlduQjFBbVMxVGxTSlM4Q3J5QWhVZ2pOcFVlWmFFWjJjTkZQc25uN1lhOVBEU1NEVmNqOFByTlN4X0lMV2dOYl9mdGNa0gHMAUFVX3lxTE5EX1c5TFBwSTJfVm1GV2E4WUgwZXh4bzBZLXk5OGY1OUIyRVFqZF9WcVd2Xy10UXVZcWNnTVV2eng0SG9QbjNUQ2NYVVRsd001d0hnVTY2VUV1SEh6a3M5REtLc21GWVJRMVdiQlFBVTkyZ3NqNU9ISXBBc2hUME10RUg2YmtlUXVEdnU5VURBNTEyMFIxa3NxR19PU2NvNU5SaWEyanQySmJ5MkQ4ejlCbzVucjNZQllkWEpwczZwNHlLMEZ3clRzYUJ3Uw?oc=5"
@@ -545,118 +877,6 @@
         {
           "source": "INDToday",
           "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9lME5ER0xkSnRwc2Z3SkRRYXRCWDJMSEJ5UHRibFplTkQ3MERuLVNiWWFUVldRZjlwVExNVzVLLVRsRUhZWUZsQkNLOVFvQnVjSFE1Q2JISndYb0V4UWNsLXRHcXJ0M1dndWJxM3lBUGpWS1RVUHpYQmZuejY?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "Global",
-      "title": "AstraZeneca Nears $10B Acquisition of Rhythm Pharmaceuticals – FT",
-      "description": "AstraZeneca Nears $10B Acquisition of Rhythm Pharmaceuticals – FT",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcVVoeE90OHEwRWhQRk85a0pQam00RVpwRVUtdFJoczlqaEEtVllxMmJ0TnFjeDFWemh5b1I3amdlWmJrZTZ3RFdSbnBMNlhtel9kRVRpYUhzTV9VckVQLWpUQk1aeXpjbEc2aXpWT2pNX2dTWktOaklPdTVNNldNZV9naW1tTi1PZFBuS2JTTEpTY05jNWpPWmY1WndkUEk?oc=5",
-      "published": "2026-12-13T07:37:40+00:00",
-      "source": "Global Banking & Finance Review",
-      "signal": "Watch",
-      "business_area": "Pharma Industry",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The report concerns an ownership change involving Rhythm Pharmaceuticals and the target company. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting.",
-      "md_action": "Confirm the reported transaction between Rhythm Pharmaceuticals and the target company, including regulatory/closing status. Review their product portfolios, sites and sourcing model; record a Sri Aditya implication only if a specific customer, supplier, competitor or capacity link is evidenced.",
-      "companies": [
-        "Rhythm Pharmaceuticals"
-      ],
-      "project_signals": [],
-      "numbers": [
-        "$10"
-      ],
-      "source_name": "Global Banking & Finance Review",
-      "source_credibility": "Standard",
-      "location": "Global",
-      "event_type": "Investment / Acquisition",
-      "what_happened": "AstraZeneca Nears $10B Acquisition of Rhythm Pharmaceuticals – FT.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What are the buyer, target, transaction status, product portfolio and facility implications?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by Global Banking & Finance Review; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "Global Banking & Finance Review",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcVVoeE90OHEwRWhQRk85a0pQam00RVpwRVUtdFJoczlqaEEtVllxMmJ0TnFjeDFWemh5b1I3amdlWmJrZTZ3RFdSbnBMNlhtel9kRVRpYUhzTV9VckVQLWpUQk1aeXpjbEc2aXpWT2pNX2dTWktOaklPdTVNNldNZV9naW1tTi1PZFBuS2JTTEpTY05jNWpPWmY1WndkUEk?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "India",
-      "title": "India-Canada trade pact to boost exports of textiles, footwear and pharmaceuticals",
-      "description": "India-Canada trade pact to boost exports of textiles, footwear and pharmaceuticals",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOc2lrM2s4TjBvNjhFLWNwUEJ0XzkwR0FOc2hBaUExT1JuUGhsTFQ5djhvX29CRi1lNlpUaEc4WDMzaUVpZHQ0LVA0SFFfNkFvUmdHbnVUMTNNcFZtUWxfWldQYkJxME8zLVJHek5qdmhwUy12NXpOV29qem9oUVNiYlNQaUZtZnpGeDd3dk85cDRZVWJZR1c4MnFWd3hUNWU3UmlIQ2N4NjJWVkU1?oc=5",
-      "published": "2026-12-13T05:58:19+00:00",
-      "source": "Telangana Today",
-      "signal": "General",
-      "business_area": "Exports / Markets",
-      "priority": "Low",
-      "relevance": "No specific management signal established from the available report.",
-      "why_it_matters": "The development is relevant to the monitored pharma/chemical landscape, but its direct business impact is not yet established.",
-      "md_action": "Monitor for further developments and assess possible business relevance.",
-      "companies": [],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "Telangana Today",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Market / Export Move",
-      "what_happened": "India-Canada trade pact to boost exports of textiles, footwear and pharmaceuticals.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which target market and product categories are involved, and what access requirements apply?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 3,
-      "fact_status": "Reported by Telangana Today; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "Telangana Today",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOc2lrM2s4TjBvNjhFLWNwUEJ0XzkwR0FOc2hBaUExT1JuUGhsTFQ5djhvX29CRi1lNlpUaEc4WDMzaUVpZHQ0LVA0SFFfNkFvUmdHbnVUMTNNcFZtUWxfWldQYkJxME8zLVJHek5qdmhwUy12NXpOV29qem9oUVNiYlNQaUZtZnpGeDd3dk85cDRZVWJZR1c4MnFWd3hUNWU3UmlIQ2N4NjJWVkU1?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "India",
-      "title": "India-Canada CEPA: Textiles, gems, leather, pharma exporters to gain as Canada offers duty-free access on...",
-      "description": "India-Canada CEPA: Textiles, gems, leather, pharma exporters to gain as Canada offers duty-free access on...",
-      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPNmZyUFhyVVVFOXFENjdiNmM4Zl81NTAxRENCOTYtTkR0a3h3eDFjcE1kVl9DUS1odHkzdE1Qc05zOUxKRG5ZZmIzejkxMlp6M0lCb2FnTWlVYno2MWlZUjlVTTVqV08xVmJGbjl4MWZJNkl6Q1czNmRkcWRzUnRuNlJZVnpWUE9vOXZ5QWhkRzg5czBlSHlUZlFlTlNNSkluMURGU29ReDYtNng5YjZPUUI2N0wwT1I3Tl92TGRCdHlzRTFUdTlzQ01VQjZoY0llMjlIRzRTOURnV0E0R1Jrc2trLXpEUGVLR2Z0c1M0MFNId3pVS0JkSkxYOE5lOUx3bmxmYkZBLW5ZUlpVZ3dRUFFZcDPSAZoCQVVfeXFMUGtIMTFZYkJNanZJa0FncVNSbjd1UGJ4SnVzdDFiWHdsRFB4ejl0U3hNa0w1OWt6bEM0S1FGNUwyQWxMRW4wd1I4TEZxRTZmVlJjNkY3YlVvUVNBMGJ2M1czRnkyODliVzRsV2luRFJzVGd4Ny1SOUk4R1VZQmViMmd4OWFEMHRncXRSdEljSnQzZkJka2gwNjFrd0FjS3ViMnZWdlNNTzJ6RS1yLVBVQU4yU21sSTFIOEJlNUJhRFhPcm5fYUd0MzNmVC0zUkxYQnh6UC13TTZ1STNEWWZtc25iUGxCRGRlUEhLeTdsRm13Qjc3UlBBQ0FHdFVwSEJ5YUVBSk81YmZiSm50Tmgya3lPNXliWExjZ2F3?oc=5",
-      "published": "2026-12-13T01:57:27+00:00",
-      "source": "Moneycontrol.com",
-      "signal": "General",
-      "business_area": "Exports / Markets",
-      "priority": "Low",
-      "relevance": "No specific management signal established from the available report.",
-      "why_it_matters": "The development is relevant to the monitored pharma/chemical landscape, but its direct business impact is not yet established.",
-      "md_action": "Monitor for further developments and assess possible business relevance.",
-      "companies": [],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "Moneycontrol.com",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Market / Export Move",
-      "what_happened": "India-Canada CEPA: Textiles, gems, leather, pharma exporters to gain as Canada offers duty-free access on.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which target market and product categories are involved, and what access requirements apply?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 3,
-      "fact_status": "Reported by Moneycontrol.com; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "Moneycontrol.com",
-          "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPNmZyUFhyVVVFOXFENjdiNmM4Zl81NTAxRENCOTYtTkR0a3h3eDFjcE1kVl9DUS1odHkzdE1Qc05zOUxKRG5ZZmIzejkxMlp6M0lCb2FnTWlVYno2MWlZUjlVTTVqV08xVmJGbjl4MWZJNkl6Q1czNmRkcWRzUnRuNlJZVnpWUE9vOXZ5QWhkRzg5czBlSHlUZlFlTlNNSkluMURGU29ReDYtNng5YjZPUUI2N0wwT1I3Tl92TGRCdHlzRTFUdTlzQ01VQjZoY0llMjlIRzRTOURnV0E0R1Jrc2trLXpEUGVLR2Z0c1M0MFNId3pVS0JkSkxYOE5lOUx3bmxmYkZBLW5ZUlpVZ3dRUFFZcDPSAZoCQVVfeXFMUGtIMTFZYkJNanZJa0FncVNSbjd1UGJ4SnVzdDFiWHdsRFB4ejl0U3hNa0w1OWt6bEM0S1FGNUwyQWxMRW4wd1I4TEZxRTZmVlJjNkY3YlVvUVNBMGJ2M1czRnkyODliVzRsV2luRFJzVGd4Ny1SOUk4R1VZQmViMmd4OWFEMHRncXRSdEljSnQzZkJka2gwNjFrd0FjS3ViMnZWdlNNTzJ6RS1yLVBVQU4yU21sSTFIOEJlNUJhRFhPcm5fYUd0MzNmVC0zUkxYQnh6UC13TTZ1STNEWWZtc25iUGxCRGRlUEhLeTdsRm13Qjc3UlBBQ0FHdFVwSEJ5YUVBSk81YmZiSm50Tmgya3lPNXliWExjZ2F3?oc=5"
         }
       ]
     }
