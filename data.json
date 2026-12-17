@@ -1,50 +1,14 @@
 {
-  "updated": "2026-12-16T22:42:14.747132+00:00",
+  "updated": "2026-12-17T02:52:09.017057+00:00",
   "engine_version": "3.11.2",
-  "article_count": 19,
+  "article_count": 17,
   "opportunity_count": 0,
   "risk_count": 0,
-  "watch_count": 15,
+  "watch_count": 14,
   "high_priority_count": 0,
   "successful_feeds": 20,
   "failed_feeds": 0,
   "must_know": [
-    {
-      "category": "Vizag / AP",
-      "title": "India–Canada Trade Pact May Boost Vizag Chemical and Pharma Exports",
-      "description": "India–Canada Trade Pact May Boost Vizag Chemical and Pharma Exports",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcDlOYXNjTS1QRksybmNWTmZoWXBjN2RnakdvN1pORkxOdFlxaWpzMmEyUFFiYkx0ZUlSVFlHR3owTHpEVkRhUGtVN2w5bUxjdjlRMjNyX1VwN284VE03MDA0Z0FfaXNRX3pDOWRVM005elFJNGt6SENWc3hLbnpfelIteGRXRjF0SXBuSWFaV3RxZDZkanE4VkxR?oc=5",
-      "published": "2026-12-15T02:48:00+00:00",
-      "source": "Hello Vizag",
-      "signal": "Watch",
-      "business_area": "Exports / Markets",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
-      "md_action": "Monitor the development for further commercial or operational implications.",
-      "companies": [],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "Hello Vizag",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Market / Export Move",
-      "what_happened": "India–Canada Trade Pact May Boost Vizag Chemical and Pharma Exports.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which target market and product categories are involved, and what access requirements apply?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 11,
-      "fact_status": "Reported by Hello Vizag; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "Hello Vizag",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcDlOYXNjTS1QRksybmNWTmZoWXBjN2RnakdvN1pORkxOdFlxaWpzMmEyUFFiYkx0ZUlSVFlHR3owTHpEVkRhUGtVN2w5bUxjdjlRMjNyX1VwN284VE03MDA0Z0FfaXNRX3pDOWRVM005elFJNGt6SENWc3hLbnpfelIteGRXRjF0SXBuSWFaV3RxZDZkanE4VkxR?oc=5"
-        }
-      ]
-    },
     {
       "category": "India",
       "title": "Akums receives CDSCO approval to manufacture cystic fibrosis drug in India",
@@ -83,11 +47,50 @@
     },
     {
       "category": "Global",
-      "title": "Switzerland Gets a Warning About Threats to Pharma Investment",
-      "description": "Switzerland Gets a Warning About Threats to Pharma Investment",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSVV2WHd4VjdsdFJTU3JfVkdwaE1JSEJzTF9FWXhvYXpNOHcxV3BzR1B5bTdmMm1WN3RjRVJkXzlEU1dQNEZXbUppeG1jVE5vN3RfRFdtdzQ0bDJPLUxIT2F6LUUxbEt0ZUhfOEJzVloxU3VtTnhydVFnUzRGOGNSbVp0ekszVmpuUmZySTJKTVlDN3JEY2FZWTZBcXpBek43ZHJxMHVjVVU1WC0yQ0ROQ3Z3?oc=5",
-      "published": "2026-12-15T12:00:00+00:00",
-      "source": "Bloomberg.com",
+      "title": "Sun Pharma Completes Organon Acquisition, Creates Larger R&D-focused Global Drugmaker",
+      "description": "Sun Pharma Completes Organon Acquisition, Creates Larger R&D-focused Global Drugmaker",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQM3dOMm5McV9TVjE2Wk9CbWM1QlBUS0FUZDJjcWh0MjBJRnlCTHhZUjhsYks2NEtZazBCdTZweTgzOU10V1IzM2paUEpoOWhRNGJMZldZWGtuZkdHajd4VFRQaUhZT3Q1U3Bka3N1dmR1d1ZaczQtZXZhNkZXczExbjRfSHZMOTVUQ2NseE5yRWY?oc=5",
+      "published": "2026-12-15T19:00:00+00:00",
+      "source": "Briefs Finance",
+      "signal": "Watch",
+      "business_area": "Pharma Industry",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The report concerns an ownership change involving Sun Pharma and Global Drugmaker Sun Pharma. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting.",
+      "md_action": "Confirm the reported transaction between Sun Pharma and Global Drugmaker Sun Pharma, including regulatory/closing status. Review their product portfolios, sites and sourcing model; record a Sri Aditya implication only if a specific customer, supplier, competitor or capacity link is evidenced.",
+      "companies": [
+        "Sun Pharma",
+        "Global Drugmaker Sun Pharma"
+      ],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "Briefs Finance",
+      "source_credibility": "Standard",
+      "location": "Global",
+      "event_type": "Investment / Acquisition",
+      "what_happened": "Sun Pharma Completes Organon Acquisition, Creates Larger R&D-focused Global Drugmaker.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What are the buyer, target, transaction status, product portfolio and facility implications?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 9,
+      "fact_status": "Reported by Briefs Finance; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "Briefs Finance",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQM3dOMm5McV9TVjE2Wk9CbWM1QlBUS0FUZDJjcWh0MjBJRnlCTHhZUjhsYks2NEtZazBCdTZweTgzOU10V1IzM2paUEpoOWhRNGJMZldZWGtuZkdHajd4VFRQaUhZT3Q1U3Bka3N1dmR1d1ZaczQtZXZhNkZXczExbjRfSHZMOTVUQ2NseE5yRWY?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "India",
+      "title": "MP aims to emerge as pharma hub as Ratlam Bio-Pharma Park receives Rs 4,376 cr investment proposals, to generate over 6,000 jobs",
+      "description": "MP aims to emerge as pharma hub as Ratlam Bio-Pharma Park receives Rs 4,376 cr investment proposals, to generate over 6,000 jobs",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZzdXa3dCZl9ieUdzUmJBMUZ6TDFxMEpDQ2V0eC0zTGgySi1GT2JYVkJNb3luZ2QtZTlyLXctRUpOUTNqTTVOUEtfX3I3Zmd2UzZtM2NDWFpoc1BJbWpFX0hzVXNYYVk4UzdTSUVZYVE4azNYMWJrQklNdVNmR0NYeU9zWktub3pwNVh4OEdVdzVuUFQ2OVp5YWIza3VtaHhxSmVrX1lzb3Q2ZkdCd295bkV4bERVMmhvYW1OUDRSQ28yUXZCbHlZd2x6YkkzYUNjSFRLX0tQSWp0WUhMWXRtckJzb0VjMFV6Y2xNZG91c2FiYm96Z1Z4S1ByVUdEdw?oc=5",
+      "published": "2026-12-15T13:29:00+00:00",
+      "source": "https://www.indiagazette.com/",
       "signal": "Watch",
       "business_area": "Investment / Expansion",
       "priority": "Medium",
@@ -98,28 +101,27 @@
       "project_signals": [
         "investment"
       ],
-      "numbers": [],
-      "source_name": "Bloomberg.com",
+      "numbers": [
+        "rs 4,376 cr",
+        "4,376 cr"
+      ],
+      "source_name": "https://www.indiagazette.com/",
       "source_credibility": "Standard",
-      "location": "Global",
+      "location": "India",
       "event_type": "Industry Development",
-      "what_happened": "Switzerland Gets a Warning About Threats to Pharma Investment.",
+      "what_happened": "MP aims to emerge as pharma hub as Ratlam Bio-Pharma Park receives Rs 4,376 cr investment proposals, to generate over 6,000 jobs.",
       "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
       "risk": "No specific material risk identified from the available evidence.",
       "investigation_question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?",
       "evidence_level": "Medium",
       "confidence": 45,
       "importance_score": 9,
-      "fact_status": "Reported by Bloomberg.com; primary source or underlying documents not independently verified",
+      "fact_status": "Reported by https://www.indiagazette.com/; primary source or underlying documents not independently verified",
       "opportunity_status": "Not applicable",
       "related_sources": [
         {
-          "source": "Bloomberg.com",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSVV2WHd4VjdsdFJTU3JfVkdwaE1JSEJzTF9FWXhvYXpNOHcxV3BzR1B5bTdmMm1WN3RjRVJkXzlEU1dQNEZXbUppeG1jVE5vN3RfRFdtdzQ0bDJPLUxIT2F6LUUxbEt0ZUhfOEJzVloxU3VtTnhydVFnUzRGOGNSbVp0ekszVmpuUmZySTJKTVlDN3JEY2FZWTZBcXpBek43ZHJxMHVjVVU1WC0yQ0ROQ3Z3?oc=5"
-        },
-        {
-          "source": "SWI swissinfo.ch",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPN1RkX0pqSjlzazB2UE1BNlJTWVNaYW5UWlhtNmwzY20zUno5VEtoMkNtNmpRc1BGYUVnWHRkUjJGMnRDZzZ0amFzcVE1aXpHYnVtamtWQmhOVi1ucWVLTlRZNlg3RFBOTGtZZXliTmV4SldjeXRRNy10ODYtUE9xaXlRdlFRNFJUNzJlYlZCSTFWQ2J5UzN5OTRVMFdkVGZwWEx2VWtub0I?oc=5"
+          "source": "https://www.indiagazette.com/",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZzdXa3dCZl9ieUdzUmJBMUZ6TDFxMEpDQ2V0eC0zTGgySi1GT2JYVkJNb3luZ2QtZTlyLXctRUpOUTNqTTVOUEtfX3I3Zmd2UzZtM2NDWFpoc1BJbWpFX0hzVXNYYVk4UzdTSUVZYVE4azNYMWJrQklNdVNmR0NYeU9zWktub3pwNVh4OEdVdzVuUFQ2OVp5YWIza3VtaHhxSmVrX1lzb3Q2ZkdCd295bkV4bERVMmhvYW1OUDRSQ28yUXZCbHlZd2x6YkkzYUNjSFRLX0tQSWp0WUhMWXRtckJzb0VjMFV6Y2xNZG91c2FiYm96Z1Z4S1ByVUdEdw?oc=5"
         }
       ]
     }
@@ -149,16 +151,16 @@
       "total": 0
     },
     "Exports / Markets": {
-      "watch": 10,
+      "watch": 9,
       "opportunities": 0,
       "risks": 0,
-      "total": 10
+      "total": 9
     },
     "Investment / Expansion": {
-      "watch": 1,
+      "watch": 2,
       "opportunities": 0,
       "risks": 0,
-      "total": 1
+      "total": 2
     },
     "Manufacturing / Plants": {
       "watch": 0,
@@ -173,10 +175,10 @@
       "total": 2
     },
     "Regulatory": {
-      "watch": 2,
+      "watch": 1,
       "opportunities": 0,
       "risks": 0,
-      "total": 2
+      "total": 1
     },
     "Specialty Chemicals": {
       "watch": 0,
@@ -194,29 +196,29 @@
   "daily_brief": {
     "attention": [
       {
-        "title": "India–Canada Trade Pact May Boost Vizag Chemical and Pharma Exports",
-        "signal": "Watch",
-        "why": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity."
-      },
-      {
         "title": "Akums receives CDSCO approval to manufacture cystic fibrosis drug in India",
         "signal": "Watch",
         "why": "A regulatory approval can change competitive supply or market access; the approved product, manufacturer and market should be verified."
       },
       {
-        "title": "Switzerland Gets a Warning About Threats to Pharma Investment",
+        "title": "Sun Pharma Completes Organon Acquisition, Creates Larger R&D-focused Global Drugmaker",
+        "signal": "Watch",
+        "why": "The report concerns an ownership change involving Sun Pharma and Global Drugmaker Sun Pharma. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting."
+      },
+      {
+        "title": "MP aims to emerge as pharma hub as Ratlam Bio-Pharma Park receives Rs 4,376 cr investment proposals, to generate over 6,000 jobs",
         "signal": "Watch",
         "why": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity."
       }
     ],
     "investigate": [
       {
-        "title": "India–Canada Trade Pact May Boost Vizag Chemical and Pharma Exports",
-        "question": "Which target market and product categories are involved, and what access requirements apply?"
-      },
-      {
         "title": "Akums receives CDSCO approval to manufacture cystic fibrosis drug in India",
         "question": "Which products, facilities, jurisdictions and compliance obligations are explicitly affected?"
+      },
+      {
+        "title": "Sun Pharma Completes Organon Acquisition, Creates Larger R&D-focused Global Drugmaker",
+        "question": "What are the buyer, target, transaction status, product portfolio and facility implications?"
       }
     ],
     "management_question": "Which development has the clearest link to our products, customers, suppliers or planned capacity - and what evidence do we need before acting?"
@@ -373,6 +375,45 @@
       ]
     },
     {
+      "category": "Global",
+      "title": "Sun Pharma Completes Organon Acquisition, Creates Larger R&D-focused Global Drugmaker",
+      "description": "Sun Pharma Completes Organon Acquisition, Creates Larger R&D-focused Global Drugmaker",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQM3dOMm5McV9TVjE2Wk9CbWM1QlBUS0FUZDJjcWh0MjBJRnlCTHhZUjhsYks2NEtZazBCdTZweTgzOU10V1IzM2paUEpoOWhRNGJMZldZWGtuZkdHajd4VFRQaUhZT3Q1U3Bka3N1dmR1d1ZaczQtZXZhNkZXczExbjRfSHZMOTVUQ2NseE5yRWY?oc=5",
+      "published": "2026-12-15T19:00:00+00:00",
+      "source": "Briefs Finance",
+      "signal": "Watch",
+      "business_area": "Pharma Industry",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The report concerns an ownership change involving Sun Pharma and Global Drugmaker Sun Pharma. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting.",
+      "md_action": "Confirm the reported transaction between Sun Pharma and Global Drugmaker Sun Pharma, including regulatory/closing status. Review their product portfolios, sites and sourcing model; record a Sri Aditya implication only if a specific customer, supplier, competitor or capacity link is evidenced.",
+      "companies": [
+        "Sun Pharma",
+        "Global Drugmaker Sun Pharma"
+      ],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "Briefs Finance",
+      "source_credibility": "Standard",
+      "location": "Global",
+      "event_type": "Investment / Acquisition",
+      "what_happened": "Sun Pharma Completes Organon Acquisition, Creates Larger R&D-focused Global Drugmaker.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What are the buyer, target, transaction status, product portfolio and facility implications?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 9,
+      "fact_status": "Reported by Briefs Finance; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "Briefs Finance",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQM3dOMm5McV9TVjE2Wk9CbWM1QlBUS0FUZDJjcWh0MjBJRnlCTHhZUjhsYks2NEtZazBCdTZweTgzOU10V1IzM2paUEpoOWhRNGJMZldZWGtuZkdHajd4VFRQaUhZT3Q1U3Bka3N1dmR1d1ZaczQtZXZhNkZXczExbjRfSHZMOTVUQ2NseE5yRWY?oc=5"
+        }
+      ]
+    },
+    {
       "category": "India",
       "title": "Indian Pharmaceutical Exports to US Retain Tariff-Free Access",
       "description": "Indian Pharmaceutical Exports to US Retain Tariff-Free Access",
@@ -443,6 +484,47 @@
         {
           "source": "https://www.indiagazette.com/",
           "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMmxLNnNqdnBjenVLRElwSWQwMk44aDV6WlpxWU04eHJUNDRHcGp2MmcwMmptOXhrbk5hbmJtVFdfYmYyOWpyUXZ4OWhXVVhjQW5nMVhvYXh0c1EzN050TTBiRjNoeV9CVmZETVRzTi1aMHRMb3ltZ2duVVFHcHgzQ09kaGQ1SEZEci1JcHNQbFktLXF6LVNocVNkLVJjMEdrTnUyZUFkbVVVUkhWeFZPR1EwVHpyY0tFaHFBUjFsc18?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "India",
+      "title": "MP aims to emerge as pharma hub as Ratlam Bio-Pharma Park receives Rs 4,376 cr investment proposals, to generate over 6,000 jobs",
+      "description": "MP aims to emerge as pharma hub as Ratlam Bio-Pharma Park receives Rs 4,376 cr investment proposals, to generate over 6,000 jobs",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZzdXa3dCZl9ieUdzUmJBMUZ6TDFxMEpDQ2V0eC0zTGgySi1GT2JYVkJNb3luZ2QtZTlyLXctRUpOUTNqTTVOUEtfX3I3Zmd2UzZtM2NDWFpoc1BJbWpFX0hzVXNYYVk4UzdTSUVZYVE4azNYMWJrQklNdVNmR0NYeU9zWktub3pwNVh4OEdVdzVuUFQ2OVp5YWIza3VtaHhxSmVrX1lzb3Q2ZkdCd295bkV4bERVMmhvYW1OUDRSQ28yUXZCbHlZd2x6YkkzYUNjSFRLX0tQSWp0WUhMWXRtckJzb0VjMFV6Y2xNZG91c2FiYm96Z1Z4S1ByVUdEdw?oc=5",
+      "published": "2026-12-15T13:29:00+00:00",
+      "source": "https://www.indiagazette.com/",
+      "signal": "Watch",
+      "business_area": "Investment / Expansion",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
+      "md_action": "Monitor the development for further commercial or operational implications.",
+      "companies": [],
+      "project_signals": [
+        "investment"
+      ],
+      "numbers": [
+        "rs 4,376 cr",
+        "4,376 cr"
+      ],
+      "source_name": "https://www.indiagazette.com/",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Industry Development",
+      "what_happened": "MP aims to emerge as pharma hub as Ratlam Bio-Pharma Park receives Rs 4,376 cr investment proposals, to generate over 6,000 jobs.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 9,
+      "fact_status": "Reported by https://www.indiagazette.com/; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "https://www.indiagazette.com/",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZzdXa3dCZl9ieUdzUmJBMUZ6TDFxMEpDQ2V0eC0zTGgySi1GT2JYVkJNb3luZ2QtZTlyLXctRUpOUTNqTTVOUEtfX3I3Zmd2UzZtM2NDWFpoc1BJbWpFX0hzVXNYYVk4UzdTSUVZYVE4azNYMWJrQklNdVNmR0NYeU9zWktub3pwNVh4OEdVdzVuUFQ2OVp5YWIza3VtaHhxSmVrX1lzb3Q2ZkdCd295bkV4bERVMmhvYW1OUDRSQ28yUXZCbHlZd2x6YkkzYUNjSFRLX0tQSWp0WUhMWXRtckJzb0VjMFV6Y2xNZG91c2FiYm96Z1Z4S1ByVUdEdw?oc=5"
         }
       ]
     },
@@ -521,44 +603,10 @@
         {
           "source": "SWI swissinfo.ch",
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPN1RkX0pqSjlzazB2UE1BNlJTWVNaYW5UWlhtNmwzY20zUno5VEtoMkNtNmpRc1BGYUVnWHRkUjJGMnRDZzZ0amFzcVE1aXpHYnVtamtWQmhOVi1ucWVLTlRZNlg3RFBOTGtZZXliTmV4SldjeXRRNy10ODYtUE9xaXlRdlFRNFJUNzJlYlZCSTFWQ2J5UzN5OTRVMFdkVGZwWEx2VWtub0I?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "India",
-      "title": "NIPER-Raebareli Concludes Certificate Programme in Regulatory Affairs in Collaboration with Roche Pharma India",
-      "description": "NIPER-Raebareli Concludes Certificate Programme in Regulatory Affairs in Collaboration with Roche Pharma India",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE94bUt2QWpvZndyMHpsNkIxZE5NNXJReVFUcVEtLTVsdlVqMmdCaVVlVGVldzlydk9vNEs5OXkwc1pac3dZd2pmSG52QXZ4eDJBZTRmdElkdXFzOWRqNjhSbFUxNVVvQlZkLUpxQ1Z0amVZMTBXTGdfbDV3?oc=5",
-      "published": "2026-12-15T11:10:00+00:00",
-      "source": "Press Information Bureau",
-      "signal": "Watch",
-      "business_area": "Regulatory",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established.",
-      "md_action": "Identify the organisations, technology or product scope, geography and whether the arrangement covers APIs, intermediates or contract manufacturing. Keep it as market context unless a direct customer, supplier or product link is evidenced.",
-      "companies": [
-        "Roche Pharma"
-      ],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "Press Information Bureau",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Partnership / Collaboration",
-      "what_happened": "NIPER-Raebareli Concludes Certificate Programme in Regulatory Affairs in Collaboration with Roche Pharma India.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by Press Information Bureau; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
+        },
         {
-          "source": "Press Information Bureau",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE94bUt2QWpvZndyMHpsNkIxZE5NNXJReVFUcVEtLTVsdlVqMmdCaVVlVGVldzlydk9vNEs5OXkwc1pac3dZd2pmSG52QXZ4eDJBZTRmdElkdXFzOWRqNjhSbFUxNVVvQlZkLUpxQ1Z0amVZMTBXTGdfbDV3?oc=5"
+          "source": "Mena FN",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQmdNREdkSUQySzNKM2NCSzQ2aVF1R3F1c3VVVjFrUnRTZTgwSXB4VmNZb2hzMlV0OXNWc2VwdmQtRm1xY0tNems2ZWkzUkxnYlVzVzdvcnZFZlVVM0F5dGVpTlVvZkF6N2p5ZnB6andqdkY1N1E5endhbDR3eGZzS05oRTJrRXFTSHZN?oc=5"
         }
       ]
     },
@@ -781,10 +829,6 @@
         {
           "source": "ANI News",
           "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWVhCTldIaEctNU1GOGpZZk5rQzNyTHYyZmRENlRDUDV6Y09VWE9rSTVmRndEVklEWjJVQ1RFYmxtcTVHRk55VENfd2xZZVBJSzJocjZNYzVEdko0bzN4UTBEZnMxMF93RjBmamJTcVUzUEFEM010SHpOYkU3QUljX3hWZk1RVnlWTUYzeVcxMTNYbUwtQ2RVSjFrTEpVSXBJcEJmWTN5TGpOX0pPYXFCdlNVdV80TFNMU21ZakdBb2t6NWJzbEl3M1lJMV9FZw?oc=5"
-        },
-        {
-          "source": "Awaz The Voice",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNzZrSGZRc0ZsZmV5eWhEdVRrZk9TVjhieTlLYkg1TmJLWVVaSTZ2QlZTTnFlTkxYOS1WZUNjaE1qSWRLSlVmMXZNWlJ4ZTRzQ3pNMGtmVHlGR3VZLUJ2Nm5USGtXLS1FRmVXMk5weDd3TktnRWs1akV1QXloZk1sRVdaYW5FbW12VmdYcVdtNWhCSVRnbS1qb2JvRThjemxYQ3I2RDJfQjUwOUxHSjlPZlhfNA?oc=5"
         }
       ]
     },
@@ -821,126 +865,6 @@
         {
           "source": "BusinessLine",
           "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQd2ktTHJ4aEU1bUNfOEFpYnd6WFJSYXFlcmJXeVUxek5jZDZYalBFRV85eUViUm5pYUVxdl9RLUE5NGRDZ0c4d21jelQteWJob1B2RkZkdUdmYmxNS3I3YUlvUE9zYnlhX0pGcmQxRFJYV3JWU2x0REtnMmY2TWU0RXY5dmRCaTRxTXdZRjREa0MweXljQmpfZExOVkk0cWQ5ZUZ1ajBDTXZYZFJsdGM2WXMwcVdNOERVdldRSlBKOGJibG1KRjV3MUpCYUl1b3c1STBDTG5ZeW9PMFhjT3dB0gHmAUFVX3lxTE5FRDZVTTQ1QjZ2Zk5BQThEaW1vSGJRUm9RaTZlam12RkRpVGlTR1N1OXJXRnlraVNfaDI3TnF5dWZpQVdsQ2w1MklqcDRSTDNVeXBpcDRsQkRjZG5ndTU4MFVKVzNwdldtTFpzdTVaaUNBbEZDVmtjbzJwbFF1bE9zTVlVdXp4Y1lDempuazNNUHd0YkVEN2xYelkzQ21BMzl4bDV2WkJaVjNoY3FKNW1YZ3NyU3FjNlE1cTdqYkM2cS0tSjZWTnFhRnV2ejhRZVZEZDZya1dzR1VwbmQ2TFo0c00wS3hn?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "Global",
-      "title": "Sun Pharma Completes Organon Acquisition, Strengthening Its Global Ambitions in Women’s Health and Innovative Medicines",
-      "description": "Sun Pharma Completes Organon Acquisition, Strengthening Its Global Ambitions in Women’s Health and Innovative Medicines",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQaktiejM3OFN1a3FBb0ZxZHNxbmpvb2NuOFhZZzdJVzFaX1h1NHNzaEZZcU1LUldFT25RblhIUWJOQndxa2lNUW9VbVA0TVFmRUlDMFZhYWNqRnp1eF9BZnUtQUdGaHVSM1BpRHhyM2U4VzFEaTlCdmpmZXNkVjZ0dnBsTW8zdVFYUzBOWmNYb2JVaVlYNHpGVlhMX2QtZEVrN3NlZXNHd3lYalBhRE9fREV1MmtQR0RQdjNYRjJmUTQzTWN0U2ZqWHlNTDF0UU9RR2hOV0l3TGpzUDdCc3VyN1VrZzhRMV9ZallIc29TTklqZXpf?oc=5",
-      "published": "2026-12-15T03:43:18+00:00",
-      "source": "BioPharma APAC",
-      "signal": "Watch",
-      "business_area": "Pharma Industry",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The report concerns an ownership change involving Sun Pharma and Innovative Medicines Sun Pharma. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting.",
-      "md_action": "Confirm the reported transaction between Sun Pharma and Innovative Medicines Sun Pharma, including regulatory/closing status. Review their product portfolios, sites and sourcing model; record a Sri Aditya implication only if a specific customer, supplier, competitor or capacity link is evidenced.",
-      "companies": [
-        "Sun Pharma",
-        "Innovative Medicines Sun Pharma"
-      ],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "BioPharma APAC",
-      "source_credibility": "Standard",
-      "location": "Global",
-      "event_type": "Investment / Acquisition",
-      "what_happened": "Sun Pharma Completes Organon Acquisition, Strengthening Its Global Ambitions in Women’s Health and Innovative Medicines.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What are the buyer, target, transaction status, product portfolio and facility implications?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by BioPharma APAC; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "Briefs Finance",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQM3dOMm5McV9TVjE2Wk9CbWM1QlBUS0FUZDJjcWh0MjBJRnlCTHhZUjhsYks2NEtZazBCdTZweTgzOU10V1IzM2paUEpoOWhRNGJMZldZWGtuZkdHajd4VFRQaUhZT3Q1U3Bka3N1dmR1d1ZaczQtZXZhNkZXczExbjRfSHZMOTVUQ2NseE5yRWY?oc=5"
-        },
-        {
-          "source": "BioPharma APAC",
-          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQaktiejM3OFN1a3FBb0ZxZHNxbmpvb2NuOFhZZzdJVzFaX1h1NHNzaEZZcU1LUldFT25RblhIUWJOQndxa2lNUW9VbVA0TVFmRUlDMFZhYWNqRnp1eF9BZnUtQUdGaHVSM1BpRHhyM2U4VzFEaTlCdmpmZXNkVjZ0dnBsTW8zdVFYUzBOWmNYb2JVaVlYNHpGVlhMX2QtZEVrN3NlZXNHd3lYalBhRE9fREV1MmtQR0RQdjNYRjJmUTQzTWN0U2ZqWHlNTDF0UU9RR2hOV0l3TGpzUDdCc3VyN1VrZzhRMV9ZallIc29TTklqZXpf?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "Vizag / AP",
-      "title": "India–Canada Trade Pact May Boost Vizag Chemical and Pharma Exports",
-      "description": "India–Canada Trade Pact May Boost Vizag Chemical and Pharma Exports",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcDlOYXNjTS1QRksybmNWTmZoWXBjN2RnakdvN1pORkxOdFlxaWpzMmEyUFFiYkx0ZUlSVFlHR3owTHpEVkRhUGtVN2w5bUxjdjlRMjNyX1VwN284VE03MDA0Z0FfaXNRX3pDOWRVM005elFJNGt6SENWc3hLbnpfelIteGRXRjF0SXBuSWFaV3RxZDZkanE4VkxR?oc=5",
-      "published": "2026-12-15T02:48:00+00:00",
-      "source": "Hello Vizag",
-      "signal": "Watch",
-      "business_area": "Exports / Markets",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
-      "md_action": "Monitor the development for further commercial or operational implications.",
-      "companies": [],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "Hello Vizag",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Market / Export Move",
-      "what_happened": "India–Canada Trade Pact May Boost Vizag Chemical and Pharma Exports.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which target market and product categories are involved, and what access requirements apply?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 11,
-      "fact_status": "Reported by Hello Vizag; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "Hello Vizag",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcDlOYXNjTS1QRksybmNWTmZoWXBjN2RnakdvN1pORkxOdFlxaWpzMmEyUFFiYkx0ZUlSVFlHR3owTHpEVkRhUGtVN2w5bUxjdjlRMjNyX1VwN284VE03MDA0Z0FfaXNRX3pDOWRVM005elFJNGt6SENWc3hLbnpfelIteGRXRjF0SXBuSWFaV3RxZDZkanE4VkxR?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "India",
-      "title": "India-US trade deal: Goyal says $247 billion pharma, $111 billion textile markets offer export...",
-      "description": "India-US trade deal: Goyal says $247 billion pharma, $111 billion textile markets offer export...",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOemYxdXYyRFB6Qmw4VUxtT3ZJQ3pUdG1fNkwxY2dXc1pYREVPSllORE01dndyb0J4dFk5UTZYaUxkZl9fM3FRMDlxTU9TbmdUaVV6Tnp0TGRIR1FJSTJ0TTJYdGp3bXZJM2pEZTBRRTUzdTFYZVVsa0JZVUZZRkhfVHZwM1BibG4xT0oxeVVBVDBQTVVuWm1RYmFhVUF2MlZBQ2xGSWNpbmpjalpxMTBaMDY4Z08xcnI5dG50V05LZXRydHdRQl8wYVhoNnBsMTRERzdfcDlka01hMFZ4YXdkalUxN0FiUmxaVDFyOGhielRYYzjSAfgBQVVfeXFMUDlPdXN5VzNqWnIzZDIxVG82S3Q4OFNHLTB3N1NLUXhXWlk0X2xkcjROUXA5bFFCWUtGNS13NU5JUnJEMk1rbGFIZHkwQWxzX2hubDlDa0R1QlJ1dUM1UlU0RFREX0g1VFA3NWRHS0VyZ2V1N3FqNzNxdmF4WEozNWlJSFNlaTJrXzhBRTlXNFA1dkFweEwwLUZIenR5Zi12WU53akJicVVUYzEyU3VVLXg5V1d3NnZqcXF3Y0lIX3dPTlZtcS1YVjJBZkxQVFR0dkJJcEljSEx5ZlpPSDBIanhid3owV2paeXBZVlRMUnRoNkJLREhsM1M?oc=5",
-      "published": "2026-12-15T01:49:29+00:00",
-      "source": "Moneycontrol.com",
-      "signal": "General",
-      "business_area": "Exports / Markets",
-      "priority": "Low",
-      "relevance": "No specific management signal established from the available report.",
-      "why_it_matters": "The development is relevant to the monitored pharma/chemical landscape, but its direct business impact is not yet established.",
-      "md_action": "Monitor for further developments and assess possible business relevance.",
-      "companies": [],
-      "project_signals": [],
-      "numbers": [
-        "247 billion",
-        "111 billion",
-        "$247 billion",
-        "$111 billion"
-      ],
-      "source_name": "Moneycontrol.com",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Market / Export Move",
-      "what_happened": "India-US trade deal: Goyal says $247 billion pharma, $111 billion textile markets offer export.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which target market and product categories are involved, and what access requirements apply?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 3,
-      "fact_status": "Reported by Moneycontrol.com; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "Moneycontrol.com",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOemYxdXYyRFB6Qmw4VUxtT3ZJQ3pUdG1fNkwxY2dXc1pYREVPSllORE01dndyb0J4dFk5UTZYaUxkZl9fM3FRMDlxTU9TbmdUaVV6Tnp0TGRIR1FJSTJ0TTJYdGp3bXZJM2pEZTBRRTUzdTFYZVVsa0JZVUZZRkhfVHZwM1BibG4xT0oxeVVBVDBQTVVuWm1RYmFhVUF2MlZBQ2xGSWNpbmpjalpxMTBaMDY4Z08xcnI5dG50V05LZXRydHdRQl8wYVhoNnBsMTRERzdfcDlka01hMFZ4YXdkalUxN0FiUmxaVDFyOGhielRYYzjSAfgBQVVfeXFMUDlPdXN5VzNqWnIzZDIxVG82S3Q4OFNHLTB3N1NLUXhXWlk0X2xkcjROUXA5bFFCWUtGNS13NU5JUnJEMk1rbGFIZHkwQWxzX2hubDlDa0R1QlJ1dUM1UlU0RFREX0g1VFA3NWRHS0VyZ2V1N3FqNzNxdmF4WEozNWlJSFNlaTJrXzhBRTlXNFA1dkFweEwwLUZIenR5Zi12WU53akJicVVUYzEyU3VVLXg5V1d3NnZqcXF3Y0lIX3dPTlZtcS1YVjJBZkxQVFR0dkJJcEljSEx5ZlpPSDBIanhid3owV2paeXBZVlRMUnRoNkJLREhsM1M?oc=5"
         }
       ]
     }
