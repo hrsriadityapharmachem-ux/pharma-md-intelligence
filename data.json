@@ -1,14 +1,50 @@
 {
-  "updated": "2026-12-17T02:52:09.017057+00:00",
+  "updated": "2026-12-17T09:07:04.978079+00:00",
   "engine_version": "3.11.2",
-  "article_count": 17,
+  "article_count": 14,
   "opportunity_count": 0,
   "risk_count": 0,
-  "watch_count": 14,
+  "watch_count": 12,
   "high_priority_count": 0,
   "successful_feeds": 20,
   "failed_feeds": 0,
   "must_know": [
+    {
+      "category": "India",
+      "title": "Akums Wins CDSCO Approval For Cystic Fibrosis Drug",
+      "description": "Akums Wins CDSCO Approval For Cystic Fibrosis Drug",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNclBwV1dfZVZlcko2cWhpOHdhMlpWRUNwRVB1Y28xeldBYjhLdzFiZXlBVnktOU1tenhLMmtibTJpRGIxeGVOT3NhU3pLaVItRWdnU3VmODdXdVgzQllUX3BYaXhOcUZtWlNQOE9kZXdCSmpnMjhMTFY2bXNLM1RTWG1HRU1RRmY0ZzVOWU9za2ZpamlsWkJpbGtoT0FBejZW?oc=5",
+      "published": "2026-12-17T04:45:16+00:00",
+      "source": "BW Healthcare World",
+      "signal": "Watch",
+      "business_area": "Regulatory",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "A regulatory approval can change competitive supply or market access; the approved product, manufacturer and market should be verified.",
+      "md_action": "Monitor the regulatory development and check for implications to products, approvals or export markets.",
+      "companies": [],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "BW Healthcare World",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Regulatory Approval",
+      "what_happened": "Akums Wins CDSCO Approval For Cystic Fibrosis Drug.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "Which products, facilities, jurisdictions and compliance obligations are explicitly affected?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 9,
+      "fact_status": "Reported by BW Healthcare World; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "BW Healthcare World",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNclBwV1dfZVZlcko2cWhpOHdhMlpWRUNwRVB1Y28xeldBYjhLdzFiZXlBVnktOU1tenhLMmtibTJpRGIxeGVOT3NhU3pLaVItRWdnU3VmODdXdVgzQllUX3BYaXhOcUZtWlNQOE9kZXdCSmpnMjhMTFY2bXNLM1RTWG1HRU1RRmY0ZzVOWU9za2ZpamlsWkJpbGtoT0FBejZW?oc=5"
+        }
+      ]
+    },
     {
       "category": "India",
       "title": "Akums receives CDSCO approval to manufacture cystic fibrosis drug in India",
@@ -83,47 +119,6 @@
           "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQM3dOMm5McV9TVjE2Wk9CbWM1QlBUS0FUZDJjcWh0MjBJRnlCTHhZUjhsYks2NEtZazBCdTZweTgzOU10V1IzM2paUEpoOWhRNGJMZldZWGtuZkdHajd4VFRQaUhZT3Q1U3Bka3N1dmR1d1ZaczQtZXZhNkZXczExbjRfSHZMOTVUQ2NseE5yRWY?oc=5"
         }
       ]
-    },
-    {
-      "category": "India",
-      "title": "MP aims to emerge as pharma hub as Ratlam Bio-Pharma Park receives Rs 4,376 cr investment proposals, to generate over 6,000 jobs",
-      "description": "MP aims to emerge as pharma hub as Ratlam Bio-Pharma Park receives Rs 4,376 cr investment proposals, to generate over 6,000 jobs",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZzdXa3dCZl9ieUdzUmJBMUZ6TDFxMEpDQ2V0eC0zTGgySi1GT2JYVkJNb3luZ2QtZTlyLXctRUpOUTNqTTVOUEtfX3I3Zmd2UzZtM2NDWFpoc1BJbWpFX0hzVXNYYVk4UzdTSUVZYVE4azNYMWJrQklNdVNmR0NYeU9zWktub3pwNVh4OEdVdzVuUFQ2OVp5YWIza3VtaHhxSmVrX1lzb3Q2ZkdCd295bkV4bERVMmhvYW1OUDRSQ28yUXZCbHlZd2x6YkkzYUNjSFRLX0tQSWp0WUhMWXRtckJzb0VjMFV6Y2xNZG91c2FiYm96Z1Z4S1ByVUdEdw?oc=5",
-      "published": "2026-12-15T13:29:00+00:00",
-      "source": "https://www.indiagazette.com/",
-      "signal": "Watch",
-      "business_area": "Investment / Expansion",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
-      "md_action": "Monitor the development for further commercial or operational implications.",
-      "companies": [],
-      "project_signals": [
-        "investment"
-      ],
-      "numbers": [
-        "rs 4,376 cr",
-        "4,376 cr"
-      ],
-      "source_name": "https://www.indiagazette.com/",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Industry Development",
-      "what_happened": "MP aims to emerge as pharma hub as Ratlam Bio-Pharma Park receives Rs 4,376 cr investment proposals, to generate over 6,000 jobs.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by https://www.indiagazette.com/; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "https://www.indiagazette.com/",
-          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZzdXa3dCZl9ieUdzUmJBMUZ6TDFxMEpDQ2V0eC0zTGgySi1GT2JYVkJNb3luZ2QtZTlyLXctRUpOUTNqTTVOUEtfX3I3Zmd2UzZtM2NDWFpoc1BJbWpFX0hzVXNYYVk4UzdTSUVZYVE4azNYMWJrQklNdVNmR0NYeU9zWktub3pwNVh4OEdVdzVuUFQ2OVp5YWIza3VtaHhxSmVrX1lzb3Q2ZkdCd295bkV4bERVMmhvYW1OUDRSQ28yUXZCbHlZd2x6YkkzYUNjSFRLX0tQSWp0WUhMWXRtckJzb0VjMFV6Y2xNZG91c2FiYm96Z1Z4S1ByVUdEdw?oc=5"
-        }
-      ]
     }
   ],
   "business_signals": {
@@ -151,10 +146,10 @@
       "total": 0
     },
     "Exports / Markets": {
-      "watch": 9,
+      "watch": 4,
       "opportunities": 0,
       "risks": 0,
-      "total": 9
+      "total": 4
     },
     "Investment / Expansion": {
       "watch": 2,
@@ -169,16 +164,16 @@
       "total": 0
     },
     "Pharma Industry": {
-      "watch": 2,
+      "watch": 3,
       "opportunities": 0,
       "risks": 0,
-      "total": 2
+      "total": 3
     },
     "Regulatory": {
-      "watch": 1,
+      "watch": 3,
       "opportunities": 0,
       "risks": 0,
-      "total": 1
+      "total": 3
     },
     "Specialty Chemicals": {
       "watch": 0,
@@ -196,6 +191,11 @@
   "daily_brief": {
     "attention": [
       {
+        "title": "Akums Wins CDSCO Approval For Cystic Fibrosis Drug",
+        "signal": "Watch",
+        "why": "A regulatory approval can change competitive supply or market access; the approved product, manufacturer and market should be verified."
+      },
+      {
         "title": "Akums receives CDSCO approval to manufacture cystic fibrosis drug in India",
         "signal": "Watch",
         "why": "A regulatory approval can change competitive supply or market access; the approved product, manufacturer and market should be verified."
@@ -204,26 +204,97 @@
         "title": "Sun Pharma Completes Organon Acquisition, Creates Larger R&D-focused Global Drugmaker",
         "signal": "Watch",
         "why": "The report concerns an ownership change involving Sun Pharma and Global Drugmaker Sun Pharma. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting."
-      },
-      {
-        "title": "MP aims to emerge as pharma hub as Ratlam Bio-Pharma Park receives Rs 4,376 cr investment proposals, to generate over 6,000 jobs",
-        "signal": "Watch",
-        "why": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity."
       }
     ],
     "investigate": [
       {
-        "title": "Akums receives CDSCO approval to manufacture cystic fibrosis drug in India",
+        "title": "Akums Wins CDSCO Approval For Cystic Fibrosis Drug",
         "question": "Which products, facilities, jurisdictions and compliance obligations are explicitly affected?"
       },
       {
-        "title": "Sun Pharma Completes Organon Acquisition, Creates Larger R&D-focused Global Drugmaker",
-        "question": "What are the buyer, target, transaction status, product portfolio and facility implications?"
+        "title": "Akums receives CDSCO approval to manufacture cystic fibrosis drug in India",
+        "question": "Which products, facilities, jurisdictions and compliance obligations are explicitly affected?"
       }
     ],
     "management_question": "Which development has the clearest link to our products, customers, suppliers or planned capacity - and what evidence do we need before acting?"
   },
   "articles": [
+    {
+      "category": "Global",
+      "title": "WuXi Biologics Ireland Wins Partnership Alliance of the Year at the 2026 Pharma Industry Awards",
+      "description": "WuXi Biologics Ireland Wins Partnership Alliance of the Year at the 2026 Pharma Industry Awards",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVUJXanVieV9zSjZKSldMOW1XeGxicXRXZnFBS2V3VDVGMFRuZVFBTGR4Z04yVmhMdXgtZGd4dER5NHF2QVVxanVqYl9jSW50TkpEOW5OekdKRENkUU4zWFpVTXM3dGRsT0hqcE9XQ21CUmk0SEtSdXZJaExSdm5qVXRkZGFVUGJTeUFCdVhtSjZMZ0RHNTBsWElSMXd1c3BVRzNnODdaTFk2U0hHdWZMX1ByYXJjZmFkeE9tR2k2dEZJN1V3Vm9PSTkxSmE0YzVSWnJNY1hn?oc=5",
+      "published": "2026-12-17T06:21:16+00:00",
+      "source": "The Malaysian Reserve",
+      "signal": "Watch",
+      "business_area": "Pharma Industry",
+      "priority": "Low",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established.",
+      "md_action": "Identify the organisations, technology or product scope, geography and whether the arrangement covers APIs, intermediates or contract manufacturing. Keep it as market context unless a direct customer, supplier or product link is evidenced.",
+      "companies": [],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "The Malaysian Reserve",
+      "source_credibility": "Standard",
+      "location": "Global",
+      "event_type": "Partnership / Collaboration",
+      "what_happened": "WuXi Biologics Ireland Wins Partnership Alliance of the Year at the 2026 Pharma Industry Awards.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 3,
+      "fact_status": "Reported by The Malaysian Reserve; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "The Malaysian Reserve",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVUJXanVieV9zSjZKSldMOW1XeGxicXRXZnFBS2V3VDVGMFRuZVFBTGR4Z04yVmhMdXgtZGd4dER5NHF2QVVxanVqYl9jSW50TkpEOW5OekdKRENkUU4zWFpVTXM3dGRsT0hqcE9XQ21CUmk0SEtSdXZJaExSdm5qVXRkZGFVUGJTeUFCdVhtSjZMZ0RHNTBsWElSMXd1c3BVRzNnODdaTFk2U0hHdWZMX1ByYXJjZmFkeE9tR2k2dEZJN1V3Vm9PSTkxSmE0YzVSWnJNY1hn?oc=5"
+        },
+        {
+          "source": "PR Newswire",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMUZ0aFJ5MUtSM3ZNcnhBS2p4MFZXS3N0bVpFdWZucEd4cHlqTGV3aEthQmVmR1dPVWhWMENPVEFhbzkxSVZzRU5BTkFVTE5aUDEyZkV5bzV1VG1aZWZ6R3MxaDlUUTZFaHlQOFpiWjNEU3E1YlNRdTZ6czRlNGp6MUVZS2hMOE12VmhQMlNIenJPeE56enhEU1dPbjNPbUY0NS0yT1Naek9LSWdySnplZHBIMXdzNVV2SjRUcjNPNWQwc2xwaENtZ1RoM2RBV2dWYWhFUVB5Q1BCYy10LWdqWFdXMW1ZQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "India",
+      "title": "Akums Wins CDSCO Approval For Cystic Fibrosis Drug",
+      "description": "Akums Wins CDSCO Approval For Cystic Fibrosis Drug",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNclBwV1dfZVZlcko2cWhpOHdhMlpWRUNwRVB1Y28xeldBYjhLdzFiZXlBVnktOU1tenhLMmtibTJpRGIxeGVOT3NhU3pLaVItRWdnU3VmODdXdVgzQllUX3BYaXhOcUZtWlNQOE9kZXdCSmpnMjhMTFY2bXNLM1RTWG1HRU1RRmY0ZzVOWU9za2ZpamlsWkJpbGtoT0FBejZW?oc=5",
+      "published": "2026-12-17T04:45:16+00:00",
+      "source": "BW Healthcare World",
+      "signal": "Watch",
+      "business_area": "Regulatory",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "A regulatory approval can change competitive supply or market access; the approved product, manufacturer and market should be verified.",
+      "md_action": "Monitor the regulatory development and check for implications to products, approvals or export markets.",
+      "companies": [],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "BW Healthcare World",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Regulatory Approval",
+      "what_happened": "Akums Wins CDSCO Approval For Cystic Fibrosis Drug.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "Which products, facilities, jurisdictions and compliance obligations are explicitly affected?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 9,
+      "fact_status": "Reported by BW Healthcare World; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "BW Healthcare World",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNclBwV1dfZVZlcko2cWhpOHdhMlpWRUNwRVB1Y28xeldBYjhLdzFiZXlBVnktOU1tenhLMmtibTJpRGIxeGVOT3NhU3pLaVItRWdnU3VmODdXdVgzQllUX3BYaXhOcUZtWlNQOE9kZXdCSmpnMjhMTFY2bXNLM1RTWG1HRU1RRmY0ZzVOWU9za2ZpamlsWkJpbGtoT0FBejZW?oc=5"
+        }
+      ]
+    },
     {
       "category": "India",
       "title": "Akums receives CDSCO approval to manufacture cystic fibrosis drug in India",
@@ -375,6 +446,48 @@
       ]
     },
     {
+      "category": "India",
+      "title": "Pharma leaders welcome India-US interim trade pact as major boost to exports, R&D",
+      "description": "Pharma leaders welcome India-US interim trade pact as major boost to exports, R&D",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWkszNmdXVXZMMGpOUmZwVkRVb0VjU2dOWWY2OW0yRjM3NkxTQm5QclFFakR0LVF0dWZkcVVseERwZWt5WENOSXYtY1RKYVVSZHFtOG82SFo1YW1fM09DUnVpV252MVY5bGFFdlVLQTJnd3RickljQ2hySFFNZnBQSTF0NTR5QVhjeHk0eFlJYjN6Sm8zZExHUUoyWnEwS2hBM1JJT21xbXl6ejA2aFNpRHNFMmVpREZWa0JBUXNjX3AyR29NaGp2NVdoT2pPaEVGdXBZYTkyeS1hME93dDI3aQ?oc=5",
+      "published": "2026-12-15T20:14:00+00:00",
+      "source": "ANI News",
+      "signal": "General",
+      "business_area": "Exports / Markets",
+      "priority": "Low",
+      "relevance": "No specific management signal established from the available report.",
+      "why_it_matters": "The development is relevant to the monitored pharma/chemical landscape, but its direct business impact is not yet established.",
+      "md_action": "Monitor for further developments and assess possible business relevance.",
+      "companies": [
+        "R&D Pharma"
+      ],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "ANI News",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Market / Export Move",
+      "what_happened": "Pharma leaders welcome India-US interim trade pact as major boost to exports, R&D.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "Which target market and product categories are involved, and what access requirements apply?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 3,
+      "fact_status": "Reported by ANI News; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "ANI News",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWkszNmdXVXZMMGpOUmZwVkRVb0VjU2dOWWY2OW0yRjM3NkxTQm5QclFFakR0LVF0dWZkcVVseERwZWt5WENOSXYtY1RKYVVSZHFtOG82SFo1YW1fM09DUnVpV252MVY5bGFFdlVLQTJnd3RickljQ2hySFFNZnBQSTF0NTR5QVhjeHk0eFlJYjN6Sm8zZExHUUoyWnEwS2hBM1JJT21xbXl6ejA2aFNpRHNFMmVpREZWa0JBUXNjX3AyR29NaGp2NVdoT2pPaEVGdXBZYTkyeS1hME93dDI3aQ?oc=5"
+        },
+        {
+          "source": "https://www.indiagazette.com/",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMmxLNnNqdnBjenVLRElwSWQwMk44aDV6WlpxWU04eHJUNDRHcGp2MmcwMmptOXhrbk5hbmJtVFdfYmYyOWpyUXZ4OWhXVVhjQW5nMVhvYXh0c1EzN050TTBiRjNoeV9CVmZETVRzTi1aMHRMb3ltZ2duVVFHcHgzQ09kaGQ1SEZEci1JcHNQbFktLXF6LVNocVNkLVJjMEdrTnUyZUFkbVVVUkhWeFZPR1EwVHpyY0tFaHFBUjFsc18?oc=5"
+        }
+      ]
+    },
+    {
       "category": "Global",
       "title": "Sun Pharma Completes Organon Acquisition, Creates Larger R&D-focused Global Drugmaker",
       "description": "Sun Pharma Completes Organon Acquisition, Creates Larger R&D-focused Global Drugmaker",
@@ -451,44 +564,6 @@
     },
     {
       "category": "India",
-      "title": "Pharma leaders welcome India-US interim trade pact as major boost to exports, R&D",
-      "description": "Pharma leaders welcome India-US interim trade pact as major boost to exports, R&D",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMmxLNnNqdnBjenVLRElwSWQwMk44aDV6WlpxWU04eHJUNDRHcGp2MmcwMmptOXhrbk5hbmJtVFdfYmYyOWpyUXZ4OWhXVVhjQW5nMVhvYXh0c1EzN050TTBiRjNoeV9CVmZETVRzTi1aMHRMb3ltZ2duVVFHcHgzQ09kaGQ1SEZEci1JcHNQbFktLXF6LVNocVNkLVJjMEdrTnUyZUFkbVVVUkhWeFZPR1EwVHpyY0tFaHFBUjFsc18?oc=5",
-      "published": "2026-12-15T16:34:00+00:00",
-      "source": "https://www.indiagazette.com/",
-      "signal": "General",
-      "business_area": "Exports / Markets",
-      "priority": "Low",
-      "relevance": "No specific management signal established from the available report.",
-      "why_it_matters": "The development is relevant to the monitored pharma/chemical landscape, but its direct business impact is not yet established.",
-      "md_action": "Monitor for further developments and assess possible business relevance.",
-      "companies": [
-        "R&D Pharma"
-      ],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "https://www.indiagazette.com/",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Market / Export Move",
-      "what_happened": "Pharma leaders welcome India-US interim trade pact as major boost to exports, R&D.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which target market and product categories are involved, and what access requirements apply?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 3,
-      "fact_status": "Reported by https://www.indiagazette.com/; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "https://www.indiagazette.com/",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMmxLNnNqdnBjenVLRElwSWQwMk44aDV6WlpxWU04eHJUNDRHcGp2MmcwMmptOXhrbk5hbmJtVFdfYmYyOWpyUXZ4OWhXVVhjQW5nMVhvYXh0c1EzN050TTBiRjNoeV9CVmZETVRzTi1aMHRMb3ltZ2duVVFHcHgzQ09kaGQ1SEZEci1JcHNQbFktLXF6LVNocVNkLVJjMEdrTnUyZUFkbVVVUkhWeFZPR1EwVHpyY0tFaHFBUjFsc18?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "India",
       "title": "MP aims to emerge as pharma hub as Ratlam Bio-Pharma Park receives Rs 4,376 cr investment proposals, to generate over 6,000 jobs",
       "description": "MP aims to emerge as pharma hub as Ratlam Bio-Pharma Park receives Rs 4,376 cr investment proposals, to generate over 6,000 jobs",
       "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZzdXa3dCZl9ieUdzUmJBMUZ6TDFxMEpDQ2V0eC0zTGgySi1GT2JYVkJNb3luZ2QtZTlyLXctRUpOUTNqTTVOUEtfX3I3Zmd2UzZtM2NDWFpoc1BJbWpFX0hzVXNYYVk4UzdTSUVZYVE4azNYMWJrQklNdVNmR0NYeU9zWktub3pwNVh4OEdVdzVuUFQ2OVp5YWIza3VtaHhxSmVrX1lzb3Q2ZkdCd295bkV4bERVMmhvYW1OUDRSQ28yUXZCbHlZd2x6YkkzYUNjSFRLX0tQSWp0WUhMWXRtckJzb0VjMFV6Y2xNZG91c2FiYm96Z1Z4S1ByVUdEdw?oc=5",
@@ -525,42 +600,6 @@
         {
           "source": "https://www.indiagazette.com/",
           "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZzdXa3dCZl9ieUdzUmJBMUZ6TDFxMEpDQ2V0eC0zTGgySi1GT2JYVkJNb3luZ2QtZTlyLXctRUpOUTNqTTVOUEtfX3I3Zmd2UzZtM2NDWFpoc1BJbWpFX0hzVXNYYVk4UzdTSUVZYVE4azNYMWJrQklNdVNmR0NYeU9zWktub3pwNVh4OEdVdzVuUFQ2OVp5YWIza3VtaHhxSmVrX1lzb3Q2ZkdCd295bkV4bERVMmhvYW1OUDRSQ28yUXZCbHlZd2x6YkkzYUNjSFRLX0tQSWp0WUhMWXRtckJzb0VjMFV6Y2xNZG91c2FiYm96Z1Z4S1ByVUdEdw?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "India",
-      "title": "India-US Trade Deal Set to Boost Textiles, Pharma, Food and Export Sectors",
-      "description": "India-US Trade Deal Set to Boost Textiles, Pharma, Food and Export Sectors",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZjZnVkpsWXd4V2xab3hmbW8tNnBKSU1KWVFIM1VvLUZPbkVCdmx2MDFFdksxcTVtT1JKZUJseWJ5Y1BiN2RWNy1Ubm9VcWdBRFc5anRqdUFCSUhZSGlzb0dDUUlfejRFNnB6eVV5VUhBT1pVdjhINkh5RmVJY2tKQkVtRXBZdm5INV9EWHY4Q3pVYlBEUmF3Z1VObUs4eWxWbV90SFlWSjdNR3QtVHVZZ09B?oc=5",
-      "published": "2026-12-15T13:04:11+00:00",
-      "source": "ChemAnalyst",
-      "signal": "General",
-      "business_area": "Exports / Markets",
-      "priority": "Low",
-      "relevance": "No specific management signal established from the available report.",
-      "why_it_matters": "The development is relevant to the monitored pharma/chemical landscape, but its direct business impact is not yet established.",
-      "md_action": "Monitor for further developments and assess possible business relevance.",
-      "companies": [],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "ChemAnalyst",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Market / Export Move",
-      "what_happened": "India-US Trade Deal Set to Boost Textiles, Pharma, Food and Export Sectors.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which target market and product categories are involved, and what access requirements apply?",
-      "evidence_level": "High",
-      "confidence": 45,
-      "importance_score": 3,
-      "fact_status": "Reported by ChemAnalyst; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "ChemAnalyst",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZjZnVkpsWXd4V2xab3hmbW8tNnBKSU1KWVFIM1VvLUZPbkVCdmx2MDFFdksxcTVtT1JKZUJseWJ5Y1BiN2RWNy1Ubm9VcWdBRFc5anRqdUFCSUhZSGlzb0dDUUlfejRFNnB6eVV5VUhBT1pVdjhINkh5RmVJY2tKQkVtRXBZdm5INV9EWHY4Q3pVYlBEUmF3Z1VObUs4eWxWbV90SFlWSjdNR3QtVHVZZ09B?oc=5"
         }
       ]
     },
@@ -603,10 +642,44 @@
         {
           "source": "SWI swissinfo.ch",
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPN1RkX0pqSjlzazB2UE1BNlJTWVNaYW5UWlhtNmwzY20zUno5VEtoMkNtNmpRc1BGYUVnWHRkUjJGMnRDZzZ0amFzcVE1aXpHYnVtamtWQmhOVi1ucWVLTlRZNlg3RFBOTGtZZXliTmV4SldjeXRRNy10ODYtUE9xaXlRdlFRNFJUNzJlYlZCSTFWQ2J5UzN5OTRVMFdkVGZwWEx2VWtub0I?oc=5"
-        },
+        }
+      ]
+    },
+    {
+      "category": "India",
+      "title": "NIPER-Raebareli Concludes Certificate Programme in Regulatory Affairs in Collaboration with Roche Pharma India",
+      "description": "NIPER-Raebareli Concludes Certificate Programme in Regulatory Affairs in Collaboration with Roche Pharma India",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE94bUt2QWpvZndyMHpsNkIxZE5NNXJReVFUcVEtLTVsdlVqMmdCaVVlVGVldzlydk9vNEs5OXkwc1pac3dZd2pmSG52QXZ4eDJBZTRmdElkdXFzOWRqNjhSbFUxNVVvQlZkLUpxQ1Z0amVZMTBXTGdfbDV3?oc=5",
+      "published": "2026-12-15T11:10:00+00:00",
+      "source": "Press Information Bureau",
+      "signal": "Watch",
+      "business_area": "Regulatory",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established.",
+      "md_action": "Identify the organisations, technology or product scope, geography and whether the arrangement covers APIs, intermediates or contract manufacturing. Keep it as market context unless a direct customer, supplier or product link is evidenced.",
+      "companies": [
+        "Roche Pharma"
+      ],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "Press Information Bureau",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Partnership / Collaboration",
+      "what_happened": "NIPER-Raebareli Concludes Certificate Programme in Regulatory Affairs in Collaboration with Roche Pharma India.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 9,
+      "fact_status": "Reported by Press Information Bureau; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
         {
-          "source": "Mena FN",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQmdNREdkSUQySzNKM2NCSzQ2aVF1R3F1c3VVVjFrUnRTZTgwSXB4VmNZb2hzMlV0OXNWc2VwdmQtRm1xY0tNems2ZWkzUkxnYlVzVzdvcnZFZlVVM0F5dGVpTlVvZkF6N2p5ZnB6andqdkY1N1E5endhbDR3eGZzS05oRTJrRXFTSHZN?oc=5"
+          "source": "Press Information Bureau",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE94bUt2QWpvZndyMHpsNkIxZE5NNXJReVFUcVEtLTVsdlVqMmdCaVVlVGVldzlydk9vNEs5OXkwc1pac3dZd2pmSG52QXZ4eDJBZTRmdElkdXFzOWRqNjhSbFUxNVVvQlZkLUpxQ1Z0amVZMTBXTGdfbDV3?oc=5"
         }
       ]
     },
@@ -681,190 +754,6 @@
         {
           "source": "The Pharma Letter",
           "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV3I0dDJMdFN3SjBELU1YaVdpb2lnNnNqZ1A1ZG5NZjQ3V0EtSTZ4RjhlSnNHSFZhQmVRcnRqVTVpYnhaRFBKTjkwbWJkNFlLSzhMR0hMRlM4Rmw2MHVGRmo5ZWJEaEpjNmo2NjBkUDRVZkhFcm1RZldQZW1nUWR0TmFmd1VCNDJhcnE5TjAxTjdGdG9lZ2hiWjVn?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "India",
-      "title": "India-US trade deal: Duty-free access for Indian pharma exports to continue, boosting exporters",
-      "description": "India-US trade deal: Duty-free access for Indian pharma exports to continue, boosting exporters",
-      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNRXh6bXRjaHVQeFRJVzViUEZsVXVQN2VPTWhpRS1kOHVJUWNfNXQzRV9mT2lldjRaSzJMVU5GMS1TQWRDYjJ3Mi1QTUJoMHUyeDRvRVdVZGhKUngtN2xUSDV3ZjlwR0ZCQXVHYlM5YW1rRTZudDF0bjdPTUZfbFNZRUZ5dWpoMDNnb3hRWG51TUw2Y3NSLXduQ18yZmVSczNfaGhIcHdsckRIRUQ4eUtyYW1xajh0UXhOQUxDLTlOQ0c4THU2MDBGcFR1cjNuSXJqLXI2azJaTnZEU1Z2VEJ0ZkVMdVpNOVJxY0lZZU9VeTNjVzlWcEtuZlRQUnRaU19qOGkxMV91bktWcUxCUU9sU09tdmEwVEJXaG1Z0gGgAkFVX3lxTE9Id3hiSkYzUU51OU5tX0NycjByeVJzallMdEpXYWVQSFg4aWVnUVJoTnlIMjRXYWxCQnU3all3QXczRC1UdzZKeUVvNkxDUnA1WThHZ3o0MFRLWU8zbkhFVldHd2pROUpjTHB6M2pWWHRSd05HUl9MaDZ2SlBOT3ZrU2Q1a3J0UTRfdnh0QTJ0ZEtRZGRhYm9wS2JZQmZzSEhsaFRKUFRUeDFfd2xSbW4yYWpzTGtsM2lJTGI1bENQdllkdlZoNE11NWRVQnY0RmtYQ3pfcDBYaG9HQXp6SjE2ZDVZY0pGR3lfck9KbmlVcmJWeTZPeW1uMUowd1RFM28tMWR6aGExcGJDYnBMU2xNYmlPWlgtem5sZnNZUmgwdQ?oc=5",
-      "published": "2026-12-15T06:04:08+00:00",
-      "source": "The Economic Times",
-      "signal": "Watch",
-      "business_area": "Exports / Markets",
-      "priority": "Low",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
-      "md_action": "Monitor the development for further commercial or operational implications.",
-      "companies": [],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "The Economic Times",
-      "source_credibility": "Established",
-      "location": "India",
-      "event_type": "Market / Export Move",
-      "what_happened": "India-US trade deal: Duty-free access for Indian pharma exports to continue, boosting exporters.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which target market and product categories are involved, and what access requirements apply?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 3,
-      "fact_status": "Reported by The Economic Times; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "The Economic Times",
-          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNRXh6bXRjaHVQeFRJVzViUEZsVXVQN2VPTWhpRS1kOHVJUWNfNXQzRV9mT2lldjRaSzJMVU5GMS1TQWRDYjJ3Mi1QTUJoMHUyeDRvRVdVZGhKUngtN2xUSDV3ZjlwR0ZCQXVHYlM5YW1rRTZudDF0bjdPTUZfbFNZRUZ5dWpoMDNnb3hRWG51TUw2Y3NSLXduQ18yZmVSczNfaGhIcHdsckRIRUQ4eUtyYW1xajh0UXhOQUxDLTlOQ0c4THU2MDBGcFR1cjNuSXJqLXI2azJaTnZEU1Z2VEJ0ZkVMdVpNOVJxY0lZZU9VeTNjVzlWcEtuZlRQUnRaU19qOGkxMV91bktWcUxCUU9sU09tdmEwVEJXaG1Z0gGgAkFVX3lxTE9Id3hiSkYzUU51OU5tX0NycjByeVJzallMdEpXYWVQSFg4aWVnUVJoTnlIMjRXYWxCQnU3all3QXczRC1UdzZKeUVvNkxDUnA1WThHZ3o0MFRLWU8zbkhFVldHd2pROUpjTHB6M2pWWHRSd05HUl9MaDZ2SlBOT3ZrU2Q1a3J0UTRfdnh0QTJ0ZEtRZGRhYm9wS2JZQmZzSEhsaFRKUFRUeDFfd2xSbW4yYWpzTGtsM2lJTGI1bENQdllkdlZoNE11NWRVQnY0RmtYQ3pfcDBYaG9HQXp6SjE2ZDVZY0pGR3lfck9KbmlVcmJWeTZPeW1uMUowd1RFM28tMWR6aGExcGJDYnBMU2xNYmlPWlgtem5sZnNZUmgwdQ?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "India",
-      "title": "India-Canada CEPA could boost pharma exports: Pharmexcil chief",
-      "description": "India-Canada CEPA could boost pharma exports: Pharmexcil chief",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSXBtcnpkZ2dwTDJYa1lyN0JBRjJNMmdrdS1RRHZFazBmNlZkSDlaYVdaY2haaFExRm9MNl84d1hnSmlKUnRvRGhwbnNCVENxejA0Ymg4ZlBxbEVkNFJfWlhMb3l3TjA5cXM3VEU3SUhTNGNGY0t5VG0xVHJLTzhaV1NWR3FrS3RkZWlhb0Q2VGw3MEplZ0Z2VnJn?oc=5",
-      "published": "2026-12-15T05:37:33+00:00",
-      "source": "The News Mill",
-      "signal": "Watch",
-      "business_area": "Exports / Markets",
-      "priority": "Low",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
-      "md_action": "Monitor the development for further commercial or operational implications.",
-      "companies": [],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "The News Mill",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Market / Export Move",
-      "what_happened": "India-Canada CEPA could boost pharma exports: Pharmexcil chief.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which target market and product categories are involved, and what access requirements apply?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 3,
-      "fact_status": "Reported by The News Mill; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "The News Mill",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSXBtcnpkZ2dwTDJYa1lyN0JBRjJNMmdrdS1RRHZFazBmNlZkSDlaYVdaY2haaFExRm9MNl84d1hnSmlKUnRvRGhwbnNCVENxejA0Ymg4ZlBxbEVkNFJfWlhMb3l3TjA5cXM3VEU3SUhTNGNGY0t5VG0xVHJLTzhaV1NWR3FrS3RkZWlhb0Q2VGw3MEplZ0Z2VnJn?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "India",
-      "title": "India-US Trade Deal to Boost Pharma Exports with 0% Additional Duty on USD14 Billion Generic Drug...",
-      "description": "India-US Trade Deal to Boost Pharma Exports with 0% Additional Duty on USD14 Billion Generic Drug...",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOU2RPZmNZUWRtZy1SdVdpNVBSMk4tSmFNY28wUUFBRjB4cjd3YV9MbXFrQm54SzRYbGxYYnV5N09ha3JLampRQlAzS24xWlJBLW5BMHA2U2JVSndEdGRyMW9fYTFQemNnNURaTVVfUS1rMEg1ZmhSclhRbWYzeFVTdHVaNUlFT3VFNjVULVpaSHo1RVVLR2pMNnRJOGJmOEtTQ01zZDdlMkY5NHZIX1VMSWZwRTJXMUY5NXRVbU1nYV9ieW4xYUxaYmFTTW9VOXdqTXV3bFNZRTcyVnd5WnhGNjZ2THFVSmpZQ3BVVF9HS05icUVyM0k4Ulg2WEV2aTIzMW5tTkhB0gGLAkFVX3lxTE1lQVlSaGl5N1d0R2JzcmhCNnFzY0JDWThtSE8tTWdDNHl3VFlxQjZQdkI5ZFR4NnRVTUZ2UTExaWdCd0JRcTV6QjZld2NnNmlzcktiQ0VubkFnQ1BJSWJsNExFSDdsWXNQRnZ0WG1YLTlwc3dtNDNYUXlaWnhfX2hrd0ZQUnhJbEZONVFqSm1TandvRkVvSm9Ocm9BeDJjMHB3YllRbElLUlJXdzg2R0htTHYwSUdfcXZqQk9JT3pNUkJJcWRoeVFIUmdpZGI1SUlpZ19rcXRWZHZSanNDZ1dFdmhUMjQtVXJ5SXVNenlMR1lneUlfc1N3ZURhdFI2V3haOVNuYmh1SjBTYw?oc=5",
-      "published": "2026-12-15T05:30:00+00:00",
-      "source": "Medical Dialogues",
-      "signal": "Watch",
-      "business_area": "Exports / Markets",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
-      "md_action": "Monitor the development for further commercial or operational implications.",
-      "companies": [
-        "Boost Pharma"
-      ],
-      "project_signals": [],
-      "numbers": [
-        "14 billion"
-      ],
-      "source_name": "Medical Dialogues",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Market / Export Move",
-      "what_happened": "India-US Trade Deal to Boost Pharma Exports with 0% Additional Duty on USD14 Billion Generic Drug.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which target market and product categories are involved, and what access requirements apply?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by Medical Dialogues; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "Medical Dialogues",
-          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOU2RPZmNZUWRtZy1SdVdpNVBSMk4tSmFNY28wUUFBRjB4cjd3YV9MbXFrQm54SzRYbGxYYnV5N09ha3JLampRQlAzS24xWlJBLW5BMHA2U2JVSndEdGRyMW9fYTFQemNnNURaTVVfUS1rMEg1ZmhSclhRbWYzeFVTdHVaNUlFT3VFNjVULVpaSHo1RVVLR2pMNnRJOGJmOEtTQ01zZDdlMkY5NHZIX1VMSWZwRTJXMUY5NXRVbU1nYV9ieW4xYUxaYmFTTW9VOXdqTXV3bFNZRTcyVnd5WnhGNjZ2THFVSmpZQ3BVVF9HS05icUVyM0k4Ulg2WEV2aTIzMW5tTkhB0gGLAkFVX3lxTE1lQVlSaGl5N1d0R2JzcmhCNnFzY0JDWThtSE8tTWdDNHl3VFlxQjZQdkI5ZFR4NnRVTUZ2UTExaWdCd0JRcTV6QjZld2NnNmlzcktiQ0VubkFnQ1BJSWJsNExFSDdsWXNQRnZ0WG1YLTlwc3dtNDNYUXlaWnhfX2hrd0ZQUnhJbEZONVFqSm1TandvRkVvSm9Ocm9BeDJjMHB3YllRbElLUlJXdzg2R0htTHYwSUdfcXZqQk9JT3pNUkJJcWRoeVFIUmdpZGI1SUlpZ19rcXRWZHZSanNDZ1dFdmhUMjQtVXJ5SXVNenlMR1lneUlfc1N3ZURhdFI2V3haOVNuYmh1SjBTYw?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "India",
-      "title": "India-Canada CEPA can expand pharma exports, says Pharmexcil chairman",
-      "description": "India-Canada CEPA can expand pharma exports, says Pharmexcil chairman",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWVhCTldIaEctNU1GOGpZZk5rQzNyTHYyZmRENlRDUDV6Y09VWE9rSTVmRndEVklEWjJVQ1RFYmxtcTVHRk55VENfd2xZZVBJSzJocjZNYzVEdko0bzN4UTBEZnMxMF93RjBmamJTcVUzUEFEM010SHpOYkU3QUljX3hWZk1RVnlWTUYzeVcxMTNYbUwtQ2RVSjFrTEpVSXBJcEJmWTN5TGpOX0pPYXFCdlNVdV80TFNMU21ZakdBb2t6NWJzbEl3M1lJMV9FZw?oc=5",
-      "published": "2026-12-15T05:30:00+00:00",
-      "source": "ANI News",
-      "signal": "Watch",
-      "business_area": "Exports / Markets",
-      "priority": "Low",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
-      "md_action": "Monitor the development for further commercial or operational implications.",
-      "companies": [],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "ANI News",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Market / Export Move",
-      "what_happened": "India-Canada CEPA can expand pharma exports, says Pharmexcil chairman.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which target market and product categories are involved, and what access requirements apply?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 3,
-      "fact_status": "Reported by ANI News; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "ANI News",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWVhCTldIaEctNU1GOGpZZk5rQzNyTHYyZmRENlRDUDV6Y09VWE9rSTVmRndEVklEWjJVQ1RFYmxtcTVHRk55VENfd2xZZVBJSzJocjZNYzVEdko0bzN4UTBEZnMxMF93RjBmamJTcVUzUEFEM010SHpOYkU3QUljX3hWZk1RVnlWTUYzeVcxMTNYbUwtQ2RVSjFrTEpVSXBJcEJmWTN5TGpOX0pPYXFCdlNVdV80TFNMU21ZakdBb2t6NWJzbEl3M1lJMV9FZw?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "India",
-      "title": "India-Canada CEPA offers zero-duty access for Indian pharma exports",
-      "description": "India-Canada CEPA offers zero-duty access for Indian pharma exports",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQd2ktTHJ4aEU1bUNfOEFpYnd6WFJSYXFlcmJXeVUxek5jZDZYalBFRV85eUViUm5pYUVxdl9RLUE5NGRDZ0c4d21jelQteWJob1B2RkZkdUdmYmxNS3I3YUlvUE9zYnlhX0pGcmQxRFJYV3JWU2x0REtnMmY2TWU0RXY5dmRCaTRxTXdZRjREa0MweXljQmpfZExOVkk0cWQ5ZUZ1ajBDTXZYZFJsdGM2WXMwcVdNOERVdldRSlBKOGJibG1KRjV3MUpCYUl1b3c1STBDTG5ZeW9PMFhjT3dB0gHmAUFVX3lxTE5FRDZVTTQ1QjZ2Zk5BQThEaW1vSGJRUm9RaTZlam12RkRpVGlTR1N1OXJXRnlraVNfaDI3TnF5dWZpQVdsQ2w1MklqcDRSTDNVeXBpcDRsQkRjZG5ndTU4MFVKVzNwdldtTFpzdTVaaUNBbEZDVmtjbzJwbFF1bE9zTVlVdXp4Y1lDempuazNNUHd0YkVEN2xYelkzQ21BMzl4bDV2WkJaVjNoY3FKNW1YZ3NyU3FjNlE1cTdqYkM2cS0tSjZWTnFhRnV2ejhRZVZEZDZya1dzR1VwbmQ2TFo0c00wS3hn?oc=5",
-      "published": "2026-12-15T04:33:26+00:00",
-      "source": "BusinessLine",
-      "signal": "Watch",
-      "business_area": "Exports / Markets",
-      "priority": "Low",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
-      "md_action": "Monitor the development for further commercial or operational implications.",
-      "companies": [],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "BusinessLine",
-      "source_credibility": "Established",
-      "location": "India",
-      "event_type": "Market / Export Move",
-      "what_happened": "India-Canada CEPA offers zero-duty access for Indian pharma exports.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which target market and product categories are involved, and what access requirements apply?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 3,
-      "fact_status": "Reported by BusinessLine; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "BusinessLine",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQd2ktTHJ4aEU1bUNfOEFpYnd6WFJSYXFlcmJXeVUxek5jZDZYalBFRV85eUViUm5pYUVxdl9RLUE5NGRDZ0c4d21jelQteWJob1B2RkZkdUdmYmxNS3I3YUlvUE9zYnlhX0pGcmQxRFJYV3JWU2x0REtnMmY2TWU0RXY5dmRCaTRxTXdZRjREa0MweXljQmpfZExOVkk0cWQ5ZUZ1ajBDTXZYZFJsdGM2WXMwcVdNOERVdldRSlBKOGJibG1KRjV3MUpCYUl1b3c1STBDTG5ZeW9PMFhjT3dB0gHmAUFVX3lxTE5FRDZVTTQ1QjZ2Zk5BQThEaW1vSGJRUm9RaTZlam12RkRpVGlTR1N1OXJXRnlraVNfaDI3TnF5dWZpQVdsQ2w1MklqcDRSTDNVeXBpcDRsQkRjZG5ndTU4MFVKVzNwdldtTFpzdTVaaUNBbEZDVmtjbzJwbFF1bE9zTVlVdXp4Y1lDempuazNNUHd0YkVEN2xYelkzQ21BMzl4bDV2WkJaVjNoY3FKNW1YZ3NyU3FjNlE1cTdqYkM2cS0tSjZWTnFhRnV2ejhRZVZEZDZya1dzR1VwbmQ2TFo0c00wS3hn?oc=5"
         }
       ]
     }
