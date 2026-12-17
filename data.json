@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-17T09:07:04.978079+00:00",
+  "updated": "2026-12-17T15:48:34.218683+00:00",
   "engine_version": "3.11.2",
-  "article_count": 14,
+  "article_count": 15,
   "opportunity_count": 0,
   "risk_count": 0,
   "watch_count": 12,
@@ -10,113 +10,116 @@
   "failed_feeds": 0,
   "must_know": [
     {
-      "category": "India",
-      "title": "Akums Wins CDSCO Approval For Cystic Fibrosis Drug",
-      "description": "Akums Wins CDSCO Approval For Cystic Fibrosis Drug",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNclBwV1dfZVZlcko2cWhpOHdhMlpWRUNwRVB1Y28xeldBYjhLdzFiZXlBVnktOU1tenhLMmtibTJpRGIxeGVOT3NhU3pLaVItRWdnU3VmODdXdVgzQllUX3BYaXhOcUZtWlNQOE9kZXdCSmpnMjhMTFY2bXNLM1RTWG1HRU1RRmY0ZzVOWU9za2ZpamlsWkJpbGtoT0FBejZW?oc=5",
-      "published": "2026-12-17T04:45:16+00:00",
-      "source": "BW Healthcare World",
-      "signal": "Watch",
-      "business_area": "Regulatory",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "A regulatory approval can change competitive supply or market access; the approved product, manufacturer and market should be verified.",
-      "md_action": "Monitor the regulatory development and check for implications to products, approvals or export markets.",
-      "companies": [],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "BW Healthcare World",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Regulatory Approval",
-      "what_happened": "Akums Wins CDSCO Approval For Cystic Fibrosis Drug.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which products, facilities, jurisdictions and compliance obligations are explicitly affected?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by BW Healthcare World; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "BW Healthcare World",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNclBwV1dfZVZlcko2cWhpOHdhMlpWRUNwRVB1Y28xeldBYjhLdzFiZXlBVnktOU1tenhLMmtibTJpRGIxeGVOT3NhU3pLaVItRWdnU3VmODdXdVgzQllUX3BYaXhOcUZtWlNQOE9kZXdCSmpnMjhMTFY2bXNLM1RTWG1HRU1RRmY0ZzVOWU9za2ZpamlsWkJpbGtoT0FBejZW?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "India",
-      "title": "Akums receives CDSCO approval to manufacture cystic fibrosis drug in India",
-      "description": "Akums receives CDSCO approval to manufacture cystic fibrosis drug in India",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRUJZWmdoUGNETTM2Sk5PR1JpZi1ZaVBzNFdocVRXSi1ERE13bHU4Y2p5Ymxlbk9uY1RCS1Z4VzRVQXd4ek04alFCY1d2WmlNakNyTzNVTUkyYTZEOElmMmwtd0E5OU55OFFPLTVSbmh2R3dtRlRST1BWSmxyWWVUZ0VkLTY1U2UyQURaN3N3LUNVNFd3dVJmQzYtbDhvOWZCUmRtQ3E3VQ?oc=5",
-      "published": "2026-12-16T10:03:54+00:00",
-      "source": "Express Pharma",
-      "signal": "Watch",
-      "business_area": "Regulatory",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "A regulatory approval can change competitive supply or market access; the approved product, manufacturer and market should be verified.",
-      "md_action": "Monitor the regulatory development and check for implications to products, approvals or export markets.",
-      "companies": [],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "Express Pharma",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Regulatory Approval",
-      "what_happened": "Akums receives CDSCO approval to manufacture cystic fibrosis drug in India.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which products, facilities, jurisdictions and compliance obligations are explicitly affected?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by Express Pharma; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "Express Pharma",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRUJZWmdoUGNETTM2Sk5PR1JpZi1ZaVBzNFdocVRXSi1ERE13bHU4Y2p5Ymxlbk9uY1RCS1Z4VzRVQXd4ek04alFCY1d2WmlNakNyTzNVTUkyYTZEOElmMmwtd0E5OU55OFFPLTVSbmh2R3dtRlRST1BWSmxyWWVUZ0VkLTY1U2UyQURaN3N3LUNVNFd3dVJmQzYtbDhvOWZCUmRtQ3E3VQ?oc=5"
-        }
-      ]
-    },
-    {
       "category": "Global",
-      "title": "Sun Pharma Completes Organon Acquisition, Creates Larger R&D-focused Global Drugmaker",
-      "description": "Sun Pharma Completes Organon Acquisition, Creates Larger R&D-focused Global Drugmaker",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQM3dOMm5McV9TVjE2Wk9CbWM1QlBUS0FUZDJjcWh0MjBJRnlCTHhZUjhsYks2NEtZazBCdTZweTgzOU10V1IzM2paUEpoOWhRNGJMZldZWGtuZkdHajd4VFRQaUhZT3Q1U3Bka3N1dmR1d1ZaczQtZXZhNkZXczExbjRfSHZMOTVUQ2NseE5yRWY?oc=5",
-      "published": "2026-12-15T19:00:00+00:00",
-      "source": "Briefs Finance",
+      "title": "Rosemont Pharmaceuticals completes acquisition of Aytu BioPharma to accelerate US expansion",
+      "description": "Rosemont Pharmaceuticals completes acquisition of Aytu BioPharma to accelerate US expansion",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQRWxyMXd0VUNobnhzVUs0bjAxRnFTUW9LZHRFRTJKZlJRQ3VpVzBEemNnbC15WG9YQWs0eUE3ZDEzYjQzaE83RDFyR1NFOWZldUFDU3doOWtnR1loV0oza2FxZW5iSGhGUUQ2ejE0QTB6cFN4S0NINjBidW9heVU5SzIySU5RV1BJam81ZWE2OEM0MWFzR0tyU3hEdkdTelhwSjA1RnJsWF83TXpZa05zdkphVlZDODlRNEUtQ193eEdHUS1qNVRNT2djNTFlSHM1NjUwTmxKc0RBQ2ltQm05NWpzNnZiT2d2SjJVWXd4ZzJwSFA5RkhGUNIB_gFBVV95cUxPa2dPeFdIRkROem9UNEk5UldNY0RWOTN0ZkJGVXl0V3gyU2hCWjhqZVBETUpKTFdLa25WNTlfSGJIeXRDWlB4ZmFrdWJiZzBHMmctTEdzU3EwMHV6VF9WRGdDMDY3d2RTY2ZzWGNtc1ZGMHd1Y1VWV2ZFN0RJb3Q3LS0zVDMwM2p1ZldncktjNVRRbFliYUJaeVFsVUsxc0pDZEx4djNuS1NwaTJKcFQ4OVJRekY0RXJxM1dwZjI4Z2tOb2hmTWd4T0NKcU1WQ3drckpLNzRqcU9mN1hNVF85RmFaRU81SUt6WS1FckNNTFlBZE1US3NsR1ZTREJGUQ?oc=5",
+      "published": "2026-12-17T14:15:00+00:00",
+      "source": "The Manila Times",
       "signal": "Watch",
-      "business_area": "Pharma Industry",
+      "business_area": "Manufacturing / Plants",
       "priority": "Medium",
       "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The report concerns an ownership change involving Sun Pharma and Global Drugmaker Sun Pharma. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting.",
-      "md_action": "Confirm the reported transaction between Sun Pharma and Global Drugmaker Sun Pharma, including regulatory/closing status. Review their product portfolios, sites and sourcing model; record a Sri Aditya implication only if a specific customer, supplier, competitor or capacity link is evidenced.",
+      "why_it_matters": "The report concerns an ownership change involving Rosemont Pharmaceuticals and the target company. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting.",
+      "md_action": "Confirm the reported transaction between Rosemont Pharmaceuticals and the target company, including regulatory/closing status. Review their product portfolios, sites and sourcing model; record a Sri Aditya implication only if a specific customer, supplier, competitor or capacity link is evidenced.",
       "companies": [
-        "Sun Pharma",
-        "Global Drugmaker Sun Pharma"
+        "Rosemont Pharmaceuticals"
       ],
       "project_signals": [],
       "numbers": [],
-      "source_name": "Briefs Finance",
+      "source_name": "The Manila Times",
       "source_credibility": "Standard",
       "location": "Global",
       "event_type": "Investment / Acquisition",
-      "what_happened": "Sun Pharma Completes Organon Acquisition, Creates Larger R&D-focused Global Drugmaker.",
+      "what_happened": "Rosemont Pharmaceuticals completes acquisition of Aytu BioPharma to accelerate US expansion.",
       "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
       "risk": "No specific material risk identified from the available evidence.",
       "investigation_question": "What are the buyer, target, transaction status, product portfolio and facility implications?",
       "evidence_level": "Medium",
       "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by Briefs Finance; primary source or underlying documents not independently verified",
+      "importance_score": 11,
+      "fact_status": "Reported by The Manila Times; primary source or underlying documents not independently verified",
       "opportunity_status": "Not applicable",
       "related_sources": [
         {
-          "source": "Briefs Finance",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQM3dOMm5McV9TVjE2Wk9CbWM1QlBUS0FUZDJjcWh0MjBJRnlCTHhZUjhsYks2NEtZazBCdTZweTgzOU10V1IzM2paUEpoOWhRNGJMZldZWGtuZkdHajd4VFRQaUhZT3Q1U3Bka3N1dmR1d1ZaczQtZXZhNkZXczExbjRfSHZMOTVUQ2NseE5yRWY?oc=5"
+          "source": "The Manila Times",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQRWxyMXd0VUNobnhzVUs0bjAxRnFTUW9LZHRFRTJKZlJRQ3VpVzBEemNnbC15WG9YQWs0eUE3ZDEzYjQzaE83RDFyR1NFOWZldUFDU3doOWtnR1loV0oza2FxZW5iSGhGUUQ2ejE0QTB6cFN4S0NINjBidW9heVU5SzIySU5RV1BJam81ZWE2OEM0MWFzR0tyU3hEdkdTelhwSjA1RnJsWF83TXpZa05zdkphVlZDODlRNEUtQ193eEdHUS1qNVRNT2djNTFlSHM1NjUwTmxKc0RBQ2ltQm05NWpzNnZiT2d2SjJVWXd4ZzJwSFA5RkhGUNIB_gFBVV95cUxPa2dPeFdIRkROem9UNEk5UldNY0RWOTN0ZkJGVXl0V3gyU2hCWjhqZVBETUpKTFdLa25WNTlfSGJIeXRDWlB4ZmFrdWJiZzBHMmctTEdzU3EwMHV6VF9WRGdDMDY3d2RTY2ZzWGNtc1ZGMHd1Y1VWV2ZFN0RJb3Q3LS0zVDMwM2p1ZldncktjNVRRbFliYUJaeVFsVUsxc0pDZEx4djNuS1NwaTJKcFQ4OVJRekY0RXJxM1dwZjI4Z2tOb2hmTWd4T0NKcU1WQ3drckpLNzRqcU9mN1hNVF85RmFaRU81SUt6WS1FckNNTFlBZE1US3NsR1ZTREJGUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "Global",
+      "title": "North Carolina Draws Pharma-Bio Investment",
+      "description": "North Carolina Draws Pharma-Bio Investment",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbjVPOWExNUcxbE85TjJFMGNJM1NqU2dJMVNGWDRFbEYwcE1kWGtOMUM0RGFsb0RQMDBSQS1LRTBXM1ZrN284T1NZQ3dHQXdWRFlMcWhteUdlWDFVR25EeFhiMUpQVHhyUmVWa3VlOVc3TGMzZ2pDVWxyTmx6YkRlclFFVEhrTXBHelFEQ1EwM3pOQVJPR1lsZkpB?oc=5",
+      "published": "2026-12-17T10:04:17+00:00",
+      "source": "Industrial Info Resources",
+      "signal": "Watch",
+      "business_area": "Investment / Expansion",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
+      "md_action": "Monitor the development for further commercial or operational implications.",
+      "companies": [
+        "North Carolina Draws Pharma"
+      ],
+      "project_signals": [
+        "investment"
+      ],
+      "numbers": [],
+      "source_name": "Industrial Info Resources",
+      "source_credibility": "Standard",
+      "location": "Global",
+      "event_type": "Industry Development",
+      "what_happened": "North Carolina Draws Pharma-Bio Investment.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 9,
+      "fact_status": "Reported by Industrial Info Resources; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "Industrial Info Resources",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbjVPOWExNUcxbE85TjJFMGNJM1NqU2dJMVNGWDRFbEYwcE1kWGtOMUM0RGFsb0RQMDBSQS1LRTBXM1ZrN284T1NZQ3dHQXdWRFlMcWhteUdlWDFVR25EeFhiMUpQVHhyUmVWa3VlOVc3TGMzZ2pDVWxyTmx6YkRlclFFVEhrTXBHelFEQ1EwM3pOQVJPR1lsZkpB?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "India",
+      "title": "Lack of sustained funding remains a challenge for India's biopharma innovation push",
+      "description": "Lack of sustained funding remains a challenge for India's biopharma innovation push",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQNXRzWWl6T3UxRHdFZkotOW1YUkppeFNTeEt2VWhic214eHVXWkJNbnZqc3ZQTHZIbzA3aGI4QjV1aDZXQ2MxZ2VqamFid0dWZmIxUVk0NFVQTjdwREdHTU1WV2otZHJMTzlVRE5pby1LVnFSZ2tpdVI3SG1aYkdqSzJNOTRnTGVxb0d5MmF2cm5VN3oxX3g2TDVxR1F4dUx5M3VCQ2xVYXNkcFpjVWt6MV9Wc3FIM2VzcnhUd0RKbmlrLTVhQ3VxdjZIQmJJdjBUTENGTmEyaDVOc0xUcHBPTEVFSERld0lCcGlNUVhn0gHzAUFVX3lxTE5yYkhOc0Z4TlZidEthLVBJNDVGcHpDNkVkME1LOWh6a0FnSlNPVXR0Mm4ydTR3WmJSV0RTNHZ0Ui1ScUZ3Uks0WlRZd01QXzBPZEJxeDFYYkprejhKVGN4UjJ4LTFFSFlsc1FTWENJQnZqbldvWTd3SEUyMzl4QURqTkdyYjJwR3ZCNnZzVEhPZVo0V0N4Qlg2UUxPaFFwMURGbTNiMXN2UHlpSWR5am1PNi04QnBfQ1J6SUcwM3hJcHZ1ZXo1NUFQbzBYMmxzU1VPR0EzdnZydWZNdDNBZmxyUjdxZGdUX2lfRFBKSFBRcGhmOA?oc=5",
+      "published": "2026-12-17T06:25:22+00:00",
+      "source": "ETPharma",
+      "signal": "Watch",
+      "business_area": "Investment / Expansion",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
+      "md_action": "Monitor the development for further commercial or operational implications.",
+      "companies": [],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "ETPharma",
+      "source_credibility": "Established",
+      "location": "India",
+      "event_type": "Industry Development",
+      "what_happened": "Lack of sustained funding remains a challenge for India's biopharma innovation push.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 9,
+      "fact_status": "Reported by ETPharma; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "ETPharma",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQNXRzWWl6T3UxRHdFZkotOW1YUkppeFNTeEt2VWhic214eHVXWkJNbnZqc3ZQTHZIbzA3aGI4QjV1aDZXQ2MxZ2VqamFid0dWZmIxUVk0NFVQTjdwREdHTU1WV2otZHJMTzlVRE5pby1LVnFSZ2tpdVI3SG1aYkdqSzJNOTRnTGVxb0d5MmF2cm5VN3oxX3g2TDVxR1F4dUx5M3VCQ2xVYXNkcFpjVWt6MV9Wc3FIM2VzcnhUd0RKbmlrLTVhQ3VxdjZIQmJJdjBUTENGTmEyaDVOc0xUcHBPTEVFSERld0lCcGlNUVhn0gHzAUFVX3lxTE5yYkhOc0Z4TlZidEthLVBJNDVGcHpDNkVkME1LOWh6a0FnSlNPVXR0Mm4ydTR3WmJSV0RTNHZ0Ui1ScUZ3Uks0WlRZd01QXzBPZEJxeDFYYkprejhKVGN4UjJ4LTFFSFlsc1FTWENJQnZqbldvWTd3SEUyMzl4QURqTkdyYjJwR3ZCNnZzVEhPZVo0V0N4Qlg2UUxPaFFwMURGbTNiMXN2UHlpSWR5am1PNi04QnBfQ1J6SUcwM3hJcHZ1ZXo1NUFQbzBYMmxzU1VPR0EzdnZydWZNdDNBZmxyUjdxZGdUX2lfRFBKSFBRcGhmOA?oc=5"
         }
       ]
     }
@@ -146,22 +149,22 @@
       "total": 0
     },
     "Exports / Markets": {
-      "watch": 4,
+      "watch": 3,
       "opportunities": 0,
       "risks": 0,
-      "total": 4
+      "total": 3
     },
     "Investment / Expansion": {
-      "watch": 2,
+      "watch": 3,
       "opportunities": 0,
       "risks": 0,
-      "total": 2
+      "total": 3
     },
     "Manufacturing / Plants": {
-      "watch": 0,
+      "watch": 1,
       "opportunities": 0,
       "risks": 0,
-      "total": 0
+      "total": 1
     },
     "Pharma Industry": {
       "watch": 3,
@@ -170,10 +173,10 @@
       "total": 3
     },
     "Regulatory": {
-      "watch": 3,
+      "watch": 2,
       "opportunities": 0,
       "risks": 0,
-      "total": 3
+      "total": 2
     },
     "Specialty Chemicals": {
       "watch": 0,
@@ -191,34 +194,186 @@
   "daily_brief": {
     "attention": [
       {
-        "title": "Akums Wins CDSCO Approval For Cystic Fibrosis Drug",
+        "title": "Rosemont Pharmaceuticals completes acquisition of Aytu BioPharma to accelerate US expansion",
         "signal": "Watch",
-        "why": "A regulatory approval can change competitive supply or market access; the approved product, manufacturer and market should be verified."
+        "why": "The report concerns an ownership change involving Rosemont Pharmaceuticals and the target company. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting."
       },
       {
-        "title": "Akums receives CDSCO approval to manufacture cystic fibrosis drug in India",
+        "title": "North Carolina Draws Pharma-Bio Investment",
         "signal": "Watch",
-        "why": "A regulatory approval can change competitive supply or market access; the approved product, manufacturer and market should be verified."
+        "why": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity."
       },
       {
-        "title": "Sun Pharma Completes Organon Acquisition, Creates Larger R&D-focused Global Drugmaker",
+        "title": "Lack of sustained funding remains a challenge for India's biopharma innovation push",
         "signal": "Watch",
-        "why": "The report concerns an ownership change involving Sun Pharma and Global Drugmaker Sun Pharma. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting."
+        "why": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity."
       }
     ],
     "investigate": [
       {
-        "title": "Akums Wins CDSCO Approval For Cystic Fibrosis Drug",
-        "question": "Which products, facilities, jurisdictions and compliance obligations are explicitly affected?"
+        "title": "Rosemont Pharmaceuticals completes acquisition of Aytu BioPharma to accelerate US expansion",
+        "question": "What are the buyer, target, transaction status, product portfolio and facility implications?"
       },
       {
-        "title": "Akums receives CDSCO approval to manufacture cystic fibrosis drug in India",
-        "question": "Which products, facilities, jurisdictions and compliance obligations are explicitly affected?"
+        "title": "North Carolina Draws Pharma-Bio Investment",
+        "question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?"
       }
     ],
     "management_question": "Which development has the clearest link to our products, customers, suppliers or planned capacity - and what evidence do we need before acting?"
   },
   "articles": [
+    {
+      "category": "Global",
+      "title": "Rosemont Pharmaceuticals completes acquisition of Aytu BioPharma to accelerate US expansion",
+      "description": "Rosemont Pharmaceuticals completes acquisition of Aytu BioPharma to accelerate US expansion",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQRWxyMXd0VUNobnhzVUs0bjAxRnFTUW9LZHRFRTJKZlJRQ3VpVzBEemNnbC15WG9YQWs0eUE3ZDEzYjQzaE83RDFyR1NFOWZldUFDU3doOWtnR1loV0oza2FxZW5iSGhGUUQ2ejE0QTB6cFN4S0NINjBidW9heVU5SzIySU5RV1BJam81ZWE2OEM0MWFzR0tyU3hEdkdTelhwSjA1RnJsWF83TXpZa05zdkphVlZDODlRNEUtQ193eEdHUS1qNVRNT2djNTFlSHM1NjUwTmxKc0RBQ2ltQm05NWpzNnZiT2d2SjJVWXd4ZzJwSFA5RkhGUNIB_gFBVV95cUxPa2dPeFdIRkROem9UNEk5UldNY0RWOTN0ZkJGVXl0V3gyU2hCWjhqZVBETUpKTFdLa25WNTlfSGJIeXRDWlB4ZmFrdWJiZzBHMmctTEdzU3EwMHV6VF9WRGdDMDY3d2RTY2ZzWGNtc1ZGMHd1Y1VWV2ZFN0RJb3Q3LS0zVDMwM2p1ZldncktjNVRRbFliYUJaeVFsVUsxc0pDZEx4djNuS1NwaTJKcFQ4OVJRekY0RXJxM1dwZjI4Z2tOb2hmTWd4T0NKcU1WQ3drckpLNzRqcU9mN1hNVF85RmFaRU81SUt6WS1FckNNTFlBZE1US3NsR1ZTREJGUQ?oc=5",
+      "published": "2026-12-17T14:15:00+00:00",
+      "source": "The Manila Times",
+      "signal": "Watch",
+      "business_area": "Manufacturing / Plants",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The report concerns an ownership change involving Rosemont Pharmaceuticals and the target company. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting.",
+      "md_action": "Confirm the reported transaction between Rosemont Pharmaceuticals and the target company, including regulatory/closing status. Review their product portfolios, sites and sourcing model; record a Sri Aditya implication only if a specific customer, supplier, competitor or capacity link is evidenced.",
+      "companies": [
+        "Rosemont Pharmaceuticals"
+      ],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "The Manila Times",
+      "source_credibility": "Standard",
+      "location": "Global",
+      "event_type": "Investment / Acquisition",
+      "what_happened": "Rosemont Pharmaceuticals completes acquisition of Aytu BioPharma to accelerate US expansion.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What are the buyer, target, transaction status, product portfolio and facility implications?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 11,
+      "fact_status": "Reported by The Manila Times; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "The Manila Times",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQRWxyMXd0VUNobnhzVUs0bjAxRnFTUW9LZHRFRTJKZlJRQ3VpVzBEemNnbC15WG9YQWs0eUE3ZDEzYjQzaE83RDFyR1NFOWZldUFDU3doOWtnR1loV0oza2FxZW5iSGhGUUQ2ejE0QTB6cFN4S0NINjBidW9heVU5SzIySU5RV1BJam81ZWE2OEM0MWFzR0tyU3hEdkdTelhwSjA1RnJsWF83TXpZa05zdkphVlZDODlRNEUtQ193eEdHUS1qNVRNT2djNTFlSHM1NjUwTmxKc0RBQ2ltQm05NWpzNnZiT2d2SjJVWXd4ZzJwSFA5RkhGUNIB_gFBVV95cUxPa2dPeFdIRkROem9UNEk5UldNY0RWOTN0ZkJGVXl0V3gyU2hCWjhqZVBETUpKTFdLa25WNTlfSGJIeXRDWlB4ZmFrdWJiZzBHMmctTEdzU3EwMHV6VF9WRGdDMDY3d2RTY2ZzWGNtc1ZGMHd1Y1VWV2ZFN0RJb3Q3LS0zVDMwM2p1ZldncktjNVRRbFliYUJaeVFsVUsxc0pDZEx4djNuS1NwaTJKcFQ4OVJRekY0RXJxM1dwZjI4Z2tOb2hmTWd4T0NKcU1WQ3drckpLNzRqcU9mN1hNVF85RmFaRU81SUt6WS1FckNNTFlBZE1US3NsR1ZTREJGUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "Global",
+      "title": "North Carolina Draws Pharma-Bio Investment",
+      "description": "North Carolina Draws Pharma-Bio Investment",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbjVPOWExNUcxbE85TjJFMGNJM1NqU2dJMVNGWDRFbEYwcE1kWGtOMUM0RGFsb0RQMDBSQS1LRTBXM1ZrN284T1NZQ3dHQXdWRFlMcWhteUdlWDFVR25EeFhiMUpQVHhyUmVWa3VlOVc3TGMzZ2pDVWxyTmx6YkRlclFFVEhrTXBHelFEQ1EwM3pOQVJPR1lsZkpB?oc=5",
+      "published": "2026-12-17T10:04:17+00:00",
+      "source": "Industrial Info Resources",
+      "signal": "Watch",
+      "business_area": "Investment / Expansion",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
+      "md_action": "Monitor the development for further commercial or operational implications.",
+      "companies": [
+        "North Carolina Draws Pharma"
+      ],
+      "project_signals": [
+        "investment"
+      ],
+      "numbers": [],
+      "source_name": "Industrial Info Resources",
+      "source_credibility": "Standard",
+      "location": "Global",
+      "event_type": "Industry Development",
+      "what_happened": "North Carolina Draws Pharma-Bio Investment.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 9,
+      "fact_status": "Reported by Industrial Info Resources; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "Industrial Info Resources",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbjVPOWExNUcxbE85TjJFMGNJM1NqU2dJMVNGWDRFbEYwcE1kWGtOMUM0RGFsb0RQMDBSQS1LRTBXM1ZrN284T1NZQ3dHQXdWRFlMcWhteUdlWDFVR25EeFhiMUpQVHhyUmVWa3VlOVc3TGMzZ2pDVWxyTmx6YkRlclFFVEhrTXBHelFEQ1EwM3pOQVJPR1lsZkpB?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "Global",
+      "title": "XtalPi and JW Holdings announce partnership to roll out Physical AI Labs for pharma and materials discovery in South Korea",
+      "description": "XtalPi and JW Holdings announce partnership to roll out Physical AI Labs for pharma and materials discovery in South Korea",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPazBaTHh6NTFYN1NkRm4zVHlJUV9uQTNQUGFYZVljb0pFZ0ctSTVtUWZ6N0VTdTA3T1BNdHJBQzJSQjR1amN5bzhiMjNWcm9Za3N6LVlTMEh2clV1Y1hrZmt4N3IwMFdUSWNCU2VtRHVNcUpxZE1UUVAwZEhjV09Zckc5R1JiMUZWSkxKSzlVdUxOOUhfN0gyOWIyeGtJWWNPOW9JOUVIQXhIZkM2TTI5X1o3bUwxNHJlS3BmVjJOTEtaeXp1VG9Denc0eGpwd3lIaXEtQWVQNy16Z0gzb08yemVJOXYxZGVsalliZHpkeHdpdFpKMXI5QjlOY1k5LTV3STVV?oc=5",
+      "published": "2026-12-17T07:27:36+00:00",
+      "source": "BioSpectrum Asia",
+      "signal": "Watch",
+      "business_area": "Pharma Industry",
+      "priority": "Low",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established.",
+      "md_action": "Identify the organisations, technology or product scope, geography and whether the arrangement covers APIs, intermediates or contract manufacturing. Keep it as market context unless a direct customer, supplier or product link is evidenced.",
+      "companies": [
+        "Physical AI Labs"
+      ],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "BioSpectrum Asia",
+      "source_credibility": "Standard",
+      "location": "Global",
+      "event_type": "Partnership / Collaboration",
+      "what_happened": "XtalPi and JW Holdings announce partnership to roll out Physical AI Labs for pharma and materials discovery in South Korea.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 3,
+      "fact_status": "Reported by BioSpectrum Asia; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "BioSpectrum Asia",
+          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPazBaTHh6NTFYN1NkRm4zVHlJUV9uQTNQUGFYZVljb0pFZ0ctSTVtUWZ6N0VTdTA3T1BNdHJBQzJSQjR1amN5bzhiMjNWcm9Za3N6LVlTMEh2clV1Y1hrZmt4N3IwMFdUSWNCU2VtRHVNcUpxZE1UUVAwZEhjV09Zckc5R1JiMUZWSkxKSzlVdUxOOUhfN0gyOWIyeGtJWWNPOW9JOUVIQXhIZkM2TTI5X1o3bUwxNHJlS3BmVjJOTEtaeXp1VG9Denc0eGpwd3lIaXEtQWVQNy16Z0gzb08yemVJOXYxZGVsalliZHpkeHdpdFpKMXI5QjlOY1k5LTV3STVV?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "India",
+      "title": "Lack of sustained funding remains a challenge for India's biopharma innovation push",
+      "description": "Lack of sustained funding remains a challenge for India's biopharma innovation push",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQNXRzWWl6T3UxRHdFZkotOW1YUkppeFNTeEt2VWhic214eHVXWkJNbnZqc3ZQTHZIbzA3aGI4QjV1aDZXQ2MxZ2VqamFid0dWZmIxUVk0NFVQTjdwREdHTU1WV2otZHJMTzlVRE5pby1LVnFSZ2tpdVI3SG1aYkdqSzJNOTRnTGVxb0d5MmF2cm5VN3oxX3g2TDVxR1F4dUx5M3VCQ2xVYXNkcFpjVWt6MV9Wc3FIM2VzcnhUd0RKbmlrLTVhQ3VxdjZIQmJJdjBUTENGTmEyaDVOc0xUcHBPTEVFSERld0lCcGlNUVhn0gHzAUFVX3lxTE5yYkhOc0Z4TlZidEthLVBJNDVGcHpDNkVkME1LOWh6a0FnSlNPVXR0Mm4ydTR3WmJSV0RTNHZ0Ui1ScUZ3Uks0WlRZd01QXzBPZEJxeDFYYkprejhKVGN4UjJ4LTFFSFlsc1FTWENJQnZqbldvWTd3SEUyMzl4QURqTkdyYjJwR3ZCNnZzVEhPZVo0V0N4Qlg2UUxPaFFwMURGbTNiMXN2UHlpSWR5am1PNi04QnBfQ1J6SUcwM3hJcHZ1ZXo1NUFQbzBYMmxzU1VPR0EzdnZydWZNdDNBZmxyUjdxZGdUX2lfRFBKSFBRcGhmOA?oc=5",
+      "published": "2026-12-17T06:25:22+00:00",
+      "source": "ETPharma",
+      "signal": "Watch",
+      "business_area": "Investment / Expansion",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
+      "md_action": "Monitor the development for further commercial or operational implications.",
+      "companies": [],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "ETPharma",
+      "source_credibility": "Established",
+      "location": "India",
+      "event_type": "Industry Development",
+      "what_happened": "Lack of sustained funding remains a challenge for India's biopharma innovation push.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 9,
+      "fact_status": "Reported by ETPharma; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "ETPharma",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQNXRzWWl6T3UxRHdFZkotOW1YUkppeFNTeEt2VWhic214eHVXWkJNbnZqc3ZQTHZIbzA3aGI4QjV1aDZXQ2MxZ2VqamFid0dWZmIxUVk0NFVQTjdwREdHTU1WV2otZHJMTzlVRE5pby1LVnFSZ2tpdVI3SG1aYkdqSzJNOTRnTGVxb0d5MmF2cm5VN3oxX3g2TDVxR1F4dUx5M3VCQ2xVYXNkcFpjVWt6MV9Wc3FIM2VzcnhUd0RKbmlrLTVhQ3VxdjZIQmJJdjBUTENGTmEyaDVOc0xUcHBPTEVFSERld0lCcGlNUVhn0gHzAUFVX3lxTE5yYkhOc0Z4TlZidEthLVBJNDVGcHpDNkVkME1LOWh6a0FnSlNPVXR0Mm4ydTR3WmJSV0RTNHZ0Ui1ScUZ3Uks0WlRZd01QXzBPZEJxeDFYYkprejhKVGN4UjJ4LTFFSFlsc1FTWENJQnZqbldvWTd3SEUyMzl4QURqTkdyYjJwR3ZCNnZzVEhPZVo0V0N4Qlg2UUxPaFFwMURGbTNiMXN2UHlpSWR5am1PNi04QnBfQ1J6SUcwM3hJcHZ1ZXo1NUFQbzBYMmxzU1VPR0EzdnZydWZNdDNBZmxyUjdxZGdUX2lfRFBKSFBRcGhmOA?oc=5"
+        }
+      ]
+    },
     {
       "category": "Global",
       "title": "WuXi Biologics Ireland Wins Partnership Alliance of the Year at the 2026 Pharma Industry Awards",
@@ -292,6 +447,42 @@
         {
           "source": "BW Healthcare World",
           "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNclBwV1dfZVZlcko2cWhpOHdhMlpWRUNwRVB1Y28xeldBYjhLdzFiZXlBVnktOU1tenhLMmtibTJpRGIxeGVOT3NhU3pLaVItRWdnU3VmODdXdVgzQllUX3BYaXhOcUZtWlNQOE9kZXdCSmpnMjhMTFY2bXNLM1RTWG1HRU1RRmY0ZzVOWU9za2ZpamlsWkJpbGtoT0FBejZW?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "India",
+      "title": "Mauritius President invites Haryana pharma industry to invest, boost exports",
+      "description": "Mauritius President invites Haryana pharma industry to invest, boost exports",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMmQyM1FDZEJ4TVJza3pMOFpzZWdTUnRLOGdFU3FWd0JqQmpKUE1iMkRXd1FZQzRJS2lYZHBHUW5PSFdsRDVXSkVtZXZ2bUMydFB6X1RrcDJ0ekwxQktlWWNaY1RERVNseDM3SDUwaDE0SVA0UFBtRGFOSVE2TmdBYVRmOElvNHZqVzMyVHNhVnM4MG4zWkNjLU1nZVVyZV83YlNDSDhqbWVEdlViXzh2QnAyZElPa2l5b2fSAb4BQVVfeXFMUHltclpTdk9jcTFBQWZiWlVSdGNrR2NGYlFFQTIxVnVVNmNlUXdjcGdWaWVVODE1b1BlUWZxbDItZ3pjbzlLZkJDT1N1WTl1R21JcUFfQmNjNHM1MUItemRrdVBwMFhHV2FEX3lDNHM0aDhtaFk3Ty1PaDNqUXQxSE8tQTdtTFp3V1FPc1NWS2ZhbE1neVFxYUwwVHhzQVdSSGlPUmtldnh1SnNGdFJFbmRfQUM2MmVvanpZbTk3UQ?oc=5",
+      "published": "2026-12-16T13:22:34+00:00",
+      "source": "The Tribune",
+      "signal": "General",
+      "business_area": "Exports / Markets",
+      "priority": "Low",
+      "relevance": "No specific management signal established from the available report.",
+      "why_it_matters": "The development is relevant to the monitored pharma/chemical landscape, but its direct business impact is not yet established.",
+      "md_action": "Monitor for further developments and assess possible business relevance.",
+      "companies": [],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "The Tribune",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Market / Export Move",
+      "what_happened": "Mauritius President invites Haryana pharma industry to invest, boost exports.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "Which target market and product categories are involved, and what access requirements apply?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 3,
+      "fact_status": "Reported by The Tribune; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "The Tribune",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMmQyM1FDZEJ4TVJza3pMOFpzZWdTUnRLOGdFU3FWd0JqQmpKUE1iMkRXd1FZQzRJS2lYZHBHUW5PSFdsRDVXSkVtZXZ2bUMydFB6X1RrcDJ0ekwxQktlWWNaY1RERVNseDM3SDUwaDE0SVA0UFBtRGFOSVE2TmdBYVRmOElvNHZqVzMyVHNhVnM4MG4zWkNjLU1nZVVyZV83YlNDSDhqbWVEdlViXzh2QnAyZElPa2l5b2fSAb4BQVVfeXFMUHltclpTdk9jcTFBQWZiWlVSdGNrR2NGYlFFQTIxVnVVNmNlUXdjcGdWaWVVODE1b1BlUWZxbDItZ3pjbzlLZkJDT1N1WTl1R21JcUFfQmNjNHM1MUItemRrdVBwMFhHV2FEX3lDNHM0aDhtaFk3Ty1PaDNqUXQxSE8tQTdtTFp3V1FPc1NWS2ZhbE1neVFxYUwwVHhzQVdSSGlPUmtldnh1SnNGdFJFbmRfQUM2MmVvanpZbTk3UQ?oc=5"
         }
       ]
     },
@@ -563,53 +754,12 @@
       ]
     },
     {
-      "category": "India",
-      "title": "MP aims to emerge as pharma hub as Ratlam Bio-Pharma Park receives Rs 4,376 cr investment proposals, to generate over 6,000 jobs",
-      "description": "MP aims to emerge as pharma hub as Ratlam Bio-Pharma Park receives Rs 4,376 cr investment proposals, to generate over 6,000 jobs",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZzdXa3dCZl9ieUdzUmJBMUZ6TDFxMEpDQ2V0eC0zTGgySi1GT2JYVkJNb3luZ2QtZTlyLXctRUpOUTNqTTVOUEtfX3I3Zmd2UzZtM2NDWFpoc1BJbWpFX0hzVXNYYVk4UzdTSUVZYVE4azNYMWJrQklNdVNmR0NYeU9zWktub3pwNVh4OEdVdzVuUFQ2OVp5YWIza3VtaHhxSmVrX1lzb3Q2ZkdCd295bkV4bERVMmhvYW1OUDRSQ28yUXZCbHlZd2x6YkkzYUNjSFRLX0tQSWp0WUhMWXRtckJzb0VjMFV6Y2xNZG91c2FiYm96Z1Z4S1ByVUdEdw?oc=5",
-      "published": "2026-12-15T13:29:00+00:00",
-      "source": "https://www.indiagazette.com/",
-      "signal": "Watch",
-      "business_area": "Investment / Expansion",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
-      "md_action": "Monitor the development for further commercial or operational implications.",
-      "companies": [],
-      "project_signals": [
-        "investment"
-      ],
-      "numbers": [
-        "rs 4,376 cr",
-        "4,376 cr"
-      ],
-      "source_name": "https://www.indiagazette.com/",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Industry Development",
-      "what_happened": "MP aims to emerge as pharma hub as Ratlam Bio-Pharma Park receives Rs 4,376 cr investment proposals, to generate over 6,000 jobs.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by https://www.indiagazette.com/; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "https://www.indiagazette.com/",
-          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZzdXa3dCZl9ieUdzUmJBMUZ6TDFxMEpDQ2V0eC0zTGgySi1GT2JYVkJNb3luZ2QtZTlyLXctRUpOUTNqTTVOUEtfX3I3Zmd2UzZtM2NDWFpoc1BJbWpFX0hzVXNYYVk4UzdTSUVZYVE4azNYMWJrQklNdVNmR0NYeU9zWktub3pwNVh4OEdVdzVuUFQ2OVp5YWIza3VtaHhxSmVrX1lzb3Q2ZkdCd295bkV4bERVMmhvYW1OUDRSQ28yUXZCbHlZd2x6YkkzYUNjSFRLX0tQSWp0WUhMWXRtckJzb0VjMFV6Y2xNZG91c2FiYm96Z1Z4S1ByVUdEdw?oc=5"
-        }
-      ]
-    },
-    {
       "category": "Global",
-      "title": "Switzerland Gets a Warning About Threats to Pharma Investment",
-      "description": "Switzerland Gets a Warning About Threats to Pharma Investment",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSVV2WHd4VjdsdFJTU3JfVkdwaE1JSEJzTF9FWXhvYXpNOHcxV3BzR1B5bTdmMm1WN3RjRVJkXzlEU1dQNEZXbUppeG1jVE5vN3RfRFdtdzQ0bDJPLUxIT2F6LUUxbEt0ZUhfOEJzVloxU3VtTnhydVFnUzRGOGNSbVp0ekszVmpuUmZySTJKTVlDN3JEY2FZWTZBcXpBek43ZHJxMHVjVVU1WC0yQ0ROQ3Z3?oc=5",
-      "published": "2026-12-15T12:00:00+00:00",
-      "source": "Bloomberg.com",
+      "title": "Switzerland warned about threats to pharma investment",
+      "description": "Switzerland warned about threats to pharma investment",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPN1RkX0pqSjlzazB2UE1BNlJTWVNaYW5UWlhtNmwzY20zUno5VEtoMkNtNmpRc1BGYUVnWHRkUjJGMnRDZzZ0amFzcVE1aXpHYnVtamtWQmhOVi1ucWVLTlRZNlg3RFBOTGtZZXliTmV4SldjeXRRNy10ODYtUE9xaXlRdlFRNFJUNzJlYlZCSTFWQ2J5UzN5OTRVMFdkVGZwWEx2VWtub0I?oc=5",
+      "published": "2026-12-15T15:59:08+00:00",
+      "source": "SWI swissinfo.ch",
       "signal": "Watch",
       "business_area": "Investment / Expansion",
       "priority": "Medium",
@@ -621,139 +771,23 @@
         "investment"
       ],
       "numbers": [],
-      "source_name": "Bloomberg.com",
+      "source_name": "SWI swissinfo.ch",
       "source_credibility": "Standard",
       "location": "Global",
       "event_type": "Industry Development",
-      "what_happened": "Switzerland Gets a Warning About Threats to Pharma Investment.",
+      "what_happened": "Switzerland warned about threats to pharma investment.",
       "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
       "risk": "No specific material risk identified from the available evidence.",
       "investigation_question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?",
       "evidence_level": "Medium",
       "confidence": 45,
       "importance_score": 9,
-      "fact_status": "Reported by Bloomberg.com; primary source or underlying documents not independently verified",
+      "fact_status": "Reported by SWI swissinfo.ch; primary source or underlying documents not independently verified",
       "opportunity_status": "Not applicable",
       "related_sources": [
-        {
-          "source": "Bloomberg.com",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSVV2WHd4VjdsdFJTU3JfVkdwaE1JSEJzTF9FWXhvYXpNOHcxV3BzR1B5bTdmMm1WN3RjRVJkXzlEU1dQNEZXbUppeG1jVE5vN3RfRFdtdzQ0bDJPLUxIT2F6LUUxbEt0ZUhfOEJzVloxU3VtTnhydVFnUzRGOGNSbVp0ekszVmpuUmZySTJKTVlDN3JEY2FZWTZBcXpBek43ZHJxMHVjVVU1WC0yQ0ROQ3Z3?oc=5"
-        },
         {
           "source": "SWI swissinfo.ch",
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPN1RkX0pqSjlzazB2UE1BNlJTWVNaYW5UWlhtNmwzY20zUno5VEtoMkNtNmpRc1BGYUVnWHRkUjJGMnRDZzZ0amFzcVE1aXpHYnVtamtWQmhOVi1ucWVLTlRZNlg3RFBOTGtZZXliTmV4SldjeXRRNy10ODYtUE9xaXlRdlFRNFJUNzJlYlZCSTFWQ2J5UzN5OTRVMFdkVGZwWEx2VWtub0I?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "India",
-      "title": "NIPER-Raebareli Concludes Certificate Programme in Regulatory Affairs in Collaboration with Roche Pharma India",
-      "description": "NIPER-Raebareli Concludes Certificate Programme in Regulatory Affairs in Collaboration with Roche Pharma India",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE94bUt2QWpvZndyMHpsNkIxZE5NNXJReVFUcVEtLTVsdlVqMmdCaVVlVGVldzlydk9vNEs5OXkwc1pac3dZd2pmSG52QXZ4eDJBZTRmdElkdXFzOWRqNjhSbFUxNVVvQlZkLUpxQ1Z0amVZMTBXTGdfbDV3?oc=5",
-      "published": "2026-12-15T11:10:00+00:00",
-      "source": "Press Information Bureau",
-      "signal": "Watch",
-      "business_area": "Regulatory",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established.",
-      "md_action": "Identify the organisations, technology or product scope, geography and whether the arrangement covers APIs, intermediates or contract manufacturing. Keep it as market context unless a direct customer, supplier or product link is evidenced.",
-      "companies": [
-        "Roche Pharma"
-      ],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "Press Information Bureau",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Partnership / Collaboration",
-      "what_happened": "NIPER-Raebareli Concludes Certificate Programme in Regulatory Affairs in Collaboration with Roche Pharma India.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by Press Information Bureau; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "Press Information Bureau",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE94bUt2QWpvZndyMHpsNkIxZE5NNXJReVFUcVEtLTVsdlVqMmdCaVVlVGVldzlydk9vNEs5OXkwc1pac3dZd2pmSG52QXZ4eDJBZTRmdElkdXFzOWRqNjhSbFUxNVVvQlZkLUpxQ1Z0amVZMTBXTGdfbDV3?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "India",
-      "title": "US trade deal to boost Indian pharma exports, strengthen affordable medicine supply",
-      "description": "US trade deal to boost Indian pharma exports, strengthen affordable medicine supply",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWnBZN05PemZXYnA3cHpvSl9JVkJBcVkxbE1DdmlnVlhpUzJGemx6ckt4Z3RzWkl2U3U3VEk4UGdDWVhfQlNXYzlmMlJXSlVOb1RmSkpDZkFKNWJFMVdLSE5uRE1laFpvUjBld0F2cHlfMC1ydlpKYk5jckt2NWZzZGlCakJfN2hsdVQzMWtzWTZuT2FuTV9KMjZfU3R6b1p4dmstaGtHa3pPMWF0VWFva1pyR0V2NTNXSmNSMWJGWkFZem1VRWU0ZE00Q2VkZnJIVlFTazdoUdIB3AFBVV95cUxPdUNzazdQa2lDcmNHQUVDajNWbEhhWTdKdlYxeUtmSmlLZldMeWE2SDYtbFd5Qngzb1RrQUhacjhIVTAwaXN0cWZwZnVyMS01U094a28wRXJITTBGR0xIOGZxaXhOdkZxLVdzUldXNjdMMmdiMFFkeDYxZ0tYTFJaM2cyazU3QnZ1QWJNem9uaXd2SXo2NG5aV0ZUZm9Fd2dPMzZqLU45bG5JZkJ0dlBXM204LVRiQ3VWOTNEUFVRVEFoWjNibjFFamdhVVdPQjNnbUZCSlB4U1dYcGl6?oc=5",
-      "published": "2026-12-15T10:51:43+00:00",
-      "source": "India Today",
-      "signal": "Watch",
-      "business_area": "Exports / Markets",
-      "priority": "Low",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
-      "md_action": "Monitor the development for further commercial or operational implications.",
-      "companies": [],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "India Today",
-      "source_credibility": "Established",
-      "location": "India",
-      "event_type": "Market / Export Move",
-      "what_happened": "US trade deal to boost Indian pharma exports, strengthen affordable medicine supply.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which target market and product categories are involved, and what access requirements apply?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 3,
-      "fact_status": "Reported by India Today; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "India Today",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWnBZN05PemZXYnA3cHpvSl9JVkJBcVkxbE1DdmlnVlhpUzJGemx6ckt4Z3RzWkl2U3U3VEk4UGdDWVhfQlNXYzlmMlJXSlVOb1RmSkpDZkFKNWJFMVdLSE5uRE1laFpvUjBld0F2cHlfMC1ydlpKYk5jckt2NWZzZGlCakJfN2hsdVQzMWtzWTZuT2FuTV9KMjZfU3R6b1p4dmstaGtHa3pPMWF0VWFva1pyR0V2NTNXSmNSMWJGWkFZem1VRWU0ZE00Q2VkZnJIVlFTazdoUdIB3AFBVV95cUxPdUNzazdQa2lDcmNHQUVDajNWbEhhWTdKdlYxeUtmSmlLZldMeWE2SDYtbFd5Qngzb1RrQUhacjhIVTAwaXN0cWZwZnVyMS01U094a28wRXJITTBGR0xIOGZxaXhOdkZxLVdzUldXNjdMMmdiMFFkeDYxZ0tYTFJaM2cyazU3QnZ1QWJNem9uaXd2SXo2NG5aV0ZUZm9Fd2dPMzZqLU45bG5JZkJ0dlBXM204LVRiQ3VWOTNEUFVRVEFoWjNibjFFamdhVVdPQjNnbUZCSlB4U1dYcGl6?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "Global",
-      "title": "AstraZeneca confirms acquisition of Rhythm Pharma",
-      "description": "AstraZeneca confirms acquisition of Rhythm Pharma",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV3I0dDJMdFN3SjBELU1YaVdpb2lnNnNqZ1A1ZG5NZjQ3V0EtSTZ4RjhlSnNHSFZhQmVRcnRqVTVpYnhaRFBKTjkwbWJkNFlLSzhMR0hMRlM4Rmw2MHVGRmo5ZWJEaEpjNmo2NjBkUDRVZkhFcm1RZldQZW1nUWR0TmFmd1VCNDJhcnE5TjAxTjdGdG9lZ2hiWjVn?oc=5",
-      "published": "2026-12-15T10:09:23+00:00",
-      "source": "The Pharma Letter",
-      "signal": "Watch",
-      "business_area": "Pharma Industry",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The report concerns an ownership change involving Rhythm Pharma and the target company. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting.",
-      "md_action": "Confirm the reported transaction between Rhythm Pharma and the target company, including regulatory/closing status. Review their product portfolios, sites and sourcing model; record a Sri Aditya implication only if a specific customer, supplier, competitor or capacity link is evidenced.",
-      "companies": [
-        "Rhythm Pharma"
-      ],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "The Pharma Letter",
-      "source_credibility": "Established",
-      "location": "Global",
-      "event_type": "Investment / Acquisition",
-      "what_happened": "AstraZeneca confirms acquisition of Rhythm Pharma.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What are the buyer, target, transaction status, product portfolio and facility implications?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by The Pharma Letter; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "The Pharma Letter",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV3I0dDJMdFN3SjBELU1YaVdpb2lnNnNqZ1A1ZG5NZjQ3V0EtSTZ4RjhlSnNHSFZhQmVRcnRqVTVpYnhaRFBKTjkwbWJkNFlLSzhMR0hMRlM4Rmw2MHVGRmo5ZWJEaEpjNmo2NjBkUDRVZkhFcm1RZldQZW1nUWR0TmFmd1VCNDJhcnE5TjAxTjdGdG9lZ2hiWjVn?oc=5"
         }
       ]
     }
