@@ -1,52 +1,14 @@
 {
-  "updated": "2026-12-18T02:44:58.446264+00:00",
+  "updated": "2026-12-18T08:55:20.250475+00:00",
   "engine_version": "3.11.2",
-  "article_count": 9,
+  "article_count": 6,
   "opportunity_count": 0,
   "risk_count": 0,
-  "watch_count": 7,
+  "watch_count": 5,
   "high_priority_count": 0,
   "successful_feeds": 20,
   "failed_feeds": 0,
   "must_know": [
-    {
-      "category": "Global",
-      "title": "Rosemont Pharmaceuticals completes acquisition of Aytu BioPharma to accelerate US expansion",
-      "description": "Rosemont Pharmaceuticals completes acquisition of Aytu BioPharma to accelerate US expansion",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZVM5Qm1MQTRJaXd1YVFWWm1Va1p6R0VFX3cyZDg5MkJBcDFNM19kUEprWTVNLWF1RFJqVE1iOWVCUUZDVFJxd1RWQ2pnR2ZUNGNvOXZVZGFMWHB5RlBCRWtCdmpva09vMHVoYmI5MEpMWTJDeFBqd2tsSFFhVk9yY09PV1Iyb1ktSXlickJsemVBTnM2ME84bFlyX0hXY2VZRVE?oc=5",
-      "published": "2026-12-17T14:08:00+00:00",
-      "source": "Yahoo Finance UK",
-      "signal": "Watch",
-      "business_area": "Manufacturing / Plants",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The report concerns an ownership change involving Rosemont Pharmaceuticals and the target company. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting.",
-      "md_action": "Confirm the reported transaction between Rosemont Pharmaceuticals and the target company, including regulatory/closing status. Review their product portfolios, sites and sourcing model; record a Sri Aditya implication only if a specific customer, supplier, competitor or capacity link is evidenced.",
-      "companies": [
-        "Rosemont Pharmaceuticals"
-      ],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "Yahoo Finance UK",
-      "source_credibility": "Standard",
-      "location": "Global",
-      "event_type": "Investment / Acquisition",
-      "what_happened": "Rosemont Pharmaceuticals completes acquisition of Aytu BioPharma to accelerate US expansion.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What are the buyer, target, transaction status, product portfolio and facility implications?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 11,
-      "fact_status": "Reported by Yahoo Finance UK; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "Yahoo Finance UK",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZVM5Qm1MQTRJaXd1YVFWWm1Va1p6R0VFX3cyZDg5MkJBcDFNM19kUEprWTVNLWF1RFJqVE1iOWVCUUZDVFJxd1RWQ2pnR2ZUNGNvOXZVZGFMWHB5RlBCRWtCdmpva09vMHVoYmI5MEpMWTJDeFBqd2tsSFFhVk9yY09PV1Iyb1ktSXlickJsemVBTnM2ME84bFlyX0hXY2VZRVE?oc=5"
-        }
-      ]
-    },
     {
       "category": "Global",
       "title": "North Carolina Draws Pharma-Bio Investment",
@@ -122,6 +84,42 @@
           "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNclBwV1dfZVZlcko2cWhpOHdhMlpWRUNwRVB1Y28xeldBYjhLdzFiZXlBVnktOU1tenhLMmtibTJpRGIxeGVOT3NhU3pLaVItRWdnU3VmODdXdVgzQllUX3BYaXhOcUZtWlNQOE9kZXdCSmpnMjhMTFY2bXNLM1RTWG1HRU1RRmY0ZzVOWU9za2ZpamlsWkJpbGtoT0FBejZW?oc=5"
         }
       ]
+    },
+    {
+      "category": "India",
+      "title": "Akums receives CDSCO approval to manufacture cystic fibrosis drug in India",
+      "description": "Akums receives CDSCO approval to manufacture cystic fibrosis drug in India",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRUJZWmdoUGNETTM2Sk5PR1JpZi1ZaVBzNFdocVRXSi1ERE13bHU4Y2p5Ymxlbk9uY1RCS1Z4VzRVQXd4ek04alFCY1d2WmlNakNyTzNVTUkyYTZEOElmMmwtd0E5OU55OFFPLTVSbmh2R3dtRlRST1BWSmxyWWVUZ0VkLTY1U2UyQURaN3N3LUNVNFd3dVJmQzYtbDhvOWZCUmRtQ3E3VQ?oc=5",
+      "published": "2026-12-16T10:03:54+00:00",
+      "source": "Express Pharma",
+      "signal": "Watch",
+      "business_area": "Regulatory",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "A regulatory approval can change competitive supply or market access; the approved product, manufacturer and market should be verified.",
+      "md_action": "Monitor the regulatory development and check for implications to products, approvals or export markets.",
+      "companies": [],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "Express Pharma",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Regulatory Approval",
+      "what_happened": "Akums receives CDSCO approval to manufacture cystic fibrosis drug in India.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "Which products, facilities, jurisdictions and compliance obligations are explicitly affected?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 9,
+      "fact_status": "Reported by Express Pharma; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "Express Pharma",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRUJZWmdoUGNETTM2Sk5PR1JpZi1ZaVBzNFdocVRXSi1ERE13bHU4Y2p5Ymxlbk9uY1RCS1Z4VzRVQXd4ek04alFCY1d2WmlNakNyTzNVTUkyYTZEOElmMmwtd0E5OU55OFFPLTVSbmh2R3dtRlRST1BWSmxyWWVUZ0VkLTY1U2UyQURaN3N3LUNVNFd3dVJmQzYtbDhvOWZCUmRtQ3E3VQ?oc=5"
+        }
+      ]
     }
   ],
   "business_signals": {
@@ -149,10 +147,10 @@
       "total": 0
     },
     "Exports / Markets": {
-      "watch": 1,
+      "watch": 0,
       "opportunities": 0,
       "risks": 0,
-      "total": 1
+      "total": 0
     },
     "Investment / Expansion": {
       "watch": 1,
@@ -161,10 +159,10 @@
       "total": 1
     },
     "Manufacturing / Plants": {
-      "watch": 1,
+      "watch": 0,
       "opportunities": 0,
       "risks": 0,
-      "total": 1
+      "total": 0
     },
     "Pharma Industry": {
       "watch": 2,
@@ -194,11 +192,6 @@
   "daily_brief": {
     "attention": [
       {
-        "title": "Rosemont Pharmaceuticals completes acquisition of Aytu BioPharma to accelerate US expansion",
-        "signal": "Watch",
-        "why": "The report concerns an ownership change involving Rosemont Pharmaceuticals and the target company. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting."
-      },
-      {
         "title": "North Carolina Draws Pharma-Bio Investment",
         "signal": "Watch",
         "why": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity."
@@ -207,16 +200,21 @@
         "title": "Akums Wins CDSCO Approval For Cystic Fibrosis Drug",
         "signal": "Watch",
         "why": "A regulatory approval can change competitive supply or market access; the approved product, manufacturer and market should be verified."
+      },
+      {
+        "title": "Akums receives CDSCO approval to manufacture cystic fibrosis drug in India",
+        "signal": "Watch",
+        "why": "A regulatory approval can change competitive supply or market access; the approved product, manufacturer and market should be verified."
       }
     ],
     "investigate": [
       {
-        "title": "Rosemont Pharmaceuticals completes acquisition of Aytu BioPharma to accelerate US expansion",
-        "question": "What are the buyer, target, transaction status, product portfolio and facility implications?"
-      },
-      {
         "title": "North Carolina Draws Pharma-Bio Investment",
         "question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?"
+      },
+      {
+        "title": "Akums Wins CDSCO Approval For Cystic Fibrosis Drug",
+        "question": "Which products, facilities, jurisdictions and compliance obligations are explicitly affected?"
       }
     ],
     "management_question": "Which development has the clearest link to our products, customers, suppliers or planned capacity - and what evidence do we need before acting?"
@@ -255,44 +253,10 @@
         {
           "source": "BusinessLine",
           "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRndUSU13bl9pVENQZWFKbnhjbmpwNjZIT21sbXlWTTZfbnFzSVBOaUNWR2drWU5KanFZenN5QXRPNVVjcVZaSGMwT1hsVDJQTnF5VHBtdHVVREFDSnlmNV9MSWRJYXRBenNvZ053d0Jva1hLclZEXzBwdndqVXVSNW1LMHo1RGpjU2h4S0pqMTNfWktkLUFlUG9iaU1VTGQxNDZRTWlSbXh1N1dLSVBrLVBaRG11Nmd6aThKWlFKQlBYbnJWNUdoZ3RjUFR5WUtwVXFGV0lqcWlfOUo4akHSAeQBQVVfeXFMUDBORFJMcWxkU09maTc1RDg3Q2hPdC1nOUdLTGpSLXd6ZG84RjdIaEZMbl9PdFR6SzZHdFJuZHRFV1k5bXVUYXpPMnR3eExYX29sSEZoUEVCdjhYZmthU3hoWHlIWlRfeU41VXBvTzBFemZ1R3hWcjd3YmJ1ZGNScldKSmZLRU9pa1RZZ3Zla1dIUE9WS25GZ18tS1dJV0ZjbEdpTHBBOTA5NTJuN3dwcWlJS3FYamRURUNnZHBHbkl2cmdDWkxnTXEyRkt6c1RreG51UThOb2UwQXcxQmExTHZHdnBx?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "Global",
-      "title": "Rosemont Pharmaceuticals completes acquisition of Aytu BioPharma to accelerate US expansion",
-      "description": "Rosemont Pharmaceuticals completes acquisition of Aytu BioPharma to accelerate US expansion",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZVM5Qm1MQTRJaXd1YVFWWm1Va1p6R0VFX3cyZDg5MkJBcDFNM19kUEprWTVNLWF1RFJqVE1iOWVCUUZDVFJxd1RWQ2pnR2ZUNGNvOXZVZGFMWHB5RlBCRWtCdmpva09vMHVoYmI5MEpMWTJDeFBqd2tsSFFhVk9yY09PV1Iyb1ktSXlickJsemVBTnM2ME84bFlyX0hXY2VZRVE?oc=5",
-      "published": "2026-12-17T14:08:00+00:00",
-      "source": "Yahoo Finance UK",
-      "signal": "Watch",
-      "business_area": "Manufacturing / Plants",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The report concerns an ownership change involving Rosemont Pharmaceuticals and the target company. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting.",
-      "md_action": "Confirm the reported transaction between Rosemont Pharmaceuticals and the target company, including regulatory/closing status. Review their product portfolios, sites and sourcing model; record a Sri Aditya implication only if a specific customer, supplier, competitor or capacity link is evidenced.",
-      "companies": [
-        "Rosemont Pharmaceuticals"
-      ],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "Yahoo Finance UK",
-      "source_credibility": "Standard",
-      "location": "Global",
-      "event_type": "Investment / Acquisition",
-      "what_happened": "Rosemont Pharmaceuticals completes acquisition of Aytu BioPharma to accelerate US expansion.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What are the buyer, target, transaction status, product portfolio and facility implications?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 11,
-      "fact_status": "Reported by Yahoo Finance UK; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
+        },
         {
-          "source": "Yahoo Finance UK",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZVM5Qm1MQTRJaXd1YVFWWm1Va1p6R0VFX3cyZDg5MkJBcDFNM19kUEprWTVNLWF1RFJqVE1iOWVCUUZDVFJxd1RWQ2pnR2ZUNGNvOXZVZGFMWHB5RlBCRWtCdmpva09vMHVoYmI5MEpMWTJDeFBqd2tsSFFhVk9yY09PV1Iyb1ktSXlickJsemVBTnM2ME84bFlyX0hXY2VZRVE?oc=5"
+          "source": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQLUVNSFF2SWVuQXhDNjVFRXpORHVKcjlfWlhHWmxLZkxmcmlQQTBHWmhOdW42MU9tdVZCZlB4bllMWFR4UFRMeWJON0tGd1dKa01Hd2F2RUotQUxNSDJDMXEwaWxqQUpCZ2d6WHlfU2hjQ1Vrc2RXcjl2eFpfdG40NkcwSmgzQ3pEYzlSVTNUYXQ2Qkd0eUdUTkFXV3pxNUJOZFFvYkpoSjNZc2M0M2NGRExGRks0Ry00RjlPb1hDOGNfcHJqQnU3dGZPa2dSRGs0NWxB?oc=5"
         }
       ]
     },
@@ -483,84 +447,6 @@
         {
           "source": "Express Pharma",
           "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRUJZWmdoUGNETTM2Sk5PR1JpZi1ZaVBzNFdocVRXSi1ERE13bHU4Y2p5Ymxlbk9uY1RCS1Z4VzRVQXd4ek04alFCY1d2WmlNakNyTzNVTUkyYTZEOElmMmwtd0E5OU55OFFPLTVSbmh2R3dtRlRST1BWSmxyWWVUZ0VkLTY1U2UyQURaN3N3LUNVNFd3dVJmQzYtbDhvOWZCUmRtQ3E3VQ?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "India",
-      "title": "India–US trade agreement boosts pharma export outlook; industry eyes $20 billion opportunity",
-      "description": "India–US trade agreement boosts pharma export outlook; industry eyes $20 billion opportunity",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZDRlallrbFRIUkxVdjhBZnQtQUVoRkNDSzVSSmowdGJPamFaRlZaM1RTdmRBX2ZaSmdDSFZJV3hJeXdydHRhckpJWThyOERwanVyQmJBZWR2bThfLW50MmFaSEs0WDJxS0tIYi1DUXNpRllaMEtOOEdxaHZPU1NqbzJtdGJEZGFRYkRNclAxSndvSnJHVFBIMHRYT21GQmpQcVE5SDkzMUJGSXE3OE9vSDR4aERuSGs0dmN2OXpLTVJIbmFiNHEzSkoydTRNd9IB1wFBVV95cUxQT0N3QUlob3dzekx1dGN2ZWpmRG8wTWVPSUlBNVVfaExNTlF2LTNqR1FILW1BTGU4c3dZcU5OcTY3WHB1d1NMYVpvZUhpa1cxYTFWRXhEWTZMNEZubVN1SndtYjd2a0NwNHdpTjlzTGVCeXd4RVZxM0ZTWGJLM01DSlM3cG5HTklxNENDSnVTaGFQdUtkcVdOb0ZkR0tXN1JxbnExdFN0UmFuUjd5ZEUyMURpS3lSR082ZEFSNW9BdUJfOS1LVmd4b2VFR1RmeHNrY193cnpzZw?oc=5",
-      "published": "2026-12-16T07:14:12+00:00",
-      "source": "Indian Pharma Post",
-      "signal": "General",
-      "business_area": "Exports / Markets",
-      "priority": "Low",
-      "relevance": "No specific management signal established from the available report.",
-      "why_it_matters": "The development is relevant to the monitored pharma/chemical landscape, but its direct business impact is not yet established.",
-      "md_action": "Monitor for further developments and assess possible business relevance.",
-      "companies": [],
-      "project_signals": [],
-      "numbers": [
-        "20 billion",
-        "$20 billion"
-      ],
-      "source_name": "Indian Pharma Post",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Market / Export Move",
-      "what_happened": "India–US trade agreement boosts pharma export outlook; industry eyes $20 billion opportunity.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which target market and product categories are involved, and what access requirements apply?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 3,
-      "fact_status": "Reported by Indian Pharma Post; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "Indian Pharma Post",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZDRlallrbFRIUkxVdjhBZnQtQUVoRkNDSzVSSmowdGJPamFaRlZaM1RTdmRBX2ZaSmdDSFZJV3hJeXdydHRhckpJWThyOERwanVyQmJBZWR2bThfLW50MmFaSEs0WDJxS0tIYi1DUXNpRllaMEtOOEdxaHZPU1NqbzJtdGJEZGFRYkRNclAxSndvSnJHVFBIMHRYT21GQmpQcVE5SDkzMUJGSXE3OE9vSDR4aERuSGs0dmN2OXpLTVJIbmFiNHEzSkoydTRNd9IB1wFBVV95cUxQT0N3QUlob3dzekx1dGN2ZWpmRG8wTWVPSUlBNVVfaExNTlF2LTNqR1FILW1BTGU4c3dZcU5OcTY3WHB1d1NMYVpvZUhpa1cxYTFWRXhEWTZMNEZubVN1SndtYjd2a0NwNHdpTjlzTGVCeXd4RVZxM0ZTWGJLM01DSlM3cG5HTklxNENDSnVTaGFQdUtkcVdOb0ZkR0tXN1JxbnExdFN0UmFuUjd5ZEUyMURpS3lSR082ZEFSNW9BdUJfOS1LVmd4b2VFR1RmeHNrY193cnpzZw?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "India",
-      "title": "India-US Trade Agreement Secures Tariff-Free Access for $14 Billion in Pharma Exports",
-      "description": "India-US Trade Agreement Secures Tariff-Free Access for $14 Billion in Pharma Exports",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOLUh3ZmNxQmhNcE5MbE14OFY1NGVpQVZ0cnFOUFpvWlRqTnB1T1czMkJPWnNFNmVJYkRHM2QtamlqYk9feHNpb0p1OXlEc3hHVExKNUd6LXljc2VPYTZ4Q0dwc3FlaTRvTEtGd0IwdlRuTXVJTm1qVTF0S3ZvWmw4RXNHd0c2ajVuMjZDMlpESDFXMFhkNW1vNVFibVFRa1h3SG5KOFlGU0EyMUloMmltVnN4OV9lNWdzYlVVbDBhMl9iMlZQYXBialphYlY?oc=5",
-      "published": "2026-12-16T06:10:25+00:00",
-      "source": "SiliconIndia",
-      "signal": "Watch",
-      "business_area": "Exports / Markets",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
-      "md_action": "Monitor the development for further commercial or operational implications.",
-      "companies": [],
-      "project_signals": [],
-      "numbers": [
-        "14 billion",
-        "$14 billion"
-      ],
-      "source_name": "SiliconIndia",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Market / Export Move",
-      "what_happened": "India-US Trade Agreement Secures Tariff-Free Access for $14 Billion in Pharma Exports.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which target market and product categories are involved, and what access requirements apply?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by SiliconIndia; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "SiliconIndia",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOLUh3ZmNxQmhNcE5MbE14OFY1NGVpQVZ0cnFOUFpvWlRqTnB1T1czMkJPWnNFNmVJYkRHM2QtamlqYk9feHNpb0p1OXlEc3hHVExKNUd6LXljc2VPYTZ4Q0dwc3FlaTRvTEtGd0IwdlRuTXVJTm1qVTF0S3ZvWmw4RXNHd0c2ajVuMjZDMlpESDFXMFhkNW1vNVFibVFRa1h3SG5KOFlGU0EyMUloMmltVnN4OV9lNWdzYlVVbDBhMl9iMlZQYXBialphYlY?oc=5"
         }
       ]
     }
