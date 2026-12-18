@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T08:55:20.250475+00:00",
+  "updated": "2026-12-18T15:42:14.847215+00:00",
   "engine_version": "3.11.2",
   "article_count": 6,
   "opportunity_count": 0,
@@ -9,6 +9,44 @@
   "successful_feeds": 20,
   "failed_feeds": 0,
   "must_know": [
+    {
+      "category": "Global",
+      "title": "Kenya eyes pharma investment after hitting WHO milestone",
+      "description": "Kenya eyes pharma investment after hitting WHO milestone",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdk50b3hfbjdqMWxWcE5KWEg2WThpaE9yemYwUXZNZFN6VmVqY3N1bkdRcFZKUW9FaktRU1ZaNFZkNEdYMnVhWnQyRzdsWmpRcVlqSlIyRVZlMUdHWUsteENObm5FcElUMG43NTMzUXFTZll4N2psaGJmTE1MNlI1YVNiZFZFTVdWcHk0cTlpSVptbGN2UXl4UVFTc1lhUWtqb3NsQ2NkTnl0MTRRM3FBSXJSR3NjNTJ6Rkh6SDBB?oc=5",
+      "published": "2026-12-18T13:15:00+00:00",
+      "source": "Business Daily",
+      "signal": "Watch",
+      "business_area": "Investment / Expansion",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
+      "md_action": "Monitor the development for further commercial or operational implications.",
+      "companies": [],
+      "project_signals": [
+        "investment"
+      ],
+      "numbers": [],
+      "source_name": "Business Daily",
+      "source_credibility": "Standard",
+      "location": "Global",
+      "event_type": "Industry Development",
+      "what_happened": "Kenya eyes pharma investment after hitting WHO milestone.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 9,
+      "fact_status": "Reported by Business Daily; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "Business Daily",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdk50b3hfbjdqMWxWcE5KWEg2WThpaE9yemYwUXZNZFN6VmVqY3N1bkdRcFZKUW9FaktRU1ZaNFZkNEdYMnVhWnQyRzdsWmpRcVlqSlIyRVZlMUdHWUsteENObm5FcElUMG43NTMzUXFTZll4N2psaGJmTE1MNlI1YVNiZFZFTVdWcHk0cTlpSVptbGN2UXl4UVFTc1lhUWtqb3NsQ2NkTnl0MTRRM3FBSXJSR3NjNTJ6Rkh6SDBB?oc=5"
+        }
+      ]
+    },
     {
       "category": "Global",
       "title": "North Carolina Draws Pharma-Bio Investment",
@@ -84,42 +122,6 @@
           "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNclBwV1dfZVZlcko2cWhpOHdhMlpWRUNwRVB1Y28xeldBYjhLdzFiZXlBVnktOU1tenhLMmtibTJpRGIxeGVOT3NhU3pLaVItRWdnU3VmODdXdVgzQllUX3BYaXhOcUZtWlNQOE9kZXdCSmpnMjhMTFY2bXNLM1RTWG1HRU1RRmY0ZzVOWU9za2ZpamlsWkJpbGtoT0FBejZW?oc=5"
         }
       ]
-    },
-    {
-      "category": "India",
-      "title": "Akums receives CDSCO approval to manufacture cystic fibrosis drug in India",
-      "description": "Akums receives CDSCO approval to manufacture cystic fibrosis drug in India",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRUJZWmdoUGNETTM2Sk5PR1JpZi1ZaVBzNFdocVRXSi1ERE13bHU4Y2p5Ymxlbk9uY1RCS1Z4VzRVQXd4ek04alFCY1d2WmlNakNyTzNVTUkyYTZEOElmMmwtd0E5OU55OFFPLTVSbmh2R3dtRlRST1BWSmxyWWVUZ0VkLTY1U2UyQURaN3N3LUNVNFd3dVJmQzYtbDhvOWZCUmRtQ3E3VQ?oc=5",
-      "published": "2026-12-16T10:03:54+00:00",
-      "source": "Express Pharma",
-      "signal": "Watch",
-      "business_area": "Regulatory",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "A regulatory approval can change competitive supply or market access; the approved product, manufacturer and market should be verified.",
-      "md_action": "Monitor the regulatory development and check for implications to products, approvals or export markets.",
-      "companies": [],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "Express Pharma",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Regulatory Approval",
-      "what_happened": "Akums receives CDSCO approval to manufacture cystic fibrosis drug in India.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which products, facilities, jurisdictions and compliance obligations are explicitly affected?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by Express Pharma; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "Express Pharma",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRUJZWmdoUGNETTM2Sk5PR1JpZi1ZaVBzNFdocVRXSi1ERE13bHU4Y2p5Ymxlbk9uY1RCS1Z4VzRVQXd4ek04alFCY1d2WmlNakNyTzNVTUkyYTZEOElmMmwtd0E5OU55OFFPLTVSbmh2R3dtRlRST1BWSmxyWWVUZ0VkLTY1U2UyQURaN3N3LUNVNFd3dVJmQzYtbDhvOWZCUmRtQ3E3VQ?oc=5"
-        }
-      ]
     }
   ],
   "business_signals": {
@@ -153,10 +155,10 @@
       "total": 0
     },
     "Investment / Expansion": {
-      "watch": 1,
+      "watch": 2,
       "opportunities": 0,
       "risks": 0,
-      "total": 1
+      "total": 2
     },
     "Manufacturing / Plants": {
       "watch": 0,
@@ -171,10 +173,10 @@
       "total": 2
     },
     "Regulatory": {
-      "watch": 2,
+      "watch": 1,
       "opportunities": 0,
       "risks": 0,
-      "total": 2
+      "total": 1
     },
     "Specialty Chemicals": {
       "watch": 0,
@@ -192,6 +194,11 @@
   "daily_brief": {
     "attention": [
       {
+        "title": "Kenya eyes pharma investment after hitting WHO milestone",
+        "signal": "Watch",
+        "why": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity."
+      },
+      {
         "title": "North Carolina Draws Pharma-Bio Investment",
         "signal": "Watch",
         "why": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity."
@@ -200,26 +207,59 @@
         "title": "Akums Wins CDSCO Approval For Cystic Fibrosis Drug",
         "signal": "Watch",
         "why": "A regulatory approval can change competitive supply or market access; the approved product, manufacturer and market should be verified."
-      },
-      {
-        "title": "Akums receives CDSCO approval to manufacture cystic fibrosis drug in India",
-        "signal": "Watch",
-        "why": "A regulatory approval can change competitive supply or market access; the approved product, manufacturer and market should be verified."
       }
     ],
     "investigate": [
       {
-        "title": "North Carolina Draws Pharma-Bio Investment",
+        "title": "Kenya eyes pharma investment after hitting WHO milestone",
         "question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?"
       },
       {
-        "title": "Akums Wins CDSCO Approval For Cystic Fibrosis Drug",
-        "question": "Which products, facilities, jurisdictions and compliance obligations are explicitly affected?"
+        "title": "North Carolina Draws Pharma-Bio Investment",
+        "question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?"
       }
     ],
     "management_question": "Which development has the clearest link to our products, customers, suppliers or planned capacity - and what evidence do we need before acting?"
   },
   "articles": [
+    {
+      "category": "Global",
+      "title": "Kenya eyes pharma investment after hitting WHO milestone",
+      "description": "Kenya eyes pharma investment after hitting WHO milestone",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdk50b3hfbjdqMWxWcE5KWEg2WThpaE9yemYwUXZNZFN6VmVqY3N1bkdRcFZKUW9FaktRU1ZaNFZkNEdYMnVhWnQyRzdsWmpRcVlqSlIyRVZlMUdHWUsteENObm5FcElUMG43NTMzUXFTZll4N2psaGJmTE1MNlI1YVNiZFZFTVdWcHk0cTlpSVptbGN2UXl4UVFTc1lhUWtqb3NsQ2NkTnl0MTRRM3FBSXJSR3NjNTJ6Rkh6SDBB?oc=5",
+      "published": "2026-12-18T13:15:00+00:00",
+      "source": "Business Daily",
+      "signal": "Watch",
+      "business_area": "Investment / Expansion",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
+      "md_action": "Monitor the development for further commercial or operational implications.",
+      "companies": [],
+      "project_signals": [
+        "investment"
+      ],
+      "numbers": [],
+      "source_name": "Business Daily",
+      "source_credibility": "Standard",
+      "location": "Global",
+      "event_type": "Industry Development",
+      "what_happened": "Kenya eyes pharma investment after hitting WHO milestone.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 9,
+      "fact_status": "Reported by Business Daily; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "Business Daily",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdk50b3hfbjdqMWxWcE5KWEg2WThpaE9yemYwUXZNZFN6VmVqY3N1bkdRcFZKUW9FaktRU1ZaNFZkNEdYMnVhWnQyRzdsWmpRcVlqSlIyRVZlMUdHWUsteENObm5FcElUMG43NTMzUXFTZll4N2psaGJmTE1MNlI1YVNiZFZFTVdWcHk0cTlpSVptbGN2UXl4UVFTc1lhUWtqb3NsQ2NkTnl0MTRRM3FBSXJSR3NjNTJ6Rkh6SDBB?oc=5"
+        }
+      ]
+    },
     {
       "category": "India",
       "title": "India-EU FTA: Pharma gets IPR safeguards, medtech eyes export and technology gains",
@@ -253,10 +293,6 @@
         {
           "source": "BusinessLine",
           "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRndUSU13bl9pVENQZWFKbnhjbmpwNjZIT21sbXlWTTZfbnFzSVBOaUNWR2drWU5KanFZenN5QXRPNVVjcVZaSGMwT1hsVDJQTnF5VHBtdHVVREFDSnlmNV9MSWRJYXRBenNvZ053d0Jva1hLclZEXzBwdndqVXVSNW1LMHo1RGpjU2h4S0pqMTNfWktkLUFlUG9iaU1VTGQxNDZRTWlSbXh1N1dLSVBrLVBaRG11Nmd6aThKWlFKQlBYbnJWNUdoZ3RjUFR5WUtwVXFGV0lqcWlfOUo4akHSAeQBQVVfeXFMUDBORFJMcWxkU09maTc1RDg3Q2hPdC1nOUdLTGpSLXd6ZG84RjdIaEZMbl9PdFR6SzZHdFJuZHRFV1k5bXVUYXpPMnR3eExYX29sSEZoUEVCdjhYZmthU3hoWHlIWlRfeU41VXBvTzBFemZ1R3hWcjd3YmJ1ZGNScldKSmZLRU9pa1RZZ3Zla1dIUE9WS25GZ18tS1dJV0ZjbEdpTHBBOTA5NTJuN3dwcWlJS3FYamRURUNnZHBHbkl2cmdDWkxnTXEyRkt6c1RreG51UThOb2UwQXcxQmExTHZHdnBx?oc=5"
-        },
-        {
-          "source": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQLUVNSFF2SWVuQXhDNjVFRXpORHVKcjlfWlhHWmxLZkxmcmlQQTBHWmhOdW42MU9tdVZCZlB4bllMWFR4UFRMeWJON0tGd1dKa01Hd2F2RUotQUxNSDJDMXEwaWxqQUpCZ2d6WHlfU2hjQ1Vrc2RXcjl2eFpfdG40NkcwSmgzQ3pEYzlSVTNUYXQ2Qkd0eUdUTkFXV3pxNUJOZFFvYkpoSjNZc2M0M2NGRExGRks0Ry00RjlPb1hDOGNfcHJqQnU3dGZPa2dSRGs0NWxB?oc=5"
         }
       ]
     },
@@ -297,6 +333,46 @@
         {
           "source": "Industrial Info Resources",
           "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbjVPOWExNUcxbE85TjJFMGNJM1NqU2dJMVNGWDRFbEYwcE1kWGtOMUM0RGFsb0RQMDBSQS1LRTBXM1ZrN284T1NZQ3dHQXdWRFlMcWhteUdlWDFVR25EeFhiMUpQVHhyUmVWa3VlOVc3TGMzZ2pDVWxyTmx6YkRlclFFVEhrTXBHelFEQ1EwM3pOQVJPR1lsZkpB?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "Global",
+      "title": "WuXi Biologics Ireland Wins Partnership Alliance of the Year at the 2026 Pharma Industry Awards",
+      "description": "WuXi Biologics Ireland Wins Partnership Alliance of the Year at the 2026 Pharma Industry Awards",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRGV4M0NQYU56cEVPQ1BuNUtjdlFncURHSG1SMmkybi1rdVozYmwtVUp3aWZBdmZ0U3JZVzNELTJsQzhNbi10ZGdIbklLb1NvXzRRdEh5NWFMWGZQTlU0OHdLRzJqSlZZN3FBNndzZnJyenlyN0hfYjQyYjByd1BWMmwyaTY0Sk1WTzdVUE9YS3BfTFZHXzhyQTg5MG92U3U5bU9iRkNxeDBHclhoNmV0MWZzNFBXWlFZMmlVMXctdEhkZlZpbHAzZEVQd3QtM2U5?oc=5",
+      "published": "2026-12-17T09:44:22+00:00",
+      "source": "BioSpace",
+      "signal": "Watch",
+      "business_area": "Pharma Industry",
+      "priority": "Low",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established.",
+      "md_action": "Identify the organisations, technology or product scope, geography and whether the arrangement covers APIs, intermediates or contract manufacturing. Keep it as market context unless a direct customer, supplier or product link is evidenced.",
+      "companies": [],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "BioSpace",
+      "source_credibility": "Standard",
+      "location": "Global",
+      "event_type": "Partnership / Collaboration",
+      "what_happened": "WuXi Biologics Ireland Wins Partnership Alliance of the Year at the 2026 Pharma Industry Awards.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 3,
+      "fact_status": "Reported by BioSpace; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "BioSpace",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRGV4M0NQYU56cEVPQ1BuNUtjdlFncURHSG1SMmkybi1rdVozYmwtVUp3aWZBdmZ0U3JZVzNELTJsQzhNbi10ZGdIbklLb1NvXzRRdEh5NWFMWGZQTlU0OHdLRzJqSlZZN3FBNndzZnJyenlyN0hfYjQyYjByd1BWMmwyaTY0Sk1WTzdVUE9YS3BfTFZHXzhyQTg5MG92U3U5bU9iRkNxeDBHclhoNmV0MWZzNFBXWlFZMmlVMXctdEhkZlZpbHAzZEVQd3QtM2U5?oc=5"
+        },
+        {
+          "source": "Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUkVrZi1kQzR3T1dueEtyYXlOdkl0RkF2ZzN5VmJXcENxeU9kWjd5eTBqcVVRUTA2ejJWelJSd1hJNzJmc2Z6ZW0xYkVUWTRYMWU0NnBxZUlnanRyU0U4WmFNbU50M3F0TnRTSTNVc01RZzB4VHNuMzRmc3VRb0xobUdWVEhhMXlQNFdudG9DLXBsZw?oc=5"
         }
       ]
     },
@@ -339,46 +415,6 @@
       ]
     },
     {
-      "category": "Global",
-      "title": "WuXi Biologics Ireland Wins Partnership Alliance of the Year at the 2026 Pharma Industry Awards",
-      "description": "WuXi Biologics Ireland Wins Partnership Alliance of the Year at the 2026 Pharma Industry Awards",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVUJXanVieV9zSjZKSldMOW1XeGxicXRXZnFBS2V3VDVGMFRuZVFBTGR4Z04yVmhMdXgtZGd4dER5NHF2QVVxanVqYl9jSW50TkpEOW5OekdKRENkUU4zWFpVTXM3dGRsT0hqcE9XQ21CUmk0SEtSdXZJaExSdm5qVXRkZGFVUGJTeUFCdVhtSjZMZ0RHNTBsWElSMXd1c3BVRzNnODdaTFk2U0hHdWZMX1ByYXJjZmFkeE9tR2k2dEZJN1V3Vm9PSTkxSmE0YzVSWnJNY1hn?oc=5",
-      "published": "2026-12-17T06:21:16+00:00",
-      "source": "The Malaysian Reserve",
-      "signal": "Watch",
-      "business_area": "Pharma Industry",
-      "priority": "Low",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established.",
-      "md_action": "Identify the organisations, technology or product scope, geography and whether the arrangement covers APIs, intermediates or contract manufacturing. Keep it as market context unless a direct customer, supplier or product link is evidenced.",
-      "companies": [],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "The Malaysian Reserve",
-      "source_credibility": "Standard",
-      "location": "Global",
-      "event_type": "Partnership / Collaboration",
-      "what_happened": "WuXi Biologics Ireland Wins Partnership Alliance of the Year at the 2026 Pharma Industry Awards.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 3,
-      "fact_status": "Reported by The Malaysian Reserve; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "The Malaysian Reserve",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVUJXanVieV9zSjZKSldMOW1XeGxicXRXZnFBS2V3VDVGMFRuZVFBTGR4Z04yVmhMdXgtZGd4dER5NHF2QVVxanVqYl9jSW50TkpEOW5OekdKRENkUU4zWFpVTXM3dGRsT0hqcE9XQ21CUmk0SEtSdXZJaExSdm5qVXRkZGFVUGJTeUFCdVhtSjZMZ0RHNTBsWElSMXd1c3BVRzNnODdaTFk2U0hHdWZMX1ByYXJjZmFkeE9tR2k2dEZJN1V3Vm9PSTkxSmE0YzVSWnJNY1hn?oc=5"
-        },
-        {
-          "source": "Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUkVrZi1kQzR3T1dueEtyYXlOdkl0RkF2ZzN5VmJXcENxeU9kWjd5eTBqcVVRUTA2ejJWelJSd1hJNzJmc2Z6ZW0xYkVUWTRYMWU0NnBxZUlnanRyU0U4WmFNbU50M3F0TnRTSTNVc01RZzB4VHNuMzRmc3VRb0xobUdWVEhhMXlQNFdudG9DLXBsZw?oc=5"
-        }
-      ]
-    },
-    {
       "category": "India",
       "title": "Akums Wins CDSCO Approval For Cystic Fibrosis Drug",
       "description": "Akums Wins CDSCO Approval For Cystic Fibrosis Drug",
@@ -411,42 +447,6 @@
         {
           "source": "BW Healthcare World",
           "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNclBwV1dfZVZlcko2cWhpOHdhMlpWRUNwRVB1Y28xeldBYjhLdzFiZXlBVnktOU1tenhLMmtibTJpRGIxeGVOT3NhU3pLaVItRWdnU3VmODdXdVgzQllUX3BYaXhOcUZtWlNQOE9kZXdCSmpnMjhMTFY2bXNLM1RTWG1HRU1RRmY0ZzVOWU9za2ZpamlsWkJpbGtoT0FBejZW?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "India",
-      "title": "Akums receives CDSCO approval to manufacture cystic fibrosis drug in India",
-      "description": "Akums receives CDSCO approval to manufacture cystic fibrosis drug in India",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRUJZWmdoUGNETTM2Sk5PR1JpZi1ZaVBzNFdocVRXSi1ERE13bHU4Y2p5Ymxlbk9uY1RCS1Z4VzRVQXd4ek04alFCY1d2WmlNakNyTzNVTUkyYTZEOElmMmwtd0E5OU55OFFPLTVSbmh2R3dtRlRST1BWSmxyWWVUZ0VkLTY1U2UyQURaN3N3LUNVNFd3dVJmQzYtbDhvOWZCUmRtQ3E3VQ?oc=5",
-      "published": "2026-12-16T10:03:54+00:00",
-      "source": "Express Pharma",
-      "signal": "Watch",
-      "business_area": "Regulatory",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "A regulatory approval can change competitive supply or market access; the approved product, manufacturer and market should be verified.",
-      "md_action": "Monitor the regulatory development and check for implications to products, approvals or export markets.",
-      "companies": [],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "Express Pharma",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Regulatory Approval",
-      "what_happened": "Akums receives CDSCO approval to manufacture cystic fibrosis drug in India.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which products, facilities, jurisdictions and compliance obligations are explicitly affected?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by Express Pharma; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "Express Pharma",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRUJZWmdoUGNETTM2Sk5PR1JpZi1ZaVBzNFdocVRXSi1ERE13bHU4Y2p5Ymxlbk9uY1RCS1Z4VzRVQXd4ek04alFCY1d2WmlNakNyTzNVTUkyYTZEOElmMmwtd0E5OU55OFFPLTVSbmh2R3dtRlRST1BWSmxyWWVUZ0VkLTY1U2UyQURaN3N3LUNVNFd3dVJmQzYtbDhvOWZCUmRtQ3E3VQ?oc=5"
         }
       ]
     }
