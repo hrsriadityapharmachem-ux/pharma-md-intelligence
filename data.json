@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-18T15:42:14.847215+00:00",
+  "updated": "2026-12-18T23:42:30.953283+00:00",
   "engine_version": "3.11.2",
-  "article_count": 6,
+  "article_count": 5,
   "opportunity_count": 0,
   "risk_count": 0,
-  "watch_count": 5,
+  "watch_count": 4,
   "high_priority_count": 0,
   "successful_feeds": 20,
   "failed_feeds": 0,
@@ -167,10 +167,10 @@
       "total": 0
     },
     "Pharma Industry": {
-      "watch": 2,
+      "watch": 1,
       "opportunities": 0,
       "risks": 0,
-      "total": 2
+      "total": 1
     },
     "Regulatory": {
       "watch": 1,
@@ -373,44 +373,6 @@
         {
           "source": "Yahoo! Finance Canada",
           "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUkVrZi1kQzR3T1dueEtyYXlOdkl0RkF2ZzN5VmJXcENxeU9kWjd5eTBqcVVRUTA2ejJWelJSd1hJNzJmc2Z6ZW0xYkVUWTRYMWU0NnBxZUlnanRyU0U4WmFNbU50M3F0TnRTSTNVc01RZzB4VHNuMzRmc3VRb0xobUdWVEhhMXlQNFdudG9DLXBsZw?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "Global",
-      "title": "XtalPi and JW Holdings announce partnership to roll out Physical AI Labs for pharma and materials discovery in South Korea",
-      "description": "XtalPi and JW Holdings announce partnership to roll out Physical AI Labs for pharma and materials discovery in South Korea",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPazBaTHh6NTFYN1NkRm4zVHlJUV9uQTNQUGFYZVljb0pFZ0ctSTVtUWZ6N0VTdTA3T1BNdHJBQzJSQjR1amN5bzhiMjNWcm9Za3N6LVlTMEh2clV1Y1hrZmt4N3IwMFdUSWNCU2VtRHVNcUpxZE1UUVAwZEhjV09Zckc5R1JiMUZWSkxKSzlVdUxOOUhfN0gyOWIyeGtJWWNPOW9JOUVIQXhIZkM2TTI5X1o3bUwxNHJlS3BmVjJOTEtaeXp1VG9Denc0eGpwd3lIaXEtQWVQNy16Z0gzb08yemVJOXYxZGVsalliZHpkeHdpdFpKMXI5QjlOY1k5LTV3STVV?oc=5",
-      "published": "2026-12-17T07:27:36+00:00",
-      "source": "BioSpectrum Asia",
-      "signal": "Watch",
-      "business_area": "Pharma Industry",
-      "priority": "Low",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established.",
-      "md_action": "Identify the organisations, technology or product scope, geography and whether the arrangement covers APIs, intermediates or contract manufacturing. Keep it as market context unless a direct customer, supplier or product link is evidenced.",
-      "companies": [
-        "Physical AI Labs"
-      ],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "BioSpectrum Asia",
-      "source_credibility": "Standard",
-      "location": "Global",
-      "event_type": "Partnership / Collaboration",
-      "what_happened": "XtalPi and JW Holdings announce partnership to roll out Physical AI Labs for pharma and materials discovery in South Korea.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 3,
-      "fact_status": "Reported by BioSpectrum Asia; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "BioSpectrum Asia",
-          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPazBaTHh6NTFYN1NkRm4zVHlJUV9uQTNQUGFYZVljb0pFZ0ctSTVtUWZ6N0VTdTA3T1BNdHJBQzJSQjR1amN5bzhiMjNWcm9Za3N6LVlTMEh2clV1Y1hrZmt4N3IwMFdUSWNCU2VtRHVNcUpxZE1UUVAwZEhjV09Zckc5R1JiMUZWSkxKSzlVdUxOOUhfN0gyOWIyeGtJWWNPOW9JOUVIQXhIZkM2TTI5X1o3bUwxNHJlS3BmVjJOTEtaeXp1VG9Denc0eGpwd3lIaXEtQWVQNy16Z0gzb08yemVJOXYxZGVsalliZHpkeHdpdFpKMXI5QjlOY1k5LTV3STVV?oc=5"
         }
       ]
     },
