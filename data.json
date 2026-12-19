@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-19T18:54:02.711020+00:00",
+  "updated": "2026-12-19T21:59:30.067988+00:00",
   "engine_version": "3.11.2",
-  "article_count": 2,
+  "article_count": 3,
   "opportunity_count": 1,
   "risk_count": 0,
-  "watch_count": 1,
+  "watch_count": 2,
   "high_priority_count": 0,
   "successful_feeds": 20,
   "failed_feeds": 0,
@@ -42,6 +42,47 @@
         {
           "source": "Indian Pharma Post",
           "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUUdpRWZSRXJMZ2RoOFZjUERSSGpPXzl3VHR1NHF1eWU0dXFXXzZsT2MxOEpNd1JibkFac2lUc0x1a2Z3Y0N1RjZfN05fVFA1ckM5dTY1TmdvTThiRWhmeVQ5OHdUNUVqOUYweFZLRk9HaE8zM2tITE0yRUljSk9NSXpSZ0MxZ2pzRDFGN3hFWFlOUXh1Y3gxaTBXcDnSAaMBQVVfeXFMTnNxdDE5X2pXNnVHbFgtaWZsSUZsRUd1bGdOTlhTSEczRGx1bjlWM3F0UUl1OUVGMFNXcjlUeEdzRlg3U1JhTkMxVUNTNXpnc0FOc0hCLUNBYjhmZ3lWVTQyWHY0eGFEdVplZWVHa3N3RFk5eXVlam9pc0xyT0U2NEgtbkh2WVBxamhRWC1rQzNiWHktalRoaFJUY1pNaUNVcl9OUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "Global",
+      "title": "Aurobindo Pharma acquires 70% stake in US-based Lightning Intermediate I for $115.5 mn",
+      "description": "Aurobindo Pharma acquires 70% stake in US-based Lightning Intermediate I for $115.5 mn",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQaU4ydFYwM3FqTmozMlBqcGFpNFN1M1N5RWVNaVh1NzIyT3NkazN1dXV2T2w3Mnl0NE9yeDFtLUE1d0xrRlFObUMxMlVRY19YY1hMVnRTLVBqUnlWT3E2enF6TlduaVlxUW85N2xjZG0tdE52N2N3QTJreHNqRlB5ZzdfOGZIQl9GVEVCQmwzNVB0T00zaF9vbVBnLS1YRjh4YkxVUXJPa19odVNuNU1zcEZXTGpiQlJzVzQyV3BpQkRTUVRBaVN6OTJRaXhIenZvZk9DYlVBclQ5RjVILUdKUUV4ZExaaWQzUk54bVN1NlJOSFJ4aXNn0gH8AUFVX3lxTE1xcTR4YVZmYnpNQVJVTkk4S0ZQdFlEOGs2aUZuYnFlb25tZGpxSGdPUWlEQUVQN2JmRjBJdWRlRzVRZEl2TEo1SUt0YVFBMmRrUV9aT2VuanlKWUphSDJTM0FMWGZpWkVULXdUWmNZTWFKM2hCUGJ2c2t2M0FrdWwyRFBXaTlRSkk0WFQ3ajcxZmZ3S1pUUGpIRkIyYmR0VEI4YWstM1piZnYyX3dMVElCZXhiaTd2RTVPeWhDbmJWVkZIQVZ1UWc2amNpekZVcjdJQldpbE96cmtBWkEtbi1tR09HN2p5MVpjLVFLTzVmYVdnVThNY18xZlJlVw?oc=5",
+      "published": "2026-12-19T15:53:48+00:00",
+      "source": "ET Manufacturing",
+      "signal": "Watch",
+      "business_area": "API / Intermediates",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The report concerns an ownership change involving Aurobindo Pharma and the target company. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting.",
+      "md_action": "Confirm the reported transaction between Aurobindo Pharma and the target company, including regulatory/closing status. Review their product portfolios, sites and sourcing model; record a Sri Aditya implication only if a specific customer, supplier, competitor or capacity link is evidenced.",
+      "companies": [
+        "Aurobindo Pharma"
+      ],
+      "project_signals": [],
+      "numbers": [
+        "115.5 mn",
+        "$115.5 mn"
+      ],
+      "source_name": "ET Manufacturing",
+      "source_credibility": "Standard",
+      "location": "Global",
+      "event_type": "Investment / Acquisition",
+      "what_happened": "Aurobindo Pharma acquires 70% stake in US-based Lightning Intermediate I for $115.5 mn.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What are the buyer, target, transaction status, product portfolio and facility implications?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 11,
+      "fact_status": "Reported by ET Manufacturing; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "ET Manufacturing",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQaU4ydFYwM3FqTmozMlBqcGFpNFN1M1N5RWVNaVh1NzIyT3NkazN1dXV2T2w3Mnl0NE9yeDFtLUE1d0xrRlFObUMxMlVRY19YY1hMVnRTLVBqUnlWT3E2enF6TlduaVlxUW85N2xjZG0tdE52N2N3QTJreHNqRlB5ZzdfOGZIQl9GVEVCQmwzNVB0T00zaF9vbVBnLS1YRjh4YkxVUXJPa19odVNuNU1zcEZXTGpiQlJzVzQyV3BpQkRTUVRBaVN6OTJRaXhIenZvZk9DYlVBclQ5RjVILUdKUUV4ZExaaWQzUk54bVN1NlJOSFJ4aXNn0gH8AUFVX3lxTE1xcTR4YVZmYnpNQVJVTkk4S0ZQdFlEOGs2aUZuYnFlb25tZGpxSGdPUWlEQUVQN2JmRjBJdWRlRzVRZEl2TEo1SUt0YVFBMmRrUV9aT2VuanlKWUphSDJTM0FMWGZpWkVULXdUWmNZTWFKM2hCUGJ2c2t2M0FrdWwyRFBXaTlRSkk0WFQ3ajcxZmZ3S1pUUGpIRkIyYmR0VEI4YWstM1piZnYyX3dMVElCZXhiaTd2RTVPeWhDbmJWVkZIQVZ1UWc2amNpekZVcjdJQldpbE96cmtBWkEtbi1tR09HN2p5MVpjLVFLTzVmYVdnVThNY18xZlJlVw?oc=5"
         }
       ]
     },
@@ -97,10 +138,10 @@
   },
   "business_signal_breakdown": {
     "API / Intermediates": {
-      "watch": 0,
+      "watch": 1,
       "opportunities": 1,
       "risks": 0,
-      "total": 1
+      "total": 2
     },
     "CDMO / Contract Manufacturing": {
       "watch": 0,
@@ -159,6 +200,11 @@
         "why": "the agreement may create a new customer, supplier or outsourcing requirement. The contracted products, volumes and geography need to be established before treating it as a lead."
       },
       {
+        "title": "Aurobindo Pharma acquires 70% stake in US-based Lightning Intermediate I for $115.5 mn",
+        "signal": "Watch",
+        "why": "The report concerns an ownership change involving Aurobindo Pharma and the target company. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting."
+      },
+      {
         "title": "Kenya eyes pharma investment after hitting WHO milestone",
         "signal": "Watch",
         "why": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity."
@@ -170,13 +216,54 @@
         "question": "Which products, volumes, counterparties and territories are covered by the agreement?"
       },
       {
-        "title": "Kenya eyes pharma investment after hitting WHO milestone",
-        "question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?"
+        "title": "Aurobindo Pharma acquires 70% stake in US-based Lightning Intermediate I for $115.5 mn",
+        "question": "What are the buyer, target, transaction status, product portfolio and facility implications?"
       }
     ],
     "management_question": "Which development has the clearest link to our products, customers, suppliers or planned capacity - and what evidence do we need before acting?"
   },
   "articles": [
+    {
+      "category": "Global",
+      "title": "Aurobindo Pharma acquires 70% stake in US-based Lightning Intermediate I for $115.5 mn",
+      "description": "Aurobindo Pharma acquires 70% stake in US-based Lightning Intermediate I for $115.5 mn",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQaU4ydFYwM3FqTmozMlBqcGFpNFN1M1N5RWVNaVh1NzIyT3NkazN1dXV2T2w3Mnl0NE9yeDFtLUE1d0xrRlFObUMxMlVRY19YY1hMVnRTLVBqUnlWT3E2enF6TlduaVlxUW85N2xjZG0tdE52N2N3QTJreHNqRlB5ZzdfOGZIQl9GVEVCQmwzNVB0T00zaF9vbVBnLS1YRjh4YkxVUXJPa19odVNuNU1zcEZXTGpiQlJzVzQyV3BpQkRTUVRBaVN6OTJRaXhIenZvZk9DYlVBclQ5RjVILUdKUUV4ZExaaWQzUk54bVN1NlJOSFJ4aXNn0gH8AUFVX3lxTE1xcTR4YVZmYnpNQVJVTkk4S0ZQdFlEOGs2aUZuYnFlb25tZGpxSGdPUWlEQUVQN2JmRjBJdWRlRzVRZEl2TEo1SUt0YVFBMmRrUV9aT2VuanlKWUphSDJTM0FMWGZpWkVULXdUWmNZTWFKM2hCUGJ2c2t2M0FrdWwyRFBXaTlRSkk0WFQ3ajcxZmZ3S1pUUGpIRkIyYmR0VEI4YWstM1piZnYyX3dMVElCZXhiaTd2RTVPeWhDbmJWVkZIQVZ1UWc2amNpekZVcjdJQldpbE96cmtBWkEtbi1tR09HN2p5MVpjLVFLTzVmYVdnVThNY18xZlJlVw?oc=5",
+      "published": "2026-12-19T15:53:48+00:00",
+      "source": "ET Manufacturing",
+      "signal": "Watch",
+      "business_area": "API / Intermediates",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The report concerns an ownership change involving Aurobindo Pharma and the target company. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting.",
+      "md_action": "Confirm the reported transaction between Aurobindo Pharma and the target company, including regulatory/closing status. Review their product portfolios, sites and sourcing model; record a Sri Aditya implication only if a specific customer, supplier, competitor or capacity link is evidenced.",
+      "companies": [
+        "Aurobindo Pharma"
+      ],
+      "project_signals": [],
+      "numbers": [
+        "115.5 mn",
+        "$115.5 mn"
+      ],
+      "source_name": "ET Manufacturing",
+      "source_credibility": "Standard",
+      "location": "Global",
+      "event_type": "Investment / Acquisition",
+      "what_happened": "Aurobindo Pharma acquires 70% stake in US-based Lightning Intermediate I for $115.5 mn.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What are the buyer, target, transaction status, product portfolio and facility implications?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 11,
+      "fact_status": "Reported by ET Manufacturing; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "ET Manufacturing",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQaU4ydFYwM3FqTmozMlBqcGFpNFN1M1N5RWVNaVh1NzIyT3NkazN1dXV2T2w3Mnl0NE9yeDFtLUE1d0xrRlFObUMxMlVRY19YY1hMVnRTLVBqUnlWT3E2enF6TlduaVlxUW85N2xjZG0tdE52N2N3QTJreHNqRlB5ZzdfOGZIQl9GVEVCQmwzNVB0T00zaF9vbVBnLS1YRjh4YkxVUXJPa19odVNuNU1zcEZXTGpiQlJzVzQyV3BpQkRTUVRBaVN6OTJRaXhIenZvZk9DYlVBclQ5RjVILUdKUUV4ZExaaWQzUk54bVN1NlJOSFJ4aXNn0gH8AUFVX3lxTE1xcTR4YVZmYnpNQVJVTkk4S0ZQdFlEOGs2aUZuYnFlb25tZGpxSGdPUWlEQUVQN2JmRjBJdWRlRzVRZEl2TEo1SUt0YVFBMmRrUV9aT2VuanlKWUphSDJTM0FMWGZpWkVULXdUWmNZTWFKM2hCUGJ2c2t2M0FrdWwyRFBXaTlRSkk0WFQ3ajcxZmZ3S1pUUGpIRkIyYmR0VEI4YWstM1piZnYyX3dMVElCZXhiaTd2RTVPeWhDbmJWVkZIQVZ1UWc2amNpekZVcjdJQldpbE96cmtBWkEtbi1tR09HN2p5MVpjLVFLTzVmYVdnVThNY18xZlJlVw?oc=5"
+        }
+      ]
+    },
     {
       "category": "India",
       "title": "EUROAPI secures six-year API supply deal with Sanofi",
