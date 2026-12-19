@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-19T08:40:37.237850+00:00",
+  "updated": "2026-12-19T14:42:01.892196+00:00",
   "engine_version": "3.11.2",
-  "article_count": 6,
+  "article_count": 2,
   "opportunity_count": 1,
   "risk_count": 0,
-  "watch_count": 4,
+  "watch_count": 1,
   "high_priority_count": 0,
   "successful_feeds": 20,
   "failed_feeds": 0,
@@ -42,45 +42,6 @@
         {
           "source": "Indian Pharma Post",
           "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUUdpRWZSRXJMZ2RoOFZjUERSSGpPXzl3VHR1NHF1eWU0dXFXXzZsT2MxOEpNd1JibkFac2lUc0x1a2Z3Y0N1RjZfN05fVFA1ckM5dTY1TmdvTThiRWhmeVQ5OHdUNUVqOUYweFZLRk9HaE8zM2tITE0yRUljSk9NSXpSZ0MxZ2pzRDFGN3hFWFlOUXh1Y3gxaTBXcDnSAaMBQVVfeXFMTnNxdDE5X2pXNnVHbFgtaWZsSUZsRUd1bGdOTlhTSEczRGx1bjlWM3F0UUl1OUVGMFNXcjlUeEdzRlg3U1JhTkMxVUNTNXpnc0FOc0hCLUNBYjhmZ3lWVTQyWHY0eGFEdVplZWVHa3N3RFk5eXVlam9pc0xyT0U2NEgtbkh2WVBxamhRWC1rQzNiWHktalRoaFJUY1pNaUNVcl9OUQ?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "India",
-      "title": "Aurobindo acquires US supplements firm Lightning Intermediate for $115 Mn upfront",
-      "description": "Aurobindo acquires US supplements firm Lightning Intermediate for $115 Mn upfront",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNLWs1R1poblJ6RE1oZU5LZWg3QzM5d2hjSTkwMHVRRF9MbzZ2VktyOXhuOGNHOW5sX1Z1bUtkQ3VZOXkxNFRqVllPdmgyNVRkVGN5V1NHZ200Y1B2Vm1FVGdzeVJLVFFKQlJZQmV2VkRKbk1UNnNmQlRrTHhIVWR0TWwxRWgzLUZUbjI1aVR2NVpuOVlQVWRQXzNpb1RPN2dINDhsSWdiWVAxenRpSTZpbnJvODJ2S1hHY25vVXY2ekh6VVBzdnd4TmVoY2lrOFVORFRfTlhRcVQxY0VZSk1HX3NZYzFvcl9kUGhxSVprZzJXSnJ3d1Bj0gH8AUFVX3lxTE1ILWprSlhwbl9hdjRQSUFBdi1yVW9Qa2RhWnc0MWY3UXBCeU12ZnR1SHJfVVdzVXdLQmZpN1lUa3B0c1FoZ05hVl96R3BTMDZZMWFuTUhmbTM3Qm44OS1nSXUwWGt5cklnd3owNzVNMF9jNkNuNThGckRSYjVRcjN5cXp0RDkxT3o2ZEJ6Z0NJdTJMSFlRTFBoY281LUhRSUc4Z0FGRGltYWoyS1V6ZmF0TkptQjRhbU5oUkM3UHU3cGlBNXJPaV85NVp6RC1fQWkyYWx4RHU0TU1SRzh4T2I4bER1MU9RZnZ1YTFNQTRKUmJnQjE1azB5b0xKNg?oc=5",
-      "published": "2026-12-19T07:49:37+00:00",
-      "source": "ETPharma",
-      "signal": "Watch",
-      "business_area": "API / Intermediates",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The report concerns an ownership change involving the reported buyer and the target company. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting.",
-      "md_action": "Confirm the reported transaction between the reported buyer and the target company, including regulatory/closing status. Review their product portfolios, sites and sourcing model; record a Sri Aditya implication only if a specific customer, supplier, competitor or capacity link is evidenced.",
-      "companies": [],
-      "project_signals": [],
-      "numbers": [
-        "115 mn",
-        "$115 mn"
-      ],
-      "source_name": "ETPharma",
-      "source_credibility": "Established",
-      "location": "India",
-      "event_type": "Investment / Acquisition",
-      "what_happened": "Aurobindo acquires US supplements firm Lightning Intermediate for $115 Mn upfront.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What are the buyer, target, transaction status, product portfolio and facility implications?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 11,
-      "fact_status": "Reported by ETPharma; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "ETPharma",
-          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNLWs1R1poblJ6RE1oZU5LZWg3QzM5d2hjSTkwMHVRRF9MbzZ2VktyOXhuOGNHOW5sX1Z1bUtkQ3VZOXkxNFRqVllPdmgyNVRkVGN5V1NHZ200Y1B2Vm1FVGdzeVJLVFFKQlJZQmV2VkRKbk1UNnNmQlRrTHhIVWR0TWwxRWgzLUZUbjI1aVR2NVpuOVlQVWRQXzNpb1RPN2dINDhsSWdiWVAxenRpSTZpbnJvODJ2S1hHY25vVXY2ekh6VVBzdnd4TmVoY2lrOFVORFRfTlhRcVQxY0VZSk1HX3NZYzFvcl9kUGhxSVprZzJXSnJ3d1Bj0gH8AUFVX3lxTE1ILWprSlhwbl9hdjRQSUFBdi1yVW9Qa2RhWnc0MWY3UXBCeU12ZnR1SHJfVVdzVXdLQmZpN1lUa3B0c1FoZ05hVl96R3BTMDZZMWFuTUhmbTM3Qm44OS1nSXUwWGt5cklnd3owNzVNMF9jNkNuNThGckRSYjVRcjN5cXp0RDkxT3o2ZEJ6Z0NJdTJMSFlRTFBoY281LUhRSUc4Z0FGRGltYWoyS1V6ZmF0TkptQjRhbU5oUkM3UHU3cGlBNXJPaV85NVp6RC1fQWkyYWx4RHU0TU1SRzh4T2I4bER1MU9RZnZ1YTFNQTRKUmJnQjE1azB5b0xKNg?oc=5"
         }
       ]
     },
@@ -136,10 +97,10 @@
   },
   "business_signal_breakdown": {
     "API / Intermediates": {
-      "watch": 1,
+      "watch": 0,
       "opportunities": 1,
       "risks": 0,
-      "total": 2
+      "total": 1
     },
     "CDMO / Contract Manufacturing": {
       "watch": 0,
@@ -154,10 +115,10 @@
       "total": 0
     },
     "Investment / Expansion": {
-      "watch": 2,
+      "watch": 1,
       "opportunities": 0,
       "risks": 0,
-      "total": 2
+      "total": 1
     },
     "Manufacturing / Plants": {
       "watch": 0,
@@ -166,10 +127,10 @@
       "total": 0
     },
     "Pharma Industry": {
-      "watch": 1,
+      "watch": 0,
       "opportunities": 0,
       "risks": 0,
-      "total": 1
+      "total": 0
     },
     "Regulatory": {
       "watch": 0,
@@ -198,11 +159,6 @@
         "why": "the agreement may create a new customer, supplier or outsourcing requirement. The contracted products, volumes and geography need to be established before treating it as a lead."
       },
       {
-        "title": "Aurobindo acquires US supplements firm Lightning Intermediate for $115 Mn upfront",
-        "signal": "Watch",
-        "why": "The report concerns an ownership change involving the reported buyer and the target company. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting."
-      },
-      {
         "title": "Kenya eyes pharma investment after hitting WHO milestone",
         "signal": "Watch",
         "why": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity."
@@ -214,52 +170,13 @@
         "question": "Which products, volumes, counterparties and territories are covered by the agreement?"
       },
       {
-        "title": "Aurobindo acquires US supplements firm Lightning Intermediate for $115 Mn upfront",
-        "question": "What are the buyer, target, transaction status, product portfolio and facility implications?"
+        "title": "Kenya eyes pharma investment after hitting WHO milestone",
+        "question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?"
       }
     ],
     "management_question": "Which development has the clearest link to our products, customers, suppliers or planned capacity - and what evidence do we need before acting?"
   },
   "articles": [
-    {
-      "category": "India",
-      "title": "Aurobindo acquires US supplements firm Lightning Intermediate for $115 Mn upfront",
-      "description": "Aurobindo acquires US supplements firm Lightning Intermediate for $115 Mn upfront",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNLWs1R1poblJ6RE1oZU5LZWg3QzM5d2hjSTkwMHVRRF9MbzZ2VktyOXhuOGNHOW5sX1Z1bUtkQ3VZOXkxNFRqVllPdmgyNVRkVGN5V1NHZ200Y1B2Vm1FVGdzeVJLVFFKQlJZQmV2VkRKbk1UNnNmQlRrTHhIVWR0TWwxRWgzLUZUbjI1aVR2NVpuOVlQVWRQXzNpb1RPN2dINDhsSWdiWVAxenRpSTZpbnJvODJ2S1hHY25vVXY2ekh6VVBzdnd4TmVoY2lrOFVORFRfTlhRcVQxY0VZSk1HX3NZYzFvcl9kUGhxSVprZzJXSnJ3d1Bj0gH8AUFVX3lxTE1ILWprSlhwbl9hdjRQSUFBdi1yVW9Qa2RhWnc0MWY3UXBCeU12ZnR1SHJfVVdzVXdLQmZpN1lUa3B0c1FoZ05hVl96R3BTMDZZMWFuTUhmbTM3Qm44OS1nSXUwWGt5cklnd3owNzVNMF9jNkNuNThGckRSYjVRcjN5cXp0RDkxT3o2ZEJ6Z0NJdTJMSFlRTFBoY281LUhRSUc4Z0FGRGltYWoyS1V6ZmF0TkptQjRhbU5oUkM3UHU3cGlBNXJPaV85NVp6RC1fQWkyYWx4RHU0TU1SRzh4T2I4bER1MU9RZnZ1YTFNQTRKUmJnQjE1azB5b0xKNg?oc=5",
-      "published": "2026-12-19T07:49:37+00:00",
-      "source": "ETPharma",
-      "signal": "Watch",
-      "business_area": "API / Intermediates",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The report concerns an ownership change involving the reported buyer and the target company. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting.",
-      "md_action": "Confirm the reported transaction between the reported buyer and the target company, including regulatory/closing status. Review their product portfolios, sites and sourcing model; record a Sri Aditya implication only if a specific customer, supplier, competitor or capacity link is evidenced.",
-      "companies": [],
-      "project_signals": [],
-      "numbers": [
-        "115 mn",
-        "$115 mn"
-      ],
-      "source_name": "ETPharma",
-      "source_credibility": "Established",
-      "location": "India",
-      "event_type": "Investment / Acquisition",
-      "what_happened": "Aurobindo acquires US supplements firm Lightning Intermediate for $115 Mn upfront.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What are the buyer, target, transaction status, product portfolio and facility implications?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 11,
-      "fact_status": "Reported by ETPharma; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "ETPharma",
-          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNLWs1R1poblJ6RE1oZU5LZWg3QzM5d2hjSTkwMHVRRF9MbzZ2VktyOXhuOGNHOW5sX1Z1bUtkQ3VZOXkxNFRqVllPdmgyNVRkVGN5V1NHZ200Y1B2Vm1FVGdzeVJLVFFKQlJZQmV2VkRKbk1UNnNmQlRrTHhIVWR0TWwxRWgzLUZUbjI1aVR2NVpuOVlQVWRQXzNpb1RPN2dINDhsSWdiWVAxenRpSTZpbnJvODJ2S1hHY25vVXY2ekh6VVBzdnd4TmVoY2lrOFVORFRfTlhRcVQxY0VZSk1HX3NZYzFvcl9kUGhxSVprZzJXSnJ3d1Bj0gH8AUFVX3lxTE1ILWprSlhwbl9hdjRQSUFBdi1yVW9Qa2RhWnc0MWY3UXBCeU12ZnR1SHJfVVdzVXdLQmZpN1lUa3B0c1FoZ05hVl96R3BTMDZZMWFuTUhmbTM3Qm44OS1nSXUwWGt5cklnd3owNzVNMF9jNkNuNThGckRSYjVRcjN5cXp0RDkxT3o2ZEJ6Z0NJdTJMSFlRTFBoY281LUhRSUc4Z0FGRGltYWoyS1V6ZmF0TkptQjRhbU5oUkM3UHU3cGlBNXJPaV85NVp6RC1fQWkyYWx4RHU0TU1SRzh4T2I4bER1MU9RZnZ1YTFNQTRKUmJnQjE1azB5b0xKNg?oc=5"
-        }
-      ]
-    },
     {
       "category": "India",
       "title": "EUROAPI secures six-year API supply deal with Sanofi",
@@ -331,118 +248,6 @@
         {
           "source": "Business Daily",
           "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdk50b3hfbjdqMWxWcE5KWEg2WThpaE9yemYwUXZNZFN6VmVqY3N1bkdRcFZKUW9FaktRU1ZaNFZkNEdYMnVhWnQyRzdsWmpRcVlqSlIyRVZlMUdHWUsteENObm5FcElUMG43NTMzUXFTZll4N2psaGJmTE1MNlI1YVNiZFZFTVdWcHk0cTlpSVptbGN2UXl4UVFTc1lhUWtqb3NsQ2NkTnl0MTRRM3FBSXJSR3NjNTJ6Rkh6SDBB?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "India",
-      "title": "India-EU FTA: Pharma gets IPR safeguards, medtech eyes export and technology gains",
-      "description": "India-EU FTA: Pharma gets IPR safeguards, medtech eyes export and technology gains",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRndUSU13bl9pVENQZWFKbnhjbmpwNjZIT21sbXlWTTZfbnFzSVBOaUNWR2drWU5KanFZenN5QXRPNVVjcVZaSGMwT1hsVDJQTnF5VHBtdHVVREFDSnlmNV9MSWRJYXRBenNvZ053d0Jva1hLclZEXzBwdndqVXVSNW1LMHo1RGpjU2h4S0pqMTNfWktkLUFlUG9iaU1VTGQxNDZRTWlSbXh1N1dLSVBrLVBaRG11Nmd6aThKWlFKQlBYbnJWNUdoZ3RjUFR5WUtwVXFGV0lqcWlfOUo4akHSAeQBQVVfeXFMUDBORFJMcWxkU09maTc1RDg3Q2hPdC1nOUdLTGpSLXd6ZG84RjdIaEZMbl9PdFR6SzZHdFJuZHRFV1k5bXVUYXpPMnR3eExYX29sSEZoUEVCdjhYZmthU3hoWHlIWlRfeU41VXBvTzBFemZ1R3hWcjd3YmJ1ZGNScldKSmZLRU9pa1RZZ3Zla1dIUE9WS25GZ18tS1dJV0ZjbEdpTHBBOTA5NTJuN3dwcWlJS3FYamRURUNnZHBHbkl2cmdDWkxnTXEyRkt6c1RreG51UThOb2UwQXcxQmExTHZHdnBx?oc=5",
-      "published": "2026-12-17T14:10:26+00:00",
-      "source": "BusinessLine",
-      "signal": "General",
-      "business_area": "Exports / Markets",
-      "priority": "Low",
-      "relevance": "No specific management signal established from the available report.",
-      "why_it_matters": "The development is relevant to the monitored pharma/chemical landscape, but its direct business impact is not yet established.",
-      "md_action": "Monitor for further developments and assess possible business relevance.",
-      "companies": [],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "BusinessLine",
-      "source_credibility": "Established",
-      "location": "India",
-      "event_type": "Market / Export Move",
-      "what_happened": "India-EU FTA: Pharma gets IPR safeguards, medtech eyes export and technology gains.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which target market and product categories are involved, and what access requirements apply?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 3,
-      "fact_status": "Reported by BusinessLine; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "BusinessLine",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRndUSU13bl9pVENQZWFKbnhjbmpwNjZIT21sbXlWTTZfbnFzSVBOaUNWR2drWU5KanFZenN5QXRPNVVjcVZaSGMwT1hsVDJQTnF5VHBtdHVVREFDSnlmNV9MSWRJYXRBenNvZ053d0Jva1hLclZEXzBwdndqVXVSNW1LMHo1RGpjU2h4S0pqMTNfWktkLUFlUG9iaU1VTGQxNDZRTWlSbXh1N1dLSVBrLVBaRG11Nmd6aThKWlFKQlBYbnJWNUdoZ3RjUFR5WUtwVXFGV0lqcWlfOUo4akHSAeQBQVVfeXFMUDBORFJMcWxkU09maTc1RDg3Q2hPdC1nOUdLTGpSLXd6ZG84RjdIaEZMbl9PdFR6SzZHdFJuZHRFV1k5bXVUYXpPMnR3eExYX29sSEZoUEVCdjhYZmthU3hoWHlIWlRfeU41VXBvTzBFemZ1R3hWcjd3YmJ1ZGNScldKSmZLRU9pa1RZZ3Zla1dIUE9WS25GZ18tS1dJV0ZjbEdpTHBBOTA5NTJuN3dwcWlJS3FYamRURUNnZHBHbkl2cmdDWkxnTXEyRkt6c1RreG51UThOb2UwQXcxQmExTHZHdnBx?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "Global",
-      "title": "North Carolina Draws Pharma-Bio Investment",
-      "description": "North Carolina Draws Pharma-Bio Investment",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbjVPOWExNUcxbE85TjJFMGNJM1NqU2dJMVNGWDRFbEYwcE1kWGtOMUM0RGFsb0RQMDBSQS1LRTBXM1ZrN284T1NZQ3dHQXdWRFlMcWhteUdlWDFVR25EeFhiMUpQVHhyUmVWa3VlOVc3TGMzZ2pDVWxyTmx6YkRlclFFVEhrTXBHelFEQ1EwM3pOQVJPR1lsZkpB?oc=5",
-      "published": "2026-12-17T13:38:56+00:00",
-      "source": "Industrial Info Resources",
-      "signal": "Watch",
-      "business_area": "Investment / Expansion",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
-      "md_action": "Monitor the development for further commercial or operational implications.",
-      "companies": [
-        "North Carolina Draws Pharma"
-      ],
-      "project_signals": [
-        "investment"
-      ],
-      "numbers": [],
-      "source_name": "Industrial Info Resources",
-      "source_credibility": "Standard",
-      "location": "Global",
-      "event_type": "Industry Development",
-      "what_happened": "North Carolina Draws Pharma-Bio Investment.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by Industrial Info Resources; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "Industrial Info Resources",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbjVPOWExNUcxbE85TjJFMGNJM1NqU2dJMVNGWDRFbEYwcE1kWGtOMUM0RGFsb0RQMDBSQS1LRTBXM1ZrN284T1NZQ3dHQXdWRFlMcWhteUdlWDFVR25EeFhiMUpQVHhyUmVWa3VlOVc3TGMzZ2pDVWxyTmx6YkRlclFFVEhrTXBHelFEQ1EwM3pOQVJPR1lsZkpB?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "Global",
-      "title": "WuXi Biologics Ireland Wins Partnership Alliance of the Year at the 2026 Pharma Industry Awards",
-      "description": "WuXi Biologics Ireland Wins Partnership Alliance of the Year at the 2026 Pharma Industry Awards",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRGV4M0NQYU56cEVPQ1BuNUtjdlFncURHSG1SMmkybi1rdVozYmwtVUp3aWZBdmZ0U3JZVzNELTJsQzhNbi10ZGdIbklLb1NvXzRRdEh5NWFMWGZQTlU0OHdLRzJqSlZZN3FBNndzZnJyenlyN0hfYjQyYjByd1BWMmwyaTY0Sk1WTzdVUE9YS3BfTFZHXzhyQTg5MG92U3U5bU9iRkNxeDBHclhoNmV0MWZzNFBXWlFZMmlVMXctdEhkZlZpbHAzZEVQd3QtM2U5?oc=5",
-      "published": "2026-12-17T09:44:22+00:00",
-      "source": "BioSpace",
-      "signal": "Watch",
-      "business_area": "Pharma Industry",
-      "priority": "Low",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established.",
-      "md_action": "Identify the organisations, technology or product scope, geography and whether the arrangement covers APIs, intermediates or contract manufacturing. Keep it as market context unless a direct customer, supplier or product link is evidenced.",
-      "companies": [],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "BioSpace",
-      "source_credibility": "Standard",
-      "location": "Global",
-      "event_type": "Partnership / Collaboration",
-      "what_happened": "WuXi Biologics Ireland Wins Partnership Alliance of the Year at the 2026 Pharma Industry Awards.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 3,
-      "fact_status": "Reported by BioSpace; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "BioSpace",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRGV4M0NQYU56cEVPQ1BuNUtjdlFncURHSG1SMmkybi1rdVozYmwtVUp3aWZBdmZ0U3JZVzNELTJsQzhNbi10ZGdIbklLb1NvXzRRdEh5NWFMWGZQTlU0OHdLRzJqSlZZN3FBNndzZnJyenlyN0hfYjQyYjByd1BWMmwyaTY0Sk1WTzdVUE9YS3BfTFZHXzhyQTg5MG92U3U5bU9iRkNxeDBHclhoNmV0MWZzNFBXWlFZMmlVMXctdEhkZlZpbHAzZEVQd3QtM2U5?oc=5"
         }
       ]
     }
