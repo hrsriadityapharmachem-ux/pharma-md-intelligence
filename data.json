@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-20T20:12:11.766597+00:00",
+  "updated": "2026-12-20T23:37:44.244570+00:00",
   "engine_version": "3.11.2",
-  "article_count": 4,
+  "article_count": 5,
   "opportunity_count": 1,
   "risk_count": 0,
   "watch_count": 3,
@@ -231,6 +231,42 @@
     "management_question": "Which development has the clearest link to our products, customers, suppliers or planned capacity - and what evidence do we need before acting?"
   },
   "articles": [
+    {
+      "category": "Vizag / AP",
+      "title": "FDA indicates official actions at Cohance API plant",
+      "description": "FDA indicates official actions at Cohance API plant",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVzBqdzNmd3NoSVY3ZHV4ZE5WWDNNX3BqYU9uc1llYnJ1NTRPcGJpOVFoVEZsdmVZNkpnb3FEZE1KaUwxX1JWb2NZNl9pOTFRRzlTZ3V2TVNUWWk5MkNvVTBaSUYtemRUbk5sekdwNTdGb0dnT2dFVHJWdDRJd0U0VGgybGswTDVqZVVZcXI1Vi1IQ2ZpeUUyYzQweTNJNFVDY3FkejA2eHRqVF9ZTTZSZHRKS241dl8xVnItcjEtZzFhdUpx0gHKAUFVX3lxTE9mQUx4SmdjRG54SnFtcGV6RGNjcFRmYnF3QzBNNm04UWpSd0FCUlh2MG1pbnk1NEk3THlnX2c0R3FTcWxsdHYxNWVtVUZXRzRmTTZTeFE1cUNuWWZGRU5BTGVseHdXNGoyZUgzazdSTnlBdzkxMXpVeWtEMTdxM3NzYUdpUHh0eGVGRDVfRG93SWZVb1RTclFNUmRhbWdEZTBGV1psYXpzaDFyYkExQ0JhTTFyOURDdWhZM0d6NzM5NUdOMGNrQzBITVE?oc=5",
+      "published": "2026-12-20T22:04:08+00:00",
+      "source": "ETPharma",
+      "signal": "General",
+      "business_area": "API / Intermediates",
+      "priority": "Medium",
+      "relevance": "No specific management signal established from the available report.",
+      "why_it_matters": "The article does not yet contain a sufficiently specific commercial signal for management action.",
+      "md_action": "Monitor for further developments and assess possible business relevance.",
+      "companies": [],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "ETPharma",
+      "source_credibility": "Established",
+      "location": "India",
+      "event_type": "Industry Development",
+      "what_happened": "FDA indicates official actions at Cohance API plant.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What evidence would link this API / Intermediates development to Sri Aditya's products, customers or suppliers?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 13,
+      "fact_status": "Reported by ETPharma; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "ETPharma",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVzBqdzNmd3NoSVY3ZHV4ZE5WWDNNX3BqYU9uc1llYnJ1NTRPcGJpOVFoVEZsdmVZNkpnb3FEZE1KaUwxX1JWb2NZNl9pOTFRRzlTZ3V2TVNUWWk5MkNvVTBaSUYtemRUbk5sekdwNTdGb0dnT2dFVHJWdDRJd0U0VGgybGswTDVqZVVZcXI1Vi1IQ2ZpeUUyYzQweTNJNFVDY3FkejA2eHRqVF9ZTTZSZHRKS241dl8xVnItcjEtZzFhdUpx0gHKAUFVX3lxTE9mQUx4SmdjRG54SnFtcGV6RGNjcFRmYnF3QzBNNm04UWpSd0FCUlh2MG1pbnk1NEk3THlnX2c0R3FTcWxsdHYxNWVtVUZXRzRmTTZTeFE1cUNuWWZGRU5BTGVseHdXNGoyZUgzazdSTnlBdzkxMXpVeWtEMTdxM3NzYUdpUHh0eGVGRDVfRG93SWZVb1RTclFNUmRhbWdEZTBGV1psYXpzaDFyYkExQ0JhTTFyOURDdWhZM0d6NzM5NUdOMGNrQzBITVE?oc=5"
+        }
+      ]
+    },
     {
       "category": "Global",
       "title": "Sun Pharma Completes $11.75 Billion Enterprise Value Acquisition of Organon",
