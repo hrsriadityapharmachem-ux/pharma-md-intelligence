@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-20T00:45:40.726314+00:00",
+  "updated": "2026-12-20T05:45:06.899123+00:00",
   "engine_version": "3.11.2",
-  "article_count": 3,
+  "article_count": 4,
   "opportunity_count": 1,
   "risk_count": 0,
-  "watch_count": 2,
+  "watch_count": 3,
   "high_priority_count": 0,
   "successful_feeds": 20,
   "failed_feeds": 0,
@@ -88,39 +88,39 @@
     },
     {
       "category": "Global",
-      "title": "Kenya eyes pharma investment after hitting WHO milestone",
-      "description": "Kenya eyes pharma investment after hitting WHO milestone",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdk50b3hfbjdqMWxWcE5KWEg2WThpaE9yemYwUXZNZFN6VmVqY3N1bkdRcFZKUW9FaktRU1ZaNFZkNEdYMnVhWnQyRzdsWmpRcVlqSlIyRVZlMUdHWUsteENObm5FcElUMG43NTMzUXFTZll4N2psaGJmTE1MNlI1YVNiZFZFTVdWcHk0cTlpSVptbGN2UXl4UVFTc1lhUWtqb3NsQ2NkTnl0MTRRM3FBSXJSR3NjNTJ6Rkh6SDBB?oc=5",
-      "published": "2026-12-18T13:15:00+00:00",
-      "source": "Business Daily",
+      "title": "Sun Pharma eyes revenue growth, cost synergies after Organon acquisition",
+      "description": "Sun Pharma eyes revenue growth, cost synergies after Organon acquisition",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdGVKTlpqUk85dkFVdjhQUTZhdlRXdTk3Wkw4YmxveTNNc0ZuRkdMbVpyazJCcTVGVEZJMUs5Q3EwaHBYY3IxRzZrVlBBbURhdlhkYnE5cG5UU1JfeFAtNjg4ODdQRDFTdExpTVpmdERXSUtJQzdiZDhZWDFjQ3dpSkVIRm5CaS05ZkhrOG90bktPUngzNlZ4ZVZPLVA2U3B2dnJVRnFxanh6ME4zeTExRjg1enZkRGNPZ19FX2Jtb213ek9xZTd4dDdqbHc5UzVHWkdndUlPMmhWbzNfSjRDeFlvUDNHRmYzTjc4cTdQc0FuS0pIUjNJYnNn0gH_AUFVX3lxTFBXZDBsRlpHLV8xRGhWZDE1d1FPYW1TOGljbFh2T2E2WFZmb1IzazF6aU1CX2t5N09vbjFGQktwV1prR0JhUkY3SjhWSmhVTEdkMlhKcUxLNVNqUXR4aXdoQkdPemNVME4tcVRYaTljLUNpU256cGhWVEFQTnUtWHU5VWE5eW9WMi1nZXVSU3BMN3NwaVFqMXNCWk9URkd1QUE2SEZPOGJEakhfQzBIMktiMUMyb3RIVlpNT09FWlczTzhiS1ljZDBMTWNUbWJYcHV0WDVDOGliWkYydVpTakdIMG5sNktFT1JkOTg3dmVrTFo4VklTMk1SY3JYUVRXRQ?oc=5",
+      "published": "2026-12-20T02:46:41+00:00",
+      "source": "Business Standard",
       "signal": "Watch",
-      "business_area": "Investment / Expansion",
+      "business_area": "Pharma Industry",
       "priority": "Medium",
       "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
-      "md_action": "Monitor the development for further commercial or operational implications.",
-      "companies": [],
-      "project_signals": [
-        "investment"
+      "why_it_matters": "The report concerns an ownership change involving Sun Pharma and the target company. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting.",
+      "md_action": "Confirm the reported transaction between Sun Pharma and the target company, including regulatory/closing status. Review their product portfolios, sites and sourcing model; record a Sri Aditya implication only if a specific customer, supplier, competitor or capacity link is evidenced.",
+      "companies": [
+        "Sun Pharma"
       ],
+      "project_signals": [],
       "numbers": [],
-      "source_name": "Business Daily",
-      "source_credibility": "Standard",
+      "source_name": "Business Standard",
+      "source_credibility": "Established",
       "location": "Global",
-      "event_type": "Industry Development",
-      "what_happened": "Kenya eyes pharma investment after hitting WHO milestone.",
+      "event_type": "Investment / Acquisition",
+      "what_happened": "Sun Pharma eyes revenue growth, cost synergies after Organon acquisition.",
       "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
       "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?",
+      "investigation_question": "What are the buyer, target, transaction status, product portfolio and facility implications?",
       "evidence_level": "Medium",
       "confidence": 45,
       "importance_score": 9,
-      "fact_status": "Reported by Business Daily; primary source or underlying documents not independently verified",
+      "fact_status": "Reported by Business Standard; primary source or underlying documents not independently verified",
       "opportunity_status": "Not applicable",
       "related_sources": [
         {
-          "source": "Business Daily",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdk50b3hfbjdqMWxWcE5KWEg2WThpaE9yemYwUXZNZFN6VmVqY3N1bkdRcFZKUW9FaktRU1ZaNFZkNEdYMnVhWnQyRzdsWmpRcVlqSlIyRVZlMUdHWUsteENObm5FcElUMG43NTMzUXFTZll4N2psaGJmTE1MNlI1YVNiZFZFTVdWcHk0cTlpSVptbGN2UXl4UVFTc1lhUWtqb3NsQ2NkTnl0MTRRM3FBSXJSR3NjNTJ6Rkh6SDBB?oc=5"
+          "source": "Business Standard",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdGVKTlpqUk85dkFVdjhQUTZhdlRXdTk3Wkw4YmxveTNNc0ZuRkdMbVpyazJCcTVGVEZJMUs5Q3EwaHBYY3IxRzZrVlBBbURhdlhkYnE5cG5UU1JfeFAtNjg4ODdQRDFTdExpTVpmdERXSUtJQzdiZDhZWDFjQ3dpSkVIRm5CaS05ZkhrOG90bktPUngzNlZ4ZVZPLVA2U3B2dnJVRnFxanh6ME4zeTExRjg1enZkRGNPZ19FX2Jtb213ek9xZTd4dDdqbHc5UzVHWkdndUlPMmhWbzNfSjRDeFlvUDNHRmYzTjc4cTdQc0FuS0pIUjNJYnNn0gH_AUFVX3lxTFBXZDBsRlpHLV8xRGhWZDE1d1FPYW1TOGljbFh2T2E2WFZmb1IzazF6aU1CX2t5N09vbjFGQktwV1prR0JhUkY3SjhWSmhVTEdkMlhKcUxLNVNqUXR4aXdoQkdPemNVME4tcVRYaTljLUNpU256cGhWVEFQTnUtWHU5VWE5eW9WMi1nZXVSU3BMN3NwaVFqMXNCWk9URkd1QUE2SEZPOGJEakhfQzBIMktiMUMyb3RIVlpNT09FWlczTzhiS1ljZDBMTWNUbWJYcHV0WDVDOGliWkYydVpTakdIMG5sNktFT1JkOTg3dmVrTFo4VklTMk1SY3JYUVRXRQ?oc=5"
         }
       ]
     }
@@ -168,10 +168,10 @@
       "total": 0
     },
     "Pharma Industry": {
-      "watch": 0,
+      "watch": 1,
       "opportunities": 0,
       "risks": 0,
-      "total": 0
+      "total": 1
     },
     "Regulatory": {
       "watch": 0,
@@ -205,9 +205,9 @@
         "why": "The report concerns an ownership change involving Aurobindo Pharma and the target company. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting."
       },
       {
-        "title": "Kenya eyes pharma investment after hitting WHO milestone",
+        "title": "Sun Pharma eyes revenue growth, cost synergies after Organon acquisition",
         "signal": "Watch",
-        "why": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity."
+        "why": "The report concerns an ownership change involving Sun Pharma and the target company. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting."
       }
     ],
     "investigate": [
@@ -223,6 +223,44 @@
     "management_question": "Which development has the clearest link to our products, customers, suppliers or planned capacity - and what evidence do we need before acting?"
   },
   "articles": [
+    {
+      "category": "Global",
+      "title": "Sun Pharma eyes revenue growth, cost synergies after Organon acquisition",
+      "description": "Sun Pharma eyes revenue growth, cost synergies after Organon acquisition",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdGVKTlpqUk85dkFVdjhQUTZhdlRXdTk3Wkw4YmxveTNNc0ZuRkdMbVpyazJCcTVGVEZJMUs5Q3EwaHBYY3IxRzZrVlBBbURhdlhkYnE5cG5UU1JfeFAtNjg4ODdQRDFTdExpTVpmdERXSUtJQzdiZDhZWDFjQ3dpSkVIRm5CaS05ZkhrOG90bktPUngzNlZ4ZVZPLVA2U3B2dnJVRnFxanh6ME4zeTExRjg1enZkRGNPZ19FX2Jtb213ek9xZTd4dDdqbHc5UzVHWkdndUlPMmhWbzNfSjRDeFlvUDNHRmYzTjc4cTdQc0FuS0pIUjNJYnNn0gH_AUFVX3lxTFBXZDBsRlpHLV8xRGhWZDE1d1FPYW1TOGljbFh2T2E2WFZmb1IzazF6aU1CX2t5N09vbjFGQktwV1prR0JhUkY3SjhWSmhVTEdkMlhKcUxLNVNqUXR4aXdoQkdPemNVME4tcVRYaTljLUNpU256cGhWVEFQTnUtWHU5VWE5eW9WMi1nZXVSU3BMN3NwaVFqMXNCWk9URkd1QUE2SEZPOGJEakhfQzBIMktiMUMyb3RIVlpNT09FWlczTzhiS1ljZDBMTWNUbWJYcHV0WDVDOGliWkYydVpTakdIMG5sNktFT1JkOTg3dmVrTFo4VklTMk1SY3JYUVRXRQ?oc=5",
+      "published": "2026-12-20T02:46:41+00:00",
+      "source": "Business Standard",
+      "signal": "Watch",
+      "business_area": "Pharma Industry",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The report concerns an ownership change involving Sun Pharma and the target company. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting.",
+      "md_action": "Confirm the reported transaction between Sun Pharma and the target company, including regulatory/closing status. Review their product portfolios, sites and sourcing model; record a Sri Aditya implication only if a specific customer, supplier, competitor or capacity link is evidenced.",
+      "companies": [
+        "Sun Pharma"
+      ],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "Business Standard",
+      "source_credibility": "Established",
+      "location": "Global",
+      "event_type": "Investment / Acquisition",
+      "what_happened": "Sun Pharma eyes revenue growth, cost synergies after Organon acquisition.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What are the buyer, target, transaction status, product portfolio and facility implications?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 9,
+      "fact_status": "Reported by Business Standard; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "Business Standard",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdGVKTlpqUk85dkFVdjhQUTZhdlRXdTk3Wkw4YmxveTNNc0ZuRkdMbVpyazJCcTVGVEZJMUs5Q3EwaHBYY3IxRzZrVlBBbURhdlhkYnE5cG5UU1JfeFAtNjg4ODdQRDFTdExpTVpmdERXSUtJQzdiZDhZWDFjQ3dpSkVIRm5CaS05ZkhrOG90bktPUngzNlZ4ZVZPLVA2U3B2dnJVRnFxanh6ME4zeTExRjg1enZkRGNPZ19FX2Jtb213ek9xZTd4dDdqbHc5UzVHWkdndUlPMmhWbzNfSjRDeFlvUDNHRmYzTjc4cTdQc0FuS0pIUjNJYnNn0gH_AUFVX3lxTFBXZDBsRlpHLV8xRGhWZDE1d1FPYW1TOGljbFh2T2E2WFZmb1IzazF6aU1CX2t5N09vbjFGQktwV1prR0JhUkY3SjhWSmhVTEdkMlhKcUxLNVNqUXR4aXdoQkdPemNVME4tcVRYaTljLUNpU256cGhWVEFQTnUtWHU5VWE5eW9WMi1nZXVSU3BMN3NwaVFqMXNCWk9URkd1QUE2SEZPOGJEakhfQzBIMktiMUMyb3RIVlpNT09FWlczTzhiS1ljZDBMTWNUbWJYcHV0WDVDOGliWkYydVpTakdIMG5sNktFT1JkOTg3dmVrTFo4VklTMk1SY3JYUVRXRQ?oc=5"
+        }
+      ]
+    },
     {
       "category": "Global",
       "title": "Aurobindo Pharma acquires 70% stake in US-based Lightning Intermediate I for $115.5 mn",
