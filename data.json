@@ -1,14 +1,55 @@
 {
-  "updated": "2026-12-22T08:22:46.468271+00:00",
+  "updated": "2026-12-22T16:00:57.998339+00:00",
   "engine_version": "3.11.2",
-  "article_count": 7,
+  "article_count": 9,
   "opportunity_count": 0,
   "risk_count": 0,
-  "watch_count": 4,
+  "watch_count": 6,
   "high_priority_count": 0,
   "successful_feeds": 20,
   "failed_feeds": 0,
   "must_know": [
+    {
+      "category": "Global",
+      "title": "Strides Pharma to Invest USD 22 Million to Fund Sandoz Portfolio Acquisition in Africa",
+      "description": "Strides Pharma to Invest USD 22 Million to Fund Sandoz Portfolio Acquisition in Africa",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVnZDTTBLajdoLUtQdVlvQVpsMW9GbEFIU19KWExxMVlhOXp3OEcyal8zZjdJb1lhc3pSeF84VXd4SlNwdE5hWEhTMmtpVlpabWhELVQtTnpCb1huOGl1RkU4OTF4YVRlcWJjaHNRdG51dkhQOEkwRmhfM3JrTGV2MWp5emRjVExESkgyMU04QmplbDdveWVzRHV3WUFMZzN3ZlFjWnFRTDVCcENZaVFmbkxubDl4NUtqaXlYYURCc3l5WmR4NGZsUnFNRFNrcFAxTXlvaUVsZ1ZpYlV2bnZlNndjRi1jYlRlX2fSAe8BQVVfeXFMUHRiRWF3QnhScWlHN1pZUkFZWnJyLVh2TmJRb09UaUVpRGhPNzBIdGE4cWl5OWYyTmxQRnJhdVZJWUk1YncxRzRnT1JmaldrU3VyaHd4cXV0N2JiYzl0UzBLV25wYmhUWHpCb1ZpWWt6UGFSNXNPMGhqVWM4VXFQSDBUZHVJby1jTUF4dGZRUUw0RzZGZnZHcjJBYTk2VEJXR1JtdEhyRVRqQXdueEpSZ2prVlVhLXg5S01xOGlUcjR2VWxRbk1zelFkS3JZY1BESDlRZVhqUktMa3Fodk40aWpUQkJaZ09iTkNsd3l1alE?oc=5",
+      "published": "2026-12-22T12:44:21+00:00",
+      "source": "Medical Dialogues",
+      "signal": "Watch",
+      "business_area": "Investment / Expansion",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The report concerns an ownership change involving Strides Pharma and Africa Strides Pharma. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting.",
+      "md_action": "Confirm the reported transaction between Strides Pharma and Africa Strides Pharma, including regulatory/closing status. Review their product portfolios, sites and sourcing model; record a Sri Aditya implication only if a specific customer, supplier, competitor or capacity link is evidenced.",
+      "companies": [
+        "Strides Pharma",
+        "Africa Strides Pharma"
+      ],
+      "project_signals": [],
+      "numbers": [
+        "22 million"
+      ],
+      "source_name": "Medical Dialogues",
+      "source_credibility": "Standard",
+      "location": "Global",
+      "event_type": "Investment / Acquisition",
+      "what_happened": "Strides Pharma to Invest USD 22 Million to Fund Sandoz Portfolio Acquisition in Africa.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What are the buyer, target, transaction status, product portfolio and facility implications?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 9,
+      "fact_status": "Reported by Medical Dialogues; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "Medical Dialogues",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVnZDTTBLajdoLUtQdVlvQVpsMW9GbEFIU19KWExxMVlhOXp3OEcyal8zZjdJb1lhc3pSeF84VXd4SlNwdE5hWEhTMmtpVlpabWhELVQtTnpCb1huOGl1RkU4OTF4YVRlcWJjaHNRdG51dkhQOEkwRmhfM3JrTGV2MWp5emRjVExESkgyMU04QmplbDdveWVzRHV3WUFMZzN3ZlFjWnFRTDVCcENZaVFmbkxubDl4NUtqaXlYYURCc3l5WmR4NGZsUnFNRFNrcFAxTXlvaUVsZ1ZpYlV2bnZlNndjRi1jYlRlX2fSAe8BQVVfeXFMUHRiRWF3QnhScWlHN1pZUkFZWnJyLVh2TmJRb09UaUVpRGhPNzBIdGE4cWl5OWYyTmxQRnJhdVZJWUk1YncxRzRnT1JmaldrU3VyaHd4cXV0N2JiYzl0UzBLV25wYmhUWHpCb1ZpWWt6UGFSNXNPMGhqVWM4VXFQSDBUZHVJby1jTUF4dGZRUUw0RzZGZnZHcjJBYTk2VEJXR1JtdEhyRVRqQXdueEpSZ2prVlVhLXg5S01xOGlUcjR2VWxRbk1zelFkS3JZY1BESDlRZVhqUktMa3Fodk40aWpUQkJaZ09iTkNsd3l1alE?oc=5"
+        }
+      ]
+    },
     {
       "category": "Global",
       "title": "Strides Pharma Plans Up to US$22 Million Investment in Swiss Arm for African Branded Generic Drug Portfolio",
@@ -55,75 +96,40 @@
     },
     {
       "category": "India",
-      "title": "Lupin Gets US FDA Approval for Vortioxetine Tablets",
-      "description": "Lupin Gets US FDA Approval for Vortioxetine Tablets",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdTFiRlBuaEg0UnU5TlNzU0RQdzhYTktrbUdpeEh1NllqTWVQMWJYU2tvLVEwaks4bnBpUkRtcFR5MEJaRHlUWTRXLVY1ZG12WDN3eVRiWGVXendqSnRYbUZ2RDZ0VWZXN05yT2pCMmdSTVROZXhKa3ZjNVRsMEdzdkVoMA?oc=5",
-      "published": "2026-12-21T13:37:04+00:00",
-      "source": "Voice of Healthcare",
+      "title": "Luye Pharma wins US FDA approval for six-week dosing option of schizophrenia drug ERZOFRI",
+      "description": "Luye Pharma wins US FDA approval for six-week dosing option of schizophrenia drug ERZOFRI",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQTVCQmpTT3Z0UGl6Z3pjZ2RSeDVtaDZnRklDVGExYnpiUjE0bGFfbk1lYlF5YW1tNWktR0Z0NUdkcWg5c2FYODdOTjJvWHphNThtQlNRNnNWMXpzM3NJYjJJZ29QdUowRzZYY09oOERqTWhLaFRKUS1SN2JUNUd4REJxY2I0LXQ2Tko2eGJtQ0JtUDF4RjVRLWEwY2Y0RnNZeHFMT1pORGh0VDVqTVl0alUzbjk3WjdURFE3MFFsb3dhdmJFQTA0bDlzSVRnMGcxaE82T21R0gHcAUFVX3lxTFBUdzkzQmJ4b2t3dVhvU3A5MlByd2Zqc2pKTmFwZ19VRTdSWHNNOUVJTTk0SExQWU1DeGpSZUROdU1OYWNkRWxZMU5oY2lUSmk2cUpLUUhiTzhfaDA0R2Q1SWlXTHlLd3o0WmdsZkhxRjdsNjZfZXFNV1RROXI1WFBsaEw4ZTVTWnkzdXcyT01scHBUV011UlJHOHExV3pfdXIyMGdGYUxUUE9DZE9GQ2FNZ3IyMjBMQmdvMjdlTHhtSlltdW5FYkZxZlNMV2JtWnZTVldDcDJzWHlGQnU?oc=5",
+      "published": "2026-12-22T10:54:50+00:00",
+      "source": "Indian Pharma Post",
       "signal": "Watch",
       "business_area": "Regulatory",
       "priority": "Medium",
       "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
       "why_it_matters": "A regulatory approval can change competitive supply or market access; the approved product, manufacturer and market should be verified.",
       "md_action": "Monitor the regulatory development and check for implications to products, approvals or export markets.",
-      "companies": [],
+      "companies": [
+        "Luye Pharma",
+        "ERZOFRI Luye Pharma"
+      ],
       "project_signals": [],
       "numbers": [],
-      "source_name": "Voice of Healthcare",
+      "source_name": "Indian Pharma Post",
       "source_credibility": "Standard",
       "location": "India",
       "event_type": "Regulatory Approval",
-      "what_happened": "Lupin Gets US FDA Approval for Vortioxetine Tablets.",
+      "what_happened": "Luye Pharma wins US FDA approval for six-week dosing option of schizophrenia drug ERZOFRI.",
       "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
       "risk": "No specific material risk identified from the available evidence.",
       "investigation_question": "Which products, facilities, jurisdictions and compliance obligations are explicitly affected?",
       "evidence_level": "Medium",
       "confidence": 45,
       "importance_score": 9,
-      "fact_status": "Reported by Voice of Healthcare; primary source or underlying documents not independently verified",
+      "fact_status": "Reported by Indian Pharma Post; primary source or underlying documents not independently verified",
       "opportunity_status": "Not applicable",
       "related_sources": [
         {
-          "source": "Voice of Healthcare",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdTFiRlBuaEg0UnU5TlNzU0RQdzhYTktrbUdpeEh1NllqTWVQMWJYU2tvLVEwaks4bnBpUkRtcFR5MEJaRHlUWTRXLVY1ZG12WDN3eVRiWGVXendqSnRYbUZ2RDZ0VWZXN05yT2pCMmdSTVROZXhKa3ZjNVRsMEdzdkVoMA?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "Global",
-      "title": "Sun Pharma's acquisition pill adds global muscle with Organon buyout",
-      "description": "Sun Pharma's acquisition pill adds global muscle with Organon buyout",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdGVKTlpqUk85dkFVdjhQUTZhdlRXdTk3Wkw4YmxveTNNc0ZuRkdMbVpyazJCcTVGVEZJMUs5Q3EwaHBYY3IxRzZrVlBBbURhdlhkYnE5cG5UU1JfeFAtNjg4ODdQRDFTdExpTVpmdERXSUtJQzdiZDhZWDFjQ3dpSkVIRm5CaS05ZkhrOG90bktPUngzNlZ4ZVZPLVA2U3B2dnJVRnFxanh6ME4zeTExRjg1enZkRGNPZ19FX2Jtb213ek9xZTd4dDdqbHc5UzVHWkdndUlPMmhWbzNfSjRDeFlvUDNHRmYzTjc4cTdQc0FuS0pIUjNJYnNn0gH_AUFVX3lxTFBXZDBsRlpHLV8xRGhWZDE1d1FPYW1TOGljbFh2T2E2WFZmb1IzazF6aU1CX2t5N09vbjFGQktwV1prR0JhUkY3SjhWSmhVTEdkMlhKcUxLNVNqUXR4aXdoQkdPemNVME4tcVRYaTljLUNpU256cGhWVEFQTnUtWHU5VWE5eW9WMi1nZXVSU3BMN3NwaVFqMXNCWk9URkd1QUE2SEZPOGJEakhfQzBIMktiMUMyb3RIVlpNT09FWlczTzhiS1ljZDBMTWNUbWJYcHV0WDVDOGliWkYydVpTakdIMG5sNktFT1JkOTg3dmVrTFo4VklTMk1SY3JYUVRXRQ?oc=5",
-      "published": "2026-12-21T04:50:00+00:00",
-      "source": "Business Standard",
-      "signal": "Watch",
-      "business_area": "Pharma Industry",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The report concerns an ownership change involving Sun Pharma and the target company. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting.",
-      "md_action": "Confirm the reported transaction between Sun Pharma and the target company, including regulatory/closing status. Review their product portfolios, sites and sourcing model; record a Sri Aditya implication only if a specific customer, supplier, competitor or capacity link is evidenced.",
-      "companies": [
-        "Sun Pharma"
-      ],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "Business Standard",
-      "source_credibility": "Established",
-      "location": "Global",
-      "event_type": "Investment / Acquisition",
-      "what_happened": "Sun Pharma's acquisition pill adds global muscle with Organon buyout.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What are the buyer, target, transaction status, product portfolio and facility implications?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by Business Standard; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "Business Standard",
-          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdGVKTlpqUk85dkFVdjhQUTZhdlRXdTk3Wkw4YmxveTNNc0ZuRkdMbVpyazJCcTVGVEZJMUs5Q3EwaHBYY3IxRzZrVlBBbURhdlhkYnE5cG5UU1JfeFAtNjg4ODdQRDFTdExpTVpmdERXSUtJQzdiZDhZWDFjQ3dpSkVIRm5CaS05ZkhrOG90bktPUngzNlZ4ZVZPLVA2U3B2dnJVRnFxanh6ME4zeTExRjg1enZkRGNPZ19FX2Jtb213ek9xZTd4dDdqbHc5UzVHWkdndUlPMmhWbzNfSjRDeFlvUDNHRmYzTjc4cTdQc0FuS0pIUjNJYnNn0gH_AUFVX3lxTFBXZDBsRlpHLV8xRGhWZDE1d1FPYW1TOGljbFh2T2E2WFZmb1IzazF6aU1CX2t5N09vbjFGQktwV1prR0JhUkY3SjhWSmhVTEdkMlhKcUxLNVNqUXR4aXdoQkdPemNVME4tcVRYaTljLUNpU256cGhWVEFQTnUtWHU5VWE5eW9WMi1nZXVSU3BMN3NwaVFqMXNCWk9URkd1QUE2SEZPOGJEakhfQzBIMktiMUMyb3RIVlpNT09FWlczTzhiS1ljZDBMTWNUbWJYcHV0WDVDOGliWkYydVpTakdIMG5sNktFT1JkOTg3dmVrTFo4VklTMk1SY3JYUVRXRQ?oc=5"
+          "source": "Indian Pharma Post",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQTVCQmpTT3Z0UGl6Z3pjZ2RSeDVtaDZnRklDVGExYnpiUjE0bGFfbk1lYlF5YW1tNWktR0Z0NUdkcWg5c2FYODdOTjJvWHphNThtQlNRNnNWMXpzM3NJYjJJZ29QdUowRzZYY09oOERqTWhLaFRKUS1SN2JUNUd4REJxY2I0LXQ2Tko2eGJtQ0JtUDF4RjVRLWEwY2Y0RnNZeHFMT1pORGh0VDVqTVl0alUzbjk3WjdURFE3MFFsb3dhdmJFQTA0bDlzSVRnMGcxaE82T21R0gHcAUFVX3lxTFBUdzkzQmJ4b2t3dVhvU3A5MlByd2Zqc2pKTmFwZ19VRTdSWHNNOUVJTTk0SExQWU1DeGpSZUROdU1OYWNkRWxZMU5oY2lUSmk2cUpLUUhiTzhfaDA0R2Q1SWlXTHlLd3o0WmdsZkhxRjdsNjZfZXFNV1RROXI1WFBsaEw4ZTVTWnkzdXcyT01scHBUV011UlJHOHExV3pfdXIyMGdGYUxUUE9DZE9GQ2FNZ3IyMjBMQmdvMjdlTHhtSlltdW5FYkZxZlNMV2JtWnZTVldDcDJzWHlGQnU?oc=5"
         }
       ]
     }
@@ -153,16 +159,16 @@
       "total": 0
     },
     "Exports / Markets": {
-      "watch": 1,
+      "watch": 0,
       "opportunities": 0,
       "risks": 0,
-      "total": 1
+      "total": 0
     },
     "Investment / Expansion": {
-      "watch": 1,
+      "watch": 3,
       "opportunities": 0,
       "risks": 0,
-      "total": 1
+      "total": 3
     },
     "Manufacturing / Plants": {
       "watch": 0,
@@ -177,10 +183,10 @@
       "total": 1
     },
     "Regulatory": {
-      "watch": 1,
+      "watch": 2,
       "opportunities": 0,
       "risks": 0,
-      "total": 1
+      "total": 2
     },
     "Specialty Chemicals": {
       "watch": 0,
@@ -198,34 +204,154 @@
   "daily_brief": {
     "attention": [
       {
+        "title": "Strides Pharma to Invest USD 22 Million to Fund Sandoz Portfolio Acquisition in Africa",
+        "signal": "Watch",
+        "why": "The report concerns an ownership change involving Strides Pharma and Africa Strides Pharma. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting."
+      },
+      {
         "title": "Strides Pharma Plans Up to US$22 Million Investment in Swiss Arm for African Branded Generic Drug Portfolio",
         "signal": "Watch",
         "why": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity."
       },
       {
-        "title": "Lupin Gets US FDA Approval for Vortioxetine Tablets",
+        "title": "Luye Pharma wins US FDA approval for six-week dosing option of schizophrenia drug ERZOFRI",
         "signal": "Watch",
         "why": "A regulatory approval can change competitive supply or market access; the approved product, manufacturer and market should be verified."
-      },
-      {
-        "title": "Sun Pharma's acquisition pill adds global muscle with Organon buyout",
-        "signal": "Watch",
-        "why": "The report concerns an ownership change involving Sun Pharma and the target company. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting."
       }
     ],
     "investigate": [
       {
-        "title": "Strides Pharma Plans Up to US$22 Million Investment in Swiss Arm for African Branded Generic Drug Portfolio",
-        "question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?"
+        "title": "Strides Pharma to Invest USD 22 Million to Fund Sandoz Portfolio Acquisition in Africa",
+        "question": "What are the buyer, target, transaction status, product portfolio and facility implications?"
       },
       {
-        "title": "Lupin Gets US FDA Approval for Vortioxetine Tablets",
-        "question": "Which products, facilities, jurisdictions and compliance obligations are explicitly affected?"
+        "title": "Strides Pharma Plans Up to US$22 Million Investment in Swiss Arm for African Branded Generic Drug Portfolio",
+        "question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?"
       }
     ],
     "management_question": "Which development has the clearest link to our products, customers, suppliers or planned capacity - and what evidence do we need before acting?"
   },
   "articles": [
+    {
+      "category": "Global",
+      "title": "Strides Pharma to Invest USD 22 Million to Fund Sandoz Portfolio Acquisition in Africa",
+      "description": "Strides Pharma to Invest USD 22 Million to Fund Sandoz Portfolio Acquisition in Africa",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVnZDTTBLajdoLUtQdVlvQVpsMW9GbEFIU19KWExxMVlhOXp3OEcyal8zZjdJb1lhc3pSeF84VXd4SlNwdE5hWEhTMmtpVlpabWhELVQtTnpCb1huOGl1RkU4OTF4YVRlcWJjaHNRdG51dkhQOEkwRmhfM3JrTGV2MWp5emRjVExESkgyMU04QmplbDdveWVzRHV3WUFMZzN3ZlFjWnFRTDVCcENZaVFmbkxubDl4NUtqaXlYYURCc3l5WmR4NGZsUnFNRFNrcFAxTXlvaUVsZ1ZpYlV2bnZlNndjRi1jYlRlX2fSAe8BQVVfeXFMUHRiRWF3QnhScWlHN1pZUkFZWnJyLVh2TmJRb09UaUVpRGhPNzBIdGE4cWl5OWYyTmxQRnJhdVZJWUk1YncxRzRnT1JmaldrU3VyaHd4cXV0N2JiYzl0UzBLV25wYmhUWHpCb1ZpWWt6UGFSNXNPMGhqVWM4VXFQSDBUZHVJby1jTUF4dGZRUUw0RzZGZnZHcjJBYTk2VEJXR1JtdEhyRVRqQXdueEpSZ2prVlVhLXg5S01xOGlUcjR2VWxRbk1zelFkS3JZY1BESDlRZVhqUktMa3Fodk40aWpUQkJaZ09iTkNsd3l1alE?oc=5",
+      "published": "2026-12-22T12:44:21+00:00",
+      "source": "Medical Dialogues",
+      "signal": "Watch",
+      "business_area": "Investment / Expansion",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The report concerns an ownership change involving Strides Pharma and Africa Strides Pharma. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting.",
+      "md_action": "Confirm the reported transaction between Strides Pharma and Africa Strides Pharma, including regulatory/closing status. Review their product portfolios, sites and sourcing model; record a Sri Aditya implication only if a specific customer, supplier, competitor or capacity link is evidenced.",
+      "companies": [
+        "Strides Pharma",
+        "Africa Strides Pharma"
+      ],
+      "project_signals": [],
+      "numbers": [
+        "22 million"
+      ],
+      "source_name": "Medical Dialogues",
+      "source_credibility": "Standard",
+      "location": "Global",
+      "event_type": "Investment / Acquisition",
+      "what_happened": "Strides Pharma to Invest USD 22 Million to Fund Sandoz Portfolio Acquisition in Africa.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What are the buyer, target, transaction status, product portfolio and facility implications?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 9,
+      "fact_status": "Reported by Medical Dialogues; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "Medical Dialogues",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVnZDTTBLajdoLUtQdVlvQVpsMW9GbEFIU19KWExxMVlhOXp3OEcyal8zZjdJb1lhc3pSeF84VXd4SlNwdE5hWEhTMmtpVlpabWhELVQtTnpCb1huOGl1RkU4OTF4YVRlcWJjaHNRdG51dkhQOEkwRmhfM3JrTGV2MWp5emRjVExESkgyMU04QmplbDdveWVzRHV3WUFMZzN3ZlFjWnFRTDVCcENZaVFmbkxubDl4NUtqaXlYYURCc3l5WmR4NGZsUnFNRFNrcFAxTXlvaUVsZ1ZpYlV2bnZlNndjRi1jYlRlX2fSAe8BQVVfeXFMUHRiRWF3QnhScWlHN1pZUkFZWnJyLVh2TmJRb09UaUVpRGhPNzBIdGE4cWl5OWYyTmxQRnJhdVZJWUk1YncxRzRnT1JmaldrU3VyaHd4cXV0N2JiYzl0UzBLV25wYmhUWHpCb1ZpWWt6UGFSNXNPMGhqVWM4VXFQSDBUZHVJby1jTUF4dGZRUUw0RzZGZnZHcjJBYTk2VEJXR1JtdEhyRVRqQXdueEpSZ2prVlVhLXg5S01xOGlUcjR2VWxRbk1zelFkS3JZY1BESDlRZVhqUktMa3Fodk40aWpUQkJaZ09iTkNsd3l1alE?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "India",
+      "title": "Luye Pharma wins US FDA approval for six-week dosing option of schizophrenia drug ERZOFRI",
+      "description": "Luye Pharma wins US FDA approval for six-week dosing option of schizophrenia drug ERZOFRI",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQTVCQmpTT3Z0UGl6Z3pjZ2RSeDVtaDZnRklDVGExYnpiUjE0bGFfbk1lYlF5YW1tNWktR0Z0NUdkcWg5c2FYODdOTjJvWHphNThtQlNRNnNWMXpzM3NJYjJJZ29QdUowRzZYY09oOERqTWhLaFRKUS1SN2JUNUd4REJxY2I0LXQ2Tko2eGJtQ0JtUDF4RjVRLWEwY2Y0RnNZeHFMT1pORGh0VDVqTVl0alUzbjk3WjdURFE3MFFsb3dhdmJFQTA0bDlzSVRnMGcxaE82T21R0gHcAUFVX3lxTFBUdzkzQmJ4b2t3dVhvU3A5MlByd2Zqc2pKTmFwZ19VRTdSWHNNOUVJTTk0SExQWU1DeGpSZUROdU1OYWNkRWxZMU5oY2lUSmk2cUpLUUhiTzhfaDA0R2Q1SWlXTHlLd3o0WmdsZkhxRjdsNjZfZXFNV1RROXI1WFBsaEw4ZTVTWnkzdXcyT01scHBUV011UlJHOHExV3pfdXIyMGdGYUxUUE9DZE9GQ2FNZ3IyMjBMQmdvMjdlTHhtSlltdW5FYkZxZlNMV2JtWnZTVldDcDJzWHlGQnU?oc=5",
+      "published": "2026-12-22T10:54:50+00:00",
+      "source": "Indian Pharma Post",
+      "signal": "Watch",
+      "business_area": "Regulatory",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "A regulatory approval can change competitive supply or market access; the approved product, manufacturer and market should be verified.",
+      "md_action": "Monitor the regulatory development and check for implications to products, approvals or export markets.",
+      "companies": [
+        "Luye Pharma",
+        "ERZOFRI Luye Pharma"
+      ],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "Indian Pharma Post",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Regulatory Approval",
+      "what_happened": "Luye Pharma wins US FDA approval for six-week dosing option of schizophrenia drug ERZOFRI.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "Which products, facilities, jurisdictions and compliance obligations are explicitly affected?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 9,
+      "fact_status": "Reported by Indian Pharma Post; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "Indian Pharma Post",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQTVCQmpTT3Z0UGl6Z3pjZ2RSeDVtaDZnRklDVGExYnpiUjE0bGFfbk1lYlF5YW1tNWktR0Z0NUdkcWg5c2FYODdOTjJvWHphNThtQlNRNnNWMXpzM3NJYjJJZ29QdUowRzZYY09oOERqTWhLaFRKUS1SN2JUNUd4REJxY2I0LXQ2Tko2eGJtQ0JtUDF4RjVRLWEwY2Y0RnNZeHFMT1pORGh0VDVqTVl0alUzbjk3WjdURFE3MFFsb3dhdmJFQTA0bDlzSVRnMGcxaE82T21R0gHcAUFVX3lxTFBUdzkzQmJ4b2t3dVhvU3A5MlByd2Zqc2pKTmFwZ19VRTdSWHNNOUVJTTk0SExQWU1DeGpSZUROdU1OYWNkRWxZMU5oY2lUSmk2cUpLUUhiTzhfaDA0R2Q1SWlXTHlLd3o0WmdsZkhxRjdsNjZfZXFNV1RROXI1WFBsaEw4ZTVTWnkzdXcyT01scHBUV011UlJHOHExV3pfdXIyMGdGYUxUUE9DZE9GQ2FNZ3IyMjBMQmdvMjdlTHhtSlltdW5FYkZxZlNMV2JtWnZTVldDcDJzWHlGQnU?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "Global",
+      "title": "Buddy Bites Receives Investment from Yuyu Pharma",
+      "description": "Buddy Bites Receives Investment from Yuyu Pharma",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPc0huU2Mxb1lMYkcxa21nS3lnWkhfX0N4Q0JrZDYwY1JwWEN1VWRBTjczRGw5eGRXUGZkNG03YU1iU2JaQm9MY3o5TkdoX1BPUUFYUEVUVHZkMTYzTTJEb0g1WFV0RXJtTVBqOExDaUZNc3U1cThJWDdaMUc5ekFJTURXVGgtLTQxTmJvM3V3?oc=5",
+      "published": "2026-12-22T08:20:17+00:00",
+      "source": "FinSMEs",
+      "signal": "Watch",
+      "business_area": "Investment / Expansion",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
+      "md_action": "Monitor the development for further commercial or operational implications.",
+      "companies": [
+        "Yuyu Pharma"
+      ],
+      "project_signals": [
+        "investment"
+      ],
+      "numbers": [],
+      "source_name": "FinSMEs",
+      "source_credibility": "Standard",
+      "location": "Global",
+      "event_type": "Industry Development",
+      "what_happened": "Buddy Bites Receives Investment from Yuyu Pharma.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 9,
+      "fact_status": "Reported by FinSMEs; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "FinSMEs",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPc0huU2Mxb1lMYkcxa21nS3lnWkhfX0N4Q0JrZDYwY1JwWEN1VWRBTjczRGw5eGRXUGZkNG03YU1iU2JaQm9MY3o5TkdoX1BPUUFYUEVUVHZkMTYzTTJEb0g1WFV0RXJtTVBqOExDaUZNc3U1cThJWDdaMUc5ekFJTURXVGgtLTQxTmJvM3V3?oc=5"
+        }
+      ]
+    },
     {
       "category": "India",
       "title": "PLI schemes strengthen India’s pharmaceutical, bulk drugs and medical devices manufacturing ecosystem",
@@ -449,45 +575,6 @@
         {
           "source": "ETPharma",
           "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVzBqdzNmd3NoSVY3ZHV4ZE5WWDNNX3BqYU9uc1llYnJ1NTRPcGJpOVFoVEZsdmVZNkpnb3FEZE1KaUwxX1JWb2NZNl9pOTFRRzlTZ3V2TVNUWWk5MkNvVTBaSUYtemRUbk5sekdwNTdGb0dnT2dFVHJWdDRJd0U0VGgybGswTDVqZVVZcXI1Vi1IQ2ZpeUUyYzQweTNJNFVDY3FkejA2eHRqVF9ZTTZSZHRKS241dl8xVnItcjEtZzFhdUpx0gHKAUFVX3lxTE9mQUx4SmdjRG54SnFtcGV6RGNjcFRmYnF3QzBNNm04UWpSd0FCUlh2MG1pbnk1NEk3THlnX2c0R3FTcWxsdHYxNWVtVUZXRzRmTTZTeFE1cUNuWWZGRU5BTGVseHdXNGoyZUgzazdSTnlBdzkxMXpVeWtEMTdxM3NzYUdpUHh0eGVGRDVfRG93SWZVb1RTclFNUmRhbWdEZTBGV1psYXpzaDFyYkExQ0JhTTFyOURDdWhZM0d6NzM5NUdOMGNrQzBITVE?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "India",
-      "title": "India’s pharmaceutical exports reach ₹2.63 lakh crore in 2025-26: Jitendra Singh",
-      "description": "India’s pharmaceutical exports reach ₹2.63 lakh crore in 2025-26: Jitendra Singh",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOT3lSMzlQN29TR3RDOENqT2E1eXJMNWJFckhZNk5USGY0NTM2OXpJT0dFRnFUcDBBdHNsazZUN1VhckhwUDlaR1ZVWVpfRXhNRGlhVHpzclNDcEw5elB6MF9BVjkzN0I2WlVvdTNod0VRaEY5TTIxeDNzZ0U0b1IwSjNNTzBBODNTWVlLbUZ1ckJuNGFqRE8yWTNPMVBudHpCemFhZC03eTdjaXlQeUF0YXM4TzBRd2U5RkE?oc=5",
-      "published": "2026-12-20T11:22:28+00:00",
-      "source": "News On AIR",
-      "signal": "Watch",
-      "business_area": "Exports / Markets",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
-      "md_action": "Monitor the development for further commercial or operational implications.",
-      "companies": [],
-      "project_signals": [],
-      "numbers": [
-        "₹2.63 lakh",
-        "2.63 lakh"
-      ],
-      "source_name": "News On AIR",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Market / Export Move",
-      "what_happened": "India’s pharmaceutical exports reach ₹2.63 lakh crore in 2025-26: Jitendra Singh.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which target market and product categories are involved, and what access requirements apply?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by News On AIR; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "News On AIR",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOT3lSMzlQN29TR3RDOENqT2E1eXJMNWJFckhZNk5USGY0NTM2OXpJT0dFRnFUcDBBdHNsazZUN1VhckhwUDlaR1ZVWVpfRXhNRGlhVHpzclNDcEw5elB6MF9BVjkzN0I2WlVvdTNod0VRaEY5TTIxeDNzZ0U0b1IwSjNNTzBBODNTWVlLbUZ1ckJuNGFqRE8yWTNPMVBudHpCemFhZC03eTdjaXlQeUF0YXM4TzBRd2U5RkE?oc=5"
         }
       ]
     }
