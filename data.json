@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-22T16:00:57.998339+00:00",
+  "updated": "2026-12-22T21:24:16.069681+00:00",
   "engine_version": "3.11.2",
-  "article_count": 9,
+  "article_count": 10,
   "opportunity_count": 0,
   "risk_count": 0,
-  "watch_count": 6,
+  "watch_count": 7,
   "high_priority_count": 0,
   "successful_feeds": 20,
   "failed_feeds": 0,
@@ -159,10 +159,10 @@
       "total": 0
     },
     "Exports / Markets": {
-      "watch": 0,
+      "watch": 1,
       "opportunities": 0,
       "risks": 0,
-      "total": 0
+      "total": 1
     },
     "Investment / Expansion": {
       "watch": 3,
@@ -232,6 +232,45 @@
     "management_question": "Which development has the clearest link to our products, customers, suppliers or planned capacity - and what evidence do we need before acting?"
   },
   "articles": [
+    {
+      "category": "India",
+      "title": "India’s pharmaceutical exports reach ₹2.63 lakh crore in 2025-26: Jitendra Singh",
+      "description": "India’s pharmaceutical exports reach ₹2.63 lakh crore in 2025-26: Jitendra Singh",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOT3lSMzlQN29TR3RDOENqT2E1eXJMNWJFckhZNk5USGY0NTM2OXpJT0dFRnFUcDBBdHNsazZUN1VhckhwUDlaR1ZVWVpfRXhNRGlhVHpzclNDcEw5elB6MF9BVjkzN0I2WlVvdTNod0VRaEY5TTIxeDNzZ0U0b1IwSjNNTzBBODNTWVlLbUZ1ckJuNGFqRE8yWTNPMVBudHpCemFhZC03eTdjaXlQeUF0YXM4TzBRd2U5RkE?oc=5",
+      "published": "2026-12-22T20:49:58+00:00",
+      "source": "News On AIR",
+      "signal": "Watch",
+      "business_area": "Exports / Markets",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
+      "md_action": "Monitor the development for further commercial or operational implications.",
+      "companies": [],
+      "project_signals": [],
+      "numbers": [
+        "₹2.63 lakh",
+        "2.63 lakh"
+      ],
+      "source_name": "News On AIR",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Market / Export Move",
+      "what_happened": "India’s pharmaceutical exports reach ₹2.63 lakh crore in 2025-26: Jitendra Singh.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "Which target market and product categories are involved, and what access requirements apply?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 9,
+      "fact_status": "Reported by News On AIR; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "News On AIR",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOT3lSMzlQN29TR3RDOENqT2E1eXJMNWJFckhZNk5USGY0NTM2OXpJT0dFRnFUcDBBdHNsazZUN1VhckhwUDlaR1ZVWVpfRXhNRGlhVHpzclNDcEw5elB6MF9BVjkzN0I2WlVvdTNod0VRaEY5TTIxeDNzZ0U0b1IwSjNNTzBBODNTWVlLbUZ1ckJuNGFqRE8yWTNPMVBudHpCemFhZC03eTdjaXlQeUF0YXM4TzBRd2U5RkE?oc=5"
+        }
+      ]
+    },
     {
       "category": "Global",
       "title": "Strides Pharma to Invest USD 22 Million to Fund Sandoz Portfolio Acquisition in Africa",
@@ -548,7 +587,7 @@
       "description": "FDA indicates official actions at Cohance API plant",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVzBqdzNmd3NoSVY3ZHV4ZE5WWDNNX3BqYU9uc1llYnJ1NTRPcGJpOVFoVEZsdmVZNkpnb3FEZE1KaUwxX1JWb2NZNl9pOTFRRzlTZ3V2TVNUWWk5MkNvVTBaSUYtemRUbk5sekdwNTdGb0dnT2dFVHJWdDRJd0U0VGgybGswTDVqZVVZcXI1Vi1IQ2ZpeUUyYzQweTNJNFVDY3FkejA2eHRqVF9ZTTZSZHRKS241dl8xVnItcjEtZzFhdUpx0gHKAUFVX3lxTE9mQUx4SmdjRG54SnFtcGV6RGNjcFRmYnF3QzBNNm04UWpSd0FCUlh2MG1pbnk1NEk3THlnX2c0R3FTcWxsdHYxNWVtVUZXRzRmTTZTeFE1cUNuWWZGRU5BTGVseHdXNGoyZUgzazdSTnlBdzkxMXpVeWtEMTdxM3NzYUdpUHh0eGVGRDVfRG93SWZVb1RTclFNUmRhbWdEZTBGV1psYXpzaDFyYkExQ0JhTTFyOURDdWhZM0d6NzM5NUdOMGNrQzBITVE?oc=5",
       "published": "2026-12-20T22:04:08+00:00",
-      "source": "ETPharma",
+      "source": "pharma.economictimes.indiatimes.com",
       "signal": "General",
       "business_area": "API / Intermediates",
       "priority": "Medium",
@@ -558,8 +597,8 @@
       "companies": [],
       "project_signals": [],
       "numbers": [],
-      "source_name": "ETPharma",
-      "source_credibility": "Established",
+      "source_name": "pharma.economictimes.indiatimes.com",
+      "source_credibility": "Standard",
       "location": "India",
       "event_type": "Industry Development",
       "what_happened": "FDA indicates official actions at Cohance API plant.",
@@ -569,11 +608,11 @@
       "evidence_level": "Medium",
       "confidence": 45,
       "importance_score": 13,
-      "fact_status": "Reported by ETPharma; primary source or underlying documents not independently verified",
+      "fact_status": "Reported by pharma.economictimes.indiatimes.com; primary source or underlying documents not independently verified",
       "opportunity_status": "Not applicable",
       "related_sources": [
         {
-          "source": "ETPharma",
+          "source": "pharma.economictimes.indiatimes.com",
           "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVzBqdzNmd3NoSVY3ZHV4ZE5WWDNNX3BqYU9uc1llYnJ1NTRPcGJpOVFoVEZsdmVZNkpnb3FEZE1KaUwxX1JWb2NZNl9pOTFRRzlTZ3V2TVNUWWk5MkNvVTBaSUYtemRUbk5sekdwNTdGb0dnT2dFVHJWdDRJd0U0VGgybGswTDVqZVVZcXI1Vi1IQ2ZpeUUyYzQweTNJNFVDY3FkejA2eHRqVF9ZTTZSZHRKS241dl8xVnItcjEtZzFhdUpx0gHKAUFVX3lxTE9mQUx4SmdjRG54SnFtcGV6RGNjcFRmYnF3QzBNNm04UWpSd0FCUlh2MG1pbnk1NEk3THlnX2c0R3FTcWxsdHYxNWVtVUZXRzRmTTZTeFE1cUNuWWZGRU5BTGVseHdXNGoyZUgzazdSTnlBdzkxMXpVeWtEMTdxM3NzYUdpUHh0eGVGRDVfRG93SWZVb1RTclFNUmRhbWdEZTBGV1psYXpzaDFyYkExQ0JhTTFyOURDdWhZM0d6NzM5NUdOMGNrQzBITVE?oc=5"
         }
       ]
