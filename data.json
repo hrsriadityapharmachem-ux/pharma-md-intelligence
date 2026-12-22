@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-22T01:52:50.231191+00:00",
+  "updated": "2026-12-22T08:22:46.468271+00:00",
   "engine_version": "3.11.2",
-  "article_count": 6,
+  "article_count": 7,
   "opportunity_count": 0,
   "risk_count": 0,
   "watch_count": 4,
@@ -228,10 +228,46 @@
   "articles": [
     {
       "category": "India",
+      "title": "PLI schemes strengthen India’s pharmaceutical, bulk drugs and medical devices manufacturing ecosystem",
+      "description": "PLI schemes strengthen India’s pharmaceutical, bulk drugs and medical devices manufacturing ecosystem",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbk80cVZnekdZSG84U1R2X0d5ZkkzT3RJdjZBM1kzajdaQmZVaXdOZGR1cGY1SDVvS09weHRPR2hOVmwzV3hmbEJydnFOS0hzS0hLUGx5aUR3c3VRZXVfYnFIQlZ2NTh4d1Q3MzJLcnRuSlFFYUVwQWU3TnQ2aVROci1SdTNGdHdaYXBzcGFDaWpvdGFfWmExdURCNkRVYlhTWDhPN2ZtbHBfOUo0WGt1OWV1V25yRTdxZnc1Uk50XzRnaXM?oc=5",
+      "published": "2026-12-21T19:28:28+00:00",
+      "source": "DD News",
+      "signal": "General",
+      "business_area": "API / Intermediates",
+      "priority": "Medium",
+      "relevance": "No specific management signal established from the available report.",
+      "why_it_matters": "The article does not yet contain a sufficiently specific commercial signal for management action.",
+      "md_action": "Monitor for further developments and assess possible business relevance.",
+      "companies": [],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "DD News",
+      "source_credibility": "Established",
+      "location": "India",
+      "event_type": "Industry Development",
+      "what_happened": "PLI schemes strengthen India’s pharmaceutical, bulk drugs and medical devices manufacturing ecosystem.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What evidence would link this API / Intermediates development to Sri Aditya's products, customers or suppliers?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 11,
+      "fact_status": "Reported by DD News; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "DD News",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbk80cVZnekdZSG84U1R2X0d5ZkkzT3RJdjZBM1kzajdaQmZVaXdOZGR1cGY1SDVvS09weHRPR2hOVmwzV3hmbEJydnFOS0hzS0hLUGx5aUR3c3VRZXVfYnFIQlZ2NTh4d1Q3MzJLcnRuSlFFYUVwQWU3TnQ2aVROci1SdTNGdHdaYXBzcGFDaWpvdGFfWmExdURCNkRVYlhTWDhPN2ZtbHBfOUo0WGt1OWV1V25yRTdxZnc1Uk50XzRnaXM?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "India",
       "title": "Pharma exporters ramp up Europe, Brazil play to offset American dip",
       "description": "Pharma exporters ramp up Europe, Brazil play to offset American dip",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQjFLWGl2RzNyNVo3U3JzOFJiRzMtM1M0UHcyN3F2eTJkM2R5TFVTN0xROTdFaWxBalJjaHdjN0pyWEl6OEdrTEFWRjJjT1VpVUJ2WmR0eUZTUHhNa1lLdEpPTThWNkpwd2kyTDJ6R3RpWWM2VFBYV2pIUjV3QzRWR0pEZ1owSnNOSUduU1lldlJUSHpXZG5hMmx5QUxjR3RTdER5amdHRy1tUVFzaHdUOW92R1hFcGh2OXNBRF9TaWlSaHZvWW03Z0VqNWxGQdIB0wFBVV95cUxObWhyVy1fdmF4Ync5NW9rZDVITVlRQ05fTTZ5TzRRVmpxYi13QXNhR3VOTksyNWVrS0VwRWpTZFFXZExkcjBOM1dMVDBWTnZiMmloVDd4OTVzUXlnZmhoZlM3bmc1cmswS2JSOTk3TUVETklkejdtWENCUjJqbWxyZFZ2eHAwTXRZWURTZVN6cEMwemcyVTRfbG42NG1hNEI1OVRoYWRLRG1nSFFfWFRmcHNZdjVpMlVqN21SUVk3TnE1VElOQTVDMlh1YldnSEtlWHNr?oc=5",
-      "published": "2026-12-21T18:03:39+00:00",
+      "published": "2026-12-21T18:03:31+00:00",
       "source": "Business Standard",
       "signal": "General",
       "business_area": "Exports / Markets",
