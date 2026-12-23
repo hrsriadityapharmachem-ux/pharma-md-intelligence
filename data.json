@@ -1,14 +1,54 @@
 {
-  "updated": "2026-12-23T07:53:23.124105+00:00",
+  "updated": "2026-12-23T15:27:29.650026+00:00",
   "engine_version": "3.11.2",
-  "article_count": 10,
+  "article_count": 6,
   "opportunity_count": 0,
   "risk_count": 0,
-  "watch_count": 8,
+  "watch_count": 5,
   "high_priority_count": 0,
   "successful_feeds": 20,
   "failed_feeds": 0,
   "must_know": [
+    {
+      "category": "Hyderabad",
+      "title": "Pulse Pharma partners with Vamsi Labs for commercial production of Clascoterone API",
+      "description": "Pulse Pharma partners with Vamsi Labs for commercial production of Clascoterone API",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00WHZybHhEaEktOTU5M0ZZV1hYQ1p4UkdqUFo0WWpfRFZYMU5MTlFjMXY5WUw0LUpoVElVcEM0X0dNNktWa3NOb0xFYVZFTTBkcVFaRHJ5S0lxQ0tZY3BnM2IteEYzMm9lSXFF?oc=5",
+      "published": "2026-12-22T10:43:20+00:00",
+      "source": "Pharmabiz.com",
+      "signal": "Watch",
+      "business_area": "Manufacturing / Plants",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established.",
+      "md_action": "Identify the organisations, technology or product scope, geography and whether the arrangement covers APIs, intermediates or contract manufacturing. Keep it as market context unless a direct customer, supplier or product link is evidenced.",
+      "companies": [
+        "Pulse Pharma",
+        "Vamsi Labs",
+        "Clascoterone API Pulse Pharma"
+      ],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "Pharmabiz.com",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Partnership / Collaboration",
+      "what_happened": "Pulse Pharma partners with Vamsi Labs for commercial production of Clascoterone API.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 13,
+      "fact_status": "Reported by Pharmabiz.com; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "Pharmabiz.com",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00WHZybHhEaEktOTU5M0ZZV1hYQ1p4UkdqUFo0WWpfRFZYMU5MTlFjMXY5WUw0LUpoVElVcEM0X0dNNktWa3NOb0xFYVZFTTBkcVFaRHJ5S0lxQ0tZY3BnM2IteEYzMm9lSXFF?oc=5"
+        }
+      ]
+    },
     {
       "category": "Global",
       "title": "Strides Pharma to Invest USD 22 Million to Fund Sandoz Portfolio Acquisition in Africa",
@@ -47,50 +87,6 @@
         {
           "source": "Medical Dialogues",
           "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVnZDTTBLajdoLUtQdVlvQVpsMW9GbEFIU19KWExxMVlhOXp3OEcyal8zZjdJb1lhc3pSeF84VXd4SlNwdE5hWEhTMmtpVlpabWhELVQtTnpCb1huOGl1RkU4OTF4YVRlcWJjaHNRdG51dkhQOEkwRmhfM3JrTGV2MWp5emRjVExESkgyMU04QmplbDdveWVzRHV3WUFMZzN3ZlFjWnFRTDVCcENZaVFmbkxubDl4NUtqaXlYYURCc3l5WmR4NGZsUnFNRFNrcFAxTXlvaUVsZ1ZpYlV2bnZlNndjRi1jYlRlX2fSAe8BQVVfeXFMUHRiRWF3QnhScWlHN1pZUkFZWnJyLVh2TmJRb09UaUVpRGhPNzBIdGE4cWl5OWYyTmxQRnJhdVZJWUk1YncxRzRnT1JmaldrU3VyaHd4cXV0N2JiYzl0UzBLV25wYmhUWHpCb1ZpWWt6UGFSNXNPMGhqVWM4VXFQSDBUZHVJby1jTUF4dGZRUUw0RzZGZnZHcjJBYTk2VEJXR1JtdEhyRVRqQXdueEpSZ2prVlVhLXg5S01xOGlUcjR2VWxRbk1zelFkS3JZY1BESDlRZVhqUktMa3Fodk40aWpUQkJaZ09iTkNsd3l1alE?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "Global",
-      "title": "Strides Pharma Plans Up to US$22 Million Investment in Swiss Arm for African Branded Generic Drug Portfolio",
-      "description": "Strides Pharma Plans Up to US$22 Million Investment in Swiss Arm for African Branded Generic Drug Portfolio",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTWJZRW9OTEhxMjhiMUVHLUlWalFmaktuMkFLdDFaM00tVzloa0hMV1F3LXYtRkxiMWRYbWhzSl9VcWp4ME5zb0dkWVFrRTJVU0RTVW53LVFwb0xTT1JMWDNTLWlnZFNVZkVSOG1vekdxVE81cXQtcURFZ3VFSDN3OUxNc2NkZUFTVUx3Ym5qWUZzb1ZMY3lLV19tUGRNR0FQRTdSWFJlMlpCQnpUa0lBLTFzYUtBMXYtTXEtYy16VVlpTU9hX1ducXI3TFJUczFHbXU0TTdTd3UyaUxudlBv?oc=5",
-      "published": "2026-12-21T13:38:50+00:00",
-      "source": "Kotak Neo",
-      "signal": "Watch",
-      "business_area": "Investment / Expansion",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
-      "md_action": "Monitor the development for further commercial or operational implications.",
-      "companies": [
-        "Strides Pharma",
-        "Drug Portfolio Strides Pharma"
-      ],
-      "project_signals": [
-        "investment"
-      ],
-      "numbers": [
-        "22 million",
-        "$22 million"
-      ],
-      "source_name": "Kotak Neo",
-      "source_credibility": "Standard",
-      "location": "Global",
-      "event_type": "Industry Development",
-      "what_happened": "Strides Pharma Plans Up to US$22 Million Investment in Swiss Arm for African Branded Generic Drug Portfolio.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by Kotak Neo; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "Kotak Neo",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTWJZRW9OTEhxMjhiMUVHLUlWalFmaktuMkFLdDFaM00tVzloa0hMV1F3LXYtRkxiMWRYbWhzSl9VcWp4ME5zb0dkWVFrRTJVU0RTVW53LVFwb0xTT1JMWDNTLWlnZFNVZkVSOG1vekdxVE81cXQtcURFZ3VFSDN3OUxNc2NkZUFTVUx3Ym5qWUZzb1ZMY3lLV19tUGRNR0FQRTdSWFJlMlpCQnpUa0lBLTFzYUtBMXYtTXEtYy16VVlpTU9hX1ducXI3TFJUczFHbXU0TTdTd3UyaUxudlBv?oc=5"
         }
       ]
     },
@@ -159,22 +155,22 @@
       "total": 0
     },
     "Exports / Markets": {
-      "watch": 2,
+      "watch": 1,
       "opportunities": 0,
       "risks": 0,
-      "total": 2
+      "total": 1
     },
     "Investment / Expansion": {
-      "watch": 3,
+      "watch": 1,
       "opportunities": 0,
       "risks": 0,
-      "total": 3
+      "total": 1
     },
     "Manufacturing / Plants": {
-      "watch": 0,
+      "watch": 1,
       "opportunities": 0,
       "risks": 0,
-      "total": 0
+      "total": 1
     },
     "Pharma Industry": {
       "watch": 1,
@@ -183,10 +179,10 @@
       "total": 1
     },
     "Regulatory": {
-      "watch": 2,
+      "watch": 1,
       "opportunities": 0,
       "risks": 0,
-      "total": 2
+      "total": 1
     },
     "Specialty Chemicals": {
       "watch": 0,
@@ -204,14 +200,14 @@
   "daily_brief": {
     "attention": [
       {
+        "title": "Pulse Pharma partners with Vamsi Labs for commercial production of Clascoterone API",
+        "signal": "Watch",
+        "why": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established."
+      },
+      {
         "title": "Strides Pharma to Invest USD 22 Million to Fund Sandoz Portfolio Acquisition in Africa",
         "signal": "Watch",
         "why": "The report concerns an ownership change involving Strides Pharma and Africa Strides Pharma. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting."
-      },
-      {
-        "title": "Strides Pharma Plans Up to US$22 Million Investment in Swiss Arm for African Branded Generic Drug Portfolio",
-        "signal": "Watch",
-        "why": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity."
       },
       {
         "title": "Luye Pharma wins US FDA approval for six-week dosing option of schizophrenia drug ERZOFRI",
@@ -221,12 +217,12 @@
     ],
     "investigate": [
       {
-        "title": "Strides Pharma to Invest USD 22 Million to Fund Sandoz Portfolio Acquisition in Africa",
-        "question": "What are the buyer, target, transaction status, product portfolio and facility implications?"
+        "title": "Pulse Pharma partners with Vamsi Labs for commercial production of Clascoterone API",
+        "question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?"
       },
       {
-        "title": "Strides Pharma Plans Up to US$22 Million Investment in Swiss Arm for African Branded Generic Drug Portfolio",
-        "question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?"
+        "title": "Strides Pharma to Invest USD 22 Million to Fund Sandoz Portfolio Acquisition in Africa",
+        "question": "What are the buyer, target, transaction status, product portfolio and facility implications?"
       }
     ],
     "management_question": "Which development has the clearest link to our products, customers, suppliers or planned capacity - and what evidence do we need before acting?"
@@ -309,45 +305,6 @@
       ]
     },
     {
-      "category": "India",
-      "title": "India’s pharmaceutical exports reach ₹2.63 lakh crore in 2025-26: Jitendra Singh",
-      "description": "India’s pharmaceutical exports reach ₹2.63 lakh crore in 2025-26: Jitendra Singh",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOT3lSMzlQN29TR3RDOENqT2E1eXJMNWJFckhZNk5USGY0NTM2OXpJT0dFRnFUcDBBdHNsazZUN1VhckhwUDlaR1ZVWVpfRXhNRGlhVHpzclNDcEw5elB6MF9BVjkzN0I2WlVvdTNod0VRaEY5TTIxeDNzZ0U0b1IwSjNNTzBBODNTWVlLbUZ1ckJuNGFqRE8yWTNPMVBudHpCemFhZC03eTdjaXlQeUF0YXM4TzBRd2U5RkE?oc=5",
-      "published": "2026-12-22T20:49:58+00:00",
-      "source": "News On AIR",
-      "signal": "Watch",
-      "business_area": "Exports / Markets",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
-      "md_action": "Monitor the development for further commercial or operational implications.",
-      "companies": [],
-      "project_signals": [],
-      "numbers": [
-        "₹2.63 lakh",
-        "2.63 lakh"
-      ],
-      "source_name": "News On AIR",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Market / Export Move",
-      "what_happened": "India’s pharmaceutical exports reach ₹2.63 lakh crore in 2025-26: Jitendra Singh.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which target market and product categories are involved, and what access requirements apply?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by News On AIR; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "News On AIR",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOT3lSMzlQN29TR3RDOENqT2E1eXJMNWJFckhZNk5USGY0NTM2OXpJT0dFRnFUcDBBdHNsazZUN1VhckhwUDlaR1ZVWVpfRXhNRGlhVHpzclNDcEw5elB6MF9BVjkzN0I2WlVvdTNod0VRaEY5TTIxeDNzZ0U0b1IwSjNNTzBBODNTWVlLbUZ1ckJuNGFqRE8yWTNPMVBudHpCemFhZC03eTdjaXlQeUF0YXM4TzBRd2U5RkE?oc=5"
-        }
-      ]
-    },
-    {
       "category": "Global",
       "title": "Strides Pharma to Invest USD 22 Million to Fund Sandoz Portfolio Acquisition in Africa",
       "description": "Strides Pharma to Invest USD 22 Million to Fund Sandoz Portfolio Acquisition in Africa",
@@ -428,78 +385,42 @@
       ]
     },
     {
-      "category": "Global",
-      "title": "Buddy Bites Receives Investment from Yuyu Pharma",
-      "description": "Buddy Bites Receives Investment from Yuyu Pharma",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPc0huU2Mxb1lMYkcxa21nS3lnWkhfX0N4Q0JrZDYwY1JwWEN1VWRBTjczRGw5eGRXUGZkNG03YU1iU2JaQm9MY3o5TkdoX1BPUUFYUEVUVHZkMTYzTTJEb0g1WFV0RXJtTVBqOExDaUZNc3U1cThJWDdaMUc5ekFJTURXVGgtLTQxTmJvM3V3?oc=5",
-      "published": "2026-12-22T08:20:17+00:00",
-      "source": "FinSMEs",
+      "category": "Hyderabad",
+      "title": "Pulse Pharma partners with Vamsi Labs for commercial production of Clascoterone API",
+      "description": "Pulse Pharma partners with Vamsi Labs for commercial production of Clascoterone API",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00WHZybHhEaEktOTU5M0ZZV1hYQ1p4UkdqUFo0WWpfRFZYMU5MTlFjMXY5WUw0LUpoVElVcEM0X0dNNktWa3NOb0xFYVZFTTBkcVFaRHJ5S0lxQ0tZY3BnM2IteEYzMm9lSXFF?oc=5",
+      "published": "2026-12-22T10:43:20+00:00",
+      "source": "Pharmabiz.com",
       "signal": "Watch",
-      "business_area": "Investment / Expansion",
+      "business_area": "Manufacturing / Plants",
       "priority": "Medium",
       "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
-      "md_action": "Monitor the development for further commercial or operational implications.",
+      "why_it_matters": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established.",
+      "md_action": "Identify the organisations, technology or product scope, geography and whether the arrangement covers APIs, intermediates or contract manufacturing. Keep it as market context unless a direct customer, supplier or product link is evidenced.",
       "companies": [
-        "Yuyu Pharma"
+        "Pulse Pharma",
+        "Vamsi Labs",
+        "Clascoterone API Pulse Pharma"
       ],
-      "project_signals": [
-        "investment"
-      ],
-      "numbers": [],
-      "source_name": "FinSMEs",
-      "source_credibility": "Standard",
-      "location": "Global",
-      "event_type": "Industry Development",
-      "what_happened": "Buddy Bites Receives Investment from Yuyu Pharma.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by FinSMEs; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "FinSMEs",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPc0huU2Mxb1lMYkcxa21nS3lnWkhfX0N4Q0JrZDYwY1JwWEN1VWRBTjczRGw5eGRXUGZkNG03YU1iU2JaQm9MY3o5TkdoX1BPUUFYUEVUVHZkMTYzTTJEb0g1WFV0RXJtTVBqOExDaUZNc3U1cThJWDdaMUc5ekFJTURXVGgtLTQxTmJvM3V3?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "India",
-      "title": "PLI schemes strengthen India’s pharmaceutical, bulk drugs and medical devices manufacturing ecosystem",
-      "description": "PLI schemes strengthen India’s pharmaceutical, bulk drugs and medical devices manufacturing ecosystem",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbk80cVZnekdZSG84U1R2X0d5ZkkzT3RJdjZBM1kzajdaQmZVaXdOZGR1cGY1SDVvS09weHRPR2hOVmwzV3hmbEJydnFOS0hzS0hLUGx5aUR3c3VRZXVfYnFIQlZ2NTh4d1Q3MzJLcnRuSlFFYUVwQWU3TnQ2aVROci1SdTNGdHdaYXBzcGFDaWpvdGFfWmExdURCNkRVYlhTWDhPN2ZtbHBfOUo0WGt1OWV1V25yRTdxZnc1Uk50XzRnaXM?oc=5",
-      "published": "2026-12-21T19:28:28+00:00",
-      "source": "DD News",
-      "signal": "General",
-      "business_area": "API / Intermediates",
-      "priority": "Medium",
-      "relevance": "No specific management signal established from the available report.",
-      "why_it_matters": "The article does not yet contain a sufficiently specific commercial signal for management action.",
-      "md_action": "Monitor for further developments and assess possible business relevance.",
-      "companies": [],
       "project_signals": [],
       "numbers": [],
-      "source_name": "DD News",
-      "source_credibility": "Established",
+      "source_name": "Pharmabiz.com",
+      "source_credibility": "Standard",
       "location": "India",
-      "event_type": "Industry Development",
-      "what_happened": "PLI schemes strengthen India’s pharmaceutical, bulk drugs and medical devices manufacturing ecosystem.",
+      "event_type": "Partnership / Collaboration",
+      "what_happened": "Pulse Pharma partners with Vamsi Labs for commercial production of Clascoterone API.",
       "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
       "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What evidence would link this API / Intermediates development to Sri Aditya's products, customers or suppliers?",
+      "investigation_question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?",
       "evidence_level": "Medium",
       "confidence": 45,
-      "importance_score": 11,
-      "fact_status": "Reported by DD News; primary source or underlying documents not independently verified",
+      "importance_score": 13,
+      "fact_status": "Reported by Pharmabiz.com; primary source or underlying documents not independently verified",
       "opportunity_status": "Not applicable",
       "related_sources": [
         {
-          "source": "DD News",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbk80cVZnekdZSG84U1R2X0d5ZkkzT3RJdjZBM1kzajdaQmZVaXdOZGR1cGY1SDVvS09weHRPR2hOVmwzV3hmbEJydnFOS0hzS0hLUGx5aUR3c3VRZXVfYnFIQlZ2NTh4d1Q3MzJLcnRuSlFFYUVwQWU3TnQ2aVROci1SdTNGdHdaYXBzcGFDaWpvdGFfWmExdURCNkRVYlhTWDhPN2ZtbHBfOUo0WGt1OWV1V25yRTdxZnc1Uk50XzRnaXM?oc=5"
+          "source": "Pharmabiz.com",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00WHZybHhEaEktOTU5M0ZZV1hYQ1p4UkdqUFo0WWpfRFZYMU5MTlFjMXY5WUw0LUpoVElVcEM0X0dNNktWa3NOb0xFYVZFTTBkcVFaRHJ5S0lxQ0tZY3BnM2IteEYzMm9lSXFF?oc=5"
         }
       ]
     },
@@ -536,86 +457,6 @@
         {
           "source": "Business Standard",
           "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQjFLWGl2RzNyNVo3U3JzOFJiRzMtM1M0UHcyN3F2eTJkM2R5TFVTN0xROTdFaWxBalJjaHdjN0pyWEl6OEdrTEFWRjJjT1VpVUJ2WmR0eUZTUHhNa1lLdEpPTThWNkpwd2kyTDJ6R3RpWWM2VFBYV2pIUjV3QzRWR0pEZ1owSnNOSUduU1lldlJUSHpXZG5hMmx5QUxjR3RTdER5amdHRy1tUVFzaHdUOW92R1hFcGh2OXNBRF9TaWlSaHZvWW03Z0VqNWxGQdIB0wFBVV95cUxObWhyVy1fdmF4Ync5NW9rZDVITVlRQ05fTTZ5TzRRVmpxYi13QXNhR3VOTksyNWVrS0VwRWpTZFFXZExkcjBOM1dMVDBWTnZiMmloVDd4OTVzUXlnZmhoZlM3bmc1cmswS2JSOTk3TUVETklkejdtWENCUjJqbWxyZFZ2eHAwTXRZWURTZVN6cEMwemcyVTRfbG42NG1hNEI1OVRoYWRLRG1nSFFfWFRmcHNZdjVpMlVqN21SUVk3TnE1VElOQTVDMlh1YldnSEtlWHNr?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "Global",
-      "title": "Strides Pharma Plans Up to US$22 Million Investment in Swiss Arm for African Branded Generic Drug Portfolio",
-      "description": "Strides Pharma Plans Up to US$22 Million Investment in Swiss Arm for African Branded Generic Drug Portfolio",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTWJZRW9OTEhxMjhiMUVHLUlWalFmaktuMkFLdDFaM00tVzloa0hMV1F3LXYtRkxiMWRYbWhzSl9VcWp4ME5zb0dkWVFrRTJVU0RTVW53LVFwb0xTT1JMWDNTLWlnZFNVZkVSOG1vekdxVE81cXQtcURFZ3VFSDN3OUxNc2NkZUFTVUx3Ym5qWUZzb1ZMY3lLV19tUGRNR0FQRTdSWFJlMlpCQnpUa0lBLTFzYUtBMXYtTXEtYy16VVlpTU9hX1ducXI3TFJUczFHbXU0TTdTd3UyaUxudlBv?oc=5",
-      "published": "2026-12-21T13:38:50+00:00",
-      "source": "Kotak Neo",
-      "signal": "Watch",
-      "business_area": "Investment / Expansion",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
-      "md_action": "Monitor the development for further commercial or operational implications.",
-      "companies": [
-        "Strides Pharma",
-        "Drug Portfolio Strides Pharma"
-      ],
-      "project_signals": [
-        "investment"
-      ],
-      "numbers": [
-        "22 million",
-        "$22 million"
-      ],
-      "source_name": "Kotak Neo",
-      "source_credibility": "Standard",
-      "location": "Global",
-      "event_type": "Industry Development",
-      "what_happened": "Strides Pharma Plans Up to US$22 Million Investment in Swiss Arm for African Branded Generic Drug Portfolio.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by Kotak Neo; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "Kotak Neo",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTWJZRW9OTEhxMjhiMUVHLUlWalFmaktuMkFLdDFaM00tVzloa0hMV1F3LXYtRkxiMWRYbWhzSl9VcWp4ME5zb0dkWVFrRTJVU0RTVW53LVFwb0xTT1JMWDNTLWlnZFNVZkVSOG1vekdxVE81cXQtcURFZ3VFSDN3OUxNc2NkZUFTVUx3Ym5qWUZzb1ZMY3lLV19tUGRNR0FQRTdSWFJlMlpCQnpUa0lBLTFzYUtBMXYtTXEtYy16VVlpTU9hX1ducXI3TFJUczFHbXU0TTdTd3UyaUxudlBv?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "India",
-      "title": "Lupin Gets US FDA Approval for Vortioxetine Tablets",
-      "description": "Lupin Gets US FDA Approval for Vortioxetine Tablets",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdTFiRlBuaEg0UnU5TlNzU0RQdzhYTktrbUdpeEh1NllqTWVQMWJYU2tvLVEwaks4bnBpUkRtcFR5MEJaRHlUWTRXLVY1ZG12WDN3eVRiWGVXendqSnRYbUZ2RDZ0VWZXN05yT2pCMmdSTVROZXhKa3ZjNVRsMEdzdkVoMA?oc=5",
-      "published": "2026-12-21T13:37:04+00:00",
-      "source": "Voice of Healthcare",
-      "signal": "Watch",
-      "business_area": "Regulatory",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "A regulatory approval can change competitive supply or market access; the approved product, manufacturer and market should be verified.",
-      "md_action": "Monitor the regulatory development and check for implications to products, approvals or export markets.",
-      "companies": [],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "Voice of Healthcare",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Regulatory Approval",
-      "what_happened": "Lupin Gets US FDA Approval for Vortioxetine Tablets.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which products, facilities, jurisdictions and compliance obligations are explicitly affected?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by Voice of Healthcare; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "Voice of Healthcare",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdTFiRlBuaEg0UnU5TlNzU0RQdzhYTktrbUdpeEh1NllqTWVQMWJYU2tvLVEwaks4bnBpUkRtcFR5MEJaRHlUWTRXLVY1ZG12WDN3eVRiWGVXendqSnRYbUZ2RDZ0VWZXN05yT2pCMmdSTVROZXhKa3ZjNVRsMEdzdkVoMA?oc=5"
         }
       ]
     }
