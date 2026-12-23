@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-23T01:40:49.808914+00:00",
+  "updated": "2026-12-23T07:53:23.124105+00:00",
   "engine_version": "3.11.2",
-  "article_count": 7,
+  "article_count": 10,
   "opportunity_count": 0,
   "risk_count": 0,
-  "watch_count": 6,
+  "watch_count": 8,
   "high_priority_count": 0,
   "successful_feeds": 20,
   "failed_feeds": 0,
@@ -159,10 +159,10 @@
       "total": 0
     },
     "Exports / Markets": {
-      "watch": 1,
+      "watch": 2,
       "opportunities": 0,
       "risks": 0,
-      "total": 1
+      "total": 2
     },
     "Investment / Expansion": {
       "watch": 3,
@@ -183,10 +183,10 @@
       "total": 1
     },
     "Regulatory": {
-      "watch": 1,
+      "watch": 2,
       "opportunities": 0,
       "risks": 0,
-      "total": 1
+      "total": 2
     },
     "Specialty Chemicals": {
       "watch": 0,
@@ -232,6 +232,82 @@
     "management_question": "Which development has the clearest link to our products, customers, suppliers or planned capacity - and what evidence do we need before acting?"
   },
   "articles": [
+    {
+      "category": "India",
+      "title": "Indian Pharma Companies Expand Global Reach Through International Partnerships",
+      "description": "Indian Pharma Companies Expand Global Reach Through International Partnerships",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ0JEZnowQ0tzNklyOVZnR3hkQ1huR1lBQUtlLW1nOC1BX2ltd0VPMHVQODZTb1A1N0kxREFWY3ptNExwUlJseF8ydjh5ZmhENVB0LUQ3NGNSaXE0Mno0Nm1tcnpxZ25JQmZQcnhrZ0hEZFhiN3I5VHdOazRDeFZEM05zSkRWRnpmWFZ0RUM1SdIBlAFBVV95cUxQZGJTZjFuODh2Ukc1LTU4TkVTNXJXZFAtY3A1aU5hQlY5djdJTXFZZUU3blptMDEwOXR6Vm5jVDNCRy1sM2lYcW53V3RSM0I3RG9LZnlvcVZyRTFpMlN6dERrTEhucVlxQkhMUjR6MDF4aW5CSnRqZWlLSDNQbGZrSTNodjhHUk5Ca1RaNTRCcUc5ZDE4?oc=5",
+      "published": "2026-12-23T06:19:45+00:00",
+      "source": "Tupaki English",
+      "signal": "Watch",
+      "business_area": "Pharma Industry",
+      "priority": "Low",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established.",
+      "md_action": "Identify the organisations, technology or product scope, geography and whether the arrangement covers APIs, intermediates or contract manufacturing. Keep it as market context unless a direct customer, supplier or product link is evidenced.",
+      "companies": [
+        "International Partnerships Indian Pharma"
+      ],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "Tupaki English",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Partnership / Collaboration",
+      "what_happened": "Indian Pharma Companies Expand Global Reach Through International Partnerships.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 3,
+      "fact_status": "Reported by Tupaki English; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "Tupaki English",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ0JEZnowQ0tzNklyOVZnR3hkQ1huR1lBQUtlLW1nOC1BX2ltd0VPMHVQODZTb1A1N0kxREFWY3ptNExwUlJseF8ydjh5ZmhENVB0LUQ3NGNSaXE0Mno0Nm1tcnpxZ25JQmZQcnhrZ0hEZFhiN3I5VHdOazRDeFZEM05zSkRWRnpmWFZ0RUM1SdIBlAFBVV95cUxQZGJTZjFuODh2Ukc1LTU4TkVTNXJXZFAtY3A1aU5hQlY5djdJTXFZZUU3blptMDEwOXR6Vm5jVDNCRy1sM2lYcW53V3RSM0I3RG9LZnlvcVZyRTFpMlN6dERrTEhucVlxQkhMUjR6MDF4aW5CSnRqZWlLSDNQbGZrSTNodjhHUk5Ca1RaNTRCcUc5ZDE4?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "India",
+      "title": "Pharma exports need a broader manufacturing base | Policy Circle",
+      "description": "Pharma exports need a broader manufacturing base | Policy Circle",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WYnZveWpsMEVCdV9YV0hzcjNjWEVfaENmaFpNakRobzZ3ck9UeVh1LWZlblFfTFRtY1ZKdHYySXR4ODR6OWlqQTNmajJhWllINmtRbDNMbFI2Y0VBekUwU2c3S1hiR3lDdGh1cWJCYTZyX09UR2Y0dDJ30gF_QVVfeXFMUFdxNFNDSUJwY0Rvdm96T0k0Z09vTVViYVc3dHRhZkxZU09CeGZJRDZJNEQ2Y0wxZml3emdYdTR5NEtVVjBhaGN6Q2QxYW5zcW5Oel9HdlFhQ1BMQll2X0hjS3J0RldZU2d6MFRnNWFaNG83STN3LW44UDVKZEdYQQ?oc=5",
+      "published": "2026-12-23T01:35:26+00:00",
+      "source": "Policy Circle",
+      "signal": "Watch",
+      "business_area": "Exports / Markets",
+      "priority": "Low",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
+      "md_action": "Monitor the development for further commercial or operational implications.",
+      "companies": [
+        "Policy Circle Pharma"
+      ],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "Policy Circle",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Market / Export Move",
+      "what_happened": "Pharma exports need a broader manufacturing base | Policy Circle.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "Which target market and product categories are involved, and what access requirements apply?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 3,
+      "fact_status": "Reported by Policy Circle; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "Policy Circle",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WYnZveWpsMEVCdV9YV0hzcjNjWEVfaENmaFpNakRobzZ3ck9UeVh1LWZlblFfTFRtY1ZKdHYySXR4ODR6OWlqQTNmajJhWllINmtRbDNMbFI2Y0VBekUwU2c3S1hiR3lDdGh1cWJCYTZyX09UR2Y0dDJ30gF_QVVfeXFMUFdxNFNDSUJwY0Rvdm96T0k0Z09vTVViYVc3dHRhZkxZU09CeGZJRDZJNEQ2Y0wxZml3emdYdTR5NEtVVjBhaGN6Q2QxYW5zcW5Oel9HdlFhQ1BMQll2X0hjS3J0RldZU2d6MFRnNWFaNG83STN3LW44UDVKZEdYQQ?oc=5"
+        }
+      ]
+    },
     {
       "category": "India",
       "title": "India’s pharmaceutical exports reach ₹2.63 lakh crore in 2025-26: Jitendra Singh",
@@ -428,6 +504,42 @@
       ]
     },
     {
+      "category": "India",
+      "title": "Pharma exporters ramp up Europe, Brazil play to offset American dip",
+      "description": "Pharma exporters ramp up Europe, Brazil play to offset American dip",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQjFLWGl2RzNyNVo3U3JzOFJiRzMtM1M0UHcyN3F2eTJkM2R5TFVTN0xROTdFaWxBalJjaHdjN0pyWEl6OEdrTEFWRjJjT1VpVUJ2WmR0eUZTUHhNa1lLdEpPTThWNkpwd2kyTDJ6R3RpWWM2VFBYV2pIUjV3QzRWR0pEZ1owSnNOSUduU1lldlJUSHpXZG5hMmx5QUxjR3RTdER5amdHRy1tUVFzaHdUOW92R1hFcGh2OXNBRF9TaWlSaHZvWW03Z0VqNWxGQdIB0wFBVV95cUxObWhyVy1fdmF4Ync5NW9rZDVITVlRQ05fTTZ5TzRRVmpxYi13QXNhR3VOTksyNWVrS0VwRWpTZFFXZExkcjBOM1dMVDBWTnZiMmloVDd4OTVzUXlnZmhoZlM3bmc1cmswS2JSOTk3TUVETklkejdtWENCUjJqbWxyZFZ2eHAwTXRZWURTZVN6cEMwemcyVTRfbG42NG1hNEI1OVRoYWRLRG1nSFFfWFRmcHNZdjVpMlVqN21SUVk3TnE1VElOQTVDMlh1YldnSEtlWHNr?oc=5",
+      "published": "2026-12-21T18:03:31+00:00",
+      "source": "Business Standard",
+      "signal": "General",
+      "business_area": "Exports / Markets",
+      "priority": "Low",
+      "relevance": "No specific management signal established from the available report.",
+      "why_it_matters": "The development is relevant to the monitored pharma/chemical landscape, but its direct business impact is not yet established.",
+      "md_action": "Monitor for further developments and assess possible business relevance.",
+      "companies": [],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "Business Standard",
+      "source_credibility": "Established",
+      "location": "India",
+      "event_type": "Market / Export Move",
+      "what_happened": "Pharma exporters ramp up Europe, Brazil play to offset American dip.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "Which target market and product categories are involved, and what access requirements apply?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 3,
+      "fact_status": "Reported by Business Standard; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "Business Standard",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQjFLWGl2RzNyNVo3U3JzOFJiRzMtM1M0UHcyN3F2eTJkM2R5TFVTN0xROTdFaWxBalJjaHdjN0pyWEl6OEdrTEFWRjJjT1VpVUJ2WmR0eUZTUHhNa1lLdEpPTThWNkpwd2kyTDJ6R3RpWWM2VFBYV2pIUjV3QzRWR0pEZ1owSnNOSUduU1lldlJUSHpXZG5hMmx5QUxjR3RTdER5amdHRy1tUVFzaHdUOW92R1hFcGh2OXNBRF9TaWlSaHZvWW03Z0VqNWxGQdIB0wFBVV95cUxObWhyVy1fdmF4Ync5NW9rZDVITVlRQ05fTTZ5TzRRVmpxYi13QXNhR3VOTksyNWVrS0VwRWpTZFFXZExkcjBOM1dMVDBWTnZiMmloVDd4OTVzUXlnZmhoZlM3bmc1cmswS2JSOTk3TUVETklkejdtWENCUjJqbWxyZFZ2eHAwTXRZWURTZVN6cEMwemcyVTRfbG42NG1hNEI1OVRoYWRLRG1nSFFfWFRmcHNZdjVpMlVqN21SUVk3TnE1VElOQTVDMlh1YldnSEtlWHNr?oc=5"
+        }
+      ]
+    },
+    {
       "category": "Global",
       "title": "Strides Pharma Plans Up to US$22 Million Investment in Swiss Arm for African Branded Generic Drug Portfolio",
       "description": "Strides Pharma Plans Up to US$22 Million Investment in Swiss Arm for African Branded Generic Drug Portfolio",
@@ -472,40 +584,38 @@
       ]
     },
     {
-      "category": "Global",
-      "title": "Sun Pharma's acquisition pill adds global muscle with Organon buyout",
-      "description": "Sun Pharma's acquisition pill adds global muscle with Organon buyout",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdGVKTlpqUk85dkFVdjhQUTZhdlRXdTk3Wkw4YmxveTNNc0ZuRkdMbVpyazJCcTVGVEZJMUs5Q3EwaHBYY3IxRzZrVlBBbURhdlhkYnE5cG5UU1JfeFAtNjg4ODdQRDFTdExpTVpmdERXSUtJQzdiZDhZWDFjQ3dpSkVIRm5CaS05ZkhrOG90bktPUngzNlZ4ZVZPLVA2U3B2dnJVRnFxanh6ME4zeTExRjg1enZkRGNPZ19FX2Jtb213ek9xZTd4dDdqbHc5UzVHWkdndUlPMmhWbzNfSjRDeFlvUDNHRmYzTjc4cTdQc0FuS0pIUjNJYnNn0gH_AUFVX3lxTFBXZDBsRlpHLV8xRGhWZDE1d1FPYW1TOGljbFh2T2E2WFZmb1IzazF6aU1CX2t5N09vbjFGQktwV1prR0JhUkY3SjhWSmhVTEdkMlhKcUxLNVNqUXR4aXdoQkdPemNVME4tcVRYaTljLUNpU256cGhWVEFQTnUtWHU5VWE5eW9WMi1nZXVSU3BMN3NwaVFqMXNCWk9URkd1QUE2SEZPOGJEakhfQzBIMktiMUMyb3RIVlpNT09FWlczTzhiS1ljZDBMTWNUbWJYcHV0WDVDOGliWkYydVpTakdIMG5sNktFT1JkOTg3dmVrTFo4VklTMk1SY3JYUVRXRQ?oc=5",
-      "published": "2026-12-21T04:50:00+00:00",
-      "source": "Business Standard",
+      "category": "India",
+      "title": "Lupin Gets US FDA Approval for Vortioxetine Tablets",
+      "description": "Lupin Gets US FDA Approval for Vortioxetine Tablets",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdTFiRlBuaEg0UnU5TlNzU0RQdzhYTktrbUdpeEh1NllqTWVQMWJYU2tvLVEwaks4bnBpUkRtcFR5MEJaRHlUWTRXLVY1ZG12WDN3eVRiWGVXendqSnRYbUZ2RDZ0VWZXN05yT2pCMmdSTVROZXhKa3ZjNVRsMEdzdkVoMA?oc=5",
+      "published": "2026-12-21T13:37:04+00:00",
+      "source": "Voice of Healthcare",
       "signal": "Watch",
-      "business_area": "Pharma Industry",
+      "business_area": "Regulatory",
       "priority": "Medium",
       "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The report concerns an ownership change involving Sun Pharma and the target company. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting.",
-      "md_action": "Confirm the reported transaction between Sun Pharma and the target company, including regulatory/closing status. Review their product portfolios, sites and sourcing model; record a Sri Aditya implication only if a specific customer, supplier, competitor or capacity link is evidenced.",
-      "companies": [
-        "Sun Pharma"
-      ],
+      "why_it_matters": "A regulatory approval can change competitive supply or market access; the approved product, manufacturer and market should be verified.",
+      "md_action": "Monitor the regulatory development and check for implications to products, approvals or export markets.",
+      "companies": [],
       "project_signals": [],
       "numbers": [],
-      "source_name": "Business Standard",
-      "source_credibility": "Established",
-      "location": "Global",
-      "event_type": "Investment / Acquisition",
-      "what_happened": "Sun Pharma's acquisition pill adds global muscle with Organon buyout.",
+      "source_name": "Voice of Healthcare",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Regulatory Approval",
+      "what_happened": "Lupin Gets US FDA Approval for Vortioxetine Tablets.",
       "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
       "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What are the buyer, target, transaction status, product portfolio and facility implications?",
+      "investigation_question": "Which products, facilities, jurisdictions and compliance obligations are explicitly affected?",
       "evidence_level": "Medium",
       "confidence": 45,
       "importance_score": 9,
-      "fact_status": "Reported by Business Standard; primary source or underlying documents not independently verified",
+      "fact_status": "Reported by Voice of Healthcare; primary source or underlying documents not independently verified",
       "opportunity_status": "Not applicable",
       "related_sources": [
         {
-          "source": "Business Standard",
-          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdGVKTlpqUk85dkFVdjhQUTZhdlRXdTk3Wkw4YmxveTNNc0ZuRkdMbVpyazJCcTVGVEZJMUs5Q3EwaHBYY3IxRzZrVlBBbURhdlhkYnE5cG5UU1JfeFAtNjg4ODdQRDFTdExpTVpmdERXSUtJQzdiZDhZWDFjQ3dpSkVIRm5CaS05ZkhrOG90bktPUngzNlZ4ZVZPLVA2U3B2dnJVRnFxanh6ME4zeTExRjg1enZkRGNPZ19FX2Jtb213ek9xZTd4dDdqbHc5UzVHWkdndUlPMmhWbzNfSjRDeFlvUDNHRmYzTjc4cTdQc0FuS0pIUjNJYnNn0gH_AUFVX3lxTFBXZDBsRlpHLV8xRGhWZDE1d1FPYW1TOGljbFh2T2E2WFZmb1IzazF6aU1CX2t5N09vbjFGQktwV1prR0JhUkY3SjhWSmhVTEdkMlhKcUxLNVNqUXR4aXdoQkdPemNVME4tcVRYaTljLUNpU256cGhWVEFQTnUtWHU5VWE5eW9WMi1nZXVSU3BMN3NwaVFqMXNCWk9URkd1QUE2SEZPOGJEakhfQzBIMktiMUMyb3RIVlpNT09FWlczTzhiS1ljZDBMTWNUbWJYcHV0WDVDOGliWkYydVpTakdIMG5sNktFT1JkOTg3dmVrTFo4VklTMk1SY3JYUVRXRQ?oc=5"
+          "source": "Voice of Healthcare",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdTFiRlBuaEg0UnU5TlNzU0RQdzhYTktrbUdpeEh1NllqTWVQMWJYU2tvLVEwaks4bnBpUkRtcFR5MEJaRHlUWTRXLVY1ZG12WDN3eVRiWGVXendqSnRYbUZ2RDZ0VWZXN05yT2pCMmdSTVROZXhKa3ZjNVRsMEdzdkVoMA?oc=5"
         }
       ]
     }
