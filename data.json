@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-23T15:27:29.650026+00:00",
+  "updated": "2026-12-23T20:52:51.049966+00:00",
   "engine_version": "3.11.2",
-  "article_count": 6,
+  "article_count": 4,
   "opportunity_count": 0,
   "risk_count": 0,
-  "watch_count": 5,
+  "watch_count": 4,
   "high_priority_count": 0,
   "successful_feeds": 20,
   "failed_feeds": 0,
@@ -92,40 +92,39 @@
     },
     {
       "category": "India",
-      "title": "Luye Pharma wins US FDA approval for six-week dosing option of schizophrenia drug ERZOFRI",
-      "description": "Luye Pharma wins US FDA approval for six-week dosing option of schizophrenia drug ERZOFRI",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQTVCQmpTT3Z0UGl6Z3pjZ2RSeDVtaDZnRklDVGExYnpiUjE0bGFfbk1lYlF5YW1tNWktR0Z0NUdkcWg5c2FYODdOTjJvWHphNThtQlNRNnNWMXpzM3NJYjJJZ29QdUowRzZYY09oOERqTWhLaFRKUS1SN2JUNUd4REJxY2I0LXQ2Tko2eGJtQ0JtUDF4RjVRLWEwY2Y0RnNZeHFMT1pORGh0VDVqTVl0alUzbjk3WjdURFE3MFFsb3dhdmJFQTA0bDlzSVRnMGcxaE82T21R0gHcAUFVX3lxTFBUdzkzQmJ4b2t3dVhvU3A5MlByd2Zqc2pKTmFwZ19VRTdSWHNNOUVJTTk0SExQWU1DeGpSZUROdU1OYWNkRWxZMU5oY2lUSmk2cUpLUUhiTzhfaDA0R2Q1SWlXTHlLd3o0WmdsZkhxRjdsNjZfZXFNV1RROXI1WFBsaEw4ZTVTWnkzdXcyT01scHBUV011UlJHOHExV3pfdXIyMGdGYUxUUE9DZE9GQ2FNZ3IyMjBMQmdvMjdlTHhtSlltdW5FYkZxZlNMV2JtWnZTVldDcDJzWHlGQnU?oc=5",
-      "published": "2026-12-22T10:54:50+00:00",
-      "source": "Indian Pharma Post",
+      "title": "Indian Pharma Companies Expand Global Reach Through International Partnerships",
+      "description": "Indian Pharma Companies Expand Global Reach Through International Partnerships",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ0JEZnowQ0tzNklyOVZnR3hkQ1huR1lBQUtlLW1nOC1BX2ltd0VPMHVQODZTb1A1N0kxREFWY3ptNExwUlJseF8ydjh5ZmhENVB0LUQ3NGNSaXE0Mno0Nm1tcnpxZ25JQmZQcnhrZ0hEZFhiN3I5VHdOazRDeFZEM05zSkRWRnpmWFZ0RUM1SdIBlAFBVV95cUxQZGJTZjFuODh2Ukc1LTU4TkVTNXJXZFAtY3A1aU5hQlY5djdJTXFZZUU3blptMDEwOXR6Vm5jVDNCRy1sM2lYcW53V3RSM0I3RG9LZnlvcVZyRTFpMlN6dERrTEhucVlxQkhMUjR6MDF4aW5CSnRqZWlLSDNQbGZrSTNodjhHUk5Ca1RaNTRCcUc5ZDE4?oc=5",
+      "published": "2026-12-23T06:19:45+00:00",
+      "source": "Tupaki English",
       "signal": "Watch",
-      "business_area": "Regulatory",
-      "priority": "Medium",
+      "business_area": "Pharma Industry",
+      "priority": "Low",
       "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "A regulatory approval can change competitive supply or market access; the approved product, manufacturer and market should be verified.",
-      "md_action": "Monitor the regulatory development and check for implications to products, approvals or export markets.",
+      "why_it_matters": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established.",
+      "md_action": "Identify the organisations, technology or product scope, geography and whether the arrangement covers APIs, intermediates or contract manufacturing. Keep it as market context unless a direct customer, supplier or product link is evidenced.",
       "companies": [
-        "Luye Pharma",
-        "ERZOFRI Luye Pharma"
+        "International Partnerships Indian Pharma"
       ],
       "project_signals": [],
       "numbers": [],
-      "source_name": "Indian Pharma Post",
+      "source_name": "Tupaki English",
       "source_credibility": "Standard",
       "location": "India",
-      "event_type": "Regulatory Approval",
-      "what_happened": "Luye Pharma wins US FDA approval for six-week dosing option of schizophrenia drug ERZOFRI.",
+      "event_type": "Partnership / Collaboration",
+      "what_happened": "Indian Pharma Companies Expand Global Reach Through International Partnerships.",
       "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
       "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which products, facilities, jurisdictions and compliance obligations are explicitly affected?",
+      "investigation_question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?",
       "evidence_level": "Medium",
       "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by Indian Pharma Post; primary source or underlying documents not independently verified",
+      "importance_score": 3,
+      "fact_status": "Reported by Tupaki English; primary source or underlying documents not independently verified",
       "opportunity_status": "Not applicable",
       "related_sources": [
         {
-          "source": "Indian Pharma Post",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQTVCQmpTT3Z0UGl6Z3pjZ2RSeDVtaDZnRklDVGExYnpiUjE0bGFfbk1lYlF5YW1tNWktR0Z0NUdkcWg5c2FYODdOTjJvWHphNThtQlNRNnNWMXpzM3NJYjJJZ29QdUowRzZYY09oOERqTWhLaFRKUS1SN2JUNUd4REJxY2I0LXQ2Tko2eGJtQ0JtUDF4RjVRLWEwY2Y0RnNZeHFMT1pORGh0VDVqTVl0alUzbjk3WjdURFE3MFFsb3dhdmJFQTA0bDlzSVRnMGcxaE82T21R0gHcAUFVX3lxTFBUdzkzQmJ4b2t3dVhvU3A5MlByd2Zqc2pKTmFwZ19VRTdSWHNNOUVJTTk0SExQWU1DeGpSZUROdU1OYWNkRWxZMU5oY2lUSmk2cUpLUUhiTzhfaDA0R2Q1SWlXTHlLd3o0WmdsZkhxRjdsNjZfZXFNV1RROXI1WFBsaEw4ZTVTWnkzdXcyT01scHBUV011UlJHOHExV3pfdXIyMGdGYUxUUE9DZE9GQ2FNZ3IyMjBMQmdvMjdlTHhtSlltdW5FYkZxZlNMV2JtWnZTVldDcDJzWHlGQnU?oc=5"
+          "source": "Tupaki English",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ0JEZnowQ0tzNklyOVZnR3hkQ1huR1lBQUtlLW1nOC1BX2ltd0VPMHVQODZTb1A1N0kxREFWY3ptNExwUlJseF8ydjh5ZmhENVB0LUQ3NGNSaXE0Mno0Nm1tcnpxZ25JQmZQcnhrZ0hEZFhiN3I5VHdOazRDeFZEM05zSkRWRnpmWFZ0RUM1SdIBlAFBVV95cUxQZGJTZjFuODh2Ukc1LTU4TkVTNXJXZFAtY3A1aU5hQlY5djdJTXFZZUU3blptMDEwOXR6Vm5jVDNCRy1sM2lYcW53V3RSM0I3RG9LZnlvcVZyRTFpMlN6dERrTEhucVlxQkhMUjR6MDF4aW5CSnRqZWlLSDNQbGZrSTNodjhHUk5Ca1RaNTRCcUc5ZDE4?oc=5"
         }
       ]
     }
@@ -179,10 +178,10 @@
       "total": 1
     },
     "Regulatory": {
-      "watch": 1,
+      "watch": 0,
       "opportunities": 0,
       "risks": 0,
-      "total": 1
+      "total": 0
     },
     "Specialty Chemicals": {
       "watch": 0,
@@ -210,9 +209,9 @@
         "why": "The report concerns an ownership change involving Strides Pharma and Africa Strides Pharma. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting."
       },
       {
-        "title": "Luye Pharma wins US FDA approval for six-week dosing option of schizophrenia drug ERZOFRI",
+        "title": "Indian Pharma Companies Expand Global Reach Through International Partnerships",
         "signal": "Watch",
-        "why": "A regulatory approval can change competitive supply or market access; the approved product, manufacturer and market should be verified."
+        "why": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established."
       }
     ],
     "investigate": [
@@ -346,45 +345,6 @@
       ]
     },
     {
-      "category": "India",
-      "title": "Luye Pharma wins US FDA approval for six-week dosing option of schizophrenia drug ERZOFRI",
-      "description": "Luye Pharma wins US FDA approval for six-week dosing option of schizophrenia drug ERZOFRI",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQTVCQmpTT3Z0UGl6Z3pjZ2RSeDVtaDZnRklDVGExYnpiUjE0bGFfbk1lYlF5YW1tNWktR0Z0NUdkcWg5c2FYODdOTjJvWHphNThtQlNRNnNWMXpzM3NJYjJJZ29QdUowRzZYY09oOERqTWhLaFRKUS1SN2JUNUd4REJxY2I0LXQ2Tko2eGJtQ0JtUDF4RjVRLWEwY2Y0RnNZeHFMT1pORGh0VDVqTVl0alUzbjk3WjdURFE3MFFsb3dhdmJFQTA0bDlzSVRnMGcxaE82T21R0gHcAUFVX3lxTFBUdzkzQmJ4b2t3dVhvU3A5MlByd2Zqc2pKTmFwZ19VRTdSWHNNOUVJTTk0SExQWU1DeGpSZUROdU1OYWNkRWxZMU5oY2lUSmk2cUpLUUhiTzhfaDA0R2Q1SWlXTHlLd3o0WmdsZkhxRjdsNjZfZXFNV1RROXI1WFBsaEw4ZTVTWnkzdXcyT01scHBUV011UlJHOHExV3pfdXIyMGdGYUxUUE9DZE9GQ2FNZ3IyMjBMQmdvMjdlTHhtSlltdW5FYkZxZlNMV2JtWnZTVldDcDJzWHlGQnU?oc=5",
-      "published": "2026-12-22T10:54:50+00:00",
-      "source": "Indian Pharma Post",
-      "signal": "Watch",
-      "business_area": "Regulatory",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "A regulatory approval can change competitive supply or market access; the approved product, manufacturer and market should be verified.",
-      "md_action": "Monitor the regulatory development and check for implications to products, approvals or export markets.",
-      "companies": [
-        "Luye Pharma",
-        "ERZOFRI Luye Pharma"
-      ],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "Indian Pharma Post",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Regulatory Approval",
-      "what_happened": "Luye Pharma wins US FDA approval for six-week dosing option of schizophrenia drug ERZOFRI.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which products, facilities, jurisdictions and compliance obligations are explicitly affected?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by Indian Pharma Post; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "Indian Pharma Post",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQTVCQmpTT3Z0UGl6Z3pjZ2RSeDVtaDZnRklDVGExYnpiUjE0bGFfbk1lYlF5YW1tNWktR0Z0NUdkcWg5c2FYODdOTjJvWHphNThtQlNRNnNWMXpzM3NJYjJJZ29QdUowRzZYY09oOERqTWhLaFRKUS1SN2JUNUd4REJxY2I0LXQ2Tko2eGJtQ0JtUDF4RjVRLWEwY2Y0RnNZeHFMT1pORGh0VDVqTVl0alUzbjk3WjdURFE3MFFsb3dhdmJFQTA0bDlzSVRnMGcxaE82T21R0gHcAUFVX3lxTFBUdzkzQmJ4b2t3dVhvU3A5MlByd2Zqc2pKTmFwZ19VRTdSWHNNOUVJTTk0SExQWU1DeGpSZUROdU1OYWNkRWxZMU5oY2lUSmk2cUpLUUhiTzhfaDA0R2Q1SWlXTHlLd3o0WmdsZkhxRjdsNjZfZXFNV1RROXI1WFBsaEw4ZTVTWnkzdXcyT01scHBUV011UlJHOHExV3pfdXIyMGdGYUxUUE9DZE9GQ2FNZ3IyMjBMQmdvMjdlTHhtSlltdW5FYkZxZlNMV2JtWnZTVldDcDJzWHlGQnU?oc=5"
-        }
-      ]
-    },
-    {
       "category": "Hyderabad",
       "title": "Pulse Pharma partners with Vamsi Labs for commercial production of Clascoterone API",
       "description": "Pulse Pharma partners with Vamsi Labs for commercial production of Clascoterone API",
@@ -421,42 +381,6 @@
         {
           "source": "Pharmabiz.com",
           "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00WHZybHhEaEktOTU5M0ZZV1hYQ1p4UkdqUFo0WWpfRFZYMU5MTlFjMXY5WUw0LUpoVElVcEM0X0dNNktWa3NOb0xFYVZFTTBkcVFaRHJ5S0lxQ0tZY3BnM2IteEYzMm9lSXFF?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "India",
-      "title": "Pharma exporters ramp up Europe, Brazil play to offset American dip",
-      "description": "Pharma exporters ramp up Europe, Brazil play to offset American dip",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQjFLWGl2RzNyNVo3U3JzOFJiRzMtM1M0UHcyN3F2eTJkM2R5TFVTN0xROTdFaWxBalJjaHdjN0pyWEl6OEdrTEFWRjJjT1VpVUJ2WmR0eUZTUHhNa1lLdEpPTThWNkpwd2kyTDJ6R3RpWWM2VFBYV2pIUjV3QzRWR0pEZ1owSnNOSUduU1lldlJUSHpXZG5hMmx5QUxjR3RTdER5amdHRy1tUVFzaHdUOW92R1hFcGh2OXNBRF9TaWlSaHZvWW03Z0VqNWxGQdIB0wFBVV95cUxObWhyVy1fdmF4Ync5NW9rZDVITVlRQ05fTTZ5TzRRVmpxYi13QXNhR3VOTksyNWVrS0VwRWpTZFFXZExkcjBOM1dMVDBWTnZiMmloVDd4OTVzUXlnZmhoZlM3bmc1cmswS2JSOTk3TUVETklkejdtWENCUjJqbWxyZFZ2eHAwTXRZWURTZVN6cEMwemcyVTRfbG42NG1hNEI1OVRoYWRLRG1nSFFfWFRmcHNZdjVpMlVqN21SUVk3TnE1VElOQTVDMlh1YldnSEtlWHNr?oc=5",
-      "published": "2026-12-21T18:03:31+00:00",
-      "source": "Business Standard",
-      "signal": "General",
-      "business_area": "Exports / Markets",
-      "priority": "Low",
-      "relevance": "No specific management signal established from the available report.",
-      "why_it_matters": "The development is relevant to the monitored pharma/chemical landscape, but its direct business impact is not yet established.",
-      "md_action": "Monitor for further developments and assess possible business relevance.",
-      "companies": [],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "Business Standard",
-      "source_credibility": "Established",
-      "location": "India",
-      "event_type": "Market / Export Move",
-      "what_happened": "Pharma exporters ramp up Europe, Brazil play to offset American dip.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which target market and product categories are involved, and what access requirements apply?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 3,
-      "fact_status": "Reported by Business Standard; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "Business Standard",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQjFLWGl2RzNyNVo3U3JzOFJiRzMtM1M0UHcyN3F2eTJkM2R5TFVTN0xROTdFaWxBalJjaHdjN0pyWEl6OEdrTEFWRjJjT1VpVUJ2WmR0eUZTUHhNa1lLdEpPTThWNkpwd2kyTDJ6R3RpWWM2VFBYV2pIUjV3QzRWR0pEZ1owSnNOSUduU1lldlJUSHpXZG5hMmx5QUxjR3RTdER5amdHRy1tUVFzaHdUOW92R1hFcGh2OXNBRF9TaWlSaHZvWW03Z0VqNWxGQdIB0wFBVV95cUxObWhyVy1fdmF4Ync5NW9rZDVITVlRQ05fTTZ5TzRRVmpxYi13QXNhR3VOTksyNWVrS0VwRWpTZFFXZExkcjBOM1dMVDBWTnZiMmloVDd4OTVzUXlnZmhoZlM3bmc1cmswS2JSOTk3TUVETklkejdtWENCUjJqbWxyZFZ2eHAwTXRZWURTZVN6cEMwemcyVTRfbG42NG1hNEI1OVRoYWRLRG1nSFFfWFRmcHNZdjVpMlVqN21SUVk3TnE1VElOQTVDMlh1YldnSEtlWHNr?oc=5"
         }
       ]
     }
