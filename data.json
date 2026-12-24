@@ -1,131 +1,90 @@
 {
-  "updated": "2026-12-24T07:26:17.033335+00:00",
+  "updated": "2026-12-24T15:03:12.177980+00:00",
   "engine_version": "3.11.2",
-  "article_count": 5,
+  "article_count": 2,
   "opportunity_count": 0,
   "risk_count": 0,
-  "watch_count": 5,
+  "watch_count": 2,
   "high_priority_count": 0,
   "successful_feeds": 20,
   "failed_feeds": 0,
   "must_know": [
     {
-      "category": "Hyderabad",
-      "title": "Pulse Pharma partners with Vamsi Labs for commercial production of Clascoterone API",
-      "description": "Pulse Pharma partners with Vamsi Labs for commercial production of Clascoterone API",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00WHZybHhEaEktOTU5M0ZZV1hYQ1p4UkdqUFo0WWpfRFZYMU5MTlFjMXY5WUw0LUpoVElVcEM0X0dNNktWa3NOb0xFYVZFTTBkcVFaRHJ5S0lxQ0tZY3BnM2IteEYzMm9lSXFF?oc=5",
-      "published": "2026-12-22T10:43:20+00:00",
-      "source": "Pharmabiz.com",
-      "signal": "Watch",
-      "business_area": "Manufacturing / Plants",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established.",
-      "md_action": "Identify the organisations, technology or product scope, geography and whether the arrangement covers APIs, intermediates or contract manufacturing. Keep it as market context unless a direct customer, supplier or product link is evidenced.",
-      "companies": [
-        "Pulse Pharma",
-        "Vamsi Labs",
-        "Clascoterone API Pulse Pharma"
-      ],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "Pharmabiz.com",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Partnership / Collaboration",
-      "what_happened": "Pulse Pharma partners with Vamsi Labs for commercial production of Clascoterone API.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 13,
-      "fact_status": "Reported by Pharmabiz.com; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "Pharmabiz.com",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00WHZybHhEaEktOTU5M0ZZV1hYQ1p4UkdqUFo0WWpfRFZYMU5MTlFjMXY5WUw0LUpoVElVcEM0X0dNNktWa3NOb0xFYVZFTTBkcVFaRHJ5S0lxQ0tZY3BnM2IteEYzMm9lSXFF?oc=5"
-        }
-      ]
-    },
-    {
       "category": "Global",
-      "title": "Strides Pharma to Invest USD 22 Million to Fund Sandoz Portfolio Acquisition in Africa",
-      "description": "Strides Pharma to Invest USD 22 Million to Fund Sandoz Portfolio Acquisition in Africa",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVnZDTTBLajdoLUtQdVlvQVpsMW9GbEFIU19KWExxMVlhOXp3OEcyal8zZjdJb1lhc3pSeF84VXd4SlNwdE5hWEhTMmtpVlpabWhELVQtTnpCb1huOGl1RkU4OTF4YVRlcWJjaHNRdG51dkhQOEkwRmhfM3JrTGV2MWp5emRjVExESkgyMU04QmplbDdveWVzRHV3WUFMZzN3ZlFjWnFRTDVCcENZaVFmbkxubDl4NUtqaXlYYURCc3l5WmR4NGZsUnFNRFNrcFAxTXlvaUVsZ1ZpYlV2bnZlNndjRi1jYlRlX2fSAe8BQVVfeXFMUHRiRWF3QnhScWlHN1pZUkFZWnJyLVh2TmJRb09UaUVpRGhPNzBIdGE4cWl5OWYyTmxQRnJhdVZJWUk1YncxRzRnT1JmaldrU3VyaHd4cXV0N2JiYzl0UzBLV25wYmhUWHpCb1ZpWWt6UGFSNXNPMGhqVWM4VXFQSDBUZHVJby1jTUF4dGZRUUw0RzZGZnZHcjJBYTk2VEJXR1JtdEhyRVRqQXdueEpSZ2prVlVhLXg5S01xOGlUcjR2VWxRbk1zelFkS3JZY1BESDlRZVhqUktMa3Fodk40aWpUQkJaZ09iTkNsd3l1alE?oc=5",
-      "published": "2026-12-22T12:44:21+00:00",
-      "source": "Medical Dialogues",
+      "title": "Ohio Pulls in $8 Billion in Pharma-Bio Investment",
+      "description": "Ohio Pulls in $8 Billion in Pharma-Bio Investment",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQTQ1dTBzMVE3dGRSQ1pCZ0ZBNXRGazZ0Z0RDTVhKcHl1eTNIRVk0N1NvYmJmZ1NkTW9DLTFldmVJNnBidDNhQ0cxamk5WlE3MVJ5SGp5QTBObGh4ZHNSUmhuQS0zWkg3dG45X1JtVEpVVnpMZnE0T2RGbDhvWVdZMm03S3ppV19BQ2hIcWVtVlhSVU1tdVVTS2Fkckg2cHJmOGc?oc=5",
+      "published": "2026-12-24T08:21:13+00:00",
+      "source": "Industrial Info Resources",
       "signal": "Watch",
       "business_area": "Investment / Expansion",
       "priority": "Medium",
       "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The report concerns an ownership change involving Strides Pharma and Africa Strides Pharma. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting.",
-      "md_action": "Confirm the reported transaction between Strides Pharma and Africa Strides Pharma, including regulatory/closing status. Review their product portfolios, sites and sourcing model; record a Sri Aditya implication only if a specific customer, supplier, competitor or capacity link is evidenced.",
-      "companies": [
-        "Strides Pharma",
-        "Africa Strides Pharma"
+      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
+      "md_action": "Monitor the development for further commercial or operational implications.",
+      "companies": [],
+      "project_signals": [
+        "investment"
       ],
-      "project_signals": [],
       "numbers": [
-        "22 million"
+        "8 billion",
+        "$8 billion"
       ],
-      "source_name": "Medical Dialogues",
+      "source_name": "Industrial Info Resources",
       "source_credibility": "Standard",
       "location": "Global",
-      "event_type": "Investment / Acquisition",
-      "what_happened": "Strides Pharma to Invest USD 22 Million to Fund Sandoz Portfolio Acquisition in Africa.",
+      "event_type": "Industry Development",
+      "what_happened": "Ohio Pulls in $8 Billion in Pharma-Bio Investment.",
       "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
       "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What are the buyer, target, transaction status, product portfolio and facility implications?",
+      "investigation_question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?",
       "evidence_level": "Medium",
       "confidence": 45,
       "importance_score": 9,
-      "fact_status": "Reported by Medical Dialogues; primary source or underlying documents not independently verified",
+      "fact_status": "Reported by Industrial Info Resources; primary source or underlying documents not independently verified",
       "opportunity_status": "Not applicable",
       "related_sources": [
         {
-          "source": "Medical Dialogues",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVnZDTTBLajdoLUtQdVlvQVpsMW9GbEFIU19KWExxMVlhOXp3OEcyal8zZjdJb1lhc3pSeF84VXd4SlNwdE5hWEhTMmtpVlpabWhELVQtTnpCb1huOGl1RkU4OTF4YVRlcWJjaHNRdG51dkhQOEkwRmhfM3JrTGV2MWp5emRjVExESkgyMU04QmplbDdveWVzRHV3WUFMZzN3ZlFjWnFRTDVCcENZaVFmbkxubDl4NUtqaXlYYURCc3l5WmR4NGZsUnFNRFNrcFAxTXlvaUVsZ1ZpYlV2bnZlNndjRi1jYlRlX2fSAe8BQVVfeXFMUHRiRWF3QnhScWlHN1pZUkFZWnJyLVh2TmJRb09UaUVpRGhPNzBIdGE4cWl5OWYyTmxQRnJhdVZJWUk1YncxRzRnT1JmaldrU3VyaHd4cXV0N2JiYzl0UzBLV25wYmhUWHpCb1ZpWWt6UGFSNXNPMGhqVWM4VXFQSDBUZHVJby1jTUF4dGZRUUw0RzZGZnZHcjJBYTk2VEJXR1JtdEhyRVRqQXdueEpSZ2prVlVhLXg5S01xOGlUcjR2VWxRbk1zelFkS3JZY1BESDlRZVhqUktMa3Fodk40aWpUQkJaZ09iTkNsd3l1alE?oc=5"
+          "source": "Industrial Info Resources",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQTQ1dTBzMVE3dGRSQ1pCZ0ZBNXRGazZ0Z0RDTVhKcHl1eTNIRVk0N1NvYmJmZ1NkTW9DLTFldmVJNnBidDNhQ0cxamk5WlE3MVJ5SGp5QTBObGh4ZHNSUmhuQS0zWkg3dG45X1JtVEpVVnpMZnE0T2RGbDhvWVdZMm03S3ppV19BQ2hIcWVtVlhSVU1tdVVTS2Fkckg2cHJmOGc?oc=5"
         }
       ]
     },
     {
       "category": "India",
-      "title": "Luye Pharma wins US FDA approval for six-week dosing option of schizophrenia drug ERZOFRI",
-      "description": "Luye Pharma wins US FDA approval for six-week dosing option of schizophrenia drug ERZOFRI",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQTVCQmpTT3Z0UGl6Z3pjZ2RSeDVtaDZnRklDVGExYnpiUjE0bGFfbk1lYlF5YW1tNWktR0Z0NUdkcWg5c2FYODdOTjJvWHphNThtQlNRNnNWMXpzM3NJYjJJZ29QdUowRzZYY09oOERqTWhLaFRKUS1SN2JUNUd4REJxY2I0LXQ2Tko2eGJtQ0JtUDF4RjVRLWEwY2Y0RnNZeHFMT1pORGh0VDVqTVl0alUzbjk3WjdURFE3MFFsb3dhdmJFQTA0bDlzSVRnMGcxaE82T21R0gHcAUFVX3lxTFBUdzkzQmJ4b2t3dVhvU3A5MlByd2Zqc2pKTmFwZ19VRTdSWHNNOUVJTTk0SExQWU1DeGpSZUROdU1OYWNkRWxZMU5oY2lUSmk2cUpLUUhiTzhfaDA0R2Q1SWlXTHlLd3o0WmdsZkhxRjdsNjZfZXFNV1RROXI1WFBsaEw4ZTVTWnkzdXcyT01scHBUV011UlJHOHExV3pfdXIyMGdGYUxUUE9DZE9GQ2FNZ3IyMjBMQmdvMjdlTHhtSlltdW5FYkZxZlNMV2JtWnZTVldDcDJzWHlGQnU?oc=5",
-      "published": "2026-12-22T10:54:50+00:00",
-      "source": "Indian Pharma Post",
+      "title": "Pharma exports need a broader manufacturing base | Policy Circle",
+      "description": "Pharma exports need a broader manufacturing base | Policy Circle",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WYnZveWpsMEVCdV9YV0hzcjNjWEVfaENmaFpNakRobzZ3ck9UeVh1LWZlblFfTFRtY1ZKdHYySXR4ODR6OWlqQTNmajJhWllINmtRbDNMbFI2Y0VBekUwU2c3S1hiR3lDdGh1cWJCYTZyX09UR2Y0dDJ30gF_QVVfeXFMUFdxNFNDSUJwY0Rvdm96T0k0Z09vTVViYVc3dHRhZkxZU09CeGZJRDZJNEQ2Y0wxZml3emdYdTR5NEtVVjBhaGN6Q2QxYW5zcW5Oel9HdlFhQ1BMQll2X0hjS3J0RldZU2d6MFRnNWFaNG83STN3LW44UDVKZEdYQQ?oc=5",
+      "published": "2026-12-23T01:35:26+00:00",
+      "source": "Policy Circle",
       "signal": "Watch",
-      "business_area": "Regulatory",
-      "priority": "Medium",
+      "business_area": "Exports / Markets",
+      "priority": "Low",
       "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "A regulatory approval can change competitive supply or market access; the approved product, manufacturer and market should be verified.",
-      "md_action": "Monitor the regulatory development and check for implications to products, approvals or export markets.",
+      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
+      "md_action": "Monitor the development for further commercial or operational implications.",
       "companies": [
-        "Luye Pharma",
-        "ERZOFRI Luye Pharma"
+        "Policy Circle Pharma"
       ],
       "project_signals": [],
       "numbers": [],
-      "source_name": "Indian Pharma Post",
+      "source_name": "Policy Circle",
       "source_credibility": "Standard",
       "location": "India",
-      "event_type": "Regulatory Approval",
-      "what_happened": "Luye Pharma wins US FDA approval for six-week dosing option of schizophrenia drug ERZOFRI.",
+      "event_type": "Market / Export Move",
+      "what_happened": "Pharma exports need a broader manufacturing base | Policy Circle.",
       "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
       "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which products, facilities, jurisdictions and compliance obligations are explicitly affected?",
+      "investigation_question": "Which target market and product categories are involved, and what access requirements apply?",
       "evidence_level": "Medium",
       "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by Indian Pharma Post; primary source or underlying documents not independently verified",
+      "importance_score": 3,
+      "fact_status": "Reported by Policy Circle; primary source or underlying documents not independently verified",
       "opportunity_status": "Not applicable",
       "related_sources": [
         {
-          "source": "Indian Pharma Post",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQTVCQmpTT3Z0UGl6Z3pjZ2RSeDVtaDZnRklDVGExYnpiUjE0bGFfbk1lYlF5YW1tNWktR0Z0NUdkcWg5c2FYODdOTjJvWHphNThtQlNRNnNWMXpzM3NJYjJJZ29QdUowRzZYY09oOERqTWhLaFRKUS1SN2JUNUd4REJxY2I0LXQ2Tko2eGJtQ0JtUDF4RjVRLWEwY2Y0RnNZeHFMT1pORGh0VDVqTVl0alUzbjk3WjdURFE3MFFsb3dhdmJFQTA0bDlzSVRnMGcxaE82T21R0gHcAUFVX3lxTFBUdzkzQmJ4b2t3dVhvU3A5MlByd2Zqc2pKTmFwZ19VRTdSWHNNOUVJTTk0SExQWU1DeGpSZUROdU1OYWNkRWxZMU5oY2lUSmk2cUpLUUhiTzhfaDA0R2Q1SWlXTHlLd3o0WmdsZkhxRjdsNjZfZXFNV1RROXI1WFBsaEw4ZTVTWnkzdXcyT01scHBUV011UlJHOHExV3pfdXIyMGdGYUxUUE9DZE9GQ2FNZ3IyMjBMQmdvMjdlTHhtSlltdW5FYkZxZlNMV2JtWnZTVldDcDJzWHlGQnU?oc=5"
+          "source": "Policy Circle",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WYnZveWpsMEVCdV9YV0hzcjNjWEVfaENmaFpNakRobzZ3ck9UeVh1LWZlblFfTFRtY1ZKdHYySXR4ODR6OWlqQTNmajJhWllINmtRbDNMbFI2Y0VBekUwU2c3S1hiR3lDdGh1cWJCYTZyX09UR2Y0dDJ30gF_QVVfeXFMUFdxNFNDSUJwY0Rvdm96T0k0Z09vTVViYVc3dHRhZkxZU09CeGZJRDZJNEQ2Y0wxZml3emdYdTR5NEtVVjBhaGN6Q2QxYW5zcW5Oel9HdlFhQ1BMQll2X0hjS3J0RldZU2d6MFRnNWFaNG83STN3LW44UDVKZEdYQQ?oc=5"
         }
       ]
     }
@@ -167,22 +126,22 @@
       "total": 1
     },
     "Manufacturing / Plants": {
-      "watch": 1,
+      "watch": 0,
       "opportunities": 0,
       "risks": 0,
-      "total": 1
+      "total": 0
     },
     "Pharma Industry": {
-      "watch": 1,
+      "watch": 0,
       "opportunities": 0,
       "risks": 0,
-      "total": 1
+      "total": 0
     },
     "Regulatory": {
-      "watch": 1,
+      "watch": 0,
       "opportunities": 0,
       "risks": 0,
-      "total": 1
+      "total": 0
     },
     "Specialty Chemicals": {
       "watch": 0,
@@ -200,69 +159,67 @@
   "daily_brief": {
     "attention": [
       {
-        "title": "Pulse Pharma partners with Vamsi Labs for commercial production of Clascoterone API",
+        "title": "Ohio Pulls in $8 Billion in Pharma-Bio Investment",
         "signal": "Watch",
-        "why": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established."
+        "why": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity."
       },
       {
-        "title": "Strides Pharma to Invest USD 22 Million to Fund Sandoz Portfolio Acquisition in Africa",
+        "title": "Pharma exports need a broader manufacturing base | Policy Circle",
         "signal": "Watch",
-        "why": "The report concerns an ownership change involving Strides Pharma and Africa Strides Pharma. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting."
-      },
-      {
-        "title": "Luye Pharma wins US FDA approval for six-week dosing option of schizophrenia drug ERZOFRI",
-        "signal": "Watch",
-        "why": "A regulatory approval can change competitive supply or market access; the approved product, manufacturer and market should be verified."
+        "why": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity."
       }
     ],
     "investigate": [
       {
-        "title": "Pulse Pharma partners with Vamsi Labs for commercial production of Clascoterone API",
-        "question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?"
+        "title": "Ohio Pulls in $8 Billion in Pharma-Bio Investment",
+        "question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?"
       },
       {
-        "title": "Strides Pharma to Invest USD 22 Million to Fund Sandoz Portfolio Acquisition in Africa",
-        "question": "What are the buyer, target, transaction status, product portfolio and facility implications?"
+        "title": "Pharma exports need a broader manufacturing base | Policy Circle",
+        "question": "Which target market and product categories are involved, and what access requirements apply?"
       }
     ],
     "management_question": "Which development has the clearest link to our products, customers, suppliers or planned capacity - and what evidence do we need before acting?"
   },
   "articles": [
     {
-      "category": "India",
-      "title": "Indian Pharma Companies Expand Global Reach Through International Partnerships",
-      "description": "Indian Pharma Companies Expand Global Reach Through International Partnerships",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ0JEZnowQ0tzNklyOVZnR3hkQ1huR1lBQUtlLW1nOC1BX2ltd0VPMHVQODZTb1A1N0kxREFWY3ptNExwUlJseF8ydjh5ZmhENVB0LUQ3NGNSaXE0Mno0Nm1tcnpxZ25JQmZQcnhrZ0hEZFhiN3I5VHdOazRDeFZEM05zSkRWRnpmWFZ0RUM1SdIBlAFBVV95cUxQZGJTZjFuODh2Ukc1LTU4TkVTNXJXZFAtY3A1aU5hQlY5djdJTXFZZUU3blptMDEwOXR6Vm5jVDNCRy1sM2lYcW53V3RSM0I3RG9LZnlvcVZyRTFpMlN6dERrTEhucVlxQkhMUjR6MDF4aW5CSnRqZWlLSDNQbGZrSTNodjhHUk5Ca1RaNTRCcUc5ZDE4?oc=5",
-      "published": "2026-12-23T06:19:45+00:00",
-      "source": "Tupaki English",
+      "category": "Global",
+      "title": "Ohio Pulls in $8 Billion in Pharma-Bio Investment",
+      "description": "Ohio Pulls in $8 Billion in Pharma-Bio Investment",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQTQ1dTBzMVE3dGRSQ1pCZ0ZBNXRGazZ0Z0RDTVhKcHl1eTNIRVk0N1NvYmJmZ1NkTW9DLTFldmVJNnBidDNhQ0cxamk5WlE3MVJ5SGp5QTBObGh4ZHNSUmhuQS0zWkg3dG45X1JtVEpVVnpMZnE0T2RGbDhvWVdZMm03S3ppV19BQ2hIcWVtVlhSVU1tdVVTS2Fkckg2cHJmOGc?oc=5",
+      "published": "2026-12-24T08:21:13+00:00",
+      "source": "Industrial Info Resources",
       "signal": "Watch",
-      "business_area": "Pharma Industry",
-      "priority": "Low",
+      "business_area": "Investment / Expansion",
+      "priority": "Medium",
       "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established.",
-      "md_action": "Identify the organisations, technology or product scope, geography and whether the arrangement covers APIs, intermediates or contract manufacturing. Keep it as market context unless a direct customer, supplier or product link is evidenced.",
-      "companies": [
-        "International Partnerships Indian Pharma"
+      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
+      "md_action": "Monitor the development for further commercial or operational implications.",
+      "companies": [],
+      "project_signals": [
+        "investment"
       ],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "Tupaki English",
+      "numbers": [
+        "8 billion",
+        "$8 billion"
+      ],
+      "source_name": "Industrial Info Resources",
       "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Partnership / Collaboration",
-      "what_happened": "Indian Pharma Companies Expand Global Reach Through International Partnerships.",
+      "location": "Global",
+      "event_type": "Industry Development",
+      "what_happened": "Ohio Pulls in $8 Billion in Pharma-Bio Investment.",
       "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
       "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?",
+      "investigation_question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?",
       "evidence_level": "Medium",
       "confidence": 45,
-      "importance_score": 3,
-      "fact_status": "Reported by Tupaki English; primary source or underlying documents not independently verified",
+      "importance_score": 9,
+      "fact_status": "Reported by Industrial Info Resources; primary source or underlying documents not independently verified",
       "opportunity_status": "Not applicable",
       "related_sources": [
         {
-          "source": "Tupaki English",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ0JEZnowQ0tzNklyOVZnR3hkQ1huR1lBQUtlLW1nOC1BX2ltd0VPMHVQODZTb1A1N0kxREFWY3ptNExwUlJseF8ydjh5ZmhENVB0LUQ3NGNSaXE0Mno0Nm1tcnpxZ25JQmZQcnhrZ0hEZFhiN3I5VHdOazRDeFZEM05zSkRWRnpmWFZ0RUM1SdIBlAFBVV95cUxQZGJTZjFuODh2Ukc1LTU4TkVTNXJXZFAtY3A1aU5hQlY5djdJTXFZZUU3blptMDEwOXR6Vm5jVDNCRy1sM2lYcW53V3RSM0I3RG9LZnlvcVZyRTFpMlN6dERrTEhucVlxQkhMUjR6MDF4aW5CSnRqZWlLSDNQbGZrSTNodjhHUk5Ca1RaNTRCcUc5ZDE4?oc=5"
+          "source": "Industrial Info Resources",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQTQ1dTBzMVE3dGRSQ1pCZ0ZBNXRGazZ0Z0RDTVhKcHl1eTNIRVk0N1NvYmJmZ1NkTW9DLTFldmVJNnBidDNhQ0cxamk5WlE3MVJ5SGp5QTBObGh4ZHNSUmhuQS0zWkg3dG45X1JtVEpVVnpMZnE0T2RGbDhvWVdZMm03S3ppV19BQ2hIcWVtVlhSVU1tdVVTS2Fkckg2cHJmOGc?oc=5"
         }
       ]
     },
@@ -301,126 +258,6 @@
         {
           "source": "Policy Circle",
           "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WYnZveWpsMEVCdV9YV0hzcjNjWEVfaENmaFpNakRobzZ3ck9UeVh1LWZlblFfTFRtY1ZKdHYySXR4ODR6OWlqQTNmajJhWllINmtRbDNMbFI2Y0VBekUwU2c3S1hiR3lDdGh1cWJCYTZyX09UR2Y0dDJ30gF_QVVfeXFMUFdxNFNDSUJwY0Rvdm96T0k0Z09vTVViYVc3dHRhZkxZU09CeGZJRDZJNEQ2Y0wxZml3emdYdTR5NEtVVjBhaGN6Q2QxYW5zcW5Oel9HdlFhQ1BMQll2X0hjS3J0RldZU2d6MFRnNWFaNG83STN3LW44UDVKZEdYQQ?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "Global",
-      "title": "Strides Pharma to Invest USD 22 Million to Fund Sandoz Portfolio Acquisition in Africa",
-      "description": "Strides Pharma to Invest USD 22 Million to Fund Sandoz Portfolio Acquisition in Africa",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVnZDTTBLajdoLUtQdVlvQVpsMW9GbEFIU19KWExxMVlhOXp3OEcyal8zZjdJb1lhc3pSeF84VXd4SlNwdE5hWEhTMmtpVlpabWhELVQtTnpCb1huOGl1RkU4OTF4YVRlcWJjaHNRdG51dkhQOEkwRmhfM3JrTGV2MWp5emRjVExESkgyMU04QmplbDdveWVzRHV3WUFMZzN3ZlFjWnFRTDVCcENZaVFmbkxubDl4NUtqaXlYYURCc3l5WmR4NGZsUnFNRFNrcFAxTXlvaUVsZ1ZpYlV2bnZlNndjRi1jYlRlX2fSAe8BQVVfeXFMUHRiRWF3QnhScWlHN1pZUkFZWnJyLVh2TmJRb09UaUVpRGhPNzBIdGE4cWl5OWYyTmxQRnJhdVZJWUk1YncxRzRnT1JmaldrU3VyaHd4cXV0N2JiYzl0UzBLV25wYmhUWHpCb1ZpWWt6UGFSNXNPMGhqVWM4VXFQSDBUZHVJby1jTUF4dGZRUUw0RzZGZnZHcjJBYTk2VEJXR1JtdEhyRVRqQXdueEpSZ2prVlVhLXg5S01xOGlUcjR2VWxRbk1zelFkS3JZY1BESDlRZVhqUktMa3Fodk40aWpUQkJaZ09iTkNsd3l1alE?oc=5",
-      "published": "2026-12-22T12:44:21+00:00",
-      "source": "Medical Dialogues",
-      "signal": "Watch",
-      "business_area": "Investment / Expansion",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The report concerns an ownership change involving Strides Pharma and Africa Strides Pharma. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting.",
-      "md_action": "Confirm the reported transaction between Strides Pharma and Africa Strides Pharma, including regulatory/closing status. Review their product portfolios, sites and sourcing model; record a Sri Aditya implication only if a specific customer, supplier, competitor or capacity link is evidenced.",
-      "companies": [
-        "Strides Pharma",
-        "Africa Strides Pharma"
-      ],
-      "project_signals": [],
-      "numbers": [
-        "22 million"
-      ],
-      "source_name": "Medical Dialogues",
-      "source_credibility": "Standard",
-      "location": "Global",
-      "event_type": "Investment / Acquisition",
-      "what_happened": "Strides Pharma to Invest USD 22 Million to Fund Sandoz Portfolio Acquisition in Africa.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What are the buyer, target, transaction status, product portfolio and facility implications?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by Medical Dialogues; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "Medical Dialogues",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVnZDTTBLajdoLUtQdVlvQVpsMW9GbEFIU19KWExxMVlhOXp3OEcyal8zZjdJb1lhc3pSeF84VXd4SlNwdE5hWEhTMmtpVlpabWhELVQtTnpCb1huOGl1RkU4OTF4YVRlcWJjaHNRdG51dkhQOEkwRmhfM3JrTGV2MWp5emRjVExESkgyMU04QmplbDdveWVzRHV3WUFMZzN3ZlFjWnFRTDVCcENZaVFmbkxubDl4NUtqaXlYYURCc3l5WmR4NGZsUnFNRFNrcFAxTXlvaUVsZ1ZpYlV2bnZlNndjRi1jYlRlX2fSAe8BQVVfeXFMUHRiRWF3QnhScWlHN1pZUkFZWnJyLVh2TmJRb09UaUVpRGhPNzBIdGE4cWl5OWYyTmxQRnJhdVZJWUk1YncxRzRnT1JmaldrU3VyaHd4cXV0N2JiYzl0UzBLV25wYmhUWHpCb1ZpWWt6UGFSNXNPMGhqVWM4VXFQSDBUZHVJby1jTUF4dGZRUUw0RzZGZnZHcjJBYTk2VEJXR1JtdEhyRVRqQXdueEpSZ2prVlVhLXg5S01xOGlUcjR2VWxRbk1zelFkS3JZY1BESDlRZVhqUktMa3Fodk40aWpUQkJaZ09iTkNsd3l1alE?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "India",
-      "title": "Luye Pharma wins US FDA approval for six-week dosing option of schizophrenia drug ERZOFRI",
-      "description": "Luye Pharma wins US FDA approval for six-week dosing option of schizophrenia drug ERZOFRI",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQTVCQmpTT3Z0UGl6Z3pjZ2RSeDVtaDZnRklDVGExYnpiUjE0bGFfbk1lYlF5YW1tNWktR0Z0NUdkcWg5c2FYODdOTjJvWHphNThtQlNRNnNWMXpzM3NJYjJJZ29QdUowRzZYY09oOERqTWhLaFRKUS1SN2JUNUd4REJxY2I0LXQ2Tko2eGJtQ0JtUDF4RjVRLWEwY2Y0RnNZeHFMT1pORGh0VDVqTVl0alUzbjk3WjdURFE3MFFsb3dhdmJFQTA0bDlzSVRnMGcxaE82T21R0gHcAUFVX3lxTFBUdzkzQmJ4b2t3dVhvU3A5MlByd2Zqc2pKTmFwZ19VRTdSWHNNOUVJTTk0SExQWU1DeGpSZUROdU1OYWNkRWxZMU5oY2lUSmk2cUpLUUhiTzhfaDA0R2Q1SWlXTHlLd3o0WmdsZkhxRjdsNjZfZXFNV1RROXI1WFBsaEw4ZTVTWnkzdXcyT01scHBUV011UlJHOHExV3pfdXIyMGdGYUxUUE9DZE9GQ2FNZ3IyMjBMQmdvMjdlTHhtSlltdW5FYkZxZlNMV2JtWnZTVldDcDJzWHlGQnU?oc=5",
-      "published": "2026-12-22T10:54:50+00:00",
-      "source": "Indian Pharma Post",
-      "signal": "Watch",
-      "business_area": "Regulatory",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "A regulatory approval can change competitive supply or market access; the approved product, manufacturer and market should be verified.",
-      "md_action": "Monitor the regulatory development and check for implications to products, approvals or export markets.",
-      "companies": [
-        "Luye Pharma",
-        "ERZOFRI Luye Pharma"
-      ],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "Indian Pharma Post",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Regulatory Approval",
-      "what_happened": "Luye Pharma wins US FDA approval for six-week dosing option of schizophrenia drug ERZOFRI.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which products, facilities, jurisdictions and compliance obligations are explicitly affected?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by Indian Pharma Post; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "Indian Pharma Post",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQTVCQmpTT3Z0UGl6Z3pjZ2RSeDVtaDZnRklDVGExYnpiUjE0bGFfbk1lYlF5YW1tNWktR0Z0NUdkcWg5c2FYODdOTjJvWHphNThtQlNRNnNWMXpzM3NJYjJJZ29QdUowRzZYY09oOERqTWhLaFRKUS1SN2JUNUd4REJxY2I0LXQ2Tko2eGJtQ0JtUDF4RjVRLWEwY2Y0RnNZeHFMT1pORGh0VDVqTVl0alUzbjk3WjdURFE3MFFsb3dhdmJFQTA0bDlzSVRnMGcxaE82T21R0gHcAUFVX3lxTFBUdzkzQmJ4b2t3dVhvU3A5MlByd2Zqc2pKTmFwZ19VRTdSWHNNOUVJTTk0SExQWU1DeGpSZUROdU1OYWNkRWxZMU5oY2lUSmk2cUpLUUhiTzhfaDA0R2Q1SWlXTHlLd3o0WmdsZkhxRjdsNjZfZXFNV1RROXI1WFBsaEw4ZTVTWnkzdXcyT01scHBUV011UlJHOHExV3pfdXIyMGdGYUxUUE9DZE9GQ2FNZ3IyMjBMQmdvMjdlTHhtSlltdW5FYkZxZlNMV2JtWnZTVldDcDJzWHlGQnU?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "Hyderabad",
-      "title": "Pulse Pharma partners with Vamsi Labs for commercial production of Clascoterone API",
-      "description": "Pulse Pharma partners with Vamsi Labs for commercial production of Clascoterone API",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00WHZybHhEaEktOTU5M0ZZV1hYQ1p4UkdqUFo0WWpfRFZYMU5MTlFjMXY5WUw0LUpoVElVcEM0X0dNNktWa3NOb0xFYVZFTTBkcVFaRHJ5S0lxQ0tZY3BnM2IteEYzMm9lSXFF?oc=5",
-      "published": "2026-12-22T10:43:20+00:00",
-      "source": "Pharmabiz.com",
-      "signal": "Watch",
-      "business_area": "Manufacturing / Plants",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established.",
-      "md_action": "Identify the organisations, technology or product scope, geography and whether the arrangement covers APIs, intermediates or contract manufacturing. Keep it as market context unless a direct customer, supplier or product link is evidenced.",
-      "companies": [
-        "Pulse Pharma",
-        "Vamsi Labs",
-        "Clascoterone API Pulse Pharma"
-      ],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "Pharmabiz.com",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Partnership / Collaboration",
-      "what_happened": "Pulse Pharma partners with Vamsi Labs for commercial production of Clascoterone API.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 13,
-      "fact_status": "Reported by Pharmabiz.com; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "Pharmabiz.com",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00WHZybHhEaEktOTU5M0ZZV1hYQ1p4UkdqUFo0WWpfRFZYMU5MTlFjMXY5WUw0LUpoVElVcEM0X0dNNktWa3NOb0xFYVZFTTBkcVFaRHJ5S0lxQ0tZY3BnM2IteEYzMm9lSXFF?oc=5"
         }
       ]
     }
