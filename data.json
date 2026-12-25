@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T14:45:52.652024+00:00",
+  "updated": "2026-12-25T20:17:43.426141+00:00",
   "engine_version": "3.11.2",
   "article_count": 2,
   "opportunity_count": 0,
@@ -141,7 +141,7 @@
       "description": "Pharma MSMEs push for relaxation in Manufacturing standards, Export approvals",
       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPLU5lS0RGQ2RhWDUxMTM2VFd0bXpCTkZfbTVxZUFseHdjWWU4RXlLUFlTVmRtWDR3M2RSeXRyWWRra0laaUpzdjdHUXM3VWNCNm5OQmhEQkZYMWJiWFpfRmxRMXpidl92ZzBsVElxQ1RoR0hMczVnSnJiLWR5cElHYXhWdDhUSUtTV2gyUFJMZFNFeEJvZ0pBeldzQ1NRZU9lb1UwRzdWVDZXTThkaFlSLUVvQXlFT09TVllGQjNfMmhOa0stZ3F2Q3pFXzB0TUZNUVd0WVZWcG96WVZTNUJsRDdzMEhFZ9IB6wFBVV95cUxOaGYzdWY2ZDRUc3ZSZG54MzZocVRPcFNzSXQ3V01RYWRmek9VNldJVUdsSFZGaWZOZEExaGxFM3I3YnVETVFIbWdYNVFJRTM5bXNSOEVES1BoV0hlLUJ0eXhSSERMdGlKOS1hOVhuYnI2cGdLQjNYR2dmMlJ6cGp3ekxfc0hVblItX084YVNnVWRlcUJqcWpIYW8tN1BNNV9XQk5Rc2g0V2ZZdlNpQUxpNDF6QTFwME4yVnhMMklNOWxuOUZOZG1Ldlc3a19XdjdveWtxZTV1czhWRWg0THQyMmNQeDlPQ3RZbi1n?oc=5",
       "published": "2026-12-24T14:09:16+00:00",
-      "source": "pharma.economictimes.indiatimes.com",
+      "source": "ETPharma",
       "signal": "General",
       "business_area": "Manufacturing / Plants",
       "priority": "Low",
@@ -151,8 +151,8 @@
       "companies": [],
       "project_signals": [],
       "numbers": [],
-      "source_name": "pharma.economictimes.indiatimes.com",
-      "source_credibility": "Standard",
+      "source_name": "ETPharma",
+      "source_credibility": "Established",
       "location": "India",
       "event_type": "Market / Export Move",
       "what_happened": "Pharma MSMEs push for relaxation in Manufacturing standards, Export approvals.",
@@ -162,11 +162,11 @@
       "evidence_level": "Medium",
       "confidence": 45,
       "importance_score": 5,
-      "fact_status": "Reported by pharma.economictimes.indiatimes.com; primary source or underlying documents not independently verified",
+      "fact_status": "Reported by ETPharma; primary source or underlying documents not independently verified",
       "opportunity_status": "Not applicable",
       "related_sources": [
         {
-          "source": "pharma.economictimes.indiatimes.com",
+          "source": "ETPharma",
           "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPLU5lS0RGQ2RhWDUxMTM2VFd0bXpCTkZfbTVxZUFseHdjWWU4RXlLUFlTVmRtWDR3M2RSeXRyWWRra0laaUpzdjdHUXM3VWNCNm5OQmhEQkZYMWJiWFpfRmxRMXpidl92ZzBsVElxQ1RoR0hMczVnSnJiLWR5cElHYXhWdDhUSUtTV2gyUFJMZFNFeEJvZ0pBeldzQ1NRZU9lb1UwRzdWVDZXTThkaFlSLUVvQXlFT09TVllGQjNfMmhOa0stZ3F2Q3pFXzB0TUZNUVd0WVZWcG96WVZTNUJsRDdzMEhFZ9IB6wFBVV95cUxOaGYzdWY2ZDRUc3ZSZG54MzZocVRPcFNzSXQ3V01RYWRmek9VNldJVUdsSFZGaWZOZEExaGxFM3I3YnVETVFIbWdYNVFJRTM5bXNSOEVES1BoV0hlLUJ0eXhSSERMdGlKOS1hOVhuYnI2cGdLQjNYR2dmMlJ6cGp3ekxfc0hVblItX084YVNnVWRlcUJqcWpIYW8tN1BNNV9XQk5Rc2g0V2ZZdlNpQUxpNDF6QTFwME4yVnhMMklNOWxuOUZOZG1Ldlc3a19XdjdveWtxZTV1czhWRWg0THQyMmNQeDlPQ3RZbi1n?oc=5"
         }
       ]
