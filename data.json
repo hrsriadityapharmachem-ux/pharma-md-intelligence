@@ -1,14 +1,50 @@
 {
-  "updated": "2026-12-28T10:28:50.572621+00:00",
+  "updated": "2026-12-28T21:04:55.901621+00:00",
   "engine_version": "3.11.2",
-  "article_count": 2,
+  "article_count": 3,
   "opportunity_count": 0,
   "risk_count": 0,
-  "watch_count": 1,
+  "watch_count": 2,
   "high_priority_count": 0,
   "successful_feeds": 20,
   "failed_feeds": 0,
   "must_know": [
+    {
+      "category": "Global",
+      "title": "The largest pharma acquisition since 2023: Here are the year's most notable deals",
+      "description": "The largest pharma acquisition since 2023: Here are the year's most notable deals",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9selVKU296cFdfOFU2Y0RUTGcxdFdSeHRDNTM0Tzd2WEtYRjBrM3lfSXV3NTA5a1JBRDlBRU9CNVhCSkdyMkhZWGowQ0FSZGRfa0VZYWFCWDFpc1p4eHhCREdmVHVkZF80TDJJ?oc=5",
+      "published": "2026-12-28T11:46:54+00:00",
+      "source": "MedWatch",
+      "signal": "Watch",
+      "business_area": "Pharma Industry",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The report concerns an ownership change involving the reported buyer and the target company. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting.",
+      "md_action": "Confirm the reported transaction between the reported buyer and the target company, including regulatory/closing status. Review their product portfolios, sites and sourcing model; record a Sri Aditya implication only if a specific customer, supplier, competitor or capacity link is evidenced.",
+      "companies": [],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "MedWatch",
+      "source_credibility": "Standard",
+      "location": "Global",
+      "event_type": "Investment / Acquisition",
+      "what_happened": "The largest pharma acquisition since 2023: Here are the year's most notable deals.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What are the buyer, target, transaction status, product portfolio and facility implications?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 9,
+      "fact_status": "Reported by MedWatch; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "MedWatch",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9selVKU296cFdfOFU2Y0RUTGcxdFdSeHRDNTM0Tzd2WEtYRjBrM3lfSXV3NTA5a1JBRDlBRU9CNVhCSkdyMkhZWGowQ0FSZGRfa0VZYWFCWDFpc1p4eHhCREdmVHVkZF80TDJJ?oc=5"
+        }
+      ]
+    },
     {
       "category": "Global",
       "title": "Sun Pharma's Organon acquisition unlocks global scale and synergies",
@@ -91,10 +127,10 @@
       "total": 0
     },
     "Pharma Industry": {
-      "watch": 1,
+      "watch": 2,
       "opportunities": 0,
       "risks": 0,
-      "total": 1
+      "total": 2
     },
     "Regulatory": {
       "watch": 0,
@@ -118,12 +154,21 @@
   "daily_brief": {
     "attention": [
       {
+        "title": "The largest pharma acquisition since 2023: Here are the year's most notable deals",
+        "signal": "Watch",
+        "why": "The report concerns an ownership change involving the reported buyer and the target company. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting."
+      },
+      {
         "title": "Sun Pharma's Organon acquisition unlocks global scale and synergies",
         "signal": "Watch",
         "why": "The report concerns an ownership change involving Sun Pharma and the target company. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting."
       }
     ],
     "investigate": [
+      {
+        "title": "The largest pharma acquisition since 2023: Here are the year's most notable deals",
+        "question": "What are the buyer, target, transaction status, product portfolio and facility implications?"
+      },
       {
         "title": "Sun Pharma's Organon acquisition unlocks global scale and synergies",
         "question": "What are the buyer, target, transaction status, product portfolio and facility implications?"
@@ -132,6 +177,83 @@
     "management_question": "Which development has the clearest link to our products, customers, suppliers or planned capacity - and what evidence do we need before acting?"
   },
   "articles": [
+    {
+      "category": "Global",
+      "title": "Bangladesh’s $5 Billion Pharma Export Ambition Hits Major Supply and Regulatory Walls",
+      "description": "Bangladesh’s $5 Billion Pharma Export Ambition Hits Major Supply and Regulatory Walls",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZVJNdGt4ZDUtU3dFRVV6V3BMSHI5YWhHV0FWcHp5YXdldi1vN1pjSWhDcVZkZ2c0T1BFWENITERrTTNUTW1zVjVnOWUtNjZZSEZkcThFMVNIeGtwbjE3cVBwODk5WHNDN2tuakxPcjRrX1JkZlkxN24tM2JYZTJvaUkyNGFVSm41SHZiOUYzRXV1WGQ4RDBFWHpn?oc=5",
+      "published": "2026-12-28T13:04:54+00:00",
+      "source": "International Business Times",
+      "signal": "General",
+      "business_area": "Regulatory",
+      "priority": "Low",
+      "relevance": "No specific management signal established from the available report.",
+      "why_it_matters": "The development is relevant to the monitored pharma/chemical landscape, but its direct business impact is not yet established.",
+      "md_action": "Monitor for further developments and assess possible business relevance.",
+      "companies": [
+        "Billion Pharma"
+      ],
+      "project_signals": [],
+      "numbers": [
+        "5 billion",
+        "$5 billion"
+      ],
+      "source_name": "International Business Times",
+      "source_credibility": "Standard",
+      "location": "Global",
+      "event_type": "Market / Export Move",
+      "what_happened": "Bangladesh’s $5 Billion Pharma Export Ambition Hits Major Supply and Regulatory Walls.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "Which target market and product categories are involved, and what access requirements apply?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 3,
+      "fact_status": "Reported by International Business Times; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "International Business Times",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZVJNdGt4ZDUtU3dFRVV6V3BMSHI5YWhHV0FWcHp5YXdldi1vN1pjSWhDcVZkZ2c0T1BFWENITERrTTNUTW1zVjVnOWUtNjZZSEZkcThFMVNIeGtwbjE3cVBwODk5WHNDN2tuakxPcjRrX1JkZlkxN24tM2JYZTJvaUkyNGFVSm41SHZiOUYzRXV1WGQ4RDBFWHpn?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "Global",
+      "title": "The largest pharma acquisition since 2023: Here are the year's most notable deals",
+      "description": "The largest pharma acquisition since 2023: Here are the year's most notable deals",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9selVKU296cFdfOFU2Y0RUTGcxdFdSeHRDNTM0Tzd2WEtYRjBrM3lfSXV3NTA5a1JBRDlBRU9CNVhCSkdyMkhZWGowQ0FSZGRfa0VZYWFCWDFpc1p4eHhCREdmVHVkZF80TDJJ?oc=5",
+      "published": "2026-12-28T11:46:54+00:00",
+      "source": "MedWatch",
+      "signal": "Watch",
+      "business_area": "Pharma Industry",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The report concerns an ownership change involving the reported buyer and the target company. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting.",
+      "md_action": "Confirm the reported transaction between the reported buyer and the target company, including regulatory/closing status. Review their product portfolios, sites and sourcing model; record a Sri Aditya implication only if a specific customer, supplier, competitor or capacity link is evidenced.",
+      "companies": [],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "MedWatch",
+      "source_credibility": "Standard",
+      "location": "Global",
+      "event_type": "Investment / Acquisition",
+      "what_happened": "The largest pharma acquisition since 2023: Here are the year's most notable deals.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What are the buyer, target, transaction status, product portfolio and facility implications?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 9,
+      "fact_status": "Reported by MedWatch; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "MedWatch",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9selVKU296cFdfOFU2Y0RUTGcxdFdSeHRDNTM0Tzd2WEtYRjBrM3lfSXV3NTA5a1JBRDlBRU9CNVhCSkdyMkhZWGowQ0FSZGRfa0VZYWFCWDFpc1p4eHhCREdmVHVkZF80TDJJ?oc=5"
+        }
+      ]
+    },
     {
       "category": "Global",
       "title": "Sun Pharma's Organon acquisition unlocks global scale and synergies",
@@ -167,42 +289,6 @@
         {
           "source": "Rediff.com",
           "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPLURQb2NuZi1JN1RWaG1yQjMzbExpbUZ1dlRFT3p2RENHMDctcE0zSWk2SGVxRnlFYVVIZnpBWHloZVY2S0FJMUNnbW0yaUpTVTRmWGZ3ZllwNDhBekdMTFdWblZBWGRYTTlFRE1hZDZ1THowdHN0YVFmY0l6QnpUZ2xHTEc5djdBNDBvT3NuMXJGRWk5c0xvR1Z3bWtSdkpQaDFWZTg3M09WMW1URV9PazZyczd4OG1CWEEzMW0yV3dFZ9IBxAFBVV95cUxORU1hX1E4bkYtRnVtdmhERGZWNWY0SDYzdVZHeTdMX1VmQllYT3RwdWQ0VUZGV2tZM3B3SllSYXVmeGtyUlQ1MEdYWnVyR3RfVFdSQlNPcDY5cWM3TTY4Yk83RHQycnpFY20tMUgwYjN4UkhoRkFUa0ZwQURLQ3VvLUxkTWFEZkl2SU9XdkpTWHliSTUyNy0xWDZIWWlmTVRBdGFlaUFNbXBYdUtyaEZXV3VadUhIRTl6Q2lGVGdTaGw4ZWFD?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "India",
-      "title": "PLI schemes strengthen India’s pharmaceutical, bulk drugs and medical devices manufacturing ecosystem",
-      "description": "PLI schemes strengthen India’s pharmaceutical, bulk drugs and medical devices manufacturing ecosystem",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbk80cVZnekdZSG84U1R2X0d5ZkkzT3RJdjZBM1kzajdaQmZVaXdOZGR1cGY1SDVvS09weHRPR2hOVmwzV3hmbEJydnFOS0hzS0hLUGx5aUR3c3VRZXVfYnFIQlZ2NTh4d1Q3MzJLcnRuSlFFYUVwQWU3TnQ2aVROci1SdTNGdHdaYXBzcGFDaWpvdGFfWmExdURCNkRVYlhTWDhPN2ZtbHBfOUo0WGt1OWV1V25yRTdxZnc1Uk50XzRnaXM?oc=5",
-      "published": "2026-12-26T18:51:17+00:00",
-      "source": "DD News",
-      "signal": "General",
-      "business_area": "API / Intermediates",
-      "priority": "Medium",
-      "relevance": "No specific management signal established from the available report.",
-      "why_it_matters": "The article does not yet contain a sufficiently specific commercial signal for management action.",
-      "md_action": "Monitor for further developments and assess possible business relevance.",
-      "companies": [],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "DD News",
-      "source_credibility": "Established",
-      "location": "India",
-      "event_type": "Industry Development",
-      "what_happened": "PLI schemes strengthen India’s pharmaceutical, bulk drugs and medical devices manufacturing ecosystem.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What evidence would link this API / Intermediates development to Sri Aditya's products, customers or suppliers?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 11,
-      "fact_status": "Reported by DD News; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "DD News",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbk80cVZnekdZSG84U1R2X0d5ZkkzT3RJdjZBM1kzajdaQmZVaXdOZGR1cGY1SDVvS09weHRPR2hOVmwzV3hmbEJydnFOS0hzS0hLUGx5aUR3c3VRZXVfYnFIQlZ2NTh4d1Q3MzJLcnRuSlFFYUVwQWU3TnQ2aVROci1SdTNGdHdaYXBzcGFDaWpvdGFfWmExdURCNkRVYlhTWDhPN2ZtbHBfOUo0WGt1OWV1V25yRTdxZnc1Uk50XzRnaXM?oc=5"
         }
       ]
     }
