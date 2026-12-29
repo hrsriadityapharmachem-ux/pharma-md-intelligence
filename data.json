@@ -1,85 +1,131 @@
 {
-  "updated": "2026-12-29T03:42:09.823738+00:00",
+  "updated": "2026-12-29T11:43:55.107646+00:00",
   "engine_version": "3.11.2",
-  "article_count": 3,
+  "article_count": 7,
   "opportunity_count": 0,
   "risk_count": 0,
-  "watch_count": 2,
+  "watch_count": 6,
   "high_priority_count": 0,
   "successful_feeds": 20,
   "failed_feeds": 0,
   "must_know": [
     {
-      "category": "Global",
-      "title": "The largest pharma acquisition since 2023: Here are the year's most notable deals",
-      "description": "The largest pharma acquisition since 2023: Here are the year's most notable deals",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9selVKU296cFdfOFU2Y0RUTGcxdFdSeHRDNTM0Tzd2WEtYRjBrM3lfSXV3NTA5a1JBRDlBRU9CNVhCSkdyMkhZWGowQ0FSZGRfa0VZYWFCWDFpc1p4eHhCREdmVHVkZF80TDJJ?oc=5",
-      "published": "2026-12-28T11:46:54+00:00",
-      "source": "MedWatch",
+      "category": "India",
+      "title": "BDR Pharma Launches Generic Ibrutinib After CDSCO Approval",
+      "description": "BDR Pharma Launches Generic Ibrutinib After CDSCO Approval",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU2FXWHR1ODd2QXZzM2ZjUnpqckN4ZGNMVUhHTklvSXI4bHZ6emZhb2hkZklhVU03OTlaUkYzMVZiSjNnTWlNMGZpemJuSEdiUUNBcGt4MWN6bFVUZ0VvcVVsQk01MkJxN1NZbFluUkY1dlJ6STNCRV9TNG10T05FYk1pdHAtS0VtajlJR0o4TEtoVEZLaTczVWZBLWc1TlJzRVE?oc=5",
+      "published": "2026-12-29T11:23:00+00:00",
+      "source": "Voice of Healthcare",
       "signal": "Watch",
-      "business_area": "Pharma Industry",
+      "business_area": "Regulatory",
       "priority": "Medium",
       "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The report concerns an ownership change involving the reported buyer and the target company. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting.",
-      "md_action": "Confirm the reported transaction between the reported buyer and the target company, including regulatory/closing status. Review their product portfolios, sites and sourcing model; record a Sri Aditya implication only if a specific customer, supplier, competitor or capacity link is evidenced.",
-      "companies": [],
+      "why_it_matters": "A regulatory approval can change competitive supply or market access; the approved product, manufacturer and market should be verified.",
+      "md_action": "Monitor the regulatory development and check for implications to products, approvals or export markets.",
+      "companies": [
+        "BDR Pharma",
+        "CDSCO Approval BDR Pharma"
+      ],
       "project_signals": [],
       "numbers": [],
-      "source_name": "MedWatch",
+      "source_name": "Voice of Healthcare",
       "source_credibility": "Standard",
-      "location": "Global",
-      "event_type": "Investment / Acquisition",
-      "what_happened": "The largest pharma acquisition since 2023: Here are the year's most notable deals.",
+      "location": "India",
+      "event_type": "Regulatory Approval",
+      "what_happened": "BDR Pharma Launches Generic Ibrutinib After CDSCO Approval.",
       "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
       "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What are the buyer, target, transaction status, product portfolio and facility implications?",
+      "investigation_question": "Which products, facilities, jurisdictions and compliance obligations are explicitly affected?",
       "evidence_level": "Medium",
       "confidence": 45,
       "importance_score": 9,
-      "fact_status": "Reported by MedWatch; primary source or underlying documents not independently verified",
+      "fact_status": "Reported by Voice of Healthcare; primary source or underlying documents not independently verified",
       "opportunity_status": "Not applicable",
       "related_sources": [
         {
-          "source": "MedWatch",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9selVKU296cFdfOFU2Y0RUTGcxdFdSeHRDNTM0Tzd2WEtYRjBrM3lfSXV3NTA5a1JBRDlBRU9CNVhCSkdyMkhZWGowQ0FSZGRfa0VZYWFCWDFpc1p4eHhCREdmVHVkZF80TDJJ?oc=5"
+          "source": "Voice of Healthcare",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU2FXWHR1ODd2QXZzM2ZjUnpqckN4ZGNMVUhHTklvSXI4bHZ6emZhb2hkZklhVU03OTlaUkYzMVZiSjNnTWlNMGZpemJuSEdiUUNBcGt4MWN6bFVUZ0VvcVVsQk01MkJxN1NZbFluUkY1dlJ6STNCRV9TNG10T05FYk1pdHAtS0VtajlJR0o4TEtoVEZLaTczVWZBLWc1TlJzRVE?oc=5"
         }
       ]
     },
     {
-      "category": "Global",
-      "title": "Sun Pharma's Organon acquisition unlocks global scale and synergies",
-      "description": "Sun Pharma's Organon acquisition unlocks global scale and synergies",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPLURQb2NuZi1JN1RWaG1yQjMzbExpbUZ1dlRFT3p2RENHMDctcE0zSWk2SGVxRnlFYVVIZnpBWHloZVY2S0FJMUNnbW0yaUpTVTRmWGZ3ZllwNDhBekdMTFdWblZBWGRYTTlFRE1hZDZ1THowdHN0YVFmY0l6QnpUZ2xHTEc5djdBNDBvT3NuMXJGRWk5c0xvR1Z3bWtSdkpQaDFWZTg3M09WMW1URV9PazZyczd4OG1CWEEzMW0yV3dFZ9IBxAFBVV95cUxORU1hX1E4bkYtRnVtdmhERGZWNWY0SDYzdVZHeTdMX1VmQllYT3RwdWQ0VUZGV2tZM3B3SllSYXVmeGtyUlQ1MEdYWnVyR3RfVFdSQlNPcDY5cWM3TTY4Yk83RHQycnpFY20tMUgwYjN4UkhoRkFUa0ZwQURLQ3VvLUxkTWFEZkl2SU9XdkpTWHliSTUyNy0xWDZIWWlmTVRBdGFlaUFNbXBYdUtyaEZXV3VadUhIRTl6Q2lGVGdTaGw4ZWFD?oc=5",
-      "published": "2026-12-28T09:19:40+00:00",
-      "source": "Rediff.com",
+      "category": "India",
+      "title": "Gland Pharma approves staged US$10 million JTW investment",
+      "description": "Gland Pharma approves staged US$10 million JTW investment",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ2VTMFVIOWotY1lUX3NWc2piVDZGX2JyWkEwSlkxUGFpNGwzelhBTlVjV3hoTE9qUHZwZGF0NUhsMmhiSUU0THhRdFd6d040TWhTa2pWQi02RHA1Q3V6RXJfVkJ6djVOMjBJSDlPVzZkenJYOVV0WG54d3ZkOHJnTDRCWHZ2SDliMVhmcElaSW1GRnBaMHlj?oc=5",
+      "published": "2026-12-29T09:40:11+00:00",
+      "source": "Multibagg AI",
       "signal": "Watch",
-      "business_area": "Pharma Industry",
+      "business_area": "Investment / Expansion",
       "priority": "Medium",
       "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The report concerns an ownership change involving Sun Pharma and the target company. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting.",
-      "md_action": "Confirm the reported transaction between Sun Pharma and the target company, including regulatory/closing status. Review their product portfolios, sites and sourcing model; record a Sri Aditya implication only if a specific customer, supplier, competitor or capacity link is evidenced.",
+      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
+      "md_action": "Monitor the development for further commercial or operational implications.",
       "companies": [
-        "Sun Pharma"
+        "Gland Pharma"
       ],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "Rediff.com",
+      "project_signals": [
+        "investment"
+      ],
+      "numbers": [
+        "10 million",
+        "$10 million"
+      ],
+      "source_name": "Multibagg AI",
       "source_credibility": "Standard",
-      "location": "Global",
-      "event_type": "Investment / Acquisition",
-      "what_happened": "Sun Pharma's Organon acquisition unlocks global scale and synergies.",
+      "location": "India",
+      "event_type": "Industry Development",
+      "what_happened": "Gland Pharma approves staged US$10 million JTW investment.",
       "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
       "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What are the buyer, target, transaction status, product portfolio and facility implications?",
+      "investigation_question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?",
       "evidence_level": "Medium",
       "confidence": 45,
       "importance_score": 9,
-      "fact_status": "Reported by Rediff.com; primary source or underlying documents not independently verified",
+      "fact_status": "Reported by Multibagg AI; primary source or underlying documents not independently verified",
       "opportunity_status": "Not applicable",
       "related_sources": [
         {
-          "source": "Rediff.com",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPLURQb2NuZi1JN1RWaG1yQjMzbExpbUZ1dlRFT3p2RENHMDctcE0zSWk2SGVxRnlFYVVIZnpBWHloZVY2S0FJMUNnbW0yaUpTVTRmWGZ3ZllwNDhBekdMTFdWblZBWGRYTTlFRE1hZDZ1THowdHN0YVFmY0l6QnpUZ2xHTEc5djdBNDBvT3NuMXJGRWk5c0xvR1Z3bWtSdkpQaDFWZTg3M09WMW1URV9PazZyczd4OG1CWEEzMW0yV3dFZ9IBxAFBVV95cUxORU1hX1E4bkYtRnVtdmhERGZWNWY0SDYzdVZHeTdMX1VmQllYT3RwdWQ0VUZGV2tZM3B3SllSYXVmeGtyUlQ1MEdYWnVyR3RfVFdSQlNPcDY5cWM3TTY4Yk83RHQycnpFY20tMUgwYjN4UkhoRkFUa0ZwQURLQ3VvLUxkTWFEZkl2SU9XdkpTWHliSTUyNy0xWDZIWWlmTVRBdGFlaUFNbXBYdUtyaEZXV3VadUhIRTl6Q2lGVGdTaGw4ZWFD?oc=5"
+          "source": "Multibagg AI",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ2VTMFVIOWotY1lUX3NWc2piVDZGX2JyWkEwSlkxUGFpNGwzelhBTlVjV3hoTE9qUHZwZGF0NUhsMmhiSUU0THhRdFd6d040TWhTa2pWQi02RHA1Q3V6RXJfVkJ6djVOMjBJSDlPVzZkenJYOVV0WG54d3ZkOHJnTDRCWHZ2SDliMVhmcElaSW1GRnBaMHlj?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "India",
+      "title": "BDR Pharmaceuticals launches generic Ibrutinib in India after CDSCO approval",
+      "description": "BDR Pharmaceuticals launches generic Ibrutinib in India after CDSCO approval",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUndGSG1kMllzZWVESFZ1SjVxQVdEbVRZNnBpM2Y5S2RkR1RWWHQ2Ty1Xbk9IU0trZm85aC0wYTJ4b2dZdFllcU01UFplSEZBVTNUMG9YcUtDeWRrVlBmUUVZQU91VFEwWU1VT1RDU0xlU0F6cXhEQkJGeGg5TWRrMXZnR1A5akRqZjJyYzlZQVZVZklRSE5OZDk5YWFSSjh6bFNwcERNSWdaQQ?oc=5",
+      "published": "2026-12-29T08:56:32+00:00",
+      "source": "Express Pharma",
+      "signal": "Watch",
+      "business_area": "Regulatory",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "A regulatory approval can change competitive supply or market access; the approved product, manufacturer and market should be verified.",
+      "md_action": "Monitor the regulatory development and check for implications to products, approvals or export markets.",
+      "companies": [
+        "BDR Pharmaceuticals"
+      ],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "Express Pharma",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Regulatory Approval",
+      "what_happened": "BDR Pharmaceuticals launches generic Ibrutinib in India after CDSCO approval.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "Which products, facilities, jurisdictions and compliance obligations are explicitly affected?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 9,
+      "fact_status": "Reported by Express Pharma; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "Express Pharma",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUndGSG1kMllzZWVESFZ1SjVxQVdEbVRZNnBpM2Y5S2RkR1RWWHQ2Ty1Xbk9IU0trZm85aC0wYTJ4b2dZdFllcU01UFplSEZBVTNUMG9YcUtDeWRrVlBmUUVZQU91VFEwWU1VT1RDU0xlU0F6cXhEQkJGeGg5TWRrMXZnR1A5akRqZjJyYzlZQVZVZklRSE5OZDk5YWFSSjh6bFNwcERNSWdaQQ?oc=5"
         }
       ]
     }
@@ -115,10 +161,10 @@
       "total": 0
     },
     "Investment / Expansion": {
-      "watch": 0,
+      "watch": 1,
       "opportunities": 0,
       "risks": 0,
-      "total": 0
+      "total": 1
     },
     "Manufacturing / Plants": {
       "watch": 0,
@@ -127,16 +173,16 @@
       "total": 0
     },
     "Pharma Industry": {
+      "watch": 3,
+      "opportunities": 0,
+      "risks": 0,
+      "total": 3
+    },
+    "Regulatory": {
       "watch": 2,
       "opportunities": 0,
       "risks": 0,
       "total": 2
-    },
-    "Regulatory": {
-      "watch": 0,
-      "opportunities": 0,
-      "risks": 0,
-      "total": 0
     },
     "Specialty Chemicals": {
       "watch": 0,
@@ -154,29 +200,193 @@
   "daily_brief": {
     "attention": [
       {
-        "title": "The largest pharma acquisition since 2023: Here are the year's most notable deals",
+        "title": "BDR Pharma Launches Generic Ibrutinib After CDSCO Approval",
         "signal": "Watch",
-        "why": "The report concerns an ownership change involving the reported buyer and the target company. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting."
+        "why": "A regulatory approval can change competitive supply or market access; the approved product, manufacturer and market should be verified."
       },
       {
-        "title": "Sun Pharma's Organon acquisition unlocks global scale and synergies",
+        "title": "Gland Pharma approves staged US$10 million JTW investment",
         "signal": "Watch",
-        "why": "The report concerns an ownership change involving Sun Pharma and the target company. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting."
+        "why": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity."
+      },
+      {
+        "title": "BDR Pharmaceuticals launches generic Ibrutinib in India after CDSCO approval",
+        "signal": "Watch",
+        "why": "A regulatory approval can change competitive supply or market access; the approved product, manufacturer and market should be verified."
       }
     ],
     "investigate": [
       {
-        "title": "The largest pharma acquisition since 2023: Here are the year's most notable deals",
-        "question": "What are the buyer, target, transaction status, product portfolio and facility implications?"
+        "title": "BDR Pharma Launches Generic Ibrutinib After CDSCO Approval",
+        "question": "Which products, facilities, jurisdictions and compliance obligations are explicitly affected?"
       },
       {
-        "title": "Sun Pharma's Organon acquisition unlocks global scale and synergies",
-        "question": "What are the buyer, target, transaction status, product portfolio and facility implications?"
+        "title": "Gland Pharma approves staged US$10 million JTW investment",
+        "question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?"
       }
     ],
     "management_question": "Which development has the clearest link to our products, customers, suppliers or planned capacity - and what evidence do we need before acting?"
   },
   "articles": [
+    {
+      "category": "India",
+      "title": "Gland Pharma Acquires 19.9% Stake in JTW Therapeutics",
+      "description": "Gland Pharma Acquires 19.9% Stake in JTW Therapeutics",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWGViRFNTMlpSNUdkYkR6T0JOLUU1cWVXTjBZbllDbG5tMkZqNG1Sdm9LWDZtbDFGR1ZoZ2pFT2VkdEd2YjdOUWt5V1Rydmhka0d1T0x4YWRWNXBnQ1VJazB6ejdkbXdnOWtOaTg4bmVFY1h6MFVDZDlVSS1NUWpfN3RRTDIxYWpJRFpXcmxTc3RXa1VsXzR1WjBMYWsxbEVfcXN3SVMwUdIBrAFBVV95cUxQRjJON3NHTm5HdlVndVduOVo3VTVUMk9SeWFwYW85Yl9oMnBaX042akVkNHpSbEF6enlreERwV01wVTB1NE51NG9pLWlEOE1GVWNYRXpwOU9pT2Z2Qi1jYXlxRzZCUmJYRnlTSUl0TnhtTnMwMzZwdThpMzZ5eXJ3SEVrRkh6OVlqVHZEY0FMMzZ0OVV2ZTM4R2M5bTRxVzZ3cXpTWG9HQ1pSWmZ3?oc=5",
+      "published": "2026-12-29T11:38:16+00:00",
+      "source": "Rediff MoneyWiz",
+      "signal": "Watch",
+      "business_area": "Pharma Industry",
+      "priority": "Low",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The report concerns an ownership change involving Gland Pharma and JTW Therapeutics Gland Pharma. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting.",
+      "md_action": "Confirm the reported transaction between Gland Pharma and JTW Therapeutics Gland Pharma, including regulatory/closing status. Review their product portfolios, sites and sourcing model; record a Sri Aditya implication only if a specific customer, supplier, competitor or capacity link is evidenced.",
+      "companies": [
+        "Gland Pharma",
+        "JTW Therapeutics Gland Pharma"
+      ],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "Rediff MoneyWiz",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Investment / Acquisition",
+      "what_happened": "Gland Pharma Acquires 19.9% Stake in JTW Therapeutics.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What are the buyer, target, transaction status, product portfolio and facility implications?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 3,
+      "fact_status": "Reported by Rediff MoneyWiz; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "Rediff MoneyWiz",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWGViRFNTMlpSNUdkYkR6T0JOLUU1cWVXTjBZbllDbG5tMkZqNG1Sdm9LWDZtbDFGR1ZoZ2pFT2VkdEd2YjdOUWt5V1Rydmhka0d1T0x4YWRWNXBnQ1VJazB6ejdkbXdnOWtOaTg4bmVFY1h6MFVDZDlVSS1NUWpfN3RRTDIxYWpJRFpXcmxTc3RXa1VsXzR1WjBMYWsxbEVfcXN3SVMwUdIBrAFBVV95cUxQRjJON3NHTm5HdlVndVduOVo3VTVUMk9SeWFwYW85Yl9oMnBaX042akVkNHpSbEF6enlreERwV01wVTB1NE51NG9pLWlEOE1GVWNYRXpwOU9pT2Z2Qi1jYXlxRzZCUmJYRnlTSUl0TnhtTnMwMzZwdThpMzZ5eXJ3SEVrRkh6OVlqVHZEY0FMMzZ0OVV2ZTM4R2M5bTRxVzZ3cXpTWG9HQ1pSWmZ3?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "India",
+      "title": "BDR Pharma Launches Generic Ibrutinib After CDSCO Approval",
+      "description": "BDR Pharma Launches Generic Ibrutinib After CDSCO Approval",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU2FXWHR1ODd2QXZzM2ZjUnpqckN4ZGNMVUhHTklvSXI4bHZ6emZhb2hkZklhVU03OTlaUkYzMVZiSjNnTWlNMGZpemJuSEdiUUNBcGt4MWN6bFVUZ0VvcVVsQk01MkJxN1NZbFluUkY1dlJ6STNCRV9TNG10T05FYk1pdHAtS0VtajlJR0o4TEtoVEZLaTczVWZBLWc1TlJzRVE?oc=5",
+      "published": "2026-12-29T11:23:00+00:00",
+      "source": "Voice of Healthcare",
+      "signal": "Watch",
+      "business_area": "Regulatory",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "A regulatory approval can change competitive supply or market access; the approved product, manufacturer and market should be verified.",
+      "md_action": "Monitor the regulatory development and check for implications to products, approvals or export markets.",
+      "companies": [
+        "BDR Pharma",
+        "CDSCO Approval BDR Pharma"
+      ],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "Voice of Healthcare",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Regulatory Approval",
+      "what_happened": "BDR Pharma Launches Generic Ibrutinib After CDSCO Approval.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "Which products, facilities, jurisdictions and compliance obligations are explicitly affected?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 9,
+      "fact_status": "Reported by Voice of Healthcare; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "Voice of Healthcare",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU2FXWHR1ODd2QXZzM2ZjUnpqckN4ZGNMVUhHTklvSXI4bHZ6emZhb2hkZklhVU03OTlaUkYzMVZiSjNnTWlNMGZpemJuSEdiUUNBcGt4MWN6bFVUZ0VvcVVsQk01MkJxN1NZbFluUkY1dlJ6STNCRV9TNG10T05FYk1pdHAtS0VtajlJR0o4TEtoVEZLaTczVWZBLWc1TlJzRVE?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "India",
+      "title": "Gland Pharma approves staged US$10 million JTW investment",
+      "description": "Gland Pharma approves staged US$10 million JTW investment",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ2VTMFVIOWotY1lUX3NWc2piVDZGX2JyWkEwSlkxUGFpNGwzelhBTlVjV3hoTE9qUHZwZGF0NUhsMmhiSUU0THhRdFd6d040TWhTa2pWQi02RHA1Q3V6RXJfVkJ6djVOMjBJSDlPVzZkenJYOVV0WG54d3ZkOHJnTDRCWHZ2SDliMVhmcElaSW1GRnBaMHlj?oc=5",
+      "published": "2026-12-29T09:40:11+00:00",
+      "source": "Multibagg AI",
+      "signal": "Watch",
+      "business_area": "Investment / Expansion",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
+      "md_action": "Monitor the development for further commercial or operational implications.",
+      "companies": [
+        "Gland Pharma"
+      ],
+      "project_signals": [
+        "investment"
+      ],
+      "numbers": [
+        "10 million",
+        "$10 million"
+      ],
+      "source_name": "Multibagg AI",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Industry Development",
+      "what_happened": "Gland Pharma approves staged US$10 million JTW investment.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 9,
+      "fact_status": "Reported by Multibagg AI; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "Multibagg AI",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ2VTMFVIOWotY1lUX3NWc2piVDZGX2JyWkEwSlkxUGFpNGwzelhBTlVjV3hoTE9qUHZwZGF0NUhsMmhiSUU0THhRdFd6d040TWhTa2pWQi02RHA1Q3V6RXJfVkJ6djVOMjBJSDlPVzZkenJYOVV0WG54d3ZkOHJnTDRCWHZ2SDliMVhmcElaSW1GRnBaMHlj?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "India",
+      "title": "BDR Pharmaceuticals launches generic Ibrutinib in India after CDSCO approval",
+      "description": "BDR Pharmaceuticals launches generic Ibrutinib in India after CDSCO approval",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUndGSG1kMllzZWVESFZ1SjVxQVdEbVRZNnBpM2Y5S2RkR1RWWHQ2Ty1Xbk9IU0trZm85aC0wYTJ4b2dZdFllcU01UFplSEZBVTNUMG9YcUtDeWRrVlBmUUVZQU91VFEwWU1VT1RDU0xlU0F6cXhEQkJGeGg5TWRrMXZnR1A5akRqZjJyYzlZQVZVZklRSE5OZDk5YWFSSjh6bFNwcERNSWdaQQ?oc=5",
+      "published": "2026-12-29T08:56:32+00:00",
+      "source": "Express Pharma",
+      "signal": "Watch",
+      "business_area": "Regulatory",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "A regulatory approval can change competitive supply or market access; the approved product, manufacturer and market should be verified.",
+      "md_action": "Monitor the regulatory development and check for implications to products, approvals or export markets.",
+      "companies": [
+        "BDR Pharmaceuticals"
+      ],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "Express Pharma",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Regulatory Approval",
+      "what_happened": "BDR Pharmaceuticals launches generic Ibrutinib in India after CDSCO approval.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "Which products, facilities, jurisdictions and compliance obligations are explicitly affected?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 9,
+      "fact_status": "Reported by Express Pharma; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "Express Pharma",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUndGSG1kMllzZWVESFZ1SjVxQVdEbVRZNnBpM2Y5S2RkR1RWWHQ2Ty1Xbk9IU0trZm85aC0wYTJ4b2dZdFllcU01UFplSEZBVTNUMG9YcUtDeWRrVlBmUUVZQU91VFEwWU1VT1RDU0xlU0F6cXhEQkJGeGg5TWRrMXZnR1A5akRqZjJyYzlZQVZVZklRSE5OZDk5YWFSSjh6bFNwcERNSWdaQQ?oc=5"
+        }
+      ]
+    },
     {
       "category": "Global",
       "title": "Bangladesh’s $5 Billion Pharma Export Ambition Hits Major Supply and Regulatory Walls",
