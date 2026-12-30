@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T00:51:12.824395+00:00",
+  "updated": "2026-12-30T07:29:21.362878+00:00",
   "engine_version": "3.11.2",
   "article_count": 8,
   "opportunity_count": 0,
@@ -233,6 +233,51 @@
   "articles": [
     {
       "category": "India",
+      "title": "Gland Pharma to acquire 19.9% stake in Singapore's JTW Therapeutics for $2 mn",
+      "description": "Gland Pharma to acquire 19.9% stake in Singapore's JTW Therapeutics for $2 mn",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNalBGMFdJUHY1eHY4SXptbTA3bjRfVndwR0laaldWdzZKQmRUMG9HOUFPaVgzMThsbXpERTBpdEJvSjdKZXRDOUNxcEhobTBQa0pZRWZqNDFsSHpyR0xrRm9kZ1N2UE5BeXFqY241c1hGV094Y2tLMGEtR1RtSm12UW1qQlVwcnBFeXdLT19uQWI5T0VZZHhpV3V2RVVKYmJKcjFyZ3hlZktYZjluNHBzT09JRFJoNkdBQ04yYkxzWk5ST3dScFdPSlRrdDRUekVpRm5PWmhrdFltd3NPQkRabTBmMNIB6AFBVV95cUxOU3lqVzg4X1N6c2xyNFdqV3JiUFltV2xjRnp6N2ZHMTYycWs5OV9yWGVUbmhPRHdaWEZVR092Wk92c1gwXzVic21IUUpVeEZ0NFJoci14Y243QnRvWFJBRFFmOGFfbmJYOHJESk9MSHJzc2NOUUE2OGdzcURtd0NFR0dOV051T1M2aHVfcndfbzhlb0tDTnRkcFA3THY4d0dSQ2pIOV9mTVBYVEJ3LW5lN2I4QnRyUTN2X1JHLXhpWXNWZjUzdmtKdzBja3Z3djJnaE16ZGFQNW5Qejl2TFExWVQyMzlFUjR4?oc=5",
+      "published": "2026-12-30T07:07:30+00:00",
+      "source": "pharma.economictimes.indiatimes.com",
+      "signal": "Watch",
+      "business_area": "Pharma Industry",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
+      "md_action": "Monitor the development for further commercial or operational implications.",
+      "companies": [
+        "Gland Pharma"
+      ],
+      "project_signals": [],
+      "numbers": [
+        "2 mn",
+        "$2 mn"
+      ],
+      "source_name": "pharma.economictimes.indiatimes.com",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Industry Development",
+      "what_happened": "Gland Pharma to acquire 19.9% stake in Singapore's JTW Therapeutics for $2 mn.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What evidence would link this Pharma Industry development to Sri Aditya's products, customers or suppliers?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 9,
+      "fact_status": "Reported by pharma.economictimes.indiatimes.com; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "pharma.economictimes.indiatimes.com",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNalBGMFdJUHY1eHY4SXptbTA3bjRfVndwR0laaldWdzZKQmRUMG9HOUFPaVgzMThsbXpERTBpdEJvSjdKZXRDOUNxcEhobTBQa0pZRWZqNDFsSHpyR0xrRm9kZ1N2UE5BeXFqY241c1hGV094Y2tLMGEtR1RtSm12UW1qQlVwcnBFeXdLT19uQWI5T0VZZHhpV3V2RVVKYmJKcjFyZ3hlZktYZjluNHBzT09JRFJoNkdBQ04yYkxzWk5ST3dScFdPSlRrdDRUekVpRm5PWmhrdFltd3NPQkRabTBmMNIB6AFBVV95cUxOU3lqVzg4X1N6c2xyNFdqV3JiUFltV2xjRnp6N2ZHMTYycWs5OV9yWGVUbmhPRHdaWEZVR092Wk92c1gwXzVic21IUUpVeEZ0NFJoci14Y243QnRvWFJBRFFmOGFfbmJYOHJESk9MSHJzc2NOUUE2OGdzcURtd0NFR0dOV051T1M2aHVfcndfbzhlb0tDTnRkcFA3THY4d0dSQ2pIOV9mTVBYVEJ3LW5lN2I4QnRyUTN2X1JHLXhpWXNWZjUzdmtKdzBja3Z3djJnaE16ZGFQNW5Qejl2TFExWVQyMzlFUjR4?oc=5"
+        },
+        {
+          "source": "Rediff MoneyWiz",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWGViRFNTMlpSNUdkYkR6T0JOLUU1cWVXTjBZbllDbG5tMkZqNG1Sdm9LWDZtbDFGR1ZoZ2pFT2VkdEd2YjdOUWt5V1Rydmhka0d1T0x4YWRWNXBnQ1VJazB6ejdkbXdnOWtOaTg4bmVFY1h6MFVDZDlVSS1NUWpfN3RRTDIxYWpJRFpXcmxTc3RXa1VsXzR1WjBMYWsxbEVfcXN3SVMwUdIBrAFBVV95cUxQRjJON3NHTm5HdlVndVduOVo3VTVUMk9SeWFwYW85Yl9oMnBaX042akVkNHpSbEF6enlreERwV01wVTB1NE51NG9pLWlEOE1GVWNYRXpwOU9pT2Z2Qi1jYXlxRzZCUmJYRnlTSUl0TnhtTnMwMzZwdThpMzZ5eXJ3SEVrRkh6OVlqVHZEY0FMMzZ0OVV2ZTM4R2M5bTRxVzZ3cXpTWG9HQ1pSWmZ3?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "India",
       "title": "Alternicq signs MoU with Telangana for Rs. 500 crore investment in pharma packaging, drug delivery devices",
       "description": "Alternicq signs MoU with Telangana for Rs. 500 crore investment in pharma packaging, drug delivery devices",
       "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNTU1JSG9jdkNoUjlOQmRORjd0V0dkRENIV19SMW1jZmtNVnQ3SWVKVGRNWWNmZlBjM1AtT1ktRllUUWJTREpyU0hrMTJsamVPaENVcWFzamQ5Ungyc0s2cEJETTVzM0pzSjBhbEg5NTAyVnFVd2lidTFlS2JpUjl2ZENnXzBiQ1pFM0E3MmdPbW9GU3hheTYzd0FXclAtVm1kSTEycHkwSEZiU3pySTF6bEVQLW11NEV2dS1yNTdnWEdIVjM1a0tHQlpoQ3ljZlhTWFBvRHloaU44ZWJHQnkzQmR1d2RxeVl4QVFTcdIB8wFBVV95cUxPNlB3VTNnbFJqclBja3NBNXNqd1JHVVVGbldkWDg4VlFKQ3hxVXJJWUhxejBEbWNOY3JYUWRBcTVpODBVV2taeF9MZE14b1RWeW9vNUwzT2Z5WFFwbmJCdlQtQkxjcmYzUm1xNW9UMzRfdThuVTRxWmZ0TGFHekNweFhPM0tjd2VxakJ1X3RyQTFKTjdReDJSb29BZDg1bmFSRE1ZVnNyLWxKY3l2dUMzanJJcGdGbjJDVFpQODY2S1BSUTRpZUhBWm93QVNlLUlidktzeXpIZU1IMHhKR3JydE92OFJUNlotcHF1X3R6N2lXME0?oc=5",
@@ -269,45 +314,6 @@
         {
           "source": "Indian Pharma Post",
           "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNTU1JSG9jdkNoUjlOQmRORjd0V0dkRENIV19SMW1jZmtNVnQ3SWVKVGRNWWNmZlBjM1AtT1ktRllUUWJTREpyU0hrMTJsamVPaENVcWFzamQ5Ungyc0s2cEJETTVzM0pzSjBhbEg5NTAyVnFVd2lidTFlS2JpUjl2ZENnXzBiQ1pFM0E3MmdPbW9GU3hheTYzd0FXclAtVm1kSTEycHkwSEZiU3pySTF6bEVQLW11NEV2dS1yNTdnWEdIVjM1a0tHQlpoQ3ljZlhTWFBvRHloaU44ZWJHQnkzQmR1d2RxeVl4QVFTcdIB8wFBVV95cUxPNlB3VTNnbFJqclBja3NBNXNqd1JHVVVGbldkWDg4VlFKQ3hxVXJJWUhxejBEbWNOY3JYUWRBcTVpODBVV2taeF9MZE14b1RWeW9vNUwzT2Z5WFFwbmJCdlQtQkxjcmYzUm1xNW9UMzRfdThuVTRxWmZ0TGFHekNweFhPM0tjd2VxakJ1X3RyQTFKTjdReDJSb29BZDg1bmFSRE1ZVnNyLWxKY3l2dUMzanJJcGdGbjJDVFpQODY2S1BSUTRpZUhBWm93QVNlLUlidktzeXpIZU1IMHhKR3JydE92OFJUNlotcHF1X3R6N2lXME0?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "India",
-      "title": "Gland Pharma Acquires 19.9% Stake in JTW Therapeutics",
-      "description": "Gland Pharma Acquires 19.9% Stake in JTW Therapeutics",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWGViRFNTMlpSNUdkYkR6T0JOLUU1cWVXTjBZbllDbG5tMkZqNG1Sdm9LWDZtbDFGR1ZoZ2pFT2VkdEd2YjdOUWt5V1Rydmhka0d1T0x4YWRWNXBnQ1VJazB6ejdkbXdnOWtOaTg4bmVFY1h6MFVDZDlVSS1NUWpfN3RRTDIxYWpJRFpXcmxTc3RXa1VsXzR1WjBMYWsxbEVfcXN3SVMwUdIBrAFBVV95cUxQRjJON3NHTm5HdlVndVduOVo3VTVUMk9SeWFwYW85Yl9oMnBaX042akVkNHpSbEF6enlreERwV01wVTB1NE51NG9pLWlEOE1GVWNYRXpwOU9pT2Z2Qi1jYXlxRzZCUmJYRnlTSUl0TnhtTnMwMzZwdThpMzZ5eXJ3SEVrRkh6OVlqVHZEY0FMMzZ0OVV2ZTM4R2M5bTRxVzZ3cXpTWG9HQ1pSWmZ3?oc=5",
-      "published": "2026-12-29T11:38:16+00:00",
-      "source": "Rediff MoneyWiz",
-      "signal": "Watch",
-      "business_area": "Pharma Industry",
-      "priority": "Low",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The report concerns an ownership change involving Gland Pharma and JTW Therapeutics Gland Pharma. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting.",
-      "md_action": "Confirm the reported transaction between Gland Pharma and JTW Therapeutics Gland Pharma, including regulatory/closing status. Review their product portfolios, sites and sourcing model; record a Sri Aditya implication only if a specific customer, supplier, competitor or capacity link is evidenced.",
-      "companies": [
-        "Gland Pharma",
-        "JTW Therapeutics Gland Pharma"
-      ],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "Rediff MoneyWiz",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Investment / Acquisition",
-      "what_happened": "Gland Pharma Acquires 19.9% Stake in JTW Therapeutics.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What are the buyer, target, transaction status, product portfolio and facility implications?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 3,
-      "fact_status": "Reported by Rediff MoneyWiz; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "Rediff MoneyWiz",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWGViRFNTMlpSNUdkYkR6T0JOLUU1cWVXTjBZbllDbG5tMkZqNG1Sdm9LWDZtbDFGR1ZoZ2pFT2VkdEd2YjdOUWt5V1Rydmhka0d1T0x4YWRWNXBnQ1VJazB6ejdkbXdnOWtOaTg4bmVFY1h6MFVDZDlVSS1NUWpfN3RRTDIxYWpJRFpXcmxTc3RXa1VsXzR1WjBMYWsxbEVfcXN3SVMwUdIBrAFBVV95cUxQRjJON3NHTm5HdlVndVduOVo3VTVUMk9SeWFwYW85Yl9oMnBaX042akVkNHpSbEF6enlreERwV01wVTB1NE51NG9pLWlEOE1GVWNYRXpwOU9pT2Z2Qi1jYXlxRzZCUmJYRnlTSUl0TnhtTnMwMzZwdThpMzZ5eXJ3SEVrRkh6OVlqVHZEY0FMMzZ0OVV2ZTM4R2M5bTRxVzZ3cXpTWG9HQ1pSWmZ3?oc=5"
         }
       ]
     },
