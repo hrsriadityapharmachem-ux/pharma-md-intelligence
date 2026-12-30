@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-30T15:30:35.396032+00:00",
+  "updated": "2026-12-30T21:38:16.712574+00:00",
   "engine_version": "3.11.2",
-  "article_count": 7,
+  "article_count": 6,
   "opportunity_count": 0,
   "risk_count": 0,
-  "watch_count": 7,
+  "watch_count": 6,
   "high_priority_count": 0,
   "successful_feeds": 20,
   "failed_feeds": 0,
@@ -52,44 +52,6 @@
     },
     {
       "category": "India",
-      "title": "Pharma Now Publishes 2026 Year in Review Covering FDA Inspections, Semaglutide and AI Governance",
-      "description": "Pharma Now Publishes 2026 Year in Review Covering FDA Inspections, Semaglutide and AI Governance",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPM2N4b1ExTWR1ZEhvY2diZExTaXRJSTVTamltdHpIZVdpc1JTU2xnWUhRcFBGSDhINXAtX2dHSlFveUgybWRKVy1kdlhaZzAwRXZmWW5kVVNhQ1dkOVlaYmU2VF9XcklKeGt6MDZoRnhWTG5MalRra1RxeWloU2R3cmFoZzgxLXBwQW9sWDcyaFJ1VEU?oc=5",
-      "published": "2026-12-30T11:20:05+00:00",
-      "source": "openPR.com",
-      "signal": "Watch",
-      "business_area": "Regulatory",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
-      "md_action": "Monitor the regulatory development and check for implications to products, approvals or export markets.",
-      "companies": [
-        "AI Governance Pharma"
-      ],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "openPR.com",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Regulatory Inspection / Observations",
-      "what_happened": "Pharma Now Publishes 2026 Year in Review Covering FDA Inspections, Semaglutide and AI Governance.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What observations were recorded, what is the company's response, and has the regulator issued any subsequent enforcement action?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by openPR.com; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "openPR.com",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPM2N4b1ExTWR1ZEhvY2diZExTaXRJSTVTamltdHpIZVdpc1JTU2xnWUhRcFBGSDhINXAtX2dHSlFveUgybWRKVy1kdlhaZzAwRXZmWW5kVVNhQ1dkOVlaYmU2VF9XcklKeGt6MDZoRnhWTG5MalRra1RxeWloU2R3cmFoZzgxLXBwQW9sWDcyaFJ1VEU?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "India",
       "title": "India strengthens pharma sector through global partnerships, regulatory reforms and PLI schemes",
       "description": "India strengthens pharma sector through global partnerships, regulatory reforms and PLI schemes",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUDFUSnczcEluSVhwWGd1NUxPZmVnRmxzM0JEbTZmem5kZFBUeDlhMHB4dXc5azNBWUJqTUIwWVp4bmtaUnJPcnpWT1RYSzZKZ1BCV0RkdWNQZlJWSDhiWGdMQS1fdEFaTFR2UmJMODByUUNuQnR4UnZlLUZxNjlWVF9CQi13S0puQ3dNTHVjdE4wWTAtZGd1dTRhbWJ2N1Y1UTB0Q0xpRVR2aFhnU0lPc3l6bEdGOHlDYlhwUVl0NGEwUQ?oc=5",
@@ -121,6 +83,45 @@
         {
           "source": "Express Pharma",
           "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUDFUSnczcEluSVhwWGd1NUxPZmVnRmxzM0JEbTZmem5kZFBUeDlhMHB4dXc5azNBWUJqTUIwWVp4bmtaUnJPcnpWT1RYSzZKZ1BCV0RkdWNQZlJWSDhiWGdMQS1fdEFaTFR2UmJMODByUUNuQnR4UnZlLUZxNjlWVF9CQi13S0puQ3dNTHVjdE4wWTAtZGd1dTRhbWJ2N1Y1UTB0Q0xpRVR2aFhnU0lPc3l6bEdGOHlDYlhwUVl0NGEwUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "India",
+      "title": "BDR Pharma Launches Generic Ibrutinib After CDSCO Approval",
+      "description": "BDR Pharma Launches Generic Ibrutinib After CDSCO Approval",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU2FXWHR1ODd2QXZzM2ZjUnpqckN4ZGNMVUhHTklvSXI4bHZ6emZhb2hkZklhVU03OTlaUkYzMVZiSjNnTWlNMGZpemJuSEdiUUNBcGt4MWN6bFVUZ0VvcVVsQk01MkJxN1NZbFluUkY1dlJ6STNCRV9TNG10T05FYk1pdHAtS0VtajlJR0o4TEtoVEZLaTczVWZBLWc1TlJzRVE?oc=5",
+      "published": "2026-12-29T11:23:00+00:00",
+      "source": "Voice of Healthcare",
+      "signal": "Watch",
+      "business_area": "Regulatory",
+      "priority": "Medium",
+      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
+      "why_it_matters": "A regulatory approval can change competitive supply or market access; the approved product, manufacturer and market should be verified.",
+      "md_action": "Monitor the regulatory development and check for implications to products, approvals or export markets.",
+      "companies": [
+        "BDR Pharma",
+        "CDSCO Approval BDR Pharma"
+      ],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "Voice of Healthcare",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Regulatory Approval",
+      "what_happened": "BDR Pharma Launches Generic Ibrutinib After CDSCO Approval.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "Which products, facilities, jurisdictions and compliance obligations are explicitly affected?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 9,
+      "fact_status": "Reported by Voice of Healthcare; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "Voice of Healthcare",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU2FXWHR1ODd2QXZzM2ZjUnpqckN4ZGNMVUhHTklvSXI4bHZ6emZhb2hkZklhVU03OTlaUkYzMVZiSjNnTWlNMGZpemJuSEdiUUNBcGt4MWN6bFVUZ0VvcVVsQk01MkJxN1NZbFluUkY1dlJ6STNCRV9TNG10T05FYk1pdHAtS0VtajlJR0o4TEtoVEZLaTczVWZBLWc1TlJzRVE?oc=5"
         }
       ]
     }
@@ -174,10 +175,10 @@
       "total": 1
     },
     "Regulatory": {
-      "watch": 4,
+      "watch": 3,
       "opportunities": 0,
       "risks": 0,
-      "total": 4
+      "total": 3
     },
     "Specialty Chemicals": {
       "watch": 0,
@@ -200,14 +201,14 @@
         "why": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established."
       },
       {
-        "title": "Pharma Now Publishes 2026 Year in Review Covering FDA Inspections, Semaglutide and AI Governance",
-        "signal": "Watch",
-        "why": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity."
-      },
-      {
         "title": "India strengthens pharma sector through global partnerships, regulatory reforms and PLI schemes",
         "signal": "Watch",
         "why": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established."
+      },
+      {
+        "title": "BDR Pharma Launches Generic Ibrutinib After CDSCO Approval",
+        "signal": "Watch",
+        "why": "A regulatory approval can change competitive supply or market access; the approved product, manufacturer and market should be verified."
       }
     ],
     "investigate": [
@@ -216,51 +217,13 @@
         "question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?"
       },
       {
-        "title": "Pharma Now Publishes 2026 Year in Review Covering FDA Inspections, Semaglutide and AI Governance",
-        "question": "What observations were recorded, what is the company's response, and has the regulator issued any subsequent enforcement action?"
+        "title": "India strengthens pharma sector through global partnerships, regulatory reforms and PLI schemes",
+        "question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?"
       }
     ],
     "management_question": "Which development has the clearest link to our products, customers, suppliers or planned capacity - and what evidence do we need before acting?"
   },
   "articles": [
-    {
-      "category": "India",
-      "title": "Pharma Now Publishes 2026 Year in Review Covering FDA Inspections, Semaglutide and AI Governance",
-      "description": "Pharma Now Publishes 2026 Year in Review Covering FDA Inspections, Semaglutide and AI Governance",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPM2N4b1ExTWR1ZEhvY2diZExTaXRJSTVTamltdHpIZVdpc1JTU2xnWUhRcFBGSDhINXAtX2dHSlFveUgybWRKVy1kdlhaZzAwRXZmWW5kVVNhQ1dkOVlaYmU2VF9XcklKeGt6MDZoRnhWTG5MalRra1RxeWloU2R3cmFoZzgxLXBwQW9sWDcyaFJ1VEU?oc=5",
-      "published": "2026-12-30T11:20:05+00:00",
-      "source": "openPR.com",
-      "signal": "Watch",
-      "business_area": "Regulatory",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
-      "md_action": "Monitor the regulatory development and check for implications to products, approvals or export markets.",
-      "companies": [
-        "AI Governance Pharma"
-      ],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "openPR.com",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Regulatory Inspection / Observations",
-      "what_happened": "Pharma Now Publishes 2026 Year in Review Covering FDA Inspections, Semaglutide and AI Governance.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What observations were recorded, what is the company's response, and has the regulator issued any subsequent enforcement action?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by openPR.com; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "openPR.com",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPM2N4b1ExTWR1ZEhvY2diZExTaXRJSTVTamltdHpIZVdpc1JTU2xnWUhRcFBGSDhINXAtX2dHSlFveUgybWRKVy1kdlhaZzAwRXZmWW5kVVNhQ1dkOVlaYmU2VF9XcklKeGt6MDZoRnhWTG5MalRra1RxeWloU2R3cmFoZzgxLXBwQW9sWDcyaFJ1VEU?oc=5"
-        }
-      ]
-    },
     {
       "category": "India",
       "title": "India strengthens pharma sector through global partnerships, regulatory reforms and PLI schemes",
