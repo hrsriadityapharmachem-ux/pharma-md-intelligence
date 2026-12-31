@@ -1,55 +1,14 @@
 {
-  "updated": "2026-12-31T09:14:28.666488+00:00",
+  "updated": "2026-12-31T17:23:46.893456+00:00",
   "engine_version": "3.11.2",
-  "article_count": 6,
+  "article_count": 3,
   "opportunity_count": 0,
   "risk_count": 0,
-  "watch_count": 5,
+  "watch_count": 1,
   "high_priority_count": 0,
   "successful_feeds": 20,
   "failed_feeds": 0,
   "must_know": [
-    {
-      "category": "India",
-      "title": "Alternicq signs MoU with Telangana for Rs. 500 crore investment in pharma packaging, drug delivery devices",
-      "description": "Alternicq signs MoU with Telangana for Rs. 500 crore investment in pharma packaging, drug delivery devices",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNTU1JSG9jdkNoUjlOQmRORjd0V0dkRENIV19SMW1jZmtNVnQ3SWVKVGRNWWNmZlBjM1AtT1ktRllUUWJTREpyU0hrMTJsamVPaENVcWFzamQ5Ungyc0s2cEJETTVzM0pzSjBhbEg5NTAyVnFVd2lidTFlS2JpUjl2ZENnXzBiQ1pFM0E3MmdPbW9GU3hheTYzd0FXclAtVm1kSTEycHkwSEZiU3pySTF6bEVQLW11NEV2dS1yNTdnWEdIVjM1a0tHQlpoQ3ljZlhTWFBvRHloaU44ZWJHQnkzQmR1d2RxeVl4QVFTcdIB8wFBVV95cUxPNlB3VTNnbFJqclBja3NBNXNqd1JHVVVGbldkWDg4VlFKQ3hxVXJJWUhxejBEbWNOY3JYUWRBcTVpODBVV2taeF9MZE14b1RWeW9vNUwzT2Z5WFFwbmJCdlQtQkxjcmYzUm1xNW9UMzRfdThuVTRxWmZ0TGFHekNweFhPM0tjd2VxakJ1X3RyQTFKTjdReDJSb29BZDg1bmFSRE1ZVnNyLWxKY3l2dUMzanJJcGdGbjJDVFpQODY2S1BSUTRpZUhBWm93QVNlLUlidktzeXpIZU1IMHhKR3JydE92OFJUNlotcHF1X3R6N2lXME0?oc=5",
-      "published": "2026-12-29T15:26:26+00:00",
-      "source": "Indian Pharma Post",
-      "signal": "Watch",
-      "business_area": "Investment / Expansion",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established.",
-      "md_action": "Identify the organisations, technology or product scope, geography and whether the arrangement covers APIs, intermediates or contract manufacturing. Keep it as market context unless a direct customer, supplier or product link is evidenced.",
-      "companies": [],
-      "project_signals": [
-        "investment"
-      ],
-      "numbers": [
-        "rs. 500 crore",
-        "500 crore"
-      ],
-      "source_name": "Indian Pharma Post",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Partnership / Collaboration",
-      "what_happened": "Alternicq signs MoU with Telangana for Rs. 500 crore investment in pharma packaging, drug delivery devices.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by Indian Pharma Post; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "Indian Pharma Post",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNTU1JSG9jdkNoUjlOQmRORjd0V0dkRENIV19SMW1jZmtNVnQ3SWVKVGRNWWNmZlBjM1AtT1ktRllUUWJTREpyU0hrMTJsamVPaENVcWFzamQ5Ungyc0s2cEJETTVzM0pzSjBhbEg5NTAyVnFVd2lidTFlS2JpUjl2ZENnXzBiQ1pFM0E3MmdPbW9GU3hheTYzd0FXclAtVm1kSTEycHkwSEZiU3pySTF6bEVQLW11NEV2dS1yNTdnWEdIVjM1a0tHQlpoQ3ljZlhTWFBvRHloaU44ZWJHQnkzQmR1d2RxeVl4QVFTcdIB8wFBVV95cUxPNlB3VTNnbFJqclBja3NBNXNqd1JHVVVGbldkWDg4VlFKQ3hxVXJJWUhxejBEbWNOY3JYUWRBcTVpODBVV2taeF9MZE14b1RWeW9vNUwzT2Z5WFFwbmJCdlQtQkxjcmYzUm1xNW9UMzRfdThuVTRxWmZ0TGFHekNweFhPM0tjd2VxakJ1X3RyQTFKTjdReDJSb29BZDg1bmFSRE1ZVnNyLWxKY3l2dUMzanJJcGdGbjJDVFpQODY2S1BSUTRpZUhBWm93QVNlLUlidktzeXpIZU1IMHhKR3JydE92OFJUNlotcHF1X3R6N2lXME0?oc=5"
-        }
-      ]
-    },
     {
       "category": "India",
       "title": "India strengthens pharma sector through global partnerships, regulatory reforms and PLI schemes",
@@ -89,45 +48,6 @@
           "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQkVpOUlCbkExTEI0N19QMS1fWnIxbWtSMUY1bzlKeW9TMlkyeFZ0ZHd0cFFBbzB6YUdGdGVJdnptOTQ0X0k2bVNsbDVFZEdXbkZJSUtXZ19PSnpMZWJIY1NseWx3LXRaZ1RlUFBsVTdCcmoxNTRqRi1vUVhYUGREYUxycll1Z0RnLTFvOVUwMllCSWN1cXl0TmoyeUlNWWFjNzFIVTlHQi1RN3Y5ZDFEWGMxRTBhRmd6NzlmZ2dMUXEtOEZKdm9N?oc=5"
         }
       ]
-    },
-    {
-      "category": "India",
-      "title": "BDR Pharma Launches Generic Ibrutinib After CDSCO Approval",
-      "description": "BDR Pharma Launches Generic Ibrutinib After CDSCO Approval",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU2FXWHR1ODd2QXZzM2ZjUnpqckN4ZGNMVUhHTklvSXI4bHZ6emZhb2hkZklhVU03OTlaUkYzMVZiSjNnTWlNMGZpemJuSEdiUUNBcGt4MWN6bFVUZ0VvcVVsQk01MkJxN1NZbFluUkY1dlJ6STNCRV9TNG10T05FYk1pdHAtS0VtajlJR0o4TEtoVEZLaTczVWZBLWc1TlJzRVE?oc=5",
-      "published": "2026-12-29T11:23:00+00:00",
-      "source": "Voice of Healthcare",
-      "signal": "Watch",
-      "business_area": "Regulatory",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "A regulatory approval can change competitive supply or market access; the approved product, manufacturer and market should be verified.",
-      "md_action": "Monitor the regulatory development and check for implications to products, approvals or export markets.",
-      "companies": [
-        "BDR Pharma",
-        "CDSCO Approval BDR Pharma"
-      ],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "Voice of Healthcare",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Regulatory Approval",
-      "what_happened": "BDR Pharma Launches Generic Ibrutinib After CDSCO Approval.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which products, facilities, jurisdictions and compliance obligations are explicitly affected?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by Voice of Healthcare; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "Voice of Healthcare",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU2FXWHR1ODd2QXZzM2ZjUnpqckN4ZGNMVUhHTklvSXI4bHZ6emZhb2hkZklhVU03OTlaUkYzMVZiSjNnTWlNMGZpemJuSEdiUUNBcGt4MWN6bFVUZ0VvcVVsQk01MkJxN1NZbFluUkY1dlJ6STNCRV9TNG10T05FYk1pdHAtS0VtajlJR0o4TEtoVEZLaTczVWZBLWc1TlJzRVE?oc=5"
-        }
-      ]
     }
   ],
   "business_signals": {
@@ -161,10 +81,10 @@
       "total": 0
     },
     "Investment / Expansion": {
-      "watch": 2,
+      "watch": 0,
       "opportunities": 0,
       "risks": 0,
-      "total": 2
+      "total": 0
     },
     "Manufacturing / Plants": {
       "watch": 0,
@@ -173,16 +93,16 @@
       "total": 0
     },
     "Pharma Industry": {
+      "watch": 0,
+      "opportunities": 0,
+      "risks": 0,
+      "total": 0
+    },
+    "Regulatory": {
       "watch": 1,
       "opportunities": 0,
       "risks": 0,
       "total": 1
-    },
-    "Regulatory": {
-      "watch": 2,
-      "opportunities": 0,
-      "risks": 0,
-      "total": 2
     },
     "Specialty Chemicals": {
       "watch": 0,
@@ -200,26 +120,12 @@
   "daily_brief": {
     "attention": [
       {
-        "title": "Alternicq signs MoU with Telangana for Rs. 500 crore investment in pharma packaging, drug delivery devices",
-        "signal": "Watch",
-        "why": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established."
-      },
-      {
         "title": "India strengthens pharma sector through global partnerships, regulatory reforms and PLI schemes",
         "signal": "Watch",
         "why": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established."
-      },
-      {
-        "title": "BDR Pharma Launches Generic Ibrutinib After CDSCO Approval",
-        "signal": "Watch",
-        "why": "A regulatory approval can change competitive supply or market access; the approved product, manufacturer and market should be verified."
       }
     ],
     "investigate": [
-      {
-        "title": "Alternicq signs MoU with Telangana for Rs. 500 crore investment in pharma packaging, drug delivery devices",
-        "question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?"
-      },
       {
         "title": "India strengthens pharma sector through global partnerships, regulatory reforms and PLI schemes",
         "question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?"
@@ -268,6 +174,42 @@
     },
     {
       "category": "India",
+      "title": "PLI schemes strengthen India’s pharmaceutical, bulk drugs and medical devices manufacturing ecosystem",
+      "description": "PLI schemes strengthen India’s pharmaceutical, bulk drugs and medical devices manufacturing ecosystem",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbk80cVZnekdZSG84U1R2X0d5ZkkzT3RJdjZBM1kzajdaQmZVaXdOZGR1cGY1SDVvS09weHRPR2hOVmwzV3hmbEJydnFOS0hzS0hLUGx5aUR3c3VRZXVfYnFIQlZ2NTh4d1Q3MzJLcnRuSlFFYUVwQWU3TnQ2aVROci1SdTNGdHdaYXBzcGFDaWpvdGFfWmExdURCNkRVYlhTWDhPN2ZtbHBfOUo0WGt1OWV1V25yRTdxZnc1Uk50XzRnaXM?oc=5",
+      "published": "2026-12-30T18:21:27+00:00",
+      "source": "DD News",
+      "signal": "General",
+      "business_area": "API / Intermediates",
+      "priority": "Medium",
+      "relevance": "No specific management signal established from the available report.",
+      "why_it_matters": "The article does not yet contain a sufficiently specific commercial signal for management action.",
+      "md_action": "Monitor for further developments and assess possible business relevance.",
+      "companies": [],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "DD News",
+      "source_credibility": "Established",
+      "location": "India",
+      "event_type": "Industry Development",
+      "what_happened": "PLI schemes strengthen India’s pharmaceutical, bulk drugs and medical devices manufacturing ecosystem.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What evidence would link this API / Intermediates development to Sri Aditya's products, customers or suppliers?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 11,
+      "fact_status": "Reported by DD News; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "DD News",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbk80cVZnekdZSG84U1R2X0d5ZkkzT3RJdjZBM1kzajdaQmZVaXdOZGR1cGY1SDVvS09weHRPR2hOVmwzV3hmbEJydnFOS0hzS0hLUGx5aUR3c3VRZXVfYnFIQlZ2NTh4d1Q3MzJLcnRuSlFFYUVwQWU3TnQ2aVROci1SdTNGdHdaYXBzcGFDaWpvdGFfWmExdURCNkRVYlhTWDhPN2ZtbHBfOUo0WGt1OWV1V25yRTdxZnc1Uk50XzRnaXM?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "India",
       "title": "India strengthens pharma sector through global partnerships, regulatory reforms and PLI schemes",
       "description": "India strengthens pharma sector through global partnerships, regulatory reforms and PLI schemes",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUDFUSnczcEluSVhwWGd1NUxPZmVnRmxzM0JEbTZmem5kZFBUeDlhMHB4dXc5azNBWUJqTUIwWVp4bmtaUnJPcnpWT1RYSzZKZ1BCV0RkdWNQZlJWSDhiWGdMQS1fdEFaTFR2UmJMODByUUNuQnR4UnZlLUZxNjlWVF9CQi13S0puQ3dNTHVjdE4wWTAtZGd1dTRhbWJ2N1Y1UTB0Q0xpRVR2aFhnU0lPc3l6bEdGOHlDYlhwUVl0NGEwUQ?oc=5",
@@ -303,168 +245,6 @@
         {
           "source": "Express Pharma",
           "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQkVpOUlCbkExTEI0N19QMS1fWnIxbWtSMUY1bzlKeW9TMlkyeFZ0ZHd0cFFBbzB6YUdGdGVJdnptOTQ0X0k2bVNsbDVFZEdXbkZJSUtXZ19PSnpMZWJIY1NseWx3LXRaZ1RlUFBsVTdCcmoxNTRqRi1vUVhYUGREYUxycll1Z0RnLTFvOVUwMllCSWN1cXl0TmoyeUlNWWFjNzFIVTlHQi1RN3Y5ZDFEWGMxRTBhRmd6NzlmZ2dMUXEtOEZKdm9N?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "India",
-      "title": "Alternicq signs MoU with Telangana for Rs. 500 crore investment in pharma packaging, drug delivery devices",
-      "description": "Alternicq signs MoU with Telangana for Rs. 500 crore investment in pharma packaging, drug delivery devices",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNTU1JSG9jdkNoUjlOQmRORjd0V0dkRENIV19SMW1jZmtNVnQ3SWVKVGRNWWNmZlBjM1AtT1ktRllUUWJTREpyU0hrMTJsamVPaENVcWFzamQ5Ungyc0s2cEJETTVzM0pzSjBhbEg5NTAyVnFVd2lidTFlS2JpUjl2ZENnXzBiQ1pFM0E3MmdPbW9GU3hheTYzd0FXclAtVm1kSTEycHkwSEZiU3pySTF6bEVQLW11NEV2dS1yNTdnWEdIVjM1a0tHQlpoQ3ljZlhTWFBvRHloaU44ZWJHQnkzQmR1d2RxeVl4QVFTcdIB8wFBVV95cUxPNlB3VTNnbFJqclBja3NBNXNqd1JHVVVGbldkWDg4VlFKQ3hxVXJJWUhxejBEbWNOY3JYUWRBcTVpODBVV2taeF9MZE14b1RWeW9vNUwzT2Z5WFFwbmJCdlQtQkxjcmYzUm1xNW9UMzRfdThuVTRxWmZ0TGFHekNweFhPM0tjd2VxakJ1X3RyQTFKTjdReDJSb29BZDg1bmFSRE1ZVnNyLWxKY3l2dUMzanJJcGdGbjJDVFpQODY2S1BSUTRpZUhBWm93QVNlLUlidktzeXpIZU1IMHhKR3JydE92OFJUNlotcHF1X3R6N2lXME0?oc=5",
-      "published": "2026-12-29T15:26:26+00:00",
-      "source": "Indian Pharma Post",
-      "signal": "Watch",
-      "business_area": "Investment / Expansion",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established.",
-      "md_action": "Identify the organisations, technology or product scope, geography and whether the arrangement covers APIs, intermediates or contract manufacturing. Keep it as market context unless a direct customer, supplier or product link is evidenced.",
-      "companies": [],
-      "project_signals": [
-        "investment"
-      ],
-      "numbers": [
-        "rs. 500 crore",
-        "500 crore"
-      ],
-      "source_name": "Indian Pharma Post",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Partnership / Collaboration",
-      "what_happened": "Alternicq signs MoU with Telangana for Rs. 500 crore investment in pharma packaging, drug delivery devices.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by Indian Pharma Post; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "Indian Pharma Post",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNTU1JSG9jdkNoUjlOQmRORjd0V0dkRENIV19SMW1jZmtNVnQ3SWVKVGRNWWNmZlBjM1AtT1ktRllUUWJTREpyU0hrMTJsamVPaENVcWFzamQ5Ungyc0s2cEJETTVzM0pzSjBhbEg5NTAyVnFVd2lidTFlS2JpUjl2ZENnXzBiQ1pFM0E3MmdPbW9GU3hheTYzd0FXclAtVm1kSTEycHkwSEZiU3pySTF6bEVQLW11NEV2dS1yNTdnWEdIVjM1a0tHQlpoQ3ljZlhTWFBvRHloaU44ZWJHQnkzQmR1d2RxeVl4QVFTcdIB8wFBVV95cUxPNlB3VTNnbFJqclBja3NBNXNqd1JHVVVGbldkWDg4VlFKQ3hxVXJJWUhxejBEbWNOY3JYUWRBcTVpODBVV2taeF9MZE14b1RWeW9vNUwzT2Z5WFFwbmJCdlQtQkxjcmYzUm1xNW9UMzRfdThuVTRxWmZ0TGFHekNweFhPM0tjd2VxakJ1X3RyQTFKTjdReDJSb29BZDg1bmFSRE1ZVnNyLWxKY3l2dUMzanJJcGdGbjJDVFpQODY2S1BSUTRpZUhBWm93QVNlLUlidktzeXpIZU1IMHhKR3JydE92OFJUNlotcHF1X3R6N2lXME0?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "India",
-      "title": "Gland Pharma Acquires 19.9% Stake in JTW Therapeutics",
-      "description": "Gland Pharma Acquires 19.9% Stake in JTW Therapeutics",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWGViRFNTMlpSNUdkYkR6T0JOLUU1cWVXTjBZbllDbG5tMkZqNG1Sdm9LWDZtbDFGR1ZoZ2pFT2VkdEd2YjdOUWt5V1Rydmhka0d1T0x4YWRWNXBnQ1VJazB6ejdkbXdnOWtOaTg4bmVFY1h6MFVDZDlVSS1NUWpfN3RRTDIxYWpJRFpXcmxTc3RXa1VsXzR1WjBMYWsxbEVfcXN3SVMwUdIBrAFBVV95cUxQRjJON3NHTm5HdlVndVduOVo3VTVUMk9SeWFwYW85Yl9oMnBaX042akVkNHpSbEF6enlreERwV01wVTB1NE51NG9pLWlEOE1GVWNYRXpwOU9pT2Z2Qi1jYXlxRzZCUmJYRnlTSUl0TnhtTnMwMzZwdThpMzZ5eXJ3SEVrRkh6OVlqVHZEY0FMMzZ0OVV2ZTM4R2M5bTRxVzZ3cXpTWG9HQ1pSWmZ3?oc=5",
-      "published": "2026-12-29T11:38:16+00:00",
-      "source": "Rediff MoneyWiz",
-      "signal": "Watch",
-      "business_area": "Pharma Industry",
-      "priority": "Low",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The report concerns an ownership change involving Gland Pharma and JTW Therapeutics Gland Pharma. It could alter product ownership, facility strategy or sourcing relationships, but the headline does not establish any direct effect on Sri Aditya. Confirm transaction status and the companies' product and facility portfolios before acting.",
-      "md_action": "Confirm the reported transaction between Gland Pharma and JTW Therapeutics Gland Pharma, including regulatory/closing status. Review their product portfolios, sites and sourcing model; record a Sri Aditya implication only if a specific customer, supplier, competitor or capacity link is evidenced.",
-      "companies": [
-        "Gland Pharma",
-        "JTW Therapeutics Gland Pharma"
-      ],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "Rediff MoneyWiz",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Investment / Acquisition",
-      "what_happened": "Gland Pharma Acquires 19.9% Stake in JTW Therapeutics.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What are the buyer, target, transaction status, product portfolio and facility implications?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 3,
-      "fact_status": "Reported by Rediff MoneyWiz; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "Rediff MoneyWiz",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWGViRFNTMlpSNUdkYkR6T0JOLUU1cWVXTjBZbllDbG5tMkZqNG1Sdm9LWDZtbDFGR1ZoZ2pFT2VkdEd2YjdOUWt5V1Rydmhka0d1T0x4YWRWNXBnQ1VJazB6ejdkbXdnOWtOaTg4bmVFY1h6MFVDZDlVSS1NUWpfN3RRTDIxYWpJRFpXcmxTc3RXa1VsXzR1WjBMYWsxbEVfcXN3SVMwUdIBrAFBVV95cUxQRjJON3NHTm5HdlVndVduOVo3VTVUMk9SeWFwYW85Yl9oMnBaX042akVkNHpSbEF6enlreERwV01wVTB1NE51NG9pLWlEOE1GVWNYRXpwOU9pT2Z2Qi1jYXlxRzZCUmJYRnlTSUl0TnhtTnMwMzZwdThpMzZ5eXJ3SEVrRkh6OVlqVHZEY0FMMzZ0OVV2ZTM4R2M5bTRxVzZ3cXpTWG9HQ1pSWmZ3?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "India",
-      "title": "BDR Pharma Launches Generic Ibrutinib After CDSCO Approval",
-      "description": "BDR Pharma Launches Generic Ibrutinib After CDSCO Approval",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU2FXWHR1ODd2QXZzM2ZjUnpqckN4ZGNMVUhHTklvSXI4bHZ6emZhb2hkZklhVU03OTlaUkYzMVZiSjNnTWlNMGZpemJuSEdiUUNBcGt4MWN6bFVUZ0VvcVVsQk01MkJxN1NZbFluUkY1dlJ6STNCRV9TNG10T05FYk1pdHAtS0VtajlJR0o4TEtoVEZLaTczVWZBLWc1TlJzRVE?oc=5",
-      "published": "2026-12-29T11:23:00+00:00",
-      "source": "Voice of Healthcare",
-      "signal": "Watch",
-      "business_area": "Regulatory",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "A regulatory approval can change competitive supply or market access; the approved product, manufacturer and market should be verified.",
-      "md_action": "Monitor the regulatory development and check for implications to products, approvals or export markets.",
-      "companies": [
-        "BDR Pharma",
-        "CDSCO Approval BDR Pharma"
-      ],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "Voice of Healthcare",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Regulatory Approval",
-      "what_happened": "BDR Pharma Launches Generic Ibrutinib After CDSCO Approval.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which products, facilities, jurisdictions and compliance obligations are explicitly affected?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by Voice of Healthcare; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "Voice of Healthcare",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU2FXWHR1ODd2QXZzM2ZjUnpqckN4ZGNMVUhHTklvSXI4bHZ6emZhb2hkZklhVU03OTlaUkYzMVZiSjNnTWlNMGZpemJuSEdiUUNBcGt4MWN6bFVUZ0VvcVVsQk01MkJxN1NZbFluUkY1dlJ6STNCRV9TNG10T05FYk1pdHAtS0VtajlJR0o4TEtoVEZLaTczVWZBLWc1TlJzRVE?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "India",
-      "title": "Gland Pharma approves staged US$10 million JTW investment",
-      "description": "Gland Pharma approves staged US$10 million JTW investment",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ2VTMFVIOWotY1lUX3NWc2piVDZGX2JyWkEwSlkxUGFpNGwzelhBTlVjV3hoTE9qUHZwZGF0NUhsMmhiSUU0THhRdFd6d040TWhTa2pWQi02RHA1Q3V6RXJfVkJ6djVOMjBJSDlPVzZkenJYOVV0WG54d3ZkOHJnTDRCWHZ2SDliMVhmcElaSW1GRnBaMHlj?oc=5",
-      "published": "2026-12-29T09:40:11+00:00",
-      "source": "Multibagg AI",
-      "signal": "Watch",
-      "business_area": "Investment / Expansion",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The development is not yet a confirmed commercial or risk signal. Monitor for evidence that links it to products, customers, suppliers or capacity.",
-      "md_action": "Monitor the development for further commercial or operational implications.",
-      "companies": [
-        "Gland Pharma"
-      ],
-      "project_signals": [
-        "investment"
-      ],
-      "numbers": [
-        "10 million",
-        "$10 million"
-      ],
-      "source_name": "Multibagg AI",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Industry Development",
-      "what_happened": "Gland Pharma approves staged US$10 million JTW investment.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "What evidence would link this Investment / Expansion development to Sri Aditya's products, customers or suppliers?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by Multibagg AI; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "Multibagg AI",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ2VTMFVIOWotY1lUX3NWc2piVDZGX2JyWkEwSlkxUGFpNGwzelhBTlVjV3hoTE9qUHZwZGF0NUhsMmhiSUU0THhRdFd6d040TWhTa2pWQi02RHA1Q3V6RXJfVkJ6djVOMjBJSDlPVzZkenJYOVV0WG54d3ZkOHJnTDRCWHZ2SDliMVhmcElaSW1GRnBaMHlj?oc=5"
         }
       ]
     }
