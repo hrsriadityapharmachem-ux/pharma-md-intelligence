@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-31T01:57:38.866519+00:00",
+  "updated": "2026-12-31T09:14:28.666488+00:00",
   "engine_version": "3.11.2",
   "article_count": 6,
   "opportunity_count": 0,
   "risk_count": 0,
-  "watch_count": 6,
+  "watch_count": 5,
   "high_priority_count": 0,
   "successful_feeds": 20,
   "failed_feeds": 0,
@@ -54,8 +54,8 @@
       "category": "India",
       "title": "India strengthens pharma sector through global partnerships, regulatory reforms and PLI schemes",
       "description": "India strengthens pharma sector through global partnerships, regulatory reforms and PLI schemes",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQkVpOUlCbkExTEI0N19QMS1fWnIxbWtSMUY1bzlKeW9TMlkyeFZ0ZHd0cFFBbzB6YUdGdGVJdnptOTQ0X0k2bVNsbDVFZEdXbkZJSUtXZ19PSnpMZWJIY1NseWx3LXRaZ1RlUFBsVTdCcmoxNTRqRi1vUVhYUGREYUxycll1Z0RnLTFvOVUwMllCSWN1cXl0TmoyeUlNWWFjNzFIVTlHQi1RN3Y5ZDFEWGMxRTBhRmd6NzlmZ2dMUXEtOEZKdm9N?oc=5",
-      "published": "2026-12-30T08:25:44+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUDFUSnczcEluSVhwWGd1NUxPZmVnRmxzM0JEbTZmem5kZFBUeDlhMHB4dXc5azNBWUJqTUIwWVp4bmtaUnJPcnpWT1RYSzZKZ1BCV0RkdWNQZlJWSDhiWGdMQS1fdEFaTFR2UmJMODByUUNuQnR4UnZlLUZxNjlWVF9CQi13S0puQ3dNTHVjdE4wWTAtZGd1dTRhbWJ2N1Y1UTB0Q0xpRVR2aFhnU0lPc3l6bEdGOHlDYlhwUVl0NGEwUQ?oc=5",
+      "published": "2026-12-30T08:12:08+00:00",
       "source": "Express Pharma",
       "signal": "Watch",
       "business_area": "Regulatory",
@@ -80,6 +80,10 @@
       "fact_status": "Reported by Express Pharma; primary source or underlying documents not independently verified",
       "opportunity_status": "Not applicable",
       "related_sources": [
+        {
+          "source": "Express Pharma",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUDFUSnczcEluSVhwWGd1NUxPZmVnRmxzM0JEbTZmem5kZFBUeDlhMHB4dXc5azNBWUJqTUIwWVp4bmtaUnJPcnpWT1RYSzZKZ1BCV0RkdWNQZlJWSDhiWGdMQS1fdEFaTFR2UmJMODByUUNuQnR4UnZlLUZxNjlWVF9CQi13S0puQ3dNTHVjdE4wWTAtZGd1dTRhbWJ2N1Y1UTB0Q0xpRVR2aFhnU0lPc3l6bEdGOHlDYlhwUVl0NGEwUQ?oc=5"
+        },
         {
           "source": "Express Pharma",
           "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQkVpOUlCbkExTEI0N19QMS1fWnIxbWtSMUY1bzlKeW9TMlkyeFZ0ZHd0cFFBbzB6YUdGdGVJdnptOTQ0X0k2bVNsbDVFZEdXbkZJSUtXZ19PSnpMZWJIY1NseWx3LXRaZ1RlUFBsVTdCcmoxNTRqRi1vUVhYUGREYUxycll1Z0RnLTFvOVUwMllCSWN1cXl0TmoyeUlNWWFjNzFIVTlHQi1RN3Y5ZDFEWGMxRTBhRmd6NzlmZ2dMUXEtOEZKdm9N?oc=5"
@@ -175,10 +179,10 @@
       "total": 1
     },
     "Regulatory": {
-      "watch": 3,
+      "watch": 2,
       "opportunities": 0,
       "risks": 0,
-      "total": 3
+      "total": 2
     },
     "Specialty Chemicals": {
       "watch": 0,
@@ -226,10 +230,48 @@
   "articles": [
     {
       "category": "India",
+      "title": "India’s CDMO Shift from Manufacturing to Strategic R&D: Dr. Anil Chauhan, Founder Director, Indian Contract Pharma Association",
+      "description": "India’s CDMO Shift from Manufacturing to Strategic R&D: Dr. Anil Chauhan, Founder Director, Indian Contract Pharma Association",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPeW9qamstVVc1SWIxV3RXU1o3WmhLYmxqSnMtUWZpRkc5anJjT3FrV3JSX0JxRHM1TC1INS1NOVB4WkxYOHlqelZUY1lMa2dHN0psZ21hcU1CdmZZTGVSZXoxc3pmN0NoZi0zaV9WcGh3T2FJWk14eF9jNC16bEdkenRuZE54VWdfTjhBX0sxOUFjcllpQWN2YmZuMWFTcW5kNGphdFEtcXFiTjFQSVFCNmdlYUlvNVNhSnRfc0hNcHNibHlXOEt4M04xUFBfWmpEMTdwaU1YNWFxeksxYXVEODl0QUpXWDltNEFJSDU3VktBa3BpUTh2X04zc9IBggJBVV95cUxOZlhjMkptLXpnU25td2dsMjhNVDJLMmRTLXNFQWxOZ0tLRTZRTHJNN3kxZHVNNUl6UGVSaXBndnBjeXM0cUdWQkNaT3NialFLMkdBYlVtcHEzMFQ4YVVoOUlXTDJ3TEY2dU5fcWlZcjFDU0NIcW91MnN4WGFvZXIxdHV3SUhETktVZzIxb1I5b1poRDUxZ0RTZmVVd3dyeFh6UVhVaU1XTFFWaEtreUtHNzNtSWN3Y0FXYS1fU0VXTXdoSDg0S2FOMER3cTlEMHU5b3RBSzU3eEFxelRFRWQ0NjFwRjRwa3RucTFoU05iZzNtQ1kwRGlaYVdrQTBHZDk1YlE?oc=5",
+      "published": "2026-12-31T04:11:26+00:00",
+      "source": "Indian Pharma Post",
+      "signal": "General",
+      "business_area": "Manufacturing / Plants",
+      "priority": "Low",
+      "relevance": "No specific management signal established from the available report.",
+      "why_it_matters": "The article does not yet contain a sufficiently specific commercial signal for management action.",
+      "md_action": "Monitor for further developments and assess possible business relevance.",
+      "companies": [
+        "Indian Contract Pharma"
+      ],
+      "project_signals": [],
+      "numbers": [],
+      "source_name": "Indian Pharma Post",
+      "source_credibility": "Standard",
+      "location": "India",
+      "event_type": "Industry Development",
+      "what_happened": "India’s CDMO Shift from Manufacturing to Strategic R&D: Dr. Anil Chauhan, Founder Director, Indian Contract Pharma Association.",
+      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
+      "risk": "No specific material risk identified from the available evidence.",
+      "investigation_question": "What evidence would link this Manufacturing / Plants development to Sri Aditya's products, customers or suppliers?",
+      "evidence_level": "Medium",
+      "confidence": 45,
+      "importance_score": 5,
+      "fact_status": "Reported by Indian Pharma Post; primary source or underlying documents not independently verified",
+      "opportunity_status": "Not applicable",
+      "related_sources": [
+        {
+          "source": "Indian Pharma Post",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPeW9qamstVVc1SWIxV3RXU1o3WmhLYmxqSnMtUWZpRkc5anJjT3FrV3JSX0JxRHM1TC1INS1NOVB4WkxYOHlqelZUY1lMa2dHN0psZ21hcU1CdmZZTGVSZXoxc3pmN0NoZi0zaV9WcGh3T2FJWk14eF9jNC16bEdkenRuZE54VWdfTjhBX0sxOUFjcllpQWN2YmZuMWFTcW5kNGphdFEtcXFiTjFQSVFCNmdlYUlvNVNhSnRfc0hNcHNibHlXOEt4M04xUFBfWmpEMTdwaU1YNWFxeksxYXVEODl0QUpXWDltNEFJSDU3VktBa3BpUTh2X04zc9IBggJBVV95cUxOZlhjMkptLXpnU25td2dsMjhNVDJLMmRTLXNFQWxOZ0tLRTZRTHJNN3kxZHVNNUl6UGVSaXBndnBjeXM0cUdWQkNaT3NialFLMkdBYlVtcHEzMFQ4YVVoOUlXTDJ3TEY2dU5fcWlZcjFDU0NIcW91MnN4WGFvZXIxdHV3SUhETktVZzIxb1I5b1poRDUxZ0RTZmVVd3dyeFh6UVhVaU1XTFFWaEtreUtHNzNtSWN3Y0FXYS1fU0VXTXdoSDg0S2FOMER3cTlEMHU5b3RBSzU3eEFxelRFRWQ0NjFwRjRwa3RucTFoU05iZzNtQ1kwRGlaYVdrQTBHZDk1YlE?oc=5"
+        }
+      ]
+    },
+    {
+      "category": "India",
       "title": "India strengthens pharma sector through global partnerships, regulatory reforms and PLI schemes",
       "description": "India strengthens pharma sector through global partnerships, regulatory reforms and PLI schemes",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQkVpOUlCbkExTEI0N19QMS1fWnIxbWtSMUY1bzlKeW9TMlkyeFZ0ZHd0cFFBbzB6YUdGdGVJdnptOTQ0X0k2bVNsbDVFZEdXbkZJSUtXZ19PSnpMZWJIY1NseWx3LXRaZ1RlUFBsVTdCcmoxNTRqRi1vUVhYUGREYUxycll1Z0RnLTFvOVUwMllCSWN1cXl0TmoyeUlNWWFjNzFIVTlHQi1RN3Y5ZDFEWGMxRTBhRmd6NzlmZ2dMUXEtOEZKdm9N?oc=5",
-      "published": "2026-12-30T08:25:44+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUDFUSnczcEluSVhwWGd1NUxPZmVnRmxzM0JEbTZmem5kZFBUeDlhMHB4dXc5azNBWUJqTUIwWVp4bmtaUnJPcnpWT1RYSzZKZ1BCV0RkdWNQZlJWSDhiWGdMQS1fdEFaTFR2UmJMODByUUNuQnR4UnZlLUZxNjlWVF9CQi13S0puQ3dNTHVjdE4wWTAtZGd1dTRhbWJ2N1Y1UTB0Q0xpRVR2aFhnU0lPc3l6bEdGOHlDYlhwUVl0NGEwUQ?oc=5",
+      "published": "2026-12-30T08:12:08+00:00",
       "source": "Express Pharma",
       "signal": "Watch",
       "business_area": "Regulatory",
@@ -254,6 +296,10 @@
       "fact_status": "Reported by Express Pharma; primary source or underlying documents not independently verified",
       "opportunity_status": "Not applicable",
       "related_sources": [
+        {
+          "source": "Express Pharma",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUDFUSnczcEluSVhwWGd1NUxPZmVnRmxzM0JEbTZmem5kZFBUeDlhMHB4dXc5azNBWUJqTUIwWVp4bmtaUnJPcnpWT1RYSzZKZ1BCV0RkdWNQZlJWSDhiWGdMQS1fdEFaTFR2UmJMODByUUNuQnR4UnZlLUZxNjlWVF9CQi13S0puQ3dNTHVjdE4wWTAtZGd1dTRhbWJ2N1Y1UTB0Q0xpRVR2aFhnU0lPc3l6bEdGOHlDYlhwUVl0NGEwUQ?oc=5"
+        },
         {
           "source": "Express Pharma",
           "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQkVpOUlCbkExTEI0N19QMS1fWnIxbWtSMUY1bzlKeW9TMlkyeFZ0ZHd0cFFBbzB6YUdGdGVJdnptOTQ0X0k2bVNsbDVFZEdXbkZJSUtXZ19PSnpMZWJIY1NseWx3LXRaZ1RlUFBsVTdCcmoxNTRqRi1vUVhYUGREYUxycll1Z0RnLTFvOVUwMllCSWN1cXl0TmoyeUlNWWFjNzFIVTlHQi1RN3Y5ZDFEWGMxRTBhRmd6NzlmZ2dMUXEtOEZKdm9N?oc=5"
@@ -419,44 +465,6 @@
         {
           "source": "Multibagg AI",
           "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ2VTMFVIOWotY1lUX3NWc2piVDZGX2JyWkEwSlkxUGFpNGwzelhBTlVjV3hoTE9qUHZwZGF0NUhsMmhiSUU0THhRdFd6d040TWhTa2pWQi02RHA1Q3V6RXJfVkJ6djVOMjBJSDlPVzZkenJYOVV0WG54d3ZkOHJnTDRCWHZ2SDliMVhmcElaSW1GRnBaMHlj?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "India",
-      "title": "BDR Pharmaceuticals launches generic Ibrutinib in India after CDSCO approval",
-      "description": "BDR Pharmaceuticals launches generic Ibrutinib in India after CDSCO approval",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUndGSG1kMllzZWVESFZ1SjVxQVdEbVRZNnBpM2Y5S2RkR1RWWHQ2Ty1Xbk9IU0trZm85aC0wYTJ4b2dZdFllcU01UFplSEZBVTNUMG9YcUtDeWRrVlBmUUVZQU91VFEwWU1VT1RDU0xlU0F6cXhEQkJGeGg5TWRrMXZnR1A5akRqZjJyYzlZQVZVZklRSE5OZDk5YWFSSjh6bFNwcERNSWdaQQ?oc=5",
-      "published": "2026-12-29T08:56:32+00:00",
-      "source": "Express Pharma",
-      "signal": "Watch",
-      "business_area": "Regulatory",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "A regulatory approval can change competitive supply or market access; the approved product, manufacturer and market should be verified.",
-      "md_action": "Monitor the regulatory development and check for implications to products, approvals or export markets.",
-      "companies": [
-        "BDR Pharmaceuticals"
-      ],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "Express Pharma",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Regulatory Approval",
-      "what_happened": "BDR Pharmaceuticals launches generic Ibrutinib in India after CDSCO approval.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which products, facilities, jurisdictions and compliance obligations are explicitly affected?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by Express Pharma; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "Express Pharma",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUndGSG1kMllzZWVESFZ1SjVxQVdEbVRZNnBpM2Y5S2RkR1RWWHQ2Ty1Xbk9IU0trZm85aC0wYTJ4b2dZdFllcU01UFplSEZBVTNUMG9YcUtDeWRrVlBmUUVZQU91VFEwWU1VT1RDU0xlU0F6cXhEQkJGeGg5TWRrMXZnR1A5akRqZjJyYzlZQVZVZklRSE5OZDk5YWFSSjh6bFNwcERNSWdaQQ?oc=5"
         }
       ]
     }
