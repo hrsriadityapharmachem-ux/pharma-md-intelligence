@@ -1,55 +1,14 @@
 {
-  "updated": "2027-01-01T03:20:57.577511+00:00",
+  "updated": "2027-01-01T11:34:35.857997+00:00",
   "engine_version": "3.11.2",
-  "article_count": 3,
+  "article_count": 2,
   "opportunity_count": 0,
   "risk_count": 0,
-  "watch_count": 1,
+  "watch_count": 0,
   "high_priority_count": 0,
   "successful_feeds": 20,
   "failed_feeds": 0,
-  "must_know": [
-    {
-      "category": "India",
-      "title": "India strengthens pharma sector through global partnerships, regulatory reforms and PLI schemes",
-      "description": "India strengthens pharma sector through global partnerships, regulatory reforms and PLI schemes",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUDFUSnczcEluSVhwWGd1NUxPZmVnRmxzM0JEbTZmem5kZFBUeDlhMHB4dXc5azNBWUJqTUIwWVp4bmtaUnJPcnpWT1RYSzZKZ1BCV0RkdWNQZlJWSDhiWGdMQS1fdEFaTFR2UmJMODByUUNuQnR4UnZlLUZxNjlWVF9CQi13S0puQ3dNTHVjdE4wWTAtZGd1dTRhbWJ2N1Y1UTB0Q0xpRVR2aFhnU0lPc3l6bEdGOHlDYlhwUVl0NGEwUQ?oc=5",
-      "published": "2026-12-30T08:12:08+00:00",
-      "source": "Express Pharma",
-      "signal": "Watch",
-      "business_area": "Regulatory",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established.",
-      "md_action": "Identify the organisations, technology or product scope, geography and whether the arrangement covers APIs, intermediates or contract manufacturing. Keep it as market context unless a direct customer, supplier or product link is evidenced.",
-      "companies": [],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "Express Pharma",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Partnership / Collaboration",
-      "what_happened": "India strengthens pharma sector through global partnerships, regulatory reforms and PLI schemes.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by Express Pharma; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "Express Pharma",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUDFUSnczcEluSVhwWGd1NUxPZmVnRmxzM0JEbTZmem5kZFBUeDlhMHB4dXc5azNBWUJqTUIwWVp4bmtaUnJPcnpWT1RYSzZKZ1BCV0RkdWNQZlJWSDhiWGdMQS1fdEFaTFR2UmJMODByUUNuQnR4UnZlLUZxNjlWVF9CQi13S0puQ3dNTHVjdE4wWTAtZGd1dTRhbWJ2N1Y1UTB0Q0xpRVR2aFhnU0lPc3l6bEdGOHlDYlhwUVl0NGEwUQ?oc=5"
-        },
-        {
-          "source": "Express Pharma",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQkVpOUlCbkExTEI0N19QMS1fWnIxbWtSMUY1bzlKeW9TMlkyeFZ0ZHd0cFFBbzB6YUdGdGVJdnptOTQ0X0k2bVNsbDVFZEdXbkZJSUtXZ19PSnpMZWJIY1NseWx3LXRaZ1RlUFBsVTdCcmoxNTRqRi1vUVhYUGREYUxycll1Z0RnLTFvOVUwMllCSWN1cXl0TmoyeUlNWWFjNzFIVTlHQi1RN3Y5ZDFEWGMxRTBhRmd6NzlmZ2dMUXEtOEZKdm9N?oc=5"
-        }
-      ]
-    }
-  ],
+  "must_know": [],
   "business_signals": {
     "API / Intermediates": 0,
     "CDMO / Contract Manufacturing": 0,
@@ -99,10 +58,10 @@
       "total": 0
     },
     "Regulatory": {
-      "watch": 1,
+      "watch": 0,
       "opportunities": 0,
       "risks": 0,
-      "total": 1
+      "total": 0
     },
     "Specialty Chemicals": {
       "watch": 0,
@@ -118,19 +77,8 @@
     }
   },
   "daily_brief": {
-    "attention": [
-      {
-        "title": "India strengthens pharma sector through global partnerships, regulatory reforms and PLI schemes",
-        "signal": "Watch",
-        "why": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established."
-      }
-    ],
-    "investigate": [
-      {
-        "title": "India strengthens pharma sector through global partnerships, regulatory reforms and PLI schemes",
-        "question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?"
-      }
-    ],
+    "attention": [],
+    "investigate": [],
     "management_question": "Which development has the clearest link to our products, customers, suppliers or planned capacity - and what evidence do we need before acting?"
   },
   "articles": [
@@ -205,46 +153,6 @@
         {
           "source": "DD News",
           "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbk80cVZnekdZSG84U1R2X0d5ZkkzT3RJdjZBM1kzajdaQmZVaXdOZGR1cGY1SDVvS09weHRPR2hOVmwzV3hmbEJydnFOS0hzS0hLUGx5aUR3c3VRZXVfYnFIQlZ2NTh4d1Q3MzJLcnRuSlFFYUVwQWU3TnQ2aVROci1SdTNGdHdaYXBzcGFDaWpvdGFfWmExdURCNkRVYlhTWDhPN2ZtbHBfOUo0WGt1OWV1V25yRTdxZnc1Uk50XzRnaXM?oc=5"
-        }
-      ]
-    },
-    {
-      "category": "India",
-      "title": "India strengthens pharma sector through global partnerships, regulatory reforms and PLI schemes",
-      "description": "India strengthens pharma sector through global partnerships, regulatory reforms and PLI schemes",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUDFUSnczcEluSVhwWGd1NUxPZmVnRmxzM0JEbTZmem5kZFBUeDlhMHB4dXc5azNBWUJqTUIwWVp4bmtaUnJPcnpWT1RYSzZKZ1BCV0RkdWNQZlJWSDhiWGdMQS1fdEFaTFR2UmJMODByUUNuQnR4UnZlLUZxNjlWVF9CQi13S0puQ3dNTHVjdE4wWTAtZGd1dTRhbWJ2N1Y1UTB0Q0xpRVR2aFhnU0lPc3l6bEdGOHlDYlhwUVl0NGEwUQ?oc=5",
-      "published": "2026-12-30T08:12:08+00:00",
-      "source": "Express Pharma",
-      "signal": "Watch",
-      "business_area": "Regulatory",
-      "priority": "Medium",
-      "relevance": "Early signal requiring additional evidence before a commercial or risk conclusion.",
-      "why_it_matters": "The headline indicates a partnership or collaboration direction, not an acquisition. Its relevance to Sri Aditya depends on the named counterparties, product scope, geography and whether APIs, intermediates or contract manufacturing are involved; no direct commercial opportunity is established.",
-      "md_action": "Identify the organisations, technology or product scope, geography and whether the arrangement covers APIs, intermediates or contract manufacturing. Keep it as market context unless a direct customer, supplier or product link is evidenced.",
-      "companies": [],
-      "project_signals": [],
-      "numbers": [],
-      "source_name": "Express Pharma",
-      "source_credibility": "Standard",
-      "location": "India",
-      "event_type": "Partnership / Collaboration",
-      "what_happened": "India strengthens pharma sector through global partnerships, regulatory reforms and PLI schemes.",
-      "business_opportunity": "No confirmed commercial opportunity identified from the available evidence.",
-      "risk": "No specific material risk identified from the available evidence.",
-      "investigation_question": "Which counterparties, products, geographies and manufacturing activities are covered by the partnership?",
-      "evidence_level": "Medium",
-      "confidence": 45,
-      "importance_score": 9,
-      "fact_status": "Reported by Express Pharma; primary source or underlying documents not independently verified",
-      "opportunity_status": "Not applicable",
-      "related_sources": [
-        {
-          "source": "Express Pharma",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUDFUSnczcEluSVhwWGd1NUxPZmVnRmxzM0JEbTZmem5kZFBUeDlhMHB4dXc5azNBWUJqTUIwWVp4bmtaUnJPcnpWT1RYSzZKZ1BCV0RkdWNQZlJWSDhiWGdMQS1fdEFaTFR2UmJMODByUUNuQnR4UnZlLUZxNjlWVF9CQi13S0puQ3dNTHVjdE4wWTAtZGd1dTRhbWJ2N1Y1UTB0Q0xpRVR2aFhnU0lPc3l6bEdGOHlDYlhwUVl0NGEwUQ?oc=5"
-        },
-        {
-          "source": "Express Pharma",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQkVpOUlCbkExTEI0N19QMS1fWnIxbWtSMUY1bzlKeW9TMlkyeFZ0ZHd0cFFBbzB6YUdGdGVJdnptOTQ0X0k2bVNsbDVFZEdXbkZJSUtXZ19PSnpMZWJIY1NseWx3LXRaZ1RlUFBsVTdCcmoxNTRqRi1vUVhYUGREYUxycll1Z0RnLTFvOVUwMllCSWN1cXl0TmoyeUlNWWFjNzFIVTlHQi1RN3Y5ZDFEWGMxRTBhRmd6NzlmZ2dMUXEtOEZKdm9N?oc=5"
         }
       ]
     }
